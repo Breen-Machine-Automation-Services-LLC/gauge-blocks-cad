@@ -1,34 +1,48 @@
-"""Limited dry runs list skipped BricsCAD outputs without launching programs or writing files."""
+"""Explicit pair selections require opt-in flags before any program work."""
 from pathlib import Path
-import contextlib,io,json,sys
+import contextlib
+import io
+import sys
 from unittest.mock import patch
-ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
-import regenerate
-from generators.run_cross import jobs_for
-from programs.adapters import ADAPTERS
+import pytest
 
-def forbidden(*args,**kwargs):
- raise AssertionError('Dry run attempted a program operation')
-with contextlib.ExitStack() as stack:
- for adapter in ADAPTERS.values():
-  stack.enter_context(patch.object(adapter,'__init__',forbidden))
- stack.enter_context(patch('subprocess.run',forbidden))
- stack.enter_context(patch.object(Path,'write_text',forbidden))
- stack.enter_context(patch.object(Path,'write_bytes',forbidden))
- stack.enter_context(patch.object(Path,'mkdir',forbidden))
- stack.enter_context(patch.object(Path,'replace',forbidden))
- stack.enter_context(patch.object(sys,'argv',['regenerate.py','--pairs','ezdxf__bricscad,oda__bricscad','--intent','feature_a_text','--dry-run']))
- out=io.StringIO()
- with contextlib.redirect_stdout(out):regenerate.main()
-lines=out.getvalue().splitlines()
-skipped=[line for line in lines if line.startswith('Skipped BricsCAD ')]
-assert len(skipped)==52,len(skipped)
-assert any(line.startswith('native: ') and 'resave' in line and 'rescore' in line for line in lines)
-for pair in ['ezdxf__bricscad','oda__bricscad']:
- jobs=jobs_for(pair,intent='feature_a_text')
- assert len(jobs)==26
- for src,dest,*_,side in jobs:
-  assert side['intent_id']=='feature_a_text'
-  assert any(line == 'Skipped BricsCAD '+dest.relative_to(ROOT).as_posix() for line in lines)
-assert 'native Aligned text' not in (ROOT/'OPEN-ITEMS.md').read_text()
-print('52 BricsCAD targets skipped and listed with no adapter construction, subprocess, or filesystem writes')
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+import regenerate
+
+
+@pytest.mark.parametrize('pair,flag', [
+    ('ezdxf__bricscad', '--with-bricscad'),
+    ('oda__bricscad', '--with-bricscad'),
+    ('autocad__bricscad', '--with-bricscad'),
+    ('ezdxf__autocad', '--with-autocad'),
+    ('bricscad__autocad', '--with-autocad'),
+])
+@pytest.mark.parametrize('dry', [[], ['--dry-run']])
+def test_explicit_pairs_require_flags(pair, flag, dry):
+    err = io.StringIO()
+    with patch.object(sys, 'argv', ['regenerate.py', '--pairs', pair] + dry), contextlib.redirect_stderr(err):
+        with pytest.raises(SystemExit) as exc:
+            regenerate.main()
+    assert exc.value.code == 2
+    assert pair in err.getvalue() and flag in err.getvalue()
+
+
+@pytest.mark.parametrize('args,expected', [
+    ([], None),
+    (['--pairs', 'ezdxf__bricscad', '--with-bricscad'], ['ezdxf__bricscad']),
+    (['--pairs', 'ezdxf__autocad', '--with-autocad'], ['ezdxf__autocad']),
+])
+def test_dry_run_pair_selection(args, expected):
+    from generators import run_cross
+    if expected is None:
+        expected = [p for p in run_cross.PAIRS if p.split('__')[1] not in ('bricscad', 'autocad')]
+    empty = dict(resave=[], rescore=[], carried=[], gaps=[])
+    with contextlib.ExitStack() as stack:
+        for name in ('regenerate.plan', 'generators.run_features.plan', 'generators.run_bricscad.plan', 'generators.run_autocad.plan'):
+            stack.enter_context(patch(name, return_value=empty))
+        planned = stack.enter_context(patch('generators.run_cross.plan', return_value=empty))
+        stack.enter_context(patch.object(sys, 'argv', ['regenerate.py', '--dry-run'] + args))
+        stack.enter_context(contextlib.redirect_stdout(io.StringIO()))
+        regenerate.main()
+    assert [call.args[0] for call in planned.call_args_list] == expected

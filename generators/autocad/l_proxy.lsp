@@ -1,0 +1,13 @@
+;; Proxy drawing (intent feature_l_proxy), authored in AutoCAD LT.
+(defun mk-build (doc ms / c ln)
+  (mk-try "layer F180_proxy_entity" (function (lambda () (mk-lay doc "F180_proxy_entity"))))
+  (mk-try "layer F181_proxy_entity_b" (function (lambda () (mk-lay doc "F181_proxy_entity_b"))))
+  (mk-try "layer F182_proxy_object_marker" (function (lambda () (mk-lay doc "F182_proxy_object_marker"))))
+  (setq c (mk-try "F180 neighbour circle" (function (lambda () (vla-AddCircle ms (mk-pt 20.0 0.0) 2.0)))))
+  (if c (mk-try "F180 neighbour layer" (function (lambda () (vla-put-Layer c "F180_proxy_entity")))))
+  (setq ln (mk-try "F182 marker line" (function (lambda () (vla-AddLine ms (mk-pt 0.0 0.0) (mk-pt 10.0 0.0))))))
+  (if ln (mk-try "F182 marker layer" (function (lambda () (vla-put-Layer ln "F182_proxy_object_marker")))))
+  (mk-log "gap\tF180_proxy_entity\tAutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload.")
+  (mk-log "gap\tF181_proxy_entity_b\tAutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload.")
+  (mk-log "gap\tF182_proxy_object_marker\tAutoCAD LT cannot author the SYNTH_OBJ proxy object and its opaque payload in the root dictionary.")
+  (princ))

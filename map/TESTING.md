@@ -55,3 +55,5 @@ expected/actual values, reading evidence and attribution remain in the page.
 Comparison summary field counts deduplicate observations across inventory items
 and features. The SAT note applies only to binary DXF with unpadded raw SAT records;
 other public-reader failures retain their exception text.
+
+Native authoring runs also appear in detailed cells. A refused native output is placed from its checked path and same-topic sidecars, without inventing a drawing or sidecar link. Native runs have no input drawing; cross runs still require input provenance. Rows with `gap` report an authoring capability gap and retain its reason instead of counting as loss. `tests/test_native_derived.py` covers these cases with synthetic evidence and checks AutoCAD LT in the native writer views and coverage report.

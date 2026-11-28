@@ -1,17 +1,17 @@
 """Attribute observations using source provenance and measured reading paths."""
 from collections import defaultdict
 
-BUCKETS = {'kept':'kept', 'changed':'changed', 'lost':'lost', 'refused':'refused',
+BUCKETS = {'kept':'kept', 'changed':'changed', 'lost':'lost', 'refused':'refused', 'capability gap':'capability_gap',
            'source not readable':'source_not_readable',
            'lost in writer or converter':'writer_or_converter',
            'unreadable by reader':'unreadable_by_reader'}
 ORDER = ['refused','lost','changed','unreadable by reader','reader_error',
-         'lost in writer or converter','source not readable','not scored','kept']
+         'lost in writer or converter','source not readable','not scored','capability gap','kept']
 RAW = {'same':'kept','differs':'changed','absent':'lost','not_scored':'not scored',
        'reader_error':'reader_error','refused':'refused'}
 
 def outcome(rows):
-    states = {r.get('attribution', RAW.get(r['status'], r['status'])) for r in rows}
+    states = {'capability gap' if r.get('gap') else r.get('attribution', RAW.get(r['status'], r['status'])) for r in rows}
     return next((s for s in ORDER if s in states), 'not measured')
 
 def counts(states):

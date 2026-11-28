@@ -28,7 +28,7 @@ The plain table's drawn block (`*T2`) omits B1 although its cell data holds it. 
 
 **Native BricsCAD set.** Tables, regions and solids; 40 files across writable formats, versions and encodings. Other intents have cross-set measurements.
 
-**Shared engine readers.** BricsCAD writes and reads DWG through the Open Design Alliance's Teigha libraries (the DWG files carry `Teigha(R) 26.9.0.0`), and ODA File Converter is built on the same libraries. Reading a BricsCAD-written DWG with ODA, or an ODA-written DWG with BricsCAD, uses a different program but not an independent DWG engine. CADCraft's DWG code is separate; no CADCraft reader rows exist yet, so every DWG row still shares an engine with one of its programs.
+**Shared engine readers.** BricsCAD writes and reads DWG through the Open Design Alliance's Teigha libraries (the DWG files carry `Teigha(R) 26.9.0.0`), and ODA File Converter is built on the same libraries. Reading a BricsCAD-written DWG with ODA, or an ODA-written DWG with BricsCAD, uses a different program but not an independent DWG engine. CADCraft's DWG code is separate; no CADCraft reader rows exist yet. AutoCAD supplies an independent DWG writing engine, but its DWG results still depend on ODA conversion.
 
 ## Privacy: where each program writes the user or author name
 
@@ -59,4 +59,10 @@ is a shared-engine observation, even though the programs differ.
 
 ## AutoCAD LT
 
-AutoCAD LT 2027.1 is driven by script and inline AutoLISP through an interactive Windows VM session. The recorded author is the BMAS company account, not a person. It has no COM automation or console edition. One seat permits one run at a time.
+AutoCAD LT 2027.1 is driven by scripts and loaded AutoLISP through an interactive Windows VM session. Its AutoLISP supports ActiveX drawing operations. It has no console edition. One seat permits one run at a time.
+
+AutoCAD LT authors native drawings with `python -I generators/run_autocad.py`, or with `regenerate.py --with-autocad`. Only topics with an available AutoLISP source run. Each drawing runs in its own AutoCAD session using the default `acadlt.dwt` template. An unknown command cancels the rest of a script, so topics cannot safely share a session. A stalled drawing is recorded as refused. Published outputs are privacy scanned. Native results include direct DXF reads, ODA reads of DWG, and a second read of binary DXF converted to ASCII through ODA. Build-log capability gaps are attached to affected result fields.
+
+The native set covers every dataset drawing. LT cannot create the custom visual styles and marker data, XRECORDs, DICTIONARYVARs, MINSERT arrays, or custom proxy payloads requested by these intents. Extended data on the model-space BLOCK entity is refused. The installed environment also rejects the invented plot-style table reference. See `results/native_autocad_observations.json`, fields `gaps` and `generator_steps`, and the affected `gap` fields in `results/native_autocad_checks.json`. Some observation gaps have no scored field or are not attached to their result row, so the row gap count is not a complete capability inventory. Dynamic blocks need full AutoCAD; AEC objects need an AEC authoring product.
+
+Native DXF is read directly by ezdxf; native DWG is read through ODA File Converter. The extra ODA-converted binary DXF read is a separate observation, not an independent confirmation of the direct reader. Save refusals and reader limits are described in [open items](../OPEN-ITEMS.md).

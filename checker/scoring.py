@@ -54,7 +54,9 @@ def native_input(root, intent_id, program='ezdxf', script=None, lsp=None, versio
     from programs.adapters import VERSIONS
     ip = root / 'intent' / (intent_id + '.json')
     intent = scoring_intent(json.loads(ip.read_text()))
-    if program == 'bricscad':
+    if program == 'autocad':
+        sources = b''.join(p.read_bytes() for p in (script, *lsp))
+    elif program == 'bricscad':
         sources = lsp.read_bytes()
     else:
         sources = b''.join(p.read_bytes() for p in sorted((root / 'generators').glob('*.py'))

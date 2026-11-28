@@ -134,3 +134,59 @@ def test_stall_stops_session_and_resumes(tmp_path, monkeypatch):
     result=batch.run_batch(tasks,tmp_path,'run')
     assert result[tasks[0][0]]['hang'] and result[tasks[1][0]]['open']=='ok'
     assert len(stops)==1 and len(launches)==2
+
+
+def test_resave_script_matches_pre_native_runner(monkeypatch):
+    """Freeze the existing script bytes for all three output specifications."""
+    import hashlib
+    root = Path('/tmp/synthetic-transfer')
+    monkeypatch.setattr(batch, 'TRANSFER', root)
+    monkeypatch.setattr(batch, 'WINDOWS', 'Z:\\')
+    outputs = [(str(root / name), spec) for name, spec in [
+        ('a.dxf', ('DXF', 'R12', 'ASCII')), ('b.dxf', ('DXF', '2018', 'binary')),
+        ('c.dwg', ('DWG', '2000', 'binary'))]]
+    text = batch.script([(str(root / 'i.dxf'), outputs)], root / 'events.log', root)
+    assert hashlib.sha256(text.encode()).hexdigest() == '75ca07f58be061fd7661ea63a92dd693fc5d65594b1a43c231acee5c0d00fecb'
+
+
+def test_native_runs_each_topic_and_reports_failures(tmp_path, monkeypatch):
+    monkeypatch.setattr(batch, 'TRANSFER', tmp_path)
+    out = tmp_path / 'out'
+    out.mkdir()
+    calls = []
+    def session(topic, work):
+        calls.append(topic)
+        name = topic[0]
+        if name == 'middle':
+            (out / (name + '.build.log')).write_text('start\t' + name + '\n')
+            (out / 'orphan.dwl').write_text('lock')
+            (out / 'orphan.dwl2').write_text('lock')
+            return True
+        if name == 'early':
+            assert not list(out.glob('*.dwl*'))
+            (out / (name + '.build.log')).write_text('start\t' + name + '\n')
+        else:
+            (out / (name + '.build.log')).write_text('start\t' + name + '\nend\n')
+        return False
+    monkeypatch.setattr(batch, 'run_native_session', session)
+    topics = [(name, 'intent_' + name) for name in ('first', 'middle', 'early', 'last')]
+    result = batch.run_native(topics, tmp_path)
+    assert calls == topics
+    assert result == {'middle': 'AutoCAD stalled while building this drawing',
+                      'early': 'AutoCAD stopped before finishing this drawing'}
+
+
+def test_native_retries_missing_build_log_once(tmp_path, monkeypatch):
+    monkeypatch.setattr(batch, 'TRANSFER', tmp_path)
+    out = tmp_path / 'out'
+    out.mkdir()
+    calls = []
+    def session(topic, work):
+        calls.append(topic)
+        if topic[0] == 'success' and calls.count(topic) == 2:
+            (out / 'success.build.log').write_text('start\tsuccess\nend\n')
+        return False
+    monkeypatch.setattr(batch, 'run_native_session', session)
+    topics = [('success', 'intent_success'), ('failure', 'intent_failure')]
+    assert batch.run_native(topics, tmp_path) == {'failure': 'AutoCAD did not start this drawing'}
+    assert calls == [topics[0], topics[0], topics[1], topics[1]]

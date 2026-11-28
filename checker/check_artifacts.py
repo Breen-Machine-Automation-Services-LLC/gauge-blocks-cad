@@ -3,6 +3,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from contextlib import redirect_stdout
 from io import StringIO
+import argparse
 import json
 import sys
 
@@ -11,7 +12,11 @@ from checker.scoring import current, stamp
 from checker.derived import DERIVED, rebuild
 
 R = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--no-cad', action='store_true', help='Check native DWG provenance without launching a converter; skip DWG content digests')
+args = parser.parse_args()
 failures = []
+skipped_dwg_digests = []
 
 
 def fail(file, message, command):
@@ -42,13 +47,48 @@ try:
 except OSError as exc:
     fail('README.md', str(exc), 'restore README.md')
 
+
+
+def check_native_sidecars(program, no_cad=False):
+    """Verify native provenance and the content as read, before any audit."""
+    import ezdxf
+    from checker.core import digest
+    from programs.adapters import Oda
+    folder = R / 'native' / program
+    for drawing in sorted(folder.glob('*')):
+        if drawing.suffix not in ('.dxf', '.dwg'):
+            continue
+        command = f'python generators/run_{program}.py --force'
+        try:
+            meta = json.loads(drawing.with_suffix(drawing.suffix + '.provenance.json').read_text())
+            assert meta['program'] == program, 'wrong native writer'
+            assert meta['ezdxf_based'] is False, 'wrong native content origin'
+            assert meta['made_by']['script'] == f'generators/run_{program}.py', 'wrong native generator'
+            if program == 'autocad':
+                from generators import run_autocad
+                topic = drawing.stem.rsplit('_', 2)[0]
+                assert meta['build'] == run_autocad.AutoCad.build, 'stale writer build'
+                assert meta['made_by']['input_digest'] == run_autocad.inputs(R, meta['intent_id'], topic), 'stale native input'
+            if no_cad and drawing.suffix == '.dwg':
+                skipped_dwg_digests.append(drawing.relative_to(R).as_posix())
+                continue
+            doc = Oda().read_dwg_many([drawing])[drawing] if drawing.suffix == '.dwg' else ezdxf.readfile(drawing)
+            assert not isinstance(doc, str), str(doc)
+            assert digest(doc) == meta['content_digest'], 'native content digest mismatch'
+        except (OSError, ValueError, KeyError, AssertionError, RuntimeError, ezdxf.DXFError) as exc:
+            fail(drawing.relative_to(R), str(exc), command)
+
+
+for native_program in ('autocad',):
+    check_native_sidecars(native_program, no_cad=args.no_cad)
+
 # Resolve the same source digest and build that each planner uses for refusals.
 refusal_inputs = None
 
 def refusal_context():
     global refusal_inputs
     if refusal_inputs is None:
-        from generators import run_cross, run_bricscad
+        from generators import run_cross, run_bricscad, run_autocad
         from checker.scoring import native_input
         refusal_inputs = {}
         for pair in run_cross.PAIRS:
@@ -60,6 +100,10 @@ def refusal_context():
                 inp = native_input(R, iid, 'bricscad', lsp=R / 'generators/bricscad/make_bricscad_masters.lsp')[0]
                 for dest in run_bricscad._outputs(R, topic):
                     refusal_inputs[dest.relative_to(R).as_posix()] = (inp, run_bricscad.BricsCad.build)
+        for topic, iid in run_autocad.topics(R).items():
+            inp = run_autocad.inputs(R, iid, topic)
+            for dest in run_autocad._outputs(R, topic):
+                refusal_inputs[dest.relative_to(R).as_posix()] = (inp, run_autocad.AutoCad.build)
     return refusal_inputs
 
 
@@ -109,4 +153,4 @@ with TemporaryDirectory() as tmp, redirect_stdout(StringIO()):
 if failures:
     print('\n'.join(failures))
     raise SystemExit(1)
-print(json.dumps({'drawings': len(a), 'native_fields_same': sum(x['status'] == 'same' for x in r if x['file'].startswith('native/')), 'cross_fields': sum(x['file'].startswith('cross/') for x in r), 'audit_errors': sum(x['errors'] for x in a), 'audit_fixes': sum(x['fixes'] for x in a), 'digest_cases': len(e), 'artifact_checks': 'pass'}))
+print(json.dumps({'drawings': len(a), 'native_fields_same': sum(x['status'] == 'same' for x in r if x['file'].startswith('native/')), 'cross_fields': sum(x['file'].startswith('cross/') for x in r), 'audit_errors': sum(x['errors'] for x in a), 'audit_fixes': sum(x['fixes'] for x in a), 'digest_cases': len(e), 'artifact_checks': 'pass', 'skipped_native_dwg_digests': skipped_dwg_digests}))

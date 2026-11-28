@@ -99,7 +99,7 @@ def run_native(intent_id=None, force=False, root=None):
 
 def main():
  import argparse
- from generators import run_features,run_bricscad,run_cross
+ from generators import run_features,run_bricscad,run_autocad,run_cross
  parser=argparse.ArgumentParser(description=__doc__)
  parser.add_argument('--intent')
  parser.add_argument('--pairs')
@@ -110,8 +110,13 @@ def main():
  args=parser.parse_args()
  pairs=args.pairs.split(',') if args.pairs else list(run_cross.PAIRS)
  if any(p not in run_cross.PAIRS for p in pairs):parser.error('Unknown declared pair')
+ if args.pairs:
+  for pair in pairs:
+   resaver=pair.split('__')[1]
+   if resaver in ('bricscad','autocad') and not getattr(args,'with_'+resaver):
+    parser.error(f'Pair {pair} requires --with-{resaver}')
  if args.intent and not (ROOT/'intent'/f'{args.intent}.json').is_file():parser.error('Unknown intent')
- if args.intent and not (args.intent in run_bricscad.TOPICS.values() or args.intent in {'feature_'+t for t in run_features.TOPICS} or any(j[0]==args.intent for j in _jobs(args.intent,ROOT))):
+ if args.intent and not (args.intent in run_bricscad.TOPICS.values() or args.intent in run_autocad.TOPICS.values() or args.intent in {'feature_'+t for t in run_features.TOPICS} or any(j[0]==args.intent for j in _jobs(args.intent,ROOT))):
   parser.error('Intent has no native generator')
  native_ezdxf=not args.pairs or any(p.startswith('ezdxf__') for p in pairs)
  native_bricscad=(args.with_bricscad and not args.pairs) or (bool(args.pairs) and any(p.startswith('bricscad__') for p in pairs))
@@ -124,12 +129,14 @@ def main():
    for kind in ('resave','rescore','carried','gaps'):
     for rel in combined[kind]:print(f'  {kind}: {rel}')
   if native_ezdxf:report('native',[plan(args.intent,force=args.force,root=ROOT),run_features.plan(args.intent,force=args.force,root=ROOT)])
+  if args.with_autocad:report('native autocad',[run_autocad.plan(args.intent,force=args.force,root=ROOT)])
   if native_bricscad:report('native bricscad',[run_bricscad.plan(args.intent,force=args.force,root=ROOT)])
   for pair in pairs:report(pair,[run_cross.plan(pair,intent_id=args.intent,force=args.force,root=ROOT,reader_name=reader)])
   return
  if native_ezdxf and (not args.intent or args.intent.startswith('background_')):run_native(args.intent,force=args.force,root=ROOT)
  if native_ezdxf and (not args.intent or args.intent.startswith('feature_')):run_features.main(args.intent,force=args.force,root=ROOT)
  if native_bricscad and (not args.intent or args.intent in run_bricscad.TOPICS.values()):run_bricscad.main(args.intent,force=args.force,root=ROOT)
+ if args.with_autocad:run_autocad.main(args.intent,force=args.force,root=ROOT)
  for pair in pairs:run_cross.run_pair(pair,intent=args.intent,reader_name=reader,force=args.force,root=ROOT)
  if not args.intent and not args.pairs:
   barriers=load_rows(ROOT/'results/barriers.json')

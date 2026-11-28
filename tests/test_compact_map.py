@@ -52,7 +52,7 @@ BASELINE_TEMPLATE = ROOT / 'tests/fixtures/wp10_baseline_template.html'
 NAMES = {'autocad': 'AutoCAD LT', 'ezdxf': 'ezdxf', 'oda': 'ODA File Converter', 'bricscad': 'BricsCAD', 'cadcraft': 'CADCraft'}
 CHECK, CROSS, DOT = {'✓', '✔'}, {'×', '✗', '✕', '✘'}, {'·', '•', '∙', '⋅'}
 CHECK_STATUSES = ('kept', 'measured', 'native drawing', 'included', 'present')
-CROSS_STATUSES = ('reader_error', 'refused', 'unreadable by reader', 'source not readable')
+CROSS_STATUSES = ('capability gap', 'reader_error', 'refused', 'unreadable by reader', 'source not readable')
 DOT_STATUSES = ('not measured', 'no native drawing')
 QUIET_CLASSES = {'not-run', 'no-source'}
 SIZE_LIMIT = 12_000_000
@@ -550,7 +550,7 @@ def test_req8_committed_page_is_within_budget():
 # The detailed view's worst-status rule, copied from map/template.html (`rank`, `worst`, and the palette
 # in viewButton that maps a data status to the square's class). A group square shows the highest-ranked
 # status of its features; the first feature wins a tie, so any tied status is accepted here.
-RANK = {'source not readable': 1.2, 'lost in writer or converter': 1.5, 'unreadable by reader': 1.8, 'reader_error': 1.7,
+RANK = {'capability gap': 1, 'source not readable': 1.2, 'lost in writer or converter': 1.5, 'unreadable by reader': 1.8, 'reader_error': 1.7,
         'not applicable': -1, 'no source': -0.5, 'not_scored': 1, 'kept': 0, 'covered': 0, 'planned': 2, 'wanted': 3,
         'not run': 1, 'partial': 1, 'changed': 2, 'lost': 3, 'blocked': 4, 'refused': 4}
 PALETTE = {'measured': 'kept', 'native drawing': 'kept', 'included': 'kept', 'present': 'kept', 'future': 'wanted',

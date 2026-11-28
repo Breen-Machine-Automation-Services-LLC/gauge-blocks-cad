@@ -1,3 +1,4 @@
+import sys
 """WP1 behavioral contracts; all drawings and result files here are synthetic."""
 import contextlib
 import hashlib
@@ -509,10 +510,12 @@ def seed_derived(tmp_path):
 
 
 @pytest.mark.parametrize('stamp_state', ['current', 'checker', 'intent', 'missing'])
-def test_artifact_stale_check_on_temporary_results(tmp_path, stamp_state):
+def test_artifact_stale_check_on_temporary_results(tmp_path, stamp_state, monkeypatch):
     # Copy the entry point so its __file__-based root resolves to our fixture.
     # All legacy artifact checks are satisfied independently of the stale test.
     script = tmp_path / 'checker/check_artifacts.py'
+    # The script parses its command line; run it as if started with no options, not with the test runner's arguments.
+    monkeypatch.setattr(sys, 'argv', [str(script)])
     script.parent.mkdir()
     script.write_text((ROOT / 'checker/check_artifacts.py').read_text())
     dump(tmp_path / 'results/audits.json', [dict(errors=0, fixes=0)] * 77)
@@ -823,8 +826,9 @@ def test_shared_engine_readers_are_not_called_independent():
 
 
 @pytest.mark.parametrize('missing', ['writer_engine', 'reader_engine', 'shared_engine'])
-def test_artifact_check_rejects_missing_engine_fields(tmp_path, missing):
+def test_artifact_check_rejects_missing_engine_fields(tmp_path, missing, monkeypatch):
     script = tmp_path / 'checker/check_artifacts.py'
+    monkeypatch.setattr(sys, 'argv', [str(script)])
     script.parent.mkdir()
     script.write_text((ROOT / 'checker/check_artifacts.py').read_text())
     dump(tmp_path / 'results/audits.json', [dict(errors=0, fixes=0)] * 77)

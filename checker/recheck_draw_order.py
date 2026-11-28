@@ -19,7 +19,7 @@ def main():
   counts=defaultdict(lambda:dict(before=Counter(),after=Counter(),rechecked=0,unavailable=0))
   for pair in json.loads((ROOT/'programs/pairs.json').read_text()):
    counts[pair['writer']+'__'+pair['resaver']]
-  for label in ('ezdxf','bricscad'):counts['native/'+label]
+  for label in ('ezdxf','bricscad','autocad'):counts['native/'+label]
   for table in sorted((base/'results').glob('*checks.json')):
    rows=json.loads(table.read_text())
    if not isinstance(rows,list):continue

@@ -30,11 +30,15 @@ Acceptance requires a minimized reproduction for each feature, an independent in
 
 ## AutoCAD dynamic blocks
 
-Blocked on a program that can author dynamic blocks. AutoCAD LT is available as a re-saver but cannot author them; full AutoCAD is needed. See `intent/future_dynamic_blocks.json`. Author invented dynamic-block evaluation data and test preservation. Record exact public builds and measured evidence. Acceptance requires a native input, sidecar, reader-named results, and populated map cells.
+Blocked on a program that can author dynamic blocks. AutoCAD LT is a native author and re-saver but cannot author them; full AutoCAD is needed. See `intent/future_dynamic_blocks.json`. Author invented dynamic-block evaluation data and test preservation. Record exact public builds and measured evidence. Acceptance requires a native input, sidecar, reader-named results, and populated map cells.
 
 ## AutoCAD AEC proxy objects
 
-Blocked on an AEC authoring product. AutoCAD LT is available as a re-saver but cannot author AEC objects. See `intent/future_aec_proxy.json`. Author invented AEC objects and test class, payload, and proxy preservation. Record exact public builds and measured evidence. Acceptance requires a native input, sidecar, reader-named results, and populated map cells.
+Blocked on an AEC authoring product. AutoCAD LT is a native author and re-saver but cannot author AEC objects. See `intent/future_aec_proxy.json`. Author invented AEC objects and test class, payload, and proxy preservation. Record exact public builds and measured evidence. Acceptance requires a native input, sidecar, reader-named results, and populated map cells.
+
+## Re-saves of native AutoCAD LT drawings
+
+Observation: `results/cross_autocad__oda_checks.json`, `results/cross_autocad__cadcraft_checks.json`, and `results/cross_autocad__bricscad_checks.json` measure the `autocad__oda`, `autocad__cadcraft`, and `autocad__bricscad` pairs from native AutoCAD LT inputs. These check whether other programs keep what AutoCAD LT writes, using ezdxf against the original intents. A mismatch can already exist in the native source, and reader errors leave preservation unresolved. Acceptance: compare each mismatch with its native source read and obtain an independent read before attributing loss to a re-saver.
 
 ## AutoCAD drawing-load acceptance
 
@@ -63,11 +67,11 @@ Evidence: `layers_2000_ASCII.dxf` and `n_misc_2000_ASCII.dxf` under each `cross/
 
 ## AutoCAD refusal of R12 anonymous dimension blocks
 
-Observation: AutoCAD refuses the dimensions and nested-blocks R12 ASCII DXF inputs with "Invalid anonymous block *D1" and "drawing discarded". Evidence: `results/cross_ezdxf__autocad_checks.json`, files `cross/ezdxf__autocad/d_dimensions_R12_ASCII.dxf` and `g_blocks_R12_ASCII.dxf`, field `open`, status `refused`, diagnostic in `detail`. Raw BLOCK records in `native/ezdxf/d_dimensions_R12_ASCII.dxf` name `*D1` through `*D6` and give each block group 70 a value of 0. This is a file observation, not a finding that the flags caused the refusal. Acceptance: minimize the input, establish the applicable block-flag rule, and measure AutoCAD acceptance with only that representation changed.
+Observation: AutoCAD refuses the dimensions and nested-blocks R12 ASCII DXF inputs with "Invalid anonymous block *D1" and "drawing discarded". Evidence: `results/cross_ezdxf__autocad_checks.json`, files `cross/ezdxf__autocad/d_dimensions_R12_ASCII.dxf` and `g_blocks_R12_ASCII.dxf`, field `open`, status `refused`, diagnostic in `detail`. Raw BLOCK records in `native/ezdxf/d_dimensions_R12_ASCII.dxf` name `*D1` through `*D6` and give each block group 70 a value of 0. This is a file observation, not a finding that the flags caused the refusal. Native AutoCAD dimensions and nested-block drawings have readable R12 output in `results/native_autocad_checks.json`; native authoring does not resolve the refusal of the ezdxf inputs. Acceptance: minimize the input, establish the applicable block-flag rule, and measure AutoCAD acceptance with only that representation changed.
 
 ## AutoCAD object-drawing dictionary entries
 
-Observation: entries selected by `F70_plain.description`, `F71_marker.description`, `F71_marker.acad_marker`, `F72_xrecord.tags`, and `F73_dictionaryvar.value` are absent at 2013 and 2018 in ASCII DXF, binary DXF, and DWG read through ODA. `F70_plain.end` still matches, so the rows do not show the whole drawing lost. At 2007 the descriptions are empty; at 2010 they match. Marker tags differ in direct DXF at 2007 and 2010 but match through the DWG conversion. Evidence: `results/cross_ezdxf__autocad_checks.json`, `cross/ezdxf__autocad/e_objects_2013_ASCII.dxf` and the corresponding version, encoding, and format rows. Acceptance: minimized dictionary entries with version-specific AutoCAD observations and an independent DWG read before attributing the DWG loss to its writer.
+Observation: entries selected by `F70_plain.description`, `F71_marker.description`, `F71_marker.acad_marker`, `F72_xrecord.tags`, and `F73_dictionaryvar.value` are absent at 2013 and 2018 in ASCII DXF, binary DXF, and DWG read through ODA. `F70_plain.end` still matches, so the rows do not show the whole drawing lost. At 2007 the descriptions are empty; at 2010 they match. Marker tags differ in direct DXF at 2007 and 2010 but match through the DWG conversion. Evidence: `results/cross_ezdxf__autocad_checks.json`, `cross/ezdxf__autocad/e_objects_2013_ASCII.dxf` and the corresponding version, encoding, and format rows. Native authoring separately marks these visual-style, XRECORD, and dictionary-variable fields as LT capability gaps in `results/native_autocad_checks.json`; that does not establish the cause of their removal from re-saved inputs. Acceptance: minimized dictionary entries with version-specific AutoCAD observations and an independent DWG read before attributing the DWG loss to its writer.
 
 ## ezdxf reads of AutoCAD ACIS data
 
@@ -97,3 +101,48 @@ Compared fields for the unresolved table digest: `results/bricscad_generator_rer
 
 The ODA resaves of the BricsCAD table drawing vary the same way. Two ODA runs from unchanged inputs gave different content digests for 9 of the 20 `cross/bricscad__oda/k_tables_*` outputs (DWG 2000, 2004, 2007, 2010, 2013 and 2018; DXF 2004 binary, 2010 ASCII and 2018 ASCII), while every field check stayed the same and none of the 20 `k_regions_solids_*` outputs changed.
 
+## AutoCAD LT native authoring gaps
+
+Observation: `results/native_autocad_checks.json`, field `gap`, records refused custom visual styles (`F70_plain.description`, `F71_marker.description`, `F71_marker.acad_marker`), XRECORDs (`F72_xrecord.tags`, `F132_xdict_line.extension_record`), dictionary variables (`F73_dictionaryvar.value`), MINSERT counts (`F105_insert_minsert.row_count` and `.column_count`), custom proxy entity payloads (`F180_proxy_entity.opaque_values`, `F181_proxy_entity_b.opaque_values`), and background `identity`. `results/native_autocad_observations.json`, field `gaps`, also records proxy objects, other XRECORD owners, and the rejected plot-style table reference. The corresponding `SYNTH_OBJ_REF.opaque_values`, metadata `xrecord` and `dictionaryvar`, and plots `current_style_sheet` rows have no attached gap. The plot-style issue concerns the installed environment, which has no usable table for the invented name. These counts therefore understate the authoring limits. Acceptance: attach every relevant observation to its scored field, retain explicit unsupported cases, and use a capable native author for features LT cannot create.
+
+## AutoCAD native embedded identity
+
+Observation: background `identity` is absent and marked as a gap in `results/native_autocad_checks.json`. Build observations in `results/native_autocad_observations.json`, `gaps`, report that LT refuses extended data on the model-space BLOCK entity. The current generator and checker need a supported identity location, such as the model-space block record, with an independent check of the saved tags. Acceptance: preserve the intended identifiers in a supported location and read them back without weakening the intent.
+
+## AutoCAD LT DXF save refusals with a solid
+
+Observation: `results/native_autocad_checks.json`, regions-and-solids field `open`, has status `refused` and detail `AutoCAD LT: Unable to save to drawing` for DXF 2000, 2004, 2007, 2010, R12, in ASCII and binary encodings. These are save failures during native authoring, distinct from refused cross-set opens. Evidence: `results/native_autocad_observations.json`, `generator_steps.k_regions_solids`, and the refused result filenames. Acceptance: minimize the drawing with and without its solid, record native save behavior for each requested version and encoding, and retain explicit refusal rows where saving is unsupported.
+
+## AutoCAD native viewport frozen layers and color reads
+
+Observation: direct native DXF frozen-layer fields `vp.freeze` and `F168_viewport_frozen.frozen_layers` differ at DXF 2000 in `results/native_autocad_checks.json`. Raw VIEWPORT tags in `native/autocad/layers_2000_ASCII.dxf` and `n_misc_2000_ASCII.dxf` hold the frozen-layer handle in group 341; ezdxf's viewport reader consumes group 331. The binary layers file also reports a reader error for `vp.color`, with an AttributeError in `detail`; the ASCII color row matches. These are reader limits, not evidence that AutoCAD omitted the frozen-layer setting. Acceptance: read the version-specific handle form and binary color data against the intent, with minimized raw-tag evidence and a regression check.
+
+## AutoCAD native R12 layer lookup
+
+Observation: `results/native_autocad_checks.json` reports absent `F36_linetype_dashed_ltscale.layer`, `F160_polyline2d_width_bulge.layer`, and `.vertices` at R12. The raw native ASCII files contain the shortened names `F36_LINETYPE_DASHED_LTSCAL` and `F160_POLYLINE2D_WIDTH_BULG`, including the latter on a POLYLINE. The saved names are shorter than the intent names, so the checker's name lookup misses existing content. Acceptance: distinguish downgrade name changes from missing entities, establish the applicable naming rule, and check the saved geometry without assuming a general R12 name-length limit from these examples.
+
+## AutoCAD native solid body reads and conversion
+
+Observation: `results/native_autocad_checks.json`, fields `F154_solid3d.acis_body_count` and `.acis_bbox_size`, reports absent bodies in direct native DXF with detail `ACIS entity has no decodable body`. The solid entity count matches in those direct reads. Converted DWG and converted binary DXF rows also show a differing `.count` and absent bodies, so conversion adds another unresolved limit. Evidence: corresponding `k_regions_solids` rows and `results/native_autocad_observations.json`, `modelspace_entities_by_file`. These native observations differ from the cross-set ACIS parsing errors above. Acceptance: independently read the native solid and each converted output, retain the raw payload, and establish whether each failure lies in the author, converter, or reader.
+
+## ODA reads of the AutoCAD native plain table
+
+Observation: `results/native_autocad_checks.json`, field `F151_table_plain.table_cell_text`, omits B1 in some DWG and binary DXF rows converted by ODA; direct native DXF reads match. The converter and filenames identify the affected versions. This resembles the BricsCAD table conversion observation but needs its own reproduction. Acceptance: compare cell data and the drawn table block in native and converted output, then confirm the result with an independent reader.
+
+## AutoCAD native forms that differ from the intent
+
+Observation: non-gap rows in `results/native_autocad_checks.json` show differing hatch `loop_flags` for the solid hatch styles, radial dimension `dimtype`, wipeout and image `boundary_path`, and plots `empty`. AutoCAD writes its own boundary flags, an explicit text-position flag on the radial dimension, a normalized wipeout boundary, image clip coordinates measured from the image's top edge with a pixel-center offset, and the layout's own paper-space viewport. These observations describe alternate forms; the rows alone do not establish equivalent rendering. Acceptance: minimize each form, check the applicable semantics and rendered result independently, and distinguish equivalent representations from actual changes without copying saved values into the intent.
+
+## Native BricsCAD drawings beyond tables and regions-and-solids
+
+Observation: `results/native_bricscad_checks.json`, `intent_id` and `file`, contains native measurements only for tables and regions-and-solids. Other drawings have re-save measurements rather than BricsCAD-native authoring. Acceptance: build the remaining intents from scratch in BricsCAD, supply provenance, and measure their native output against independent intents.
+
+## Native CADCraft drawings
+
+Observation: CADCraft has cross-set results in `results/cross_ezdxf__cadcraft_checks.json` and `results/cross_bricscad__cadcraft_checks.json`, plus `results/cross_autocad__cadcraft_checks.json`, fields `file` and `intent_id`, but no native result file or native drawing folder. Acceptance: author drawings from the intents in a public CADCraft build and publish native drawings, provenance, and reader-named measurements.
+
+## Other drawing programs
+
+Observation: native and cross result filenames in `results/` cover the programs listed in `programs/CAPABILITIES.md`; they provide no measurements for other drawing programs. Acceptance: add a public build and declared capabilities for each proposed program, author synthetic native drawings where supported, and publish provenance and reader-named results for its declared pairs. Independent reading remains a separate requirement.
+
+Release measurements and version lists above were checked with `docs-evidence.txt`, saved with the release working outputs. Its `docs-evidence.json` includes the native raw-tag evidence and result-file digests.

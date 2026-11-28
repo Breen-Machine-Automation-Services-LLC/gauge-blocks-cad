@@ -312,7 +312,7 @@ DRAWING_MODULES = {
     'masters_ghijn.py',
 }
 EXCLUDED_MODULES = {
-    'run_bricscad.py', 'run_cross.py', 'run_features.py',
+    'run_bricscad.py', 'run_autocad.py', 'run_cross.py', 'run_features.py',
     'summarize_cross.py', 'write_coverage.py',
 }
 

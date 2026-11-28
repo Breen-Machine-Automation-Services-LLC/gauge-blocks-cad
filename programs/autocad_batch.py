@@ -132,3 +132,81 @@ def run_batch(tasks, work, tag='acb'):
                 for pattern in ('*.dwl', '*.dwl2'):
                     for path in work.rglob(pattern): path.unlink(missing_ok=True)
     return all_results
+
+
+def native_script(topic, work):
+    """Build one topic in the startup drawing."""
+    name, intent = topic
+    work = Path(work)
+    folder = quote(win(work))
+    lines = ['FILEDIA', '0', 'CMDDIA', '0', 'SDI', '1',
+             '(setvar "LOGFILEPATH" ' + quote(win(work / 'out') + '/') + ')', 'LOGFILEON',
+             '(if (not (vl-string-search ' + folder + ' (getvar "TRUSTEDPATHS"))) '
+             '(setvar "TRUSTEDPATHS" (strcat (getvar "TRUSTEDPATHS") ";" ' + folder + ')))',
+             '(setq *out-dir* ' + quote(win(work / 'out') + '/') + ')',
+             '(setq *asset-dir* ' + quote(win(work) + '/') + ')',
+             '(setq *topic* ' + quote(name) + ' *intent* ' + quote(intent) + ')',
+             '(load ' + quote(win(work / 'common.lsp')) + ')',
+             '(load ' + quote(win(work / (name + '.lsp'))) + ')', '(mk-main)']
+    return '\r\n'.join(lines) + '\r\n'
+
+
+def run_native_session(topic, work):
+    """Run one authoring session; return whether folder growth stalled."""
+    work = Path(work)
+    scr = work / 'native.scr'
+    scr.write_bytes(native_script(topic, work).encode('utf-8'))
+    ps = "$e=(Get-ChildItem 'C:\\Program Files\\Autodesk\\AutoCAD LT 2027' -Filter acadlt.exe | Select-Object -First 1).FullName; "
+    ps += "$a=New-ScheduledTaskAction -Execute $e -Argument '/b \"" + win(scr) + "\"'; "
+    ps += "$p=New-ScheduledTaskPrincipal -UserId '" + USER.replace("'", "''") + "' -LogonType Interactive; "
+    ps += "Register-ScheduledTask -TaskName acadrun -Action $a -Principal $p -Force | Out-Null; Start-ScheduledTask -TaskName acadrun; Start-Sleep 5; while (Get-Process acadlt -ErrorAction SilentlyContinue) { Start-Sleep 2 }; Unregister-ScheduledTask -TaskName acadrun -Confirm:$false"
+    stall = float(SETTINGS.get('autocad_stall_seconds', 120))
+    if stall <= 0:
+        raise ValueError('Invalid AutoCAD stall setting')
+    pid = powershell(ps)
+    last_size = -1
+    last = time.monotonic()
+    while True:
+        size = sum(p.stat().st_size for p in (work / 'out').iterdir() if p.is_file())
+        if size > last_size:
+            last = time.monotonic()
+        last_size = size
+        if status(pid).get('exited'):
+            return False
+        if time.monotonic() - last >= stall:
+            stop = powershell('Stop-Process -Name acadlt -Force -ErrorAction SilentlyContinue; Unregister-ScheduledTask -TaskName acadrun -Confirm:$false -ErrorAction SilentlyContinue')
+            deadline = time.monotonic() + 30
+            while not (status(stop).get('exited') and status(pid).get('exited')):
+                if time.monotonic() >= deadline:
+                    raise TimeoutError('AutoCAD authoring stop timed out')
+                time.sleep(1)
+            return True
+        time.sleep(1)
+
+
+def run_native(topics, work):
+    """Run each topic under the batch lock and report unfinished sessions."""
+    work = Path(work)
+    TRANSFER.mkdir(parents=True, exist_ok=True)
+    failures = {}
+    with (TRANSFER / '.autocad.lock').open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        for topic, intent in topics:
+            log = work / 'out' / (topic + '.build.log')
+            log.unlink(missing_ok=True)
+            for attempt in range(2):
+                stalled = run_native_session((topic, intent), work)
+                if stalled:
+                    for pattern in ('*.dwl', '*.dwl2'):
+                        for path in (work / 'out').glob(pattern):
+                            path.unlink(missing_ok=True)
+                if log.exists():
+                    break
+            lines = log.read_text(errors='replace').splitlines() if log.exists() else []
+            if not log.exists():
+                failures[topic] = 'AutoCAD did not start this drawing'
+            elif stalled:
+                failures[topic] = 'AutoCAD stalled while building this drawing'
+            elif 'end' not in lines:
+                failures[topic] = 'AutoCAD stopped before finishing this drawing'
+    return failures

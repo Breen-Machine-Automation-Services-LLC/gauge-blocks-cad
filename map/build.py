@@ -13,7 +13,7 @@ from generators.run_cross import gap_reason
 
 DISPLAY = {k: k.replace('_', ' ') for k in (
     'reader_error', 'not_scored', 'partial', 'kept', 'changed', 'lost',
-    'refused', 'not run', 'not applicable', 'no source', 'planned', 'wanted', 'blocked',
+    'capability gap', 'refused', 'not run', 'not applicable', 'no source', 'planned', 'wanted', 'blocked',
     'source not readable', 'lost in writer or converter', 'unreadable by reader',
     'measured', 'not measured', 'native drawing', 'no native drawing', 'included',
     'present', 'future', 'omitted', 'same', 'differs', 'absent', 'lost by converter')}
@@ -77,7 +77,7 @@ def _cell(status, item, program, evidence, label=None, pair=None, **extra):
         query['kind'] = item['kind']
     if pair:
         query['pair'] = pair
-    icons = {'kept': '✓', 'changed': '≠', 'lost': '−', 'refused': '×',
+    icons = {'capability gap': '×', 'kept': '✓', 'changed': '≠', 'lost': '−', 'refused': '×',
              'measured': '✓', 'native drawing': '✓', 'included': '✓', 'partial': '◐',
              'present': '✓', 'future': '◇', 'omitted': '·',
              'not measured': '·', 'no native drawing': '·', 'not scored': '·',
@@ -188,7 +188,7 @@ def main_view_rows(root, _inputs=None):
     for pid, cap in caps.items():
         engine = cap.get('engine', pid)
         shared = sum(c.get('engine', p) == engine for p, c in caps.items()) > 1
-        name = 'ODA File Converter' if pid == 'oda' else cap['name']
+        name = display_program(pid) if pid in ('oda', 'autocad') else cap['name']
         programs.append(dict(id=pid, name=name, engine=engine, shared_engine=shared,
                              label=name + ' · ' + engine + (' · shared engine' if shared else '')))
     declarations = read(root/'programs/pairs.json')
@@ -236,8 +236,12 @@ def main_view_rows(root, _inputs=None):
                     read_label += ': ' + ', '.join(readers) + (' ' + cause if cause else '')
                 elif converter_evidence:
                     read_label += ': '+', '.join(sorted({display_program(r['converter']) for r in converter_evidence if r.get('converter')}))
+                native_rows = [r for r in relevant if r['file'].startswith('native/'+pid+'/')]
+                write_status = ('refused' if any(r['status']=='refused' for r in native_rows) else
+                                'capability gap' if any(r.get('gap') for r in native_rows) else
+                                'native drawing' if writes else 'no native drawing')
                 cells[pid] = dict(reads=_cell(read_status, item, pid, reads+converter_evidence, read_label, reader_error=len(public_errors)),
-                                  writes=_cell('native drawing' if writes else 'no native drawing', item, pid, writes),
+                                  writes=_cell(write_status, item, pid, native_rows if write_status in ('refused','capability gap') else writes),
                                   round_trip=_cell(status, item, pid, evidence, label,
                                                    field_counts=counts(outcome([r]) for r in evidence), **totals))
             dataset = _cell(item['dataset']['status'], item, '', [item['dataset']], intents=ids)
@@ -274,7 +278,7 @@ def _page_evidence(data):
                         # Dataset and native-writing cells retain their own metadata.
                         compact = ({k: row[k] for k in
                                     ('intent_id', 'field', 'file', 'status', 'reader',
-                                     'converter', 'shared_engine', 'read_observation', 'source_status', 'attribution', 'detail') if k in row}
+                                     'converter', 'shared_engine', 'read_observation', 'source_status', 'attribution', 'detail', 'gap') if k in row}
                                    if 'file' in row else row)
                         signature = json.dumps(compact, sort_keys=True, ensure_ascii=False)
                         if signature not in indices:
@@ -355,6 +359,20 @@ def main(output=None):
         if path in known_paths or not any(r['status']=='refused' for r in measured):
             continue
         target = Path(path)
+        if len(target.parts)==3 and target.parts[0]=='native':
+            program = target.parts[1]
+            topic, version, encoding = target.stem.rsplit('_', 2)
+            intent_ids = {r['intent_id'] for r in measured if r.get('intent_id')}
+            siblings = [s for s in files if not s['pair'] and not s.get('unavailable')
+                        and (not intent_ids or s['intent_id'] in intent_ids)
+                        and Path(s['path']).stem.rsplit('_',2)[0]==topic]
+            if (len({s['intent_id'] for s in siblings})!=1 or version not in VERSIONS
+                    or encoding not in ('ASCII','binary') or target.suffix.lower() not in ('.dxf','.dwg')):
+                raise ValueError(f'Cannot place refused native result without topic provenance: {path}')
+            files.append(dict(intent_id=siblings[0]['intent_id'], program=program,
+                              path=path, pair='', version=version,
+                              format=target.suffix[1:].upper(), encoding=encoding, unavailable=True))
+            continue
         if len(target.parts)!=3 or target.parts[0]!='cross' or '__' not in target.parts[1]:
             raise ValueError(f'Refused result lacks a cross-pair path: {path}')
         pair = target.parts[1]
@@ -422,9 +440,9 @@ def main(output=None):
                             'no source' if own and not possible_source else i.get('status','planned'))
                 runs = []
                 for s in fs:
-                    if not s['pair']: continue
+                    if not s['pair'] and not checks[s['path']]: continue
                     selected = [r for r in checks[s['path']] if not ids or r.get('field') in ids or r['status']=='refused']
-                    diffs = [r for r in selected if r['status']!='same']
+                    diffs = [r for r in selected if r['status']!='same' or r.get('gap')]
                     state = 'not run'
                     if selected:
                         state = _status(selected).replace('not scored','not_scored')
@@ -438,7 +456,7 @@ def main(output=None):
                                    Path(x['path']).stem==Path(s['path']).stem and
                                    (declaration['writer']=='ezdxf' or x['format']==s['format'])]
                         stale = bool(sources)
-                    runs.append(dict(pair=s['pair'], status=state, diffs=diffs, stale=stale,
+                    runs.append(dict(pair=s['pair'] or 'native/'+s['program'], status=state, diffs=diffs, stale=stale,
                                      field_counts={k:v for k,v in counts(outcome([r]) for r in selected).items() if v},
                                      readers=sorted({r.get('reader','unspecified')+(' via '+str(r['converter']) if r.get('converter') else '') for r in selected}),
                                      self=any(r.get('shared_engine',r.get('self_read')) for r in selected), shared_engine=any(r.get('shared_engine') for r in selected), output=s['path'], unavailable=s.get('unavailable',False), inputs=[x['path'] for x in sources]))

@@ -357,6 +357,14 @@ def test_req4_3dsolid_round_trip_through_oda(real_views):
 def test_req4_proxy_entity_round_trip_cells(real_views, program, reader_program, version):
     label = main_rt(real_views, 'ACAD_PROXY_ENTITY', program)['label']
     assert re.search(r'kept 0 of 2 measured features\b', label), label
+    if program == 'oda':
+        # AutoCAD-source direct DXF now contributes loss as well as DWG conversion evidence.
+        # The combined cell no longer attributes all loss to the DWG path.
+        assert label == 'kept 0 of 2 measured features · lost'
+        rows = json.loads((ROOT / 'results/cross_autocad__oda_checks.json').read_text())
+        assert any(r['field'].startswith('F180_proxy_entity.') and r['status'] == 'absent'
+                   and r['file'].endswith('.dxf') and not r.get('converter') for r in rows)
+        return
     assert label.count('ezdxf') == 1 and label.count('1.4.4') == 1
     assert reader_program in label and label.count(version) == 1, label
     assert label.count('lost in') == 1 and not repeated_phrase(label)
@@ -465,7 +473,7 @@ def derived_copy(tmp_path):
 
 
 def check_artifacts(root):
-    return subprocess.run([sys.executable, '-I', str(root / 'checker/check_artifacts.py')], cwd=root,
+    return subprocess.run([sys.executable, '-I', str(root / 'checker/check_artifacts.py'), '--no-cad'], cwd=root,
                           capture_output=True, text=True, timeout=900,
                           env={**os.environ, 'PYTHONDONTWRITEBYTECODE': '1'})
 

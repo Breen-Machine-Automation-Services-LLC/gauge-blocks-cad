@@ -53,7 +53,7 @@ def local_links(data):
             for cell in feature['cells']:
                 paths = set(cell['files'])
                 for run in cell['runs']:
-                    assert run['inputs'], f'Missing input provenance: {run["output"]}'
+                    assert run['inputs'] or run['pair'].startswith('native/'), f'Missing input provenance: {run["output"]}'
                     paths.update(run['inputs'])
                     if not run.get('unavailable'):
                         paths.add(run['output'])

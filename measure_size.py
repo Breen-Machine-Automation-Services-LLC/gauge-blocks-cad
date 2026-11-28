@@ -1,5 +1,6 @@
 from pathlib import Path
 import json
+from checker.attribution import display_program
 R=Path(__file__).resolve().parent
 def main(destination=R):
  destination=Path(destination)
@@ -27,7 +28,7 @@ Measured by `measure_size.py`; bytes include drawings and identity sidecars, and
  for sc in list((R/'native').rglob('*.json'))+list((R/'cross').rglob('*.json')):
   m=json.loads(sc.read_text());d=Path(str(sc).removesuffix('.provenance.json'));k=(m['program'],m['format']+(' '+m['encoding'] if m['format']=='DXF' else ''));agg[k][0]+=1;agg[k][1]+=d.stat().st_size
  text+='Mean drawing size by the program that wrote the file (sidecar program) and format:\n\n| Writer | Format | Files | Mean bytes |\n| --- | --- | ---: | ---: |\n'
- for k,(n,b) in sorted(agg.items()):text+=f'| {k[0]} | {k[1]} | {n} | {b//n:,} |\n'
+ for k,(n,b) in sorted(agg.items()):text+=f'| {display_program(k[0])} | {k[1]} | {n} | {b//n:,} |\n'
  text+='\nBricsCAD writes ASCII DXF files of about one megabyte even for a few entities, and DWG 2000 to 2010 of several hundred kilobytes (its default objects and preview), so the BricsCAD streams dominate the total.\n\n'
  text+='''For four programs, the design has four native streams and twelve ordered cross streams: sixteen streams total. Treating each of the thirteen drawn-content topics and six background topics as one intent gives nineteen intents before expanding justifications, block transforms, hatch islands, old and lightweight polylines, and multilingual encodings. Forty to eighty intents is a planning range for that expansion. The current six background intents supply the per-intent baseline. The estimate scales the measured ezdxf native set to four native streams and the measured ODA cross set to twelve cross streams. Other programs may have different formats, compression, and overhead, so this extrapolation is uncertain.
 
