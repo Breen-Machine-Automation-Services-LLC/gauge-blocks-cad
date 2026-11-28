@@ -18,20 +18,20 @@ Dataset coverage against the [DXF item inventory](standard/dxf-inventory.json). 
 | --- | ---: |
 | included | 33 |
 | partial | 7 |
-| present | 226 |
+| present | 229 |
 | future | 4 |
-| omitted | 61 |
+| omitted | 58 |
 
 ## Cell status counts
 
 | Status | Count |
 | --- | ---: |
-| measured | 3476 |
+| measured | 3627 |
 | partly measured | 0 |
 | planned | 105 |
 | wanted | 21 |
 | blocked | 84 |
-| no source | 151 |
+| no source | 0 |
 | not applicable | 90 |
 
 | Intent | Title | Status | Features | Missing pieces |
@@ -71,18 +71,203 @@ Dataset coverage against the [DXF item inventory](standard/dxf-inventory.json). 
 
 Each drawing has a sidecar. Rows are checker results per expected field.
 
-| Set | Drawings | Formats and encodings | Rows same | Rows differs | Rows absent | Rows not scored | Rows refused |
-| --- | ---: | --- | ---: | ---: | ---: | ---: | ---: |
-| cross/bricscad__autocad | 40 | DWG, DXF ASCII, DXF binary | 164 | 0 | 0 | 0 | 0 |
-| cross/bricscad__cadcraft | 24 | DWG, DXF ASCII | 106 | 3 | 11 | 0 | 0 |
-| cross/bricscad__oda | 40 | DWG, DXF ASCII, DXF binary | 177 | 3 | 0 | 0 | 0 |
-| cross/ezdxf__autocad | 447 | DWG, DXF ASCII, DXF binary | 25808 | 16 | 92 | 0 | 2 |
-| cross/ezdxf__bricscad | 449 | DWG, DXF ASCII, DXF binary | 25846 | 3 | 91 | 0 | 0 |
-| cross/ezdxf__cadcraft | 322 | DWG, DXF ASCII | 18601 | 98 | 234 | 0 | 2 |
-| cross/ezdxf__oda | 466 | DWG, DXF ASCII, DXF binary | 26517 | 3 | 100 | 0 | 0 |
-| cross/oda__bricscad | 449 | DWG, DXF ASCII, DXF binary | 25846 | 3 | 91 | 0 | 0 |
-| native/bricscad | 40 | DWG, DXF ASCII, DXF binary | 237 | 3 | 0 | 0 | 0 |
-| native/ezdxf | 233 | DXF ASCII, DXF binary | 13310 | 0 | 0 | 0 | 0 |
+| Set | Drawings | Formats and encodings | Rows same | Rows differs | Rows absent | Rows not scored | Rows refused | Capability gap rows |
+| --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| cross/autocad__bricscad | 390 | DWG, DXF ASCII, DXF binary | 19897 | 222 | 326 | 0 | 0 | 0 |
+| cross/autocad__cadcraft | 236 | DWG, DXF ASCII | 12134 | 250 | 346 | 0 | 0 | 0 |
+| cross/autocad__oda | 390 | DWG, DXF ASCII, DXF binary | 19893 | 226 | 326 | 0 | 0 | 0 |
+| cross/bricscad__autocad | 40 | DWG, DXF ASCII, DXF binary | 164 | 0 | 0 | 0 | 0 | 0 |
+| cross/bricscad__cadcraft | 24 | DWG, DXF ASCII | 106 | 3 | 11 | 0 | 0 | 0 |
+| cross/bricscad__oda | 40 | DWG, DXF ASCII, DXF binary | 177 | 3 | 0 | 0 | 0 | 0 |
+| cross/ezdxf__autocad | 447 | DWG, DXF ASCII, DXF binary | 25808 | 16 | 92 | 0 | 2 | 0 |
+| cross/ezdxf__bricscad | 449 | DWG, DXF ASCII, DXF binary | 25846 | 3 | 91 | 0 | 0 | 0 |
+| cross/ezdxf__cadcraft | 322 | DWG, DXF ASCII | 18601 | 98 | 234 | 0 | 2 | 0 |
+| cross/ezdxf__oda | 466 | DWG, DXF ASCII, DXF binary | 26517 | 3 | 100 | 0 | 0 | 0 |
+| cross/oda__bricscad | 449 | DWG, DXF ASCII, DXF binary | 25846 | 3 | 91 | 0 | 0 | 0 |
+| native/autocad | 390 | DWG, DXF ASCII, DXF binary | 26759 | 237 | 105 | 0 | 10 | 381 |
+| native/bricscad | 40 | DWG, DXF ASCII, DXF binary | 237 | 3 | 0 | 0 | 0 | 0 |
+| native/ezdxf | 233 | DXF ASCII, DXF binary | 13310 | 0 | 0 | 0 | 0 | 0 |
+
+## Native authoring refusals and capability gaps
+
+Capability gaps mean the program cannot author the feature; they are not losses.
+
+| Program | Output | Field | Outcome | Reason |
+| --- | --- | --- | --- | --- |
+| AutoCAD LT | native/autocad/e_objects_2000_ASCII.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2000_ASCII.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2000_binary.dwg | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2000_binary.dwg | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2000_binary.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2000_binary.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2004_ASCII.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2004_ASCII.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2004_binary.dwg | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2004_binary.dwg | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2004_binary.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2004_binary.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_ASCII.dxf | F70_plain.description | capability gap | AutoCAD LT does not support creating custom visual styles; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_ASCII.dxf | F71_marker.acad_marker | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_ASCII.dxf | F71_marker.description | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_ASCII.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_ASCII.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_binary.dwg | F70_plain.description | capability gap | AutoCAD LT does not support creating custom visual styles; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_binary.dwg | F71_marker.acad_marker | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_binary.dwg | F71_marker.description | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_binary.dwg | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_binary.dwg | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_binary.dxf | F70_plain.description | capability gap | AutoCAD LT does not support creating custom visual styles; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_binary.dxf | F71_marker.acad_marker | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_binary.dxf | F71_marker.description | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_binary.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2007_binary.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_ASCII.dxf | F70_plain.description | capability gap | AutoCAD LT does not support creating custom visual styles; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_ASCII.dxf | F71_marker.acad_marker | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_ASCII.dxf | F71_marker.description | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_ASCII.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_ASCII.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_binary.dwg | F70_plain.description | capability gap | AutoCAD LT does not support creating custom visual styles; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_binary.dwg | F71_marker.acad_marker | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_binary.dwg | F71_marker.description | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_binary.dwg | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_binary.dwg | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_binary.dxf | F70_plain.description | capability gap | AutoCAD LT does not support creating custom visual styles; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_binary.dxf | F71_marker.acad_marker | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_binary.dxf | F71_marker.description | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_binary.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2010_binary.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_ASCII.dxf | F70_plain.description | capability gap | AutoCAD LT does not support creating custom visual styles; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_ASCII.dxf | F71_marker.acad_marker | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_ASCII.dxf | F71_marker.description | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_ASCII.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_ASCII.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_binary.dwg | F70_plain.description | capability gap | AutoCAD LT does not support creating custom visual styles; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_binary.dwg | F71_marker.acad_marker | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_binary.dwg | F71_marker.description | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_binary.dwg | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_binary.dwg | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_binary.dxf | F70_plain.description | capability gap | AutoCAD LT does not support creating custom visual styles; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_binary.dxf | F71_marker.acad_marker | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_binary.dxf | F71_marker.description | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_binary.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2013_binary.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_ASCII.dxf | F70_plain.description | capability gap | AutoCAD LT does not support creating custom visual styles; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_ASCII.dxf | F71_marker.acad_marker | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_ASCII.dxf | F71_marker.description | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_ASCII.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_ASCII.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_binary.dwg | F70_plain.description | capability gap | AutoCAD LT does not support creating custom visual styles; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_binary.dwg | F71_marker.acad_marker | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_binary.dwg | F71_marker.description | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_binary.dwg | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_binary.dwg | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_binary.dxf | F70_plain.description | capability gap | AutoCAD LT does not support creating custom visual styles; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_binary.dxf | F71_marker.acad_marker | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_binary.dxf | F71_marker.description | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_binary.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
+| AutoCAD LT | native/autocad/e_objects_2018_binary.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| AutoCAD LT | native/autocad/g_blocks_2000_ASCII.dxf | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2000_ASCII.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2000_binary.dwg | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2000_binary.dwg | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2000_binary.dxf | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2000_binary.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2004_ASCII.dxf | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2004_ASCII.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2004_binary.dwg | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2004_binary.dwg | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2004_binary.dxf | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2004_binary.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2007_ASCII.dxf | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2007_ASCII.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2007_binary.dwg | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2007_binary.dwg | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2007_binary.dxf | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2007_binary.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2010_ASCII.dxf | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2010_ASCII.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2010_binary.dwg | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2010_binary.dwg | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2010_binary.dxf | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2010_binary.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2013_ASCII.dxf | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2013_ASCII.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2013_binary.dwg | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2013_binary.dwg | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2013_binary.dxf | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2013_binary.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2018_ASCII.dxf | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2018_ASCII.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2018_binary.dwg | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2018_binary.dwg | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2018_binary.dxf | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_2018_binary.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_R12_ASCII.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/g_blocks_R12_binary.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| AutoCAD LT | native/autocad/i_dictionaries_2000_ASCII.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2000_binary.dwg | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2000_binary.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2004_ASCII.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2004_binary.dwg | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2004_binary.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2007_ASCII.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2007_binary.dwg | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2007_binary.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2010_ASCII.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2010_binary.dwg | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2010_binary.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2013_ASCII.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2013_binary.dwg | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2013_binary.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2018_ASCII.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2018_binary.dwg | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/i_dictionaries_2018_binary.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| AutoCAD LT | native/autocad/l_proxy_2000_ASCII.dxf | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2000_ASCII.dxf | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2000_binary.dwg | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2000_binary.dwg | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2000_binary.dxf | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2000_binary.dxf | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2004_ASCII.dxf | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2004_ASCII.dxf | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2004_binary.dwg | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2004_binary.dwg | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2004_binary.dxf | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2004_binary.dxf | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2007_ASCII.dxf | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2007_ASCII.dxf | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2007_binary.dwg | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2007_binary.dwg | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2007_binary.dxf | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2007_binary.dxf | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2010_ASCII.dxf | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2010_ASCII.dxf | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2010_binary.dwg | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2010_binary.dwg | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2010_binary.dxf | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2010_binary.dxf | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2013_ASCII.dxf | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2013_ASCII.dxf | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2013_binary.dwg | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2013_binary.dwg | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2013_binary.dxf | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2013_binary.dxf | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2018_ASCII.dxf | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2018_ASCII.dxf | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2018_binary.dwg | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2018_binary.dwg | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2018_binary.dxf | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/l_proxy_2018_binary.dxf | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
+| AutoCAD LT | native/autocad/k_regions_solids_2000_ASCII.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
+| AutoCAD LT | native/autocad/k_regions_solids_2000_binary.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
+| AutoCAD LT | native/autocad/k_regions_solids_2004_ASCII.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
+| AutoCAD LT | native/autocad/k_regions_solids_2004_binary.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
+| AutoCAD LT | native/autocad/k_regions_solids_2007_ASCII.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
+| AutoCAD LT | native/autocad/k_regions_solids_2007_binary.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
+| AutoCAD LT | native/autocad/k_regions_solids_2010_ASCII.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
+| AutoCAD LT | native/autocad/k_regions_solids_2010_binary.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
+| AutoCAD LT | native/autocad/k_regions_solids_R12_ASCII.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
+| AutoCAD LT | native/autocad/k_regions_solids_R12_binary.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
 
 ## Not run: the re-saver cannot write the requested format
 
@@ -90,6 +275,7 @@ Capability gaps, recorded in `results/cross_not_run.json`; they are not failed r
 
 | Pair | Outputs not run | Reasons |
 | --- | ---: | --- |
+| autocad__cadcraft | 154 | CADCraft does not write DXF 2000 binary; CADCraft does not write DXF 2004 binary; CADCraft does not write DXF 2007 binary; CADCraft does not write DXF 2010 binary; CADCraft does not write DXF 2013 binary; CADCraft does not write DXF 2018 binary; CADCraft does not write DXF R12 ASCII; CADCraft does not write DXF R12 binary |
 | bricscad__cadcraft | 16 | CADCraft does not write DXF 2000 binary; CADCraft does not write DXF 2004 binary; CADCraft does not write DXF 2007 binary; CADCraft does not write DXF 2010 binary; CADCraft does not write DXF 2013 binary; CADCraft does not write DXF 2018 binary; CADCraft does not write DXF R12 ASCII; CADCraft does not write DXF R12 binary |
 | ezdxf__autocad | 17 | AutoCAD LT does not write DWG R12 |
 | ezdxf__bricscad | 17 | BricsCAD does not write DWG R12 |

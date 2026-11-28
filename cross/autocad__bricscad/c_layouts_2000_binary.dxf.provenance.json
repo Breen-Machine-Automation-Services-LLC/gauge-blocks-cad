@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_c_layouts",
+  "representation_id": "reference_1",
+  "program": "bricscad",
+  "build": "26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+  "format": "DXF",
+  "version": "2000",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "0d86327e7acabb0d308dd7a4d7d7862f45a1ac9f5837a1ade6882d2bb1892c22"
+  },
+  "content_digest": "537d6701e93874afc9cb6f868617e71612621d261445bab437c07a6d9f912db6",
+  "ezdxf_based": false
+}

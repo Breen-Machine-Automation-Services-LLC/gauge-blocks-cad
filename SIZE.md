@@ -4,6 +4,9 @@ Measured by `measure_size.py`; bytes include drawings and identity sidecars, and
 
 | Set | Drawings | Drawing bytes | Sidecar bytes | Total bytes |
 | --- | ---: | ---: | ---: | ---: |
+| cross/autocad__bricscad | 390 | 156,616,383 | 192,667 | 156,809,050 |
+| cross/autocad__cadcraft | 236 | 24,510,336 | 120,372 | 24,630,708 |
+| cross/autocad__oda | 390 | 42,399,469 | 183,757 | 42,583,226 |
 | cross/bricscad__autocad | 40 | 4,244,555 | 21,062 | 4,265,617 |
 | cross/bricscad__cadcraft | 24 | 2,026,773 | 12,348 | 2,039,121 |
 | cross/bricscad__oda | 40 | 16,728,578 | 18,898 | 16,747,476 |
@@ -12,28 +15,29 @@ Measured by `measure_size.py`; bytes include drawings and identity sidecars, and
 | cross/ezdxf__cadcraft | 322 | 10,245,892 | 167,014 | 10,412,906 |
 | cross/ezdxf__oda | 466 | 33,605,272 | 218,775 | 33,824,047 |
 | cross/oda__bricscad | 449 | 249,212,901 | 224,950 | 249,437,851 |
+| native/autocad | 390 | 43,638,610 | 205,537 | 43,844,147 |
 | native/bricscad | 40 | 16,646,393 | 20,014 | 16,666,407 |
 | native/ezdxf | 233 | 8,650,291 | 102,569 | 8,752,860 |
 
-Measured total: **631,030,632 bytes** (601.80 MiB).
+Measured total: **898,897,763 bytes** (857.26 MiB).
 
 Mean drawing size by the program that wrote the file (sidecar program) and format:
 
 | Writer | Format | Files | Mean bytes |
 | --- | --- | ---: | ---: |
-| autocad | DWG | 228 | 56,770 |
-| autocad | DXF ASCII | 137 | 140,931 |
-| autocad | DXF binary | 122 | 96,885 |
-| bricscad | DWG | 444 | 425,071 |
-| bricscad | DXF ASCII | 264 | 1,154,120 |
-| bricscad | DXF binary | 230 | 91,454 |
-| cadcraft | DWG | 226 | 22,445 |
-| cadcraft | DXF ASCII | 120 | 59,999 |
+| AutoCAD LT | DWG | 348 | 61,349 |
+| AutoCAD LT | DXF ASCII | 272 | 152,119 |
+| AutoCAD LT | DXF binary | 257 | 97,212 |
+| BricsCAD | DWG | 564 | 397,088 |
+| BricsCAD | DXF ASCII | 399 | 1,034,897 |
+| BricsCAD | DXF binary | 365 | 93,666 |
+| CADCraft | DWG | 346 | 32,611 |
+| CADCraft | DXF ASCII | 236 | 108,048 |
 | ezdxf | DXF ASCII | 125 | 38,028 |
 | ezdxf | DXF binary | 108 | 36,080 |
-| oda | DWG | 245 | 45,951 |
-| oda | DXF ASCII | 139 | 201,581 |
-| oda | DXF binary | 122 | 90,622 |
+| ODA File Converter | DWG | 365 | 52,373 |
+| ODA File Converter | DXF ASCII | 274 | 181,432 |
+| ODA File Converter | DXF binary | 257 | 93,013 |
 
 BricsCAD writes ASCII DXF files of about one megabyte even for a few entities, and DWG 2000 to 2010 of several hundred kilobytes (its default objects and preview), so the BricsCAD streams dominate the total.
 

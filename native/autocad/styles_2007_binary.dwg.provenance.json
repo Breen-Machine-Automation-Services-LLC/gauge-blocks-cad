@@ -1,0 +1,16 @@
+{
+  "intent_id": "background_styles",
+  "representation_id": "reference_1",
+  "program": "autocad",
+  "build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
+  "format": "DWG",
+  "version": "2007",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_autocad.py",
+    "input_digest": "d0bb20aa77305de861e0047079c5ba9b84ef73273301767e8d78e497014b2326"
+  },
+  "content_digest": "d13377eb6203bd83553d50ecfc6caa9913a5315585cc47592dcfc02c5b31e7bb",
+  "ezdxf_based": false,
+  "digest_reader": "oda 27.1.0.143450"
+}

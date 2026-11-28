@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_n_misc",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DXF",
+  "version": "2000",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "a17d6d8f1f61dd8ea10c85e7bccbf33d70b4d340b53e180cc69460f22d25fbaf"
+  },
+  "content_digest": "61aace750da4d879b90ac74c48e924db6fa992521208d7f1c99add3b3d9b58de",
+  "ezdxf_based": false
+}

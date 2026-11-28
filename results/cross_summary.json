@@ -1,5 +1,40 @@
 {
  "outputs_by_pair_and_format": {
+  "autocad__bricscad DWG": {
+   "kept": 33,
+   "source_not_readable": 84,
+   "writer_or_converter": 2
+  },
+  "autocad__bricscad DXF": {
+   "kept": 76,
+   "source_not_readable": 178,
+   "changed": 10,
+   "unreadable_by_reader": 2
+  },
+  "autocad__cadcraft DWG": {
+   "writer_or_converter": 16,
+   "changed": 12,
+   "source_not_readable": 64,
+   "kept": 15,
+   "lost": 12
+  },
+  "autocad__cadcraft DXF": {
+   "kept": 23,
+   "changed": 12,
+   "source_not_readable": 68,
+   "lost": 12
+  },
+  "autocad__oda DWG": {
+   "kept": 33,
+   "changed": 26,
+   "lost": 60
+  },
+  "autocad__oda DXF": {
+   "kept": 76,
+   "source_not_readable": 174,
+   "changed": 14,
+   "unreadable_by_reader": 2
+  },
   "bricscad__autocad DWG": {
    "kept": 11
   },
@@ -82,6 +117,7 @@
    "changed": 3,
    "lost": 37,
    "refused": 0,
+   "capability_gap": 0,
    "source_not_readable": 0,
    "writer_or_converter": 0,
    "unreadable_by_reader": 0,
@@ -93,6 +129,7 @@
    "changed": 26,
    "lost": 66,
    "refused": 0,
+   "capability_gap": 0,
    "source_not_readable": 0,
    "writer_or_converter": 0,
    "unreadable_by_reader": 0,
@@ -104,6 +141,7 @@
    "changed": 3,
    "lost": 37,
    "refused": 0,
+   "capability_gap": 0,
    "source_not_readable": 0,
    "writer_or_converter": 0,
    "unreadable_by_reader": 0,
@@ -115,6 +153,7 @@
    "changed": 0,
    "lost": 0,
    "refused": 0,
+   "capability_gap": 0,
    "source_not_readable": 40,
    "writer_or_converter": 0,
    "unreadable_by_reader": 0,
@@ -126,6 +165,7 @@
    "changed": 3,
    "lost": 0,
    "refused": 0,
+   "capability_gap": 0,
    "source_not_readable": 0,
    "writer_or_converter": 0,
    "unreadable_by_reader": 0,
@@ -137,6 +177,7 @@
    "changed": 0,
    "lost": 0,
    "refused": 0,
+   "capability_gap": 0,
    "source_not_readable": 0,
    "writer_or_converter": 0,
    "unreadable_by_reader": 0,
@@ -148,6 +189,7 @@
    "changed": 12,
    "lost": 28,
    "refused": 2,
+   "capability_gap": 0,
    "source_not_readable": 0,
    "writer_or_converter": 0,
    "unreadable_by_reader": 0,
@@ -159,13 +201,51 @@
    "changed": 0,
    "lost": 0,
    "refused": 0,
+   "capability_gap": 0,
    "source_not_readable": 0,
    "writer_or_converter": 0,
    "unreadable_by_reader": 16,
    "not_measured": 0
+  },
+  "autocad__oda": {
+   "total": 14072,
+   "kept": 13700,
+   "changed": 14,
+   "lost": 0,
+   "refused": 0,
+   "capability_gap": 0,
+   "source_not_readable": 356,
+   "writer_or_converter": 0,
+   "unreadable_by_reader": 2,
+   "not_measured": 0
+  },
+  "autocad__cadcraft": {
+   "total": 6355,
+   "kept": 6133,
+   "changed": 12,
+   "lost": 66,
+   "refused": 0,
+   "capability_gap": 0,
+   "source_not_readable": 144,
+   "writer_or_converter": 0,
+   "unreadable_by_reader": 0,
+   "not_measured": 0
+  },
+  "autocad__bricscad": {
+   "total": 14072,
+   "kept": 13704,
+   "changed": 10,
+   "lost": 0,
+   "refused": 0,
+   "capability_gap": 0,
+   "source_not_readable": 356,
+   "writer_or_converter": 0,
+   "unreadable_by_reader": 2,
+   "not_measured": 0
   }
  },
  "not_run_capability_gap": {
+  "autocad__cadcraft DXF": 154,
   "bricscad__cadcraft DXF": 16,
   "ezdxf__autocad DWG": 17,
   "ezdxf__bricscad DWG": 17,

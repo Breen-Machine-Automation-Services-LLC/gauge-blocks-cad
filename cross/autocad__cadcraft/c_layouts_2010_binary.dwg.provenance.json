@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_c_layouts",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DWG",
+  "version": "2010",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "f5afbee1950f62b530e81f3a5aad4293f747575be12699b860d14421a5ffe98d"
+  },
+  "content_digest": "d138bf86bfbdccbed3dc6a3c0199e8f257a35ed56becf1a7709a103f4a6da210",
+  "ezdxf_based": false,
+  "digest_reader": "oda 27.1.0.143450"
+}

@@ -1,5 +1,23 @@
 {
   "measured": {
+    "cross/autocad__bricscad": {
+      "drawings": 390,
+      "drawing_bytes": 156616383,
+      "sidecar_bytes": 192667,
+      "total_bytes": 156809050
+    },
+    "cross/autocad__cadcraft": {
+      "drawings": 236,
+      "drawing_bytes": 24510336,
+      "sidecar_bytes": 120372,
+      "total_bytes": 24630708
+    },
+    "cross/autocad__oda": {
+      "drawings": 390,
+      "drawing_bytes": 42399469,
+      "sidecar_bytes": 183757,
+      "total_bytes": 42583226
+    },
     "cross/bricscad__autocad": {
       "drawings": 40,
       "drawing_bytes": 4244555,
@@ -48,6 +66,12 @@
       "sidecar_bytes": 224950,
       "total_bytes": 249437851
     },
+    "native/autocad": {
+      "drawings": 390,
+      "drawing_bytes": 43638610,
+      "sidecar_bytes": 205537,
+      "total_bytes": 43844147
+    },
     "native/bricscad": {
       "drawings": 40,
       "drawing_bytes": 16646393,
@@ -61,7 +85,7 @@
       "total_bytes": 8752860
     }
   },
-  "total_bytes": 631030632,
+  "total_bytes": 898897763,
   "estimated_four_program_bytes_by_intent_count": {
     "19": 1396183346,
     "40": 2939333360,

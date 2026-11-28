@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_g_blocks",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DWG",
+  "version": "2018",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "f645d6939da357bfa6f10de49485b749e5d82dfa13235625f05a05f7c1ba6eb0"
+  },
+  "content_digest": "9520513a870d5655c8badeec799b0fb574954251d568a0dfc649daa30cfe2ada",
+  "ezdxf_based": false,
+  "digest_reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)"
+}

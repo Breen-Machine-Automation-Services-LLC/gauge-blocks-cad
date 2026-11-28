@@ -1,0 +1,15 @@
+{
+  "intent_id": "future_k_tables",
+  "representation_id": "reference_1",
+  "program": "bricscad",
+  "build": "26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+  "format": "DXF",
+  "version": "R12",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "fcb3686340d548016c30d0d739b40f68a3b3cc8c18be647e4c9b230020714a8c"
+  },
+  "content_digest": "446b317359e5b6c50bd2ef06a70c2763359d371ac0e1cee64043e6a4975ae5aa",
+  "ezdxf_based": false
+}

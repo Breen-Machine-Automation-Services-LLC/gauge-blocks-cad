@@ -256,6 +256,7 @@
       "intents": [
         "background_blocks",
         "feature_a_text",
+        "feature_b_geometry",
         "feature_d_dimensions",
         "feature_f_extents",
         "feature_g_blocks",
@@ -294,6 +295,7 @@
     "dataset": {
       "status": "included",
       "intents": [
+        "feature_a_text",
         "feature_b_geometry",
         "feature_d_dimensions",
         "feature_e_objects",
@@ -466,6 +468,8 @@
     "dataset": {
       "status": "partial",
       "intents": [
+        "feature_b_geometry",
+        "feature_g_blocks",
         "feature_n_misc",
         "future_k_regions_solids"
       ],
@@ -523,6 +527,8 @@
       "intents": [
         "background_blocks",
         "feature_a_text",
+        "feature_b_geometry",
+        "feature_g_blocks",
         "feature_h_attributes",
         "feature_n_misc",
         "future_k_regions_solids"
@@ -627,6 +633,8 @@
         "background_styles",
         "feature_a_text",
         "feature_c_layouts",
+        "feature_d_dimensions",
+        "feature_f_extents",
         "feature_g_blocks",
         "future_k_tables"
       ],
@@ -671,6 +679,8 @@
     "dataset": {
       "status": "included",
       "intents": [
+        "feature_b_geometry",
+        "feature_g_blocks",
         "feature_n_misc",
         "future_k_regions_solids"
       ],
@@ -685,6 +695,7 @@
       "status": "included",
       "intents": [
         "background_layers",
+        "background_plots",
         "feature_c_layouts",
         "feature_n_misc"
       ],
@@ -4069,9 +4080,30 @@
     "name": "$INTERFEREOBJVS",
     "reference_url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm",
     "dataset": {
-      "status": "omitted",
-      "intents": [],
-      "note": "No intent assertion, native generator-output instance, or item-naming future intent found."
+      "status": "present",
+      "intents": [
+        "background_blocks",
+        "background_layers",
+        "background_metadata",
+        "background_named",
+        "background_plots",
+        "background_styles",
+        "feature_a_text",
+        "feature_b_geometry",
+        "feature_c_layouts",
+        "feature_d_dimensions",
+        "feature_e_objects",
+        "feature_f_extents",
+        "feature_g_blocks",
+        "feature_h_attributes",
+        "feature_i_dictionaries",
+        "feature_j_raster",
+        "feature_l_proxy",
+        "feature_n_misc",
+        "future_k_regions_solids",
+        "future_k_tables"
+      ],
+      "note": "Present in provenance-linked native generator output (including defaults); no intent field tests a property."
     }
   },
   {
@@ -4079,9 +4111,30 @@
     "name": "$INTERFEREVPVS",
     "reference_url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm",
     "dataset": {
-      "status": "omitted",
-      "intents": [],
-      "note": "No intent assertion, native generator-output instance, or item-naming future intent found."
+      "status": "present",
+      "intents": [
+        "background_blocks",
+        "background_layers",
+        "background_metadata",
+        "background_named",
+        "background_plots",
+        "background_styles",
+        "feature_a_text",
+        "feature_b_geometry",
+        "feature_c_layouts",
+        "feature_d_dimensions",
+        "feature_e_objects",
+        "feature_f_extents",
+        "feature_g_blocks",
+        "feature_h_attributes",
+        "feature_i_dictionaries",
+        "feature_j_raster",
+        "feature_l_proxy",
+        "feature_n_misc",
+        "future_k_regions_solids",
+        "future_k_tables"
+      ],
+      "note": "Present in provenance-linked native generator output (including defaults); no intent field tests a property."
     }
   },
   {
@@ -7541,9 +7594,11 @@
     "name": "DIMASSOC",
     "reference_url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-C0B96256-A911-4B4D-85E6-EB4AF2C91E27.htm",
     "dataset": {
-      "status": "omitted",
-      "intents": [],
-      "note": "No intent assertion, native generator-output instance, or item-naming future intent found."
+      "status": "present",
+      "intents": [
+        "feature_d_dimensions"
+      ],
+      "note": "Present in provenance-linked native generator output (including defaults); no intent field tests a property."
     }
   },
   {
@@ -7851,6 +7906,7 @@
     "dataset": {
       "status": "included",
       "intents": [
+        "feature_b_geometry",
         "feature_i_dictionaries"
       ],
       "note": "4 intent field(s) test this item; see the linked intents for selectors."
@@ -7934,6 +7990,24 @@
     "dataset": {
       "status": "present",
       "intents": [
+        "background_blocks",
+        "background_layers",
+        "background_metadata",
+        "background_named",
+        "background_plots",
+        "background_styles",
+        "feature_a_text",
+        "feature_b_geometry",
+        "feature_c_layouts",
+        "feature_d_dimensions",
+        "feature_e_objects",
+        "feature_f_extents",
+        "feature_g_blocks",
+        "feature_h_attributes",
+        "feature_i_dictionaries",
+        "feature_j_raster",
+        "feature_l_proxy",
+        "feature_n_misc",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7967,11 +8041,18 @@
     "dataset": {
       "status": "included",
       "intents": [
+        "background_blocks",
+        "background_layers",
+        "background_metadata",
+        "background_named",
+        "background_plots",
+        "background_styles",
         "feature_a_text",
         "feature_b_geometry",
         "feature_c_layouts",
         "feature_d_dimensions",
         "feature_e_objects",
+        "feature_f_extents",
         "feature_g_blocks",
         "feature_h_attributes",
         "feature_i_dictionaries",
@@ -8003,10 +8084,24 @@
     "dataset": {
       "status": "included",
       "intents": [
+        "background_blocks",
         "background_layers",
         "background_metadata",
+        "background_named",
+        "background_plots",
+        "background_styles",
+        "feature_a_text",
+        "feature_b_geometry",
+        "feature_c_layouts",
+        "feature_d_dimensions",
         "feature_e_objects",
+        "feature_f_extents",
+        "feature_g_blocks",
+        "feature_h_attributes",
         "feature_i_dictionaries",
+        "feature_j_raster",
+        "feature_l_proxy",
+        "feature_n_misc",
         "future_k_regions_solids",
         "future_k_tables"
       ],

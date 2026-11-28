@@ -1,0 +1,16 @@
+{
+  "intent_id": "background_plots",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DWG",
+  "version": "2004",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "d4c8624427808269aa3e3813832911eeb795bcd5540c47387b6276a27f7b0c44"
+  },
+  "content_digest": "b1d099198c6f38ecdd8b0e7ec7d0d03414a56c57459d66ef08af85e951eec808",
+  "ezdxf_based": false,
+  "digest_reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)"
+}

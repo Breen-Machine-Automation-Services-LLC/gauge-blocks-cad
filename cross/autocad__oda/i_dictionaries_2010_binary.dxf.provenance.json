@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_i_dictionaries",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DXF",
+  "version": "2010",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "d02a31c7d03efce2618385b2c183a20fc511190a61d38f00aa03b111c902d7d6"
+  },
+  "content_digest": "2d444aa0f45ce6983c946883c647afc316221d618106e5c160aa0956e1211802",
+  "ezdxf_based": false
+}

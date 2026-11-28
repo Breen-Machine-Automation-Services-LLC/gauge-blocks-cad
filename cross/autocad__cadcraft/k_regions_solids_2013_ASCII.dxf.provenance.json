@@ -1,0 +1,15 @@
+{
+  "intent_id": "future_k_regions_solids",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DXF",
+  "version": "2013",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "960ce5893287d4176fd466382d1bb4ac3386f5af93fa56bc8e4ee9083e32d6ef"
+  },
+  "content_digest": "5a466465f2f6654595693cb38b2b7487ffe0b48b4173af5e1a105a4342b0aba6",
+  "ezdxf_based": false
+}

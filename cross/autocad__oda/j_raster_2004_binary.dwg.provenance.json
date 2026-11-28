@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_j_raster",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DWG",
+  "version": "2004",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "821305898740556b702fccbbea7b58909a85e9866a9eb1b3f77eb4066947bde8"
+  },
+  "content_digest": "6a02b87b7f6c05bdabde801081f639dc05e017e4977653097407a75d5b85108a",
+  "ezdxf_based": false,
+  "digest_reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)"
+}

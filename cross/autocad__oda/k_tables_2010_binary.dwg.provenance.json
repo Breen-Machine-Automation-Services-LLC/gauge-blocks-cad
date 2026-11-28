@@ -1,0 +1,16 @@
+{
+  "intent_id": "future_k_tables",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DWG",
+  "version": "2010",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "366266d21c22ddb6eaf304d597dbedcf73d541b061f6bdce8d647d452bf20de7"
+  },
+  "content_digest": "d1fd2be4fd8b0235d0e77f72be23126d76d660793b426335dd5efe84d4df81ff",
+  "ezdxf_based": false,
+  "digest_reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)"
+}

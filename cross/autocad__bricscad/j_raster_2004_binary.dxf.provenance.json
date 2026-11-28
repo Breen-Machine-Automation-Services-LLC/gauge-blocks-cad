@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_j_raster",
+  "representation_id": "reference_1",
+  "program": "bricscad",
+  "build": "26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+  "format": "DXF",
+  "version": "2004",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "1308f9c993f618da18738a1b29e04ac6d306d48b2d7d2633b2e32caa3156870d"
+  },
+  "content_digest": "5ae48ad59fed48e4ef9de6ed7dd6d625400a1008b5251f204672ecce9db1a4b7",
+  "ezdxf_based": false
+}

@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_l_proxy",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DWG",
+  "version": "2004",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "9a6a0f4e4e5855082b4c6955aaadc1a25a1847ee6378b23b2762c5a2d0af543c"
+  },
+  "content_digest": "12c1a6ea8b4a0fd695e9ca515ad955eb129d9d79880202fc6938c875610971bb",
+  "ezdxf_based": false,
+  "digest_reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)"
+}

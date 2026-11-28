@@ -1,0 +1,15 @@
+{
+  "intent_id": "background_plots",
+  "representation_id": "reference_1",
+  "program": "bricscad",
+  "build": "26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+  "format": "DXF",
+  "version": "2004",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "6e7e87d6af2c1856f39fc3fd9f6b4ef4685c2fbc17ae5fcb604a797cf130f36e"
+  },
+  "content_digest": "770fb74fa30f0bed4b76732ee9dea3f55da1ab546a9e7ae325e009411da25610",
+  "ezdxf_based": false
+}
