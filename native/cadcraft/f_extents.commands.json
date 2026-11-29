@@ -1,0 +1,100 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"feature_f_extents\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "F80_extents_line",
+    "command": "layer.new",
+    "params": {
+      "name": "F80_extents_line",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F80_extents_line",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"LINE\") (8 . \"F80_extents_line\") (10 0 0 0) (11 17 11 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"LINE\") (8 . \"F80_extents_line\") (10 0 0 0) (11 17 11 0))"
+    }
+  },
+  {
+    "feature": "F81_extents_mtext_block",
+    "command": "layer.new",
+    "params": {
+      "name": "F81_extents_mtext_block",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F81_extents_mtext_block",
+    "command": "attdef",
+    "params": {
+      "tag": "ZEV_TAG",
+      "default": "ZEV_VALUE",
+      "at": [
+        0,
+        0
+      ]
+    },
+    "response": {
+      "handle": "101"
+    }
+  },
+  {
+    "feature": "F81_extents_mtext_block",
+    "command": "block",
+    "params": {
+      "name": "CC_F81_extents_mtext_block",
+      "base": [
+        0,
+        0
+      ],
+      "handles": [
+        "101"
+      ],
+      "keep": "delete"
+    },
+    "response": {
+      "block": "CC_F81_extents_mtext_block",
+      "insert": null
+    }
+  },
+  {
+    "feature": "F81_extents_mtext_block",
+    "command": "insert",
+    "params": {
+      "name": "CC_F81_extents_mtext_block",
+      "at": [
+        10,
+        2
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "rotation": 0,
+      "attribs": {
+        "ZEV_TAG": "ZEV_VALUE"
+      }
+    },
+    "response": {
+      "handle": "103"
+    }
+  }
+]

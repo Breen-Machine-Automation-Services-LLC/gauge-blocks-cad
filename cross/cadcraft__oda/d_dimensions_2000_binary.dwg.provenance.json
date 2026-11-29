@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_d_dimensions",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DWG",
+  "version": "2000",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "7827e8e2a91f5ab5aa4ce7d4f54ecaa56d66f6aacaaecb7bb09b4beeb8d2fad9"
+  },
+  "content_digest": "8bbc424bb71c0579d6529989e798fdb927c4ab70dadca0edc68da08e68e16a52",
+  "ezdxf_based": false,
+  "digest_reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)"
+}

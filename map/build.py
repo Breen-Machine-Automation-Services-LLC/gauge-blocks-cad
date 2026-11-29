@@ -334,7 +334,7 @@ def main(output=None):
     files = []
     builds = set()
     for folder in ('native','cross'):
-        for p in sorted((ROOT/folder).rglob('*.json')):
+        for p in sorted((ROOT/folder).rglob('*.provenance.json')):
             s = read(p)
             path = p.relative_to(ROOT).as_posix()[:-len('.provenance.json')]
             pair = p.parts[-2] if folder == 'cross' else ''

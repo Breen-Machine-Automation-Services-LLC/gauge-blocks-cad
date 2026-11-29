@@ -24,6 +24,9 @@ def plan(intent_id=None, force=False, root=None):
  root=R if root is None else Path(root)
  return native_plan(_jobs(intent_id,root),root,force,Ezdxf.build,root/'results/features_checks.json',current)
 
+from programs.folder_lock import native_run
+
+@native_run('ezdxf')
 def main(intent_id=None, force=False, root=None):
  from checker.scoring import record_score
  root=R if root is None else Path(root)

@@ -1,0 +1,130 @@
+[
+  {
+    "feature": "F70_plain",
+    "fields": [
+      "F70_plain.end",
+      "F70_plain.description"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F70_plain",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"LINE\") (8 . \"F70_plain\") (10 0 0 0) (11 10 5 0)))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DICTIONARY\") (3 . \"F70_plain\")))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(dictadd (namedobjdict) \"PROBE\" (entlast))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F71_marker",
+    "fields": [
+      "F71_marker.description",
+      "F71_marker.acad_marker"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F71_marker",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DICTIONARY\") (3 . \"F71_marker\")))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(dictadd (namedobjdict) \"F71_marker\" (entlast))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DICTIONARY\") (3 . \"F71_marker\")))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(dictadd (namedobjdict) \"F71_marker\" (entlast))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F72_xrecord",
+    "fields": [
+      "F72_xrecord.tags"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F72_xrecord",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"XRECORD\") (1 . \"ZEV_RECORD\") (40 . 12.5) (70 . 42)))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(dictadd (namedobjdict) \"F72_xrecord\" (entlast))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F73_dictionaryvar",
+    "fields": [
+      "F73_dictionaryvar.value"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F73_dictionaryvar",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DICTIONARYVAR\") (100 . \"DictionaryVariables\") (280 . 0) (1 . \"ZEV_VAR\")))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(dictadd (namedobjdict) \"F73_dictionaryvar\" (entlast))"
+        }
+      }
+    ]
+  }
+]

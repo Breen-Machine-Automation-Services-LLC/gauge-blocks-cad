@@ -1,0 +1,324 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"background_named\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "scale list",
+    "command": "scalelistedit",
+    "params": {
+      "add": {
+        "name": "ZEV_SCALE",
+        "paperUnits": 1.0,
+        "drawingUnits": 5.0
+      }
+    },
+    "response": {
+      "current": "1:1",
+      "scales": [
+        {
+          "drawingUnits": 1.0,
+          "name": "1:1",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 2.0,
+          "name": "1:2",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 4.0,
+          "name": "1:4",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 5.0,
+          "name": "1:5",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 8.0,
+          "name": "1:8",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 10.0,
+          "name": "1:10",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 16.0,
+          "name": "1:16",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 20.0,
+          "name": "1:20",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 30.0,
+          "name": "1:30",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 40.0,
+          "name": "1:40",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 50.0,
+          "name": "1:50",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 100.0,
+          "name": "1:100",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "2:1",
+          "paperUnits": 2.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "4:1",
+          "paperUnits": 4.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "8:1",
+          "paperUnits": 8.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "10:1",
+          "paperUnits": 10.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "100:1",
+          "paperUnits": 100.0
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/128\" = 1'-0\"",
+          "paperUnits": 0.0078125
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/64\" = 1'-0\"",
+          "paperUnits": 0.015625
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/32\" = 1'-0\"",
+          "paperUnits": 0.03125
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/16\" = 1'-0\"",
+          "paperUnits": 0.0625
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3/32\" = 1'-0\"",
+          "paperUnits": 0.09375
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/8\" = 1'-0\"",
+          "paperUnits": 0.125
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3/16\" = 1'-0\"",
+          "paperUnits": 0.1875
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/4\" = 1'-0\"",
+          "paperUnits": 0.25
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3/8\" = 1'-0\"",
+          "paperUnits": 0.375
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/2\" = 1'-0\"",
+          "paperUnits": 0.5
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3/4\" = 1'-0\"",
+          "paperUnits": 0.75
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1\" = 1'-0\"",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1-1/2\" = 1'-0\"",
+          "paperUnits": 1.5
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3\" = 1'-0\"",
+          "paperUnits": 3.0
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "6\" = 1'-0\"",
+          "paperUnits": 6.0
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1'-0\" = 1'-0\"",
+          "paperUnits": 12.0
+        },
+        {
+          "drawingUnits": 5.0,
+          "name": "ZEV_SCALE",
+          "paperUnits": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "feature": "named view",
+    "command": "view",
+    "params": {
+      "option": "window",
+      "name": "ZEV_VIEW",
+      "p1": [
+        -14.0,
+        -8.0
+      ],
+      "p2": [
+        16.0,
+        12.0
+      ]
+    },
+    "response": {
+      "center": [
+        1.0,
+        2.0
+      ],
+      "height": 20.0,
+      "message": "View \"ZEV_VIEW\" saved.",
+      "name": "ZEV_VIEW",
+      "width": 30.0
+    }
+  },
+  {
+    "feature": "named UCS",
+    "command": "ucs",
+    "params": {
+      "origin": [
+        3.0,
+        4.0,
+        0.0
+      ]
+    },
+    "response": {
+      "ucs": {
+        "name": "",
+        "origin": [
+          3.0,
+          4.0,
+          0.0
+        ],
+        "world": false,
+        "xAxis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "yAxis": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "feature": "named UCS",
+    "command": "ucs",
+    "params": {
+      "option": "named",
+      "action": "save",
+      "name": "ZEV_UCS"
+    },
+    "response": {
+      "ucs": {
+        "name": "ZEV_UCS",
+        "origin": [
+          3.0,
+          4.0,
+          0.0
+        ],
+        "world": false,
+        "xAxis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "yAxis": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "feature": "group",
+    "command": "line",
+    "params": {
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0
+        ]
+      ]
+    },
+    "response": {
+      "handles": [
+        "100"
+      ]
+    }
+  },
+  {
+    "feature": "group",
+    "command": "group",
+    "params": {
+      "name": "ZEV_GROUP",
+      "handles": [
+        "100"
+      ]
+    },
+    "response": {
+      "members": 1,
+      "name": "ZEV_GROUP"
+    }
+  }
+]

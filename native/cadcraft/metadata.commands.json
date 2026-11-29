@@ -1,0 +1,78 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"background_metadata\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "registered application",
+    "command": "lisp",
+    "params": {
+      "code": "(regapp \"ZEV_APP\")"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "extended data",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_APP\") (entmake '((0 . \"LINE\") (10 0 0 0) (11 10 0 0) (-3 (\"ZEV_APP\" (1000 . \"ZEV_DATA\") (1040 . 12.5))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "extension dictionary with XRECORD",
+    "command": "lisp",
+    "params": {
+      "code": "(entmakex '((0 . \"DICTIONARYVAR\") (1 . \"ZEV_VAR_VALUE\")))"
+    },
+    "response": {
+      "error": "no function definition: ENTMAKEX",
+      "output": [
+        "; error: no function definition: ENTMAKEX"
+      ]
+    }
+  },
+  {
+    "feature": "DICTIONARYVAR",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"DICTIONARYVAR\") (100 . \"DictionaryVariables\") (280 . 0) (1 . \"ZEV_VAR_VALUE\")))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "DICTIONARYVAR",
+    "command": "lisp",
+    "params": {
+      "code": "(dictadd (namedobjdict) \"ZEV_VAR\" (entlast))"
+    },
+    "response": {
+      "error": "no function definition: DICTADD",
+      "output": [
+        "; error: no function definition: DICTADD"
+      ]
+    }
+  }
+]

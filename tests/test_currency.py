@@ -132,15 +132,23 @@ def test_ruling16_refusal_with_changed_input_digest_is_stale_to_the_plan(tmp_pat
         assert kinds and not kinds & {'carried', 'gaps'}, (rel, kinds)
 
 
-def test_ruling16_committed_results_pass_the_check_and_plan_no_work(tmp_path):
+def test_ruling16_current_results_plan_hangs_and_unmeasured_outputs(tmp_path):
     result = check_artifacts(derived_copy(tmp_path))
     assert result.returncode == 0, output(result)[-1500:]
+    gaps = json.loads((ROOT / 'results/cross_not_run.json').read_text())
     for pair in run_cross.PAIRS:
         work = run_cross.plan(pair)
-        if pair.endswith('__autocad') and not (ROOT / 'results' / f'cross_{pair}_checks.json').exists():
+        if (pair.endswith('__autocad') or pair.startswith('cadcraft__')) and not (ROOT / 'results' / f'cross_{pair}_checks.json').exists():
             assert work['resave'], pair
             continue
-        assert not work['resave'] and not work['rescore'], (pair, work['resave'][:3], work['rescore'][:3])
+        binary_retries = {key.split('|', 1)[1] for key in gaps
+                          if key.startswith(pair + '|') and pair.endswith('__cadcraft')
+                          and key.endswith('_binary.dxf') and '_R12_' not in key}
+        from programs.outcomes import is_hang
+        measured = ROOT / 'results' / f'cross_{pair}_checks.json'
+        hangs = {row['file'] for row in json.loads(measured.read_text()) if is_hang(row)} if measured.exists() else set()
+        assert set(work['resave']) == binary_retries | hangs and not work['rescore'], (
+            pair, work['resave'][:3], work['rescore'][:3])
 
 
 # ----------------------------------------------------- ruling 17: every failing check in one run

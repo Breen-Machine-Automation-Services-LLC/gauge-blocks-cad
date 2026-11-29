@@ -9,7 +9,7 @@
 | ODA File Converter | 27.1.0.143450 | DXF | R12, 2000, 2004, 2007, 2010, 2013 and 2018, ASCII and binary |
 | BricsCAD | V26, rpm `bricscadv26-26.2.07-1.x86_64` (its files carry Teigha 26.9.0.0) | DXF | R12, 2000, 2004, 2007, 2010, 2013 and 2018, ASCII (`SaveAs`) and binary (`DXFOUT`) |
 | BricsCAD | same | DWG | 2000, 2004, 2007, 2010, 2013 and 2018, binary. No DWG R12 (no `SaveAs` type for it; recorded as not run) |
-| CADCraft | upstream commit a70b9b02 (`cadcraft-cli 0.21.0 (dev)`, binary sha256 `c6849d54...0092`) | DXF | 2000, 2004, 2007, 2010, 2013 and 2018, ASCII only |
+| CADCraft | upstream commit a70b9b02 (`cadcraft-cli 0.21.0 (dev)`, binary sha256 `c6849d54...0092`) | DXF | 2000, 2004, 2007, 2010, 2013 and 2018, ASCII and binary |
 | CADCraft | same | DWG | 2000, 2004, 2007, 2010, 2013 and 2018 |
 
 Each capability above is verified by a save followed by a read (`checker/test_privacy.py` writes every BricsCAD, ODA and CADCraft case; `generators/run_cross.py` and `generators/run_bricscad.py` read every output).
@@ -52,7 +52,7 @@ BricsCAD ignores `USER` and `LOGNAME`; `LOGINNAME` is read-only and comes from t
 
 ## Cross sets and readers
 
-DWG outputs are read through a configured converter with a shared engine for ODA and BricsCAD: ODA reads BricsCAD- and CADCraft-written DWG; BricsCAD reads ODA-written DWG. Binary DXF written by BricsCAD is also read through ODA (binary to ASCII DXF) in the native set. The reader and converter are named on every row. A request a program cannot write (CADCraft: R12 and binary DXF; BricsCAD: DWG R12) is a capability gap in `results/cross_not_run.json`, not a failed row.
+DWG outputs are read through a configured converter with a shared engine for ODA and BricsCAD: ODA reads BricsCAD- and CADCraft-written DWG; BricsCAD reads ODA-written DWG. Binary DXF written by BricsCAD is also read through ODA (binary to ASCII DXF) in the native set. The reader and converter are named on every row. A request a program cannot write (CADCraft: R12; BricsCAD: DWG R12) is a capability gap in `results/cross_not_run.json`, not a failed row.
 
 DWG comparisons identify the converter and ezdxf as reader.
 
@@ -74,3 +74,64 @@ AutoCAD LT authors native drawings with `python -I generators/run_autocad.py`, o
 The native set covers every dataset drawing. LT cannot create the custom visual styles and marker data, XRECORDs, DICTIONARYVARs, MINSERT arrays, or custom proxy payloads requested by these intents. Extended data on the model-space BLOCK entity is refused. The installed environment also rejects the invented plot-style table reference. See `results/native_autocad_observations.json`, fields `gaps` and `generator_steps`, and the affected `gap` fields in `results/native_autocad_checks.json`. Some observation gaps have no scored field or are not attached to their result row, so the row gap count is not a complete capability inventory. Dynamic blocks need full AutoCAD; AEC objects need an AEC authoring product.
 
 Native DXF is read directly by ezdxf; native DWG is read through ODA File Converter. The extra ODA-converted binary DXF read is a separate observation, not an independent confirmation of the direct reader. Save refusals and reader limits are described in [open items](../OPEN-ITEMS.md).
+
+## CADCraft native authoring
+
+`generators/run_cadcraft.py` authors every topic from command recipes in `generators/cadcraft/` using pinned upstream commit a70b9b02; outputs are ASCII DXF, binary DXF, and DWG at 2000, 2004, 2007, 2010, 2013, and 2018 in `native/cadcraft/`.
+
+CADCraft's `saveas` advertises a `binary` option and writes binary DXF that ezdxf reads, as measured in `results/native_cadcraft_checks.json` and `results/cross_*__cadcraft_checks.json`.
+
+`programs/cadcraft_capabilities.py` rejects a session when the advertised `saveas` versions or binary option disagree with the adapter or declared outputs.
+
+The authoring declarations below come from `native/cadcraft/gaps.json`; a declaration may cover more fields than have attached measured gap rows, so use `results/native_cadcraft_checks.json` for measured counts.
+
+| Topic | Fields | Authoring gap reason |
+| --- | --- | --- |
+| k_tables | `identity` | no function definition: REGAPP |
+| k_regions_solids | `identity` | no function definition: REGAPP |
+| k_regions_solids | `F154_solid3d.acis_bbox_size`, `F154_solid3d.acis_body_count`, `F154_solid3d.count` | unknown command `box` |
+| a_text | `identity` | no function definition: REGAPP |
+| b_geometry | `identity` | no function definition: REGAPP |
+| c_layouts | `identity` | no function definition: REGAPP |
+| d_dimensions | `identity` | no function definition: REGAPP |
+| e_objects | `identity` | no function definition: REGAPP |
+| e_objects | `F70_plain.description`, `F70_plain.end` | CADCraft entmake returns nil: (entmake '((0 . "DICTIONARY") (3 . "F70_plain"))) |
+| e_objects | `F70_plain.description`, `F70_plain.end`, `F71_marker.acad_marker`, `F71_marker.description`, `F72_xrecord.tags`, `F73_dictionaryvar.value` | no function definition: DICTADD |
+| e_objects | `F71_marker.acad_marker`, `F71_marker.description` | CADCraft entmake returns nil: (entmake '((0 . "DICTIONARY") (3 . "F71_marker"))) |
+| e_objects | `F72_xrecord.tags` | CADCraft entmake returns nil: (entmake '((0 . "XRECORD") (1 . "ZEV_RECORD") (40 . 12.5) (70 . 42))) |
+| e_objects | `F73_dictionaryvar.value` | CADCraft entmake returns nil: (entmake '((0 . "DICTIONARYVAR") (100 . "DictionaryVariables") (280 . 0) (1 . "ZEV_VAR"))) |
+| f_extents | `identity` | no function definition: REGAPP |
+| g_blocks | `identity` | no function definition: REGAPP |
+| h_attributes | `identity` | no function definition: REGAPP |
+| i_dictionaries | `identity` | no function definition: REGAPP |
+| i_dictionaries | `F133_dictionary_marker.layer`, `F134_xdict_owners.layer` | no function definition: ENTMAKEX |
+| j_raster | `identity` | no function definition: REGAPP |
+| j_raster | `F142_image_clip_rect.boundary_path`, `F142_image_clip_rect.image_size`, `F142_image_clip_rect.layer`, `F143_image_clip_poly.boundary_path`, `F143_image_clip_poly.image_size`, `F143_image_clip_poly.layer` | unknown command `imageclip` |
+| j_raster | `F144_image_adjust.brightness`, `F144_image_adjust.contrast`, `F144_image_adjust.fade`, `F144_image_adjust.image_size`, `F144_image_adjust.layer` | unknown command `imageadjust` |
+| l_proxy | `identity` | no function definition: REGAPP |
+| l_proxy | `F180_proxy_entity.layer`, `F180_proxy_entity.opaque_values` | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| l_proxy | `F181_proxy_entity_b.layer`, `F181_proxy_entity_b.opaque_values` | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| l_proxy | `F182_proxy_object_marker.layer`, `SYNTH_OBJ_REF.opaque_values` | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_OBJECT") (90 . 3) (40 . 1.25))) |
+| l_proxy | `F182_proxy_object_marker.layer`, `SYNTH_OBJ_REF.opaque_values` | no function definition: DICTADD |
+| n_misc | `identity` | no function definition: REGAPP |
+| n_misc | `F160_polyline2d_width_bulge.layer`, `F160_polyline2d_width_bulge.vertices` | CADCraft entmake returns nil: (entmake '((0 . "POLYLINE") (8 . "F160_polyline2d_width_bulge") (66 . 1) (70 . 0) (10 0 0 0))) |
+| n_misc | `F160_polyline2d_width_bulge.layer`, `F160_polyline2d_width_bulge.vertices` | CADCraft entmake returns nil: (entmake '((0 . "VERTEX") (8 . "F160_polyline2d_width_bulge") (10 0 0 0) (40 . 0.5) (41 . 1.5) (42 . 0) (70 . 0))) |
+| n_misc | `F160_polyline2d_width_bulge.layer`, `F160_polyline2d_width_bulge.vertices` | CADCraft entmake returns nil: (entmake '((0 . "VERTEX") (8 . "F160_polyline2d_width_bulge") (10 10 0 0) (40 . 1) (41 . 0.2) (42 . 0.5) (70 . 0))) |
+| n_misc | `F160_polyline2d_width_bulge.layer`, `F160_polyline2d_width_bulge.vertices` | CADCraft entmake returns nil: (entmake '((0 . "VERTEX") (8 . "F160_polyline2d_width_bulge") (10 20 5 0) (40 . 0) (41 . 0) (42 . -0.4) (70 . 0))) |
+| n_misc | `F160_polyline2d_width_bulge.layer`, `F160_polyline2d_width_bulge.vertices` | CADCraft entmake returns nil: (entmake '((0 . "VERTEX") (8 . "F160_polyline2d_width_bulge") (10 30 0 0) (40 . 0.8) (41 . 0.8) (42 . 0) (70 . 0))) |
+| n_misc | `F160_polyline2d_width_bulge.layer`, `F160_polyline2d_width_bulge.vertices`, `F161_polyline2d_closed.flags`, `F161_polyline2d_closed.layer` | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| n_misc | `F161_polyline2d_closed.flags`, `F161_polyline2d_closed.layer` | CADCraft entmake returns nil: (entmake '((0 . "POLYLINE") (8 . "F161_polyline2d_closed") (66 . 1) (70 . 1) (10 0 0 0))) |
+| n_misc | `F161_polyline2d_closed.flags`, `F161_polyline2d_closed.layer` | CADCraft entmake returns nil: (entmake '((0 . "VERTEX") (8 . "F161_polyline2d_closed") (10 0 0 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0))) |
+| n_misc | `F161_polyline2d_closed.flags`, `F161_polyline2d_closed.layer` | CADCraft entmake returns nil: (entmake '((0 . "VERTEX") (8 . "F161_polyline2d_closed") (10 10 0 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0))) |
+| n_misc | `F161_polyline2d_closed.flags`, `F161_polyline2d_closed.layer` | CADCraft entmake returns nil: (entmake '((0 . "VERTEX") (8 . "F161_polyline2d_closed") (10 10 10 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0))) |
+| blocks | `identity` | no function definition: REGAPP |
+| layers | `identity` | no function definition: REGAPP |
+| styles | `identity` | no function definition: REGAPP |
+| plots | `identity` | no function definition: REGAPP |
+| plots | `current_style_sheet`, `page_setup_name`, `paper_height`, `paper_width` | CADCraft entmake returns nil: (entmake '((0 . "DICTIONARY") (3 . "ZEV_SETUP"))) |
+| plots | `current_style_sheet`, `page_setup_name`, `paper_height`, `paper_width` | no function definition: DICTADD |
+| metadata | `ZEV_APP.name`, `identity`, `xdata` | no function definition: REGAPP |
+| metadata | `xrecord` | no function definition: ENTMAKEX |
+| metadata | `dictionaryvar` | CADCraft entmake returns nil: (entmake '((0 . "DICTIONARYVAR") (100 . "DictionaryVariables") (280 . 0) (1 . "ZEV_VAR_VALUE"))) |
+| metadata | `dictionaryvar` | no function definition: DICTADD |
+| named | `identity` | no function definition: REGAPP |

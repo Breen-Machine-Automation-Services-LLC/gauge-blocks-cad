@@ -4204,7 +4204,7 @@
     "file": "native/autocad/k_regions_solids_2000_ASCII.dxf",
     "self_read": false,
     "converter": null,
-    "attempt_input_digest": "7d60a01aa96912cc6d0617e982e77552bfadc4d8898e1eb57046c3d8258c6f86",
+    "attempt_input_digest": "2cf6fddba48d74dac7973059472829ed00e613f1b537ec6ced89ade83f5b08db",
     "attempt_build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
     "scored_with": {
       "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
@@ -4402,7 +4402,7 @@
     "file": "native/autocad/k_regions_solids_2000_binary.dxf",
     "self_read": false,
     "converter": null,
-    "attempt_input_digest": "7d60a01aa96912cc6d0617e982e77552bfadc4d8898e1eb57046c3d8258c6f86",
+    "attempt_input_digest": "2cf6fddba48d74dac7973059472829ed00e613f1b537ec6ced89ade83f5b08db",
     "attempt_build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
     "scored_with": {
       "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
@@ -4434,7 +4434,7 @@
     "file": "native/autocad/k_regions_solids_2004_ASCII.dxf",
     "self_read": false,
     "converter": null,
-    "attempt_input_digest": "7d60a01aa96912cc6d0617e982e77552bfadc4d8898e1eb57046c3d8258c6f86",
+    "attempt_input_digest": "2cf6fddba48d74dac7973059472829ed00e613f1b537ec6ced89ade83f5b08db",
     "attempt_build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
     "scored_with": {
       "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
@@ -4632,7 +4632,7 @@
     "file": "native/autocad/k_regions_solids_2004_binary.dxf",
     "self_read": false,
     "converter": null,
-    "attempt_input_digest": "7d60a01aa96912cc6d0617e982e77552bfadc4d8898e1eb57046c3d8258c6f86",
+    "attempt_input_digest": "2cf6fddba48d74dac7973059472829ed00e613f1b537ec6ced89ade83f5b08db",
     "attempt_build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
     "scored_with": {
       "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
@@ -4664,7 +4664,7 @@
     "file": "native/autocad/k_regions_solids_2007_ASCII.dxf",
     "self_read": false,
     "converter": null,
-    "attempt_input_digest": "7d60a01aa96912cc6d0617e982e77552bfadc4d8898e1eb57046c3d8258c6f86",
+    "attempt_input_digest": "2cf6fddba48d74dac7973059472829ed00e613f1b537ec6ced89ade83f5b08db",
     "attempt_build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
     "scored_with": {
       "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
@@ -4862,7 +4862,7 @@
     "file": "native/autocad/k_regions_solids_2007_binary.dxf",
     "self_read": false,
     "converter": null,
-    "attempt_input_digest": "7d60a01aa96912cc6d0617e982e77552bfadc4d8898e1eb57046c3d8258c6f86",
+    "attempt_input_digest": "2cf6fddba48d74dac7973059472829ed00e613f1b537ec6ced89ade83f5b08db",
     "attempt_build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
     "scored_with": {
       "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
@@ -4894,7 +4894,7 @@
     "file": "native/autocad/k_regions_solids_2010_ASCII.dxf",
     "self_read": false,
     "converter": null,
-    "attempt_input_digest": "7d60a01aa96912cc6d0617e982e77552bfadc4d8898e1eb57046c3d8258c6f86",
+    "attempt_input_digest": "2cf6fddba48d74dac7973059472829ed00e613f1b537ec6ced89ade83f5b08db",
     "attempt_build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
     "scored_with": {
       "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
@@ -5092,7 +5092,7 @@
     "file": "native/autocad/k_regions_solids_2010_binary.dxf",
     "self_read": false,
     "converter": null,
-    "attempt_input_digest": "7d60a01aa96912cc6d0617e982e77552bfadc4d8898e1eb57046c3d8258c6f86",
+    "attempt_input_digest": "2cf6fddba48d74dac7973059472829ed00e613f1b537ec6ced89ade83f5b08db",
     "attempt_build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
     "scored_with": {
       "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
@@ -6452,7 +6452,7 @@
     "file": "native/autocad/k_regions_solids_R12_ASCII.dxf",
     "self_read": false,
     "converter": null,
-    "attempt_input_digest": "7d60a01aa96912cc6d0617e982e77552bfadc4d8898e1eb57046c3d8258c6f86",
+    "attempt_input_digest": "2cf6fddba48d74dac7973059472829ed00e613f1b537ec6ced89ade83f5b08db",
     "attempt_build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
     "scored_with": {
       "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
@@ -6484,7 +6484,7 @@
     "file": "native/autocad/k_regions_solids_R12_binary.dxf",
     "self_read": false,
     "converter": null,
-    "attempt_input_digest": "7d60a01aa96912cc6d0617e982e77552bfadc4d8898e1eb57046c3d8258c6f86",
+    "attempt_input_digest": "2cf6fddba48d74dac7973059472829ed00e613f1b537ec6ced89ade83f5b08db",
     "attempt_build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
     "scored_with": {
       "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",

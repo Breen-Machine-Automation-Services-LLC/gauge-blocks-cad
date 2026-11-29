@@ -1,0 +1,15 @@
+{
+  "intent_id": "future_k_tables",
+  "representation_id": "reference_1",
+  "program": "autocad",
+  "build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
+  "format": "DXF",
+  "version": "2000",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "5b3f6ac15ed682f70a337dbb7bdf6fdce52e50abfd282914d71bba4f23f5096e"
+  },
+  "content_digest": "319cd7f4dbd8d5b0eebc5f046f468b78973b50308ff3978dc4ae614bcadc4f93",
+  "ezdxf_based": false
+}

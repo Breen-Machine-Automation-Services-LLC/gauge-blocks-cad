@@ -10,7 +10,7 @@
     "script": "generators/run_cross.py",
     "input_digest": "49ad67eecce0fa50305ac3bf143caea0eece93fe0b54cea9f1448f739d3d28c8"
   },
-  "content_digest": "9ddf7201c82455db80531bb8f34b8ccf734eac3793b8dc323f52c36aac106d71",
+  "content_digest": "cdffe02da287dc6d1d7381f5f688cf0d7060218667fa617dc8093abcb8d81cb5",
   "ezdxf_based": false,
   "digest_reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)"
 }

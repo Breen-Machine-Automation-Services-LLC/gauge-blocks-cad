@@ -1,0 +1,2506 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"background_layers\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "three populated layers",
+    "command": "linetype",
+    "params": {
+      "text": "*ZEV_DASH,ZEV pattern\nA,0.5,-0.5\n",
+      "load": "ZEV_DASH"
+    },
+    "response": {
+      "added": [
+        "ZEV_DASH"
+      ],
+      "alreadyLoaded": [],
+      "library": [
+        "BORDER",
+        "CENTER",
+        "CENTER2",
+        "CENTERX2",
+        "DASHDOT",
+        "DASHDOT2",
+        "DASHED",
+        "DASHED2",
+        "DASHEDX2",
+        "DIVIDE",
+        "DOT",
+        "DOT2",
+        "HIDDEN",
+        "HIDDEN2",
+        "HIDDENX2",
+        "PHANTOM",
+        "PHANTOM2",
+        "FENCELINE1",
+        "ZIGZAG"
+      ],
+      "loaded": [
+        {
+          "description": "",
+          "name": "ByBlock"
+        },
+        {
+          "description": "",
+          "name": "ByLayer"
+        },
+        {
+          "description": "Solid line",
+          "name": "Continuous"
+        },
+        {
+          "description": "ZEV pattern",
+          "name": "ZEV_DASH"
+        }
+      ],
+      "reloaded": [],
+      "warnings": []
+    }
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_000"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_000",
+      "color": 1,
+      "on": false,
+      "frozen": true,
+      "locked": true,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_001"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_001",
+      "color": 2,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_002"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_002",
+      "color": 3,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_003"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_003",
+      "color": 4,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_004"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_004",
+      "color": 5,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_005"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_005",
+      "color": 6,
+      "on": true,
+      "frozen": true,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_006"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_006",
+      "color": 7,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_007"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_007",
+      "color": 1,
+      "on": true,
+      "frozen": false,
+      "locked": true,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_008"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_008",
+      "color": 2,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_009"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_009",
+      "color": 3,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_010"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_010",
+      "color": 4,
+      "on": true,
+      "frozen": true,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_011"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_011",
+      "color": 5,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_012"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_012",
+      "color": 6,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_013"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_013",
+      "color": 7,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_014"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_014",
+      "color": 1,
+      "on": true,
+      "frozen": false,
+      "locked": true,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_015"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_015",
+      "color": 2,
+      "on": true,
+      "frozen": true,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_016"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_016",
+      "color": 3,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_017"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_017",
+      "color": 4,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_018"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_018",
+      "color": 5,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_019"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_019",
+      "color": 6,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_020"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_020",
+      "color": 7,
+      "on": false,
+      "frozen": true,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_021"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_021",
+      "color": 1,
+      "on": true,
+      "frozen": false,
+      "locked": true,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_022"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_022",
+      "color": 2,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_023"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_023",
+      "color": 3,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_024"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_024",
+      "color": 4,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_025"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_025",
+      "color": 5,
+      "on": true,
+      "frozen": true,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_026"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_026",
+      "color": 6,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_027"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_027",
+      "color": 7,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_028"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_028",
+      "color": 1,
+      "on": false,
+      "frozen": false,
+      "locked": true,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_029"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_029",
+      "color": 2,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_030"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_030",
+      "color": 3,
+      "on": true,
+      "frozen": true,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_031"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_031",
+      "color": 4,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_032"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_032",
+      "color": 5,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_033"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_033",
+      "color": 6,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_034"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_034",
+      "color": 7,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_035"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_035",
+      "color": 1,
+      "on": true,
+      "frozen": true,
+      "locked": true,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_036"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_036",
+      "color": 2,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_037"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_037",
+      "color": 3,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_038"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_038",
+      "color": 4,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_039"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_039",
+      "color": 5,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_040"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_040",
+      "color": 6,
+      "on": false,
+      "frozen": true,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_041"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_041",
+      "color": 7,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_042"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_042",
+      "color": 1,
+      "on": true,
+      "frozen": false,
+      "locked": true,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_043"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_043",
+      "color": 2,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_044"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_044",
+      "color": 3,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_045"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_045",
+      "color": 4,
+      "on": true,
+      "frozen": true,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_046"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_046",
+      "color": 5,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_047"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_047",
+      "color": 6,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_048"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_048",
+      "color": 7,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_049"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_049",
+      "color": 1,
+      "on": true,
+      "frozen": false,
+      "locked": true,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_050"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_050",
+      "color": 2,
+      "on": true,
+      "frozen": true,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_051"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_051",
+      "color": 3,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_052"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_052",
+      "color": 4,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_053"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_053",
+      "color": 5,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_054"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_054",
+      "color": 6,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_055"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_055",
+      "color": 7,
+      "on": true,
+      "frozen": true,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_056"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_056",
+      "color": 1,
+      "on": false,
+      "frozen": false,
+      "locked": true,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_057"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_057",
+      "color": 2,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_058"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_058",
+      "color": 3,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_059"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_059",
+      "color": 4,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_060"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_060",
+      "color": 5,
+      "on": false,
+      "frozen": true,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_061"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_061",
+      "color": 6,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_062"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_062",
+      "color": 7,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_063"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_063",
+      "color": 1,
+      "on": true,
+      "frozen": false,
+      "locked": true,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_064"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_064",
+      "color": 2,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_065"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_065",
+      "color": 3,
+      "on": true,
+      "frozen": true,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_066"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_066",
+      "color": 4,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_067"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_067",
+      "color": 5,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_068"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_068",
+      "color": 6,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_069"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_069",
+      "color": 7,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_070"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_070",
+      "color": 1,
+      "on": true,
+      "frozen": true,
+      "locked": true,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_071"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_071",
+      "color": 2,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_072"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_072",
+      "color": 3,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_073"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_073",
+      "color": 4,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_074"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_074",
+      "color": 5,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_075"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_075",
+      "color": 6,
+      "on": true,
+      "frozen": true,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_076"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_076",
+      "color": 7,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_077"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_077",
+      "color": 1,
+      "on": true,
+      "frozen": false,
+      "locked": true,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_078"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_078",
+      "color": 2,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_079"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_079",
+      "color": 3,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_080"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_080",
+      "color": 4,
+      "on": false,
+      "frozen": true,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_081"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_081",
+      "color": 5,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_082"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_082",
+      "color": 6,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_083"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_083",
+      "color": 7,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_084"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_084",
+      "color": 1,
+      "on": false,
+      "frozen": false,
+      "locked": true,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_085"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_085",
+      "color": 2,
+      "on": true,
+      "frozen": true,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_086"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_086",
+      "color": 3,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_087"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_087",
+      "color": 4,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_088"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_088",
+      "color": 5,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_089"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_089",
+      "color": 6,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_090"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_090",
+      "color": 7,
+      "on": true,
+      "frozen": true,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_091"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_091",
+      "color": 1,
+      "on": true,
+      "frozen": false,
+      "locked": true,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_092"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_092",
+      "color": 2,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_093"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_093",
+      "color": 3,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_094"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_094",
+      "color": 4,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_095"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_095",
+      "color": 5,
+      "on": true,
+      "frozen": true,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_096"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_096",
+      "color": 6,
+      "on": false,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_097"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_097",
+      "color": 7,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": true,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_098"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_098",
+      "color": 1,
+      "on": true,
+      "frozen": false,
+      "locked": true,
+      "plot": true,
+      "lineweight": 0.5,
+      "linetype": "Continuous"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_099"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "layer.set",
+    "params": {
+      "name": "ZEV_099",
+      "color": 2,
+      "on": true,
+      "frozen": false,
+      "locked": false,
+      "plot": false,
+      "lineweight": 0.25,
+      "linetype": "ZEV_DASH"
+    },
+    "response": null
+  },
+  {
+    "feature": "three populated layers",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"LINE\") (8 . \"ZEV_000\") (10 0 0 0) (11 10 5 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"LINE\") (8 . \"ZEV_000\") (10 0 0 0) (11 10 5 0))"
+    }
+  },
+  {
+    "feature": "three populated layers",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"LINE\") (8 . \"ZEV_001\") (10 0 0 0) (11 10 5 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"LINE\") (8 . \"ZEV_001\") (10 0 0 0) (11 10 5 0))"
+    }
+  },
+  {
+    "feature": "three populated layers",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"LINE\") (8 . \"ZEV_002\") (10 0 0 0) (11 10 5 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"LINE\") (8 . \"ZEV_002\") (10 0 0 0) (11 10 5 0))"
+    }
+  },
+  {
+    "feature": "paper viewport freeze",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_001"
+    },
+    "response": {
+      "error": "invalid parameters for `layer.new`: layer `ZEV_001` already exists"
+    }
+  },
+  {
+    "feature": "paper viewport freeze",
+    "command": "layer.new",
+    "params": {
+      "name": "ZEV_002"
+    },
+    "response": {
+      "error": "invalid parameters for `layer.new`: layer `ZEV_002` already exists"
+    }
+  },
+  {
+    "feature": "paper viewport freeze",
+    "command": "layout.new",
+    "params": {
+      "name": "ZEV_PAPER",
+      "viewport": false
+    },
+    "response": {
+      "name": "ZEV_PAPER",
+      "viewport": null
+    }
+  },
+  {
+    "feature": "paper viewport freeze",
+    "command": "layout.set",
+    "params": {
+      "name": "ZEV_PAPER"
+    },
+    "response": null
+  },
+  {
+    "feature": "paper viewport freeze",
+    "command": "mview",
+    "params": {
+      "p1": [
+        0,
+        0
+      ],
+      "p2": [
+        100,
+        100
+      ]
+    },
+    "response": {
+      "viewports": [
+        "103"
+      ]
+    }
+  },
+  {
+    "feature": "paper viewport freeze",
+    "command": "viewport.set",
+    "params": {
+      "handle": "103",
+      "freeze": [
+        "ZEV_001"
+      ],
+      "colors": {
+        "ZEV_002": 6
+      }
+    },
+    "response": [
+      {
+        "center": [
+          50.0,
+          50.0
+        ],
+        "clip": null,
+        "frozenLayers": [
+          "ZEV_001"
+        ],
+        "handle": "103",
+        "height": 100.0,
+        "id": 2,
+        "layerColors": [
+          {
+            "color": "Magenta",
+            "layer": "ZEV_002"
+          }
+        ],
+        "locked": false,
+        "on": true,
+        "scale": 9.803921568627452,
+        "twist": 0.0,
+        "viewCenter": [
+          5.0,
+          2.5
+        ],
+        "viewHeight": 10.2,
+        "width": 100.0
+      }
+    ]
+  }
+]

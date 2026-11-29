@@ -15,6 +15,8 @@ from programs import autocad_batch
 def corpus(tmp_path, monkeypatch):
     for folder in ('intent', 'generators/autolisp', 'native/ezdxf', 'results'):
         (tmp_path / folder).mkdir(parents=True)
+    (tmp_path / 'generators' / 'authoring_bricscad.py').write_bytes((runner.R / 'generators' / 'authoring_bricscad.py').read_bytes())
+    (tmp_path / 'generators/authoring_common.py').write_bytes((runner.R / 'generators/authoring_common.py').read_bytes())
     monkeypatch.setattr(runner, 'TOPICS', {'first': 'feature_first', 'second': 'feature_second'})
     for name in ('common', 'bricscad', 'first', 'second'):
         (tmp_path / 'generators/autolisp' / (name + '.lsp')).write_text('; synthetic')
@@ -152,7 +154,7 @@ def test_program_and_runner_inputs(corpus, tmp_path, monkeypatch):
     monkeypatch.setattr(runner, '__file__', str(script))
     before = runner.inputs(corpus, 'feature_first', 'first')
     script.write_text('# revised synthetic')
-    assert runner.inputs(corpus, 'feature_first', 'first') != before
+    assert runner.inputs(corpus, 'feature_first', 'first') == before
 
 
 def test_stale_scores_rescore_without_session(corpus, monkeypatch):

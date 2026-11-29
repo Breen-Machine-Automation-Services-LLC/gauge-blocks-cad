@@ -1,0 +1,105 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"background_blocks\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "unused block with attribute definition",
+    "command": "attdef",
+    "params": {
+      "tag": "ZEV_TAG",
+      "default": "ZEV_VALUE",
+      "at": [
+        0,
+        0
+      ]
+    },
+    "response": {
+      "handle": "100"
+    }
+  },
+  {
+    "feature": "unused block with attribute definition",
+    "command": "block",
+    "params": {
+      "name": "ZEV_UNUSED",
+      "base": [
+        0,
+        0
+      ],
+      "handles": [
+        "100"
+      ],
+      "keep": "delete"
+    },
+    "response": {
+      "block": "ZEV_UNUSED",
+      "insert": null
+    }
+  },
+  {
+    "feature": "used block with attribute",
+    "command": "attdef",
+    "params": {
+      "tag": "ZEV_TAG",
+      "default": "ZEV_VALUE",
+      "at": [
+        0,
+        0
+      ]
+    },
+    "response": {
+      "handle": "102"
+    }
+  },
+  {
+    "feature": "used block with attribute",
+    "command": "block",
+    "params": {
+      "name": "ZEV_USED",
+      "base": [
+        0,
+        0
+      ],
+      "handles": [
+        "102"
+      ],
+      "keep": "delete"
+    },
+    "response": {
+      "block": "ZEV_USED",
+      "insert": null
+    }
+  },
+  {
+    "feature": "used block with attribute",
+    "command": "insert",
+    "params": {
+      "name": "ZEV_USED",
+      "at": [
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "rotation": 0,
+      "attribs": {
+        "ZEV_TAG": "ZEV_VALUE"
+      }
+    },
+    "response": {
+      "handle": "104"
+    }
+  }
+]

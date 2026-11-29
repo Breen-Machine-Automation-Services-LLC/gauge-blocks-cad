@@ -1,0 +1,231 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"background_styles\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "unused linetype",
+    "command": "linetype",
+    "params": {
+      "text": "*ZEV_DASH,ZEV pattern\nA,0.5,-0.5\n",
+      "load": "ZEV_DASH"
+    },
+    "response": {
+      "added": [
+        "ZEV_DASH"
+      ],
+      "alreadyLoaded": [],
+      "library": [
+        "BORDER",
+        "CENTER",
+        "CENTER2",
+        "CENTERX2",
+        "DASHDOT",
+        "DASHDOT2",
+        "DASHED",
+        "DASHED2",
+        "DASHEDX2",
+        "DIVIDE",
+        "DOT",
+        "DOT2",
+        "HIDDEN",
+        "HIDDEN2",
+        "HIDDENX2",
+        "PHANTOM",
+        "PHANTOM2",
+        "FENCELINE1",
+        "ZIGZAG"
+      ],
+      "loaded": [
+        {
+          "description": "",
+          "name": "ByBlock"
+        },
+        {
+          "description": "",
+          "name": "ByLayer"
+        },
+        {
+          "description": "Solid line",
+          "name": "Continuous"
+        },
+        {
+          "description": "ZEV pattern",
+          "name": "ZEV_DASH"
+        }
+      ],
+      "reloaded": [],
+      "warnings": []
+    }
+  },
+  {
+    "feature": "unused text style",
+    "command": "style",
+    "params": {
+      "name": "ZEV_TEXT",
+      "font": "txt",
+      "height": 2.5,
+      "widthFactor": 0.8,
+      "current": false
+    },
+    "response": {
+      "current": "Standard",
+      "styles": [
+        {
+          "annotative": false,
+          "backwards": false,
+          "bigFont": "",
+          "current": true,
+          "font": "CADCraft Stroke",
+          "height": 0.0,
+          "name": "Standard",
+          "oblique": 0.0,
+          "trueType": false,
+          "upsideDown": false,
+          "vertical": false,
+          "widthFactor": 1.0
+        },
+        {
+          "annotative": false,
+          "backwards": false,
+          "bigFont": "",
+          "current": false,
+          "font": "txt",
+          "height": 2.5,
+          "name": "ZEV_TEXT",
+          "oblique": 0.0,
+          "trueType": false,
+          "upsideDown": false,
+          "vertical": false,
+          "widthFactor": 0.8
+        }
+      ]
+    }
+  },
+  {
+    "feature": "unused dimension style",
+    "command": "dimstyle",
+    "params": {
+      "name": "ZEV_DIM",
+      "current": false,
+      "dimscale": 2.0,
+      "dimasz": 3.0
+    },
+    "response": {
+      "current": "Standard",
+      "styles": [
+        "Standard",
+        "ZEV_DIM"
+      ]
+    }
+  },
+  {
+    "feature": "unused text-bearing linetype",
+    "command": "style",
+    "params": {
+      "name": "ZEV_TEXT",
+      "font": "txt"
+    },
+    "response": {
+      "current": "ZEV_TEXT",
+      "styles": [
+        {
+          "annotative": false,
+          "backwards": false,
+          "bigFont": "",
+          "current": false,
+          "font": "CADCraft Stroke",
+          "height": 0.0,
+          "name": "Standard",
+          "oblique": 0.0,
+          "trueType": false,
+          "upsideDown": false,
+          "vertical": false,
+          "widthFactor": 1.0
+        },
+        {
+          "annotative": false,
+          "backwards": false,
+          "bigFont": "",
+          "current": true,
+          "font": "txt",
+          "height": 2.5,
+          "name": "ZEV_TEXT",
+          "oblique": 0.0,
+          "trueType": false,
+          "upsideDown": false,
+          "vertical": false,
+          "widthFactor": 0.8
+        }
+      ]
+    }
+  },
+  {
+    "feature": "unused text-bearing linetype",
+    "command": "linetype",
+    "params": {
+      "text": "*ZEV_TEXT_PATTERN,Synthetic\nA,0.5,[\"ZEV\",ZEV_TEXT,S=0.1,R=0,X=0,Y=0],-0.5\n",
+      "load": "ZEV_TEXT_PATTERN"
+    },
+    "response": {
+      "added": [
+        "ZEV_TEXT_PATTERN"
+      ],
+      "alreadyLoaded": [],
+      "library": [
+        "BORDER",
+        "CENTER",
+        "CENTER2",
+        "CENTERX2",
+        "DASHDOT",
+        "DASHDOT2",
+        "DASHED",
+        "DASHED2",
+        "DASHEDX2",
+        "DIVIDE",
+        "DOT",
+        "DOT2",
+        "HIDDEN",
+        "HIDDEN2",
+        "HIDDENX2",
+        "PHANTOM",
+        "PHANTOM2",
+        "FENCELINE1",
+        "ZIGZAG"
+      ],
+      "loaded": [
+        {
+          "description": "",
+          "name": "ByBlock"
+        },
+        {
+          "description": "",
+          "name": "ByLayer"
+        },
+        {
+          "description": "Solid line",
+          "name": "Continuous"
+        },
+        {
+          "description": "ZEV pattern",
+          "name": "ZEV_DASH"
+        },
+        {
+          "description": "Synthetic",
+          "name": "ZEV_TEXT_PATTERN"
+        }
+      ],
+      "reloaded": [],
+      "warnings": []
+    }
+  }
+]

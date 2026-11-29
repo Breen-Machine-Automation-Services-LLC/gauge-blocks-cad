@@ -257,6 +257,8 @@ def runner_case(tmp_path, monkeypatch):
         dump(tmp_path / 'intent' / (name + '.json'), dict(i, intent_id=name))
     for folder in ('results', 'generators', 'native/ezdxf'):
         (tmp_path / folder).mkdir(parents=True, exist_ok=True)
+    (tmp_path / 'generators/authoring_bricscad.py').write_text('# synthetic authoring')
+    (tmp_path / 'generators/authoring_common.py').write_text('# synthetic common authoring')
     (tmp_path / 'generators/background.py').write_text('# synthetic generator')
     (tmp_path / 'generators/features.py').write_text('# synthetic features')
     saves = Mock()
@@ -496,19 +498,17 @@ def test_cross_rescore_replaces_rows_and_preserves_drawing(fresh_cross, fmt, cha
     assert before == (dest.read_bytes(), dest.stat().st_mtime_ns, dest.with_suffix(dest.suffix + '.provenance.json').read_bytes())
 
 
-def seed_derived(tmp_path):
-    """Give a minimal check_artifacts fixture its derived files.
-
-    The freshness check rebuilds every derived file with the repository's own generators
-    (checker/derived.py) and compares; those generators read the repository, not the
-    fixture. A fixture therefore holds the committed derived files, which are exactly what
-    that rebuild must reproduce, and the test keeps isolating its own subject."""
+def seed_derived(tmp_path, monkeypatch):
+    """Isolate score-currency fixtures from pending publication regeneration."""
     import shutil
-    from checker.derived import DERIVED
-    for names, _, _ in DERIVED:
-        for name in names:
-            (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(ROOT / name, tmp_path / name)
+    from checker import derived
+    def copy_publications(destination):
+        for names, _, _ in derived.DERIVED:
+            for name in names:
+                (destination / name).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(ROOT / name, destination / name)
+    copy_publications(tmp_path)
+    monkeypatch.setattr(derived, 'rebuild', copy_publications)
 
 
 @pytest.mark.parametrize('stamp_state', ['current', 'checker', 'intent', 'missing'])
@@ -523,7 +523,7 @@ def test_artifact_stale_check_on_temporary_results(tmp_path, stamp_state, monkey
     dump(tmp_path / 'results/audits.json', [dict(errors=0, fixes=0)] * 77)
     dump(tmp_path / 'results/digest_evidence.json', [dict(equal=True, one_field_changes_digest=True)] * 13)
     (tmp_path / 'README.md').write_text('Synthetic')
-    seed_derived(tmp_path)
+    seed_derived(tmp_path, monkeypatch)
     i = intent(ezdxf.new('R2000'))
     dump(tmp_path / 'intent/synthetic.json', i)
     stamp = expected_stamp(tmp_path, 'synthetic')
@@ -836,7 +836,7 @@ def test_artifact_check_rejects_missing_engine_fields(tmp_path, missing, monkeyp
     dump(tmp_path / 'results/audits.json', [dict(errors=0, fixes=0)] * 77)
     dump(tmp_path / 'results/digest_evidence.json', [dict(equal=True, one_field_changes_digest=True)] * 13)
     (tmp_path / 'README.md').write_text('Synthetic')
-    seed_derived(tmp_path)
+    seed_derived(tmp_path, monkeypatch)
     dump(tmp_path / 'intent/synthetic.json', intent(ezdxf.new()))
     row = dict(file='native/ezdxf/test.dxf', intent_id='synthetic', field='value', status='same',
                scored_with=expected_stamp(tmp_path, 'synthetic'), writer_engine='ezdxf', reader_engine='ezdxf', shared_engine=True)
@@ -935,7 +935,7 @@ def test_artifact_check_rejects_utf16_cross_dwg_path(tmp_path, monkeypatch, caps
     dump(tmp_path / 'results/digest_evidence.json', [dict(equal=True, one_field_changes_digest=True)] * 13)
     dump(tmp_path / 'results/checks.json', [])
     (tmp_path / 'README.md').write_text('Synthetic')
-    seed_derived(tmp_path)
+    seed_derived(tmp_path, monkeypatch)
     drawing = tmp_path / 'cross/synthetic__synthetic/j_raster_2018_binary.dwg'
     drawing.parent.mkdir(parents=True)
     drawing.write_bytes('/tmp/synthetic/J_img.png'.encode('utf-16-le'))
@@ -955,7 +955,7 @@ def test_artifact_check_rejects_stale_bricscad_build(tmp_path, monkeypatch, caps
     dump(tmp_path / 'results/digest_evidence.json', [dict(equal=True, one_field_changes_digest=True)] * 13)
     dump(tmp_path / 'results/checks.json', [])
     (tmp_path / 'README.md').write_text('Synthetic')
-    seed_derived(tmp_path)
+    seed_derived(tmp_path, monkeypatch)
     drawing = tmp_path / 'native/bricscad/layers_2000_ASCII.dxf'
     drawing.parent.mkdir(parents=True)
     doc = ezdxf.new('R2000')

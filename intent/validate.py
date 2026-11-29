@@ -10,7 +10,7 @@ from jsonschema import Draft202012Validator,FormatChecker
 R=Path(__file__).resolve().parents[1]
 def main():
  intents={};count=0
- for kind,paths in [('intent',sorted(p for p in (R/'intent').glob('*.json') if not p.name.endswith('.schema.json'))),('provenance',sorted(p for folder in ['native','cross'] for p in (R/folder).rglob('*.json')))]:
+ for kind,paths in [('intent',sorted(p for p in (R/'intent').glob('*.json') if not p.name.endswith('.schema.json'))),('provenance',sorted(p for folder in ['native','cross'] for p in (R/folder).rglob('*.provenance.json')))]:
   validator=Draft202012Validator(json.loads((R/'intent'/f'{kind}.schema.json').read_text()),format_checker=FormatChecker())
   for p in paths:
    data=json.loads(p.read_text());validator.validate(data);count+=1

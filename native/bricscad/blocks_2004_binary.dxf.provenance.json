@@ -8,7 +8,7 @@
   "encoding": "binary",
   "made_by": {
     "script": "generators/run_bricscad.py",
-    "input_digest": "37e08a03e335822173b5c1045e102f2b3b2fd4fa274bebe95abc12452bfc9794"
+    "input_digest": "f48fa5efeaf33c631e05fc8acde7eb3a4a1811807d80cf85005979e9c8fab576"
   },
   "content_digest": "1ed648e6af54890fc41d29d857b2d33bd5d8798044a73e9853b95a18c9b84d54",
   "ezdxf_based": false

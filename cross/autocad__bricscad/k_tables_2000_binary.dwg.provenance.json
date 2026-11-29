@@ -10,7 +10,7 @@
     "script": "generators/run_cross.py",
     "input_digest": "52a20fe7a8a3a83d1faf8a41f592bc565afee5189033761ee7b3b596932dd783"
   },
-  "content_digest": "7d5ddbbe4b6f30d8b0ce01472bb264d74e411381ae5b252aff2e40e0eab5b67a",
+  "content_digest": "7a418d69c545e8af2d226268ca1644503d24bc9e8d8425dd66c453099b9c2537",
   "ezdxf_based": false,
   "digest_reader": "oda 27.1.0.143450"
 }

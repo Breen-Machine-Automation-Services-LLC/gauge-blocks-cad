@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 from marionette_driver.marionette import Marionette
 from marionette_driver import By, Keys
+from marionette_driver.wait import Wait
 from marionette_driver.marionette import Actions
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -23,6 +24,7 @@ def check(name, expression):
     assert value, name
 
 def change(id,value):
+    Wait(m, timeout=30).until(lambda _: js('return !!document.querySelector("#writer option")'))
     js(f'document.getElementById({json.dumps(id)}).value={json.dumps(value)};document.getElementById({json.dumps(id)}).dispatchEvent(new Event("change"));')
 
 def shot(name):
@@ -31,6 +33,7 @@ def shot(name):
 
 
 def check_new_views(scheme):
+    Wait(m, timeout=30).until(lambda _: js('return !!document.querySelector("#writer option")'))
     check(scheme+' default standard view', 'return document.getElementById("view").value==="main" && !document.getElementById("views").hidden && /Entities/.test(document.getElementById("views").textContent)')
     check(scheme+' standard reference, dataset, engines and three program columns', 'let v=document.getElementById("views");return !!v.querySelector("a[href^=https]") && ["Dataset","R","W","T","ODA library"].every(s=>v.textContent.includes(s))')
     check(scheme+' standard squares have accessible labels', 'return [...document.querySelectorAll("#views .cell")].every(b=>b.textContent.trim().length===1 && b.getAttribute("aria-label"))')
@@ -96,12 +99,18 @@ check('16 px squares, 2 px gap, DWG and DXF groups', 'let c=document.querySelect
 check('Both views and status labels/icons', 'return document.querySelectorAll("#view option").length===3 && document.querySelectorAll("#legend .swatch").length===7 && [...document.querySelectorAll("#legend .swatch")].every(x=>x.textContent)')
 shot('coverage-collapsed')
 change('mode','coverage')
-no_source=m.find_element(By.CSS_SELECTOR,'#grid .no-source')
-Actions(m).sequence('pointer','mouse',{'pointerType':'mouse'}).pointer_move(0,0,origin='viewport').pointer_move(0,0,origin=no_source).perform()
-check('No-source tooltip explains source capability', 'return /no program in this dataset writes DXF R12 binary as a source/.test(document.getElementById("tooltip").textContent)')
-no_source.click()
-check('No-source cell opens evidence panel', 'return !document.getElementById("panel").hidden && /no source/.test(document.getElementById("panel").textContent)')
-m.find_element(By.ID,'close').click()
+if js('return !!document.querySelector("#grid .no-source")'):
+    no_source=m.find_element(By.CSS_SELECTOR,'#grid .no-source')
+    Actions(m).sequence('pointer','mouse',{'pointerType':'mouse'}).pointer_move(0,0,origin='viewport').pointer_move(0,0,origin=no_source).perform()
+    check('No-source tooltip explains source capability', 'return /no program in this dataset writes DXF R12 binary as a source/.test(document.getElementById("tooltip").textContent)')
+    no_source.click()
+    check('No-source cell opens evidence panel', 'return !document.getElementById("panel").hidden && /no source/.test(document.getElementById("panel").textContent)')
+    m.find_element(By.ID,'close').click()
+else:
+    from map.check_links import page_data
+    data = page_data((ROOT/'map/index.html').read_text())
+    assert all(c['coverage'] != 'no source' for t in data['topics'] for f in t['features'] for c in f['cells'])
+    results.append(dict(behavior='No-source cells match available source coverage', passed=True, evidence=0))
 change('mode','compatibility');change('pair','ezdxf__oda')
 check('Compatibility collapsed: all topics fit', 'return document.querySelectorAll("#grid .topic").length===30 && document.getElementById("gridbox").getBoundingClientRect().bottom<=innerHeight')
 shot('compatibility-ezdxf-to-oda')
@@ -155,6 +164,7 @@ harness.write_text('<!doctype html><meta charset="utf-8"><style>body{margin:0}if
 m.navigate(harness.as_uri())
 frame=m.find_element(By.TAG_NAME,'iframe')
 m.switch_to_frame(frame)
+Wait(m, timeout=30).until(lambda _: js('return !!document.querySelector("#writer option")'))
 check('Phone has internal grid scroll, no page horizontal overflow', 'let g=document.getElementById("gridbox");return innerWidth===390 && document.documentElement.scrollWidth<=innerWidth && document.querySelector(".view-scroll").scrollWidth>document.querySelector(".view-scroll").clientWidth')
 m.switch_to_frame()
 (ROOT/'logs/screens/phone-width.png').write_bytes(base64.b64decode(m.screenshot(element=frame)))
@@ -177,3 +187,7 @@ shot('dark-mode')
 m.delete_session()
 
 print(f"{len(results)} Firefox acceptance checks passed")
+
+
+def test_browser_acceptance():
+    assert results and all(result['passed'] for result in results)

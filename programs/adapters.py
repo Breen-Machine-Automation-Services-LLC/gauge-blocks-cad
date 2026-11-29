@@ -8,10 +8,12 @@ import os,shutil,subprocess,tempfile,threading
 from pathlib import Path
 import ezdxf
 from programs import privacy
+from programs.converter_output import normalize
+from programs.outcomes import is_hang
 from programs.settings import SETTINGS
 ROOT=Path(__file__).resolve().parents[1]
 SCRATCH_ROOT=ROOT/'results'
-VERSIONS={'2000':'AC1015','2004':'AC1018','2007':'AC1021','2010':'AC1024','2013':'AC1027','2018':'AC1032','R12':'AC1009'}
+from generators.authoring_common import VERSIONS
 def workdir(prefix='work-', root=None):
  """A private scratch directory inside the repository results folder (callers remove it)."""
  return tempfile.mkdtemp(dir=SCRATCH_ROOT if root is None else root,prefix=prefix)
@@ -83,7 +85,7 @@ class Oda:
   return results
  def read_dwg(self,path):
   with tempfile.TemporaryDirectory(dir=self.scratch_root or SCRATCH_ROOT) as tmp:
-   p=Path(tmp)/'read.dxf';self.save(path,p,'DXF','2018','ASCII');return ezdxf.readfile(p)
+   p=Path(tmp)/'read.dxf';self.save(path,p,'DXF','2018','ASCII');return normalize(ezdxf.readfile(p))
  def read_dwg_many(self,paths):
   """Convert DWG files to ASCII DXF 2018 for reading. Returns {path: ezdxf document or error string}."""
   tmp=workdir('oda-read-', self.scratch_root);results={}
@@ -93,7 +95,7 @@ class Oda:
    for (p,dest,*_) in jobs:
     if status[dest] is not None:results[p]=status[dest]
     else:
-     try:results[p]=ezdxf.readfile(dest)
+     try:results[p]=normalize(ezdxf.readfile(dest))
      except Exception as ex:results[p]='read failed: '+str(ex)[:300]
   finally:shutil.rmtree(tmp,ignore_errors=True)
   return results
@@ -102,15 +104,11 @@ class BricsCad:
  """BricsCAD V26 driven through the shared locked wrapper; see programs/bricscad_batch.py."""
  name='bricscad'
  build='26.2.07-1 (bricscadv26 rpm, Linux x86_64)'
- # vla-SaveAs numeric types. Binary DXF is written with the DXFOUT command (spec "B:<version>").
- TYPES={('DXF','R12'):1,('DXF','2000'):13,('DXF','2004'):25,('DXF','2007'):37,('DXF','2010'):49,('DXF','2013'):61,('DXF','2018'):65,
-        ('DWG','2000'):12,('DWG','2004'):24,('DWG','2007'):36,('DWG','2010'):48,('DWG','2013'):60,('DWG','2018'):64}
+ from generators.authoring_bricscad import TYPES
  def open(self,path):return Path(path)
  def spec(self,format,version,encoding):
-  if format=='DXF' and encoding=='binary':return 'B:'+version
-  if format=='DWG' and encoding!='binary':raise ValueError('DWG requires binary encoding')
-  if (format,version) not in self.TYPES:raise ValueError(f'BricsCAD cannot write {format} {version}')
-  return str(self.TYPES[(format,version)])
+  from generators.authoring_bricscad import save_spec
+  return save_spec(format,version,encoding)
  def save(self,source,path,format,version,encoding):
   r=self.save_many([(source,path,format,version,encoding)])[path]
   if r is not None:raise RuntimeError(r)
@@ -129,6 +127,14 @@ class BricsCad:
      produced=out/f'{i}.{format.lower()}';outs.append((str(produced),spec));planned[dest]=(produced,str(local))
     tasks.append((str(local),outs))
    log=run_batch(tasks,work,tag,shield=shield)
+   for task in tasks:
+    status=log.get(task[0])
+    detail='BricsCAD hung or did not reach the file' if status is None or status['hang'] else None
+    if is_hang(detail):
+     for produced,_ in task[1]:Path(produced).unlink(missing_ok=True)
+     retry=run_batch([task],work,tag+'-retry',shield=shield)
+     log.pop(task[0],None)
+     log.update(retry)
    for dest,(produced,local) in planned.items():
     st=log.get(local);save=st['saves'].get(str(produced)) if st else None
     if st is None or st['hang']:results[dest]='BricsCAD hung or did not reach the file';continue
@@ -149,7 +155,7 @@ class BricsCad:
    for (p,dest,*_) in jobs:
     if status[dest] is not None:results[p]=status[dest]
     else:
-     try:results[p]=ezdxf.readfile(dest)
+     try:results[p]=normalize(ezdxf.readfile(dest))
      except Exception as ex:results[p]='read failed: '+str(ex)[:300]
   finally:shutil.rmtree(tmp,ignore_errors=True)
   return results
@@ -176,6 +182,14 @@ class AutoCad:
      produced=work/('o'+str(i)+'.'+fmt.lower());outs.append((str(produced),(fmt,version,enc)));planned[dest]=(produced,str(local))
     tasks.append((str(local),outs))
    log=run_batch(tasks,work,'acb') if tasks else {}
+   for task in tasks:
+    status=log.get(task[0])
+    detail='AutoCAD hung or did not reach the file' if status is None or status['hang'] else None
+    if is_hang(detail):
+     for produced,_ in task[1]:Path(produced).unlink(missing_ok=True)
+     retry=run_batch([task],work,'acb-retry')
+     log.pop(task[0],None)
+     log.update(retry)
    for dest,(produced,local) in planned.items():
     st=log.get(local);save=st['saves'].get(str(produced)) if st else None
     if st is None or st['hang']:results[dest]='AutoCAD hung or did not reach the file';continue
@@ -196,27 +210,26 @@ class CadCraft:
  name='cadcraft'
  build='a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)'
  binary=SETTINGS['cadcraft_binary']
- SAVEAS_VERSIONS={'2000':2000,'2004':2004,'2007':2007,'2010':2010,'2013':2013,'2018':2018}
+ from generators.authoring_cadcraft import SAVEAS_VERSIONS
  def open(self,path):return Path(path)
  def save(self,source,path,format,version,encoding):
   r=self.save_many([(source,path,format,version,encoding)])[path]
   if r is not None:raise RuntimeError(r)
  def save_many(self,jobs):
   from programs.cadcraft_mcp import MCP, HarnessError
+  from generators.authoring_cadcraft import save_source
   results={};by_source={}
   for source,dest,format,version,encoding in jobs:
    if version not in self.SAVEAS_VERSIONS:results[dest]=f'CADCraft cannot write {version} (saveas versions 2000 to 2018)';continue
-   if format=='DXF' and encoding=='binary':results[dest]='CADCraft cannot write binary DXF';continue
-   by_source.setdefault(str(source),[]).append((dest,format,version))
+   by_source.setdefault(str(source),[]).append((dest,format,version,encoding))
   for source,items in by_source.items():
    tmp=Path(workdir('cadcraft-', self.scratch_root));m=None
    try:
     m=MCP(self.binary,tmp);(tmp/'in').mkdir();local=tmp/'in'/Path(source).name;shutil.copyfile(source,local)
-    for k,(dest,format,version) in enumerate(items):
+    for k,(dest,format,version,encoding) in enumerate(items):
      produced=tmp/f'o{k}.{format.lower()}'
      try:
-      m.call('open',path=str(local))   # saveas renames the session drawing: reopen the original for every save
-      m.ex('saveas',path=str(produced),version=self.SAVEAS_VERSIONS[version])
+      save_source(m, local, produced, format, version, encoding, self.SAVEAS_VERSIONS)
      except HarnessError:raise
      except Exception as ex:results[dest]='CADCraft: '+str(ex)[:300];continue
      if not produced.exists():results[dest]='CADCraft wrote no file';continue
@@ -225,7 +238,7 @@ class CadCraft:
      shutil.copyfile(produced,dest);results[dest]=None
    except HarnessError:raise
    except Exception as ex:
-    for dest,_,_ in items:results.setdefault(dest,'CADCraft: '+str(ex)[:300])
+    for dest,_,_,_ in items:results.setdefault(dest,'CADCraft: '+str(ex)[:300])
    finally:
     if m:m.close()
     shutil.rmtree(tmp,ignore_errors=True)

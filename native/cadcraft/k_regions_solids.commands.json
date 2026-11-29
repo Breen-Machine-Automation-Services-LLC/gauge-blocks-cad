@@ -1,0 +1,81 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"future_k_regions_solids\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "F152_region",
+    "command": "layer.new",
+    "params": {
+      "name": "F152_region",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F152_region",
+    "command": "rectang",
+    "params": {
+      "p1": [
+        0,
+        0
+      ],
+      "p2": [
+        12,
+        8
+      ]
+    },
+    "response": {
+      "handle": "100"
+    }
+  },
+  {
+    "feature": "F152_region",
+    "command": "region",
+    "params": {
+      "handles": [
+        "100"
+      ]
+    },
+    "response": {
+      "message": "1 Region(s) created."
+    }
+  },
+  {
+    "feature": "F154_solid3d",
+    "command": "layer.new",
+    "params": {
+      "name": "F154_solid3d",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F154_solid3d",
+    "command": "box",
+    "params": {
+      "p1": [
+        0,
+        0,
+        0
+      ],
+      "p2": [
+        12,
+        8,
+        6
+      ]
+    },
+    "response": {
+      "error": "unknown command `box`"
+    }
+  }
+]

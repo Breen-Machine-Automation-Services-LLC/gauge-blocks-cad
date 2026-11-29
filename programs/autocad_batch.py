@@ -13,13 +13,8 @@ DOMAIN = SETTINGS.get('autocad_domain', 'autocad')
 USER = SETTINGS.get('autocad_user', 'bmas')
 
 
-def win(path):
-    rel = Path(path).resolve().relative_to(TRANSFER.resolve())
-    return str(PureWindowsPath(WINDOWS, *rel.parts)).replace('\\', '/')
 
 
-def quote(value):
-    return '"' + str(value).replace('\\', '/').replace('"', '\\"') + '"'
 
 
 def helpers(log):
@@ -134,23 +129,6 @@ def run_batch(tasks, work, tag='acb'):
     return all_results
 
 
-def native_script(topic, work):
-    """Build one topic in the startup drawing."""
-    name, intent = topic
-    work = Path(work)
-    folder = quote(win(work))
-    lines = ['FILEDIA', '0', 'CMDDIA', '0', 'SDI', '1',
-             '(setvar "LOGFILEPATH" ' + quote(win(work / 'out') + '/') + ')', 'LOGFILEON',
-             '(if (not (vl-string-search ' + folder + ' (getvar "TRUSTEDPATHS"))) '
-             '(setvar "TRUSTEDPATHS" (strcat (getvar "TRUSTEDPATHS") ";" ' + folder + ')))',
-             '(setq *out-dir* ' + quote(win(work / 'out') + '/') + ')',
-             '(setq *asset-dir* ' + quote(win(work) + '/') + ')',
-             '(setq *topic* ' + quote(name) + ' *intent* ' + quote(intent) + ')',
-             '(setq *program* "autocad")',
-             '(load ' + quote(win(work / 'common.lsp')) + ')',
-             '(load ' + quote(win(work / 'autocad.lsp')) + ')',
-             '(load ' + quote(win(work / (name + '.lsp'))) + ')', '(mk-main)']
-    return '\r\n'.join(lines) + '\r\n'
 
 
 def run_native_session(topic, work):
@@ -212,3 +190,18 @@ def run_native(topics, work):
             elif 'end' not in lines:
                 failures[topic] = 'AutoCAD stopped before finishing this drawing'
     return failures
+
+
+def native_script(topic, work):
+    from generators.authoring_autocad import native_script as render
+    return render(topic, work, win)
+
+
+def quote(value):
+    from generators.authoring_common import quote as render
+    return render(value)
+
+
+def win(path):
+    from generators.authoring_common import win as render
+    return render(path, TRANSFER, WINDOWS)

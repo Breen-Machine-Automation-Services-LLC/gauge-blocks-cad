@@ -13,6 +13,8 @@ def corpus(tmp_path, monkeypatch):
     root = tmp_path / 'repo'
     for folder in ('intent', 'generators/autolisp', 'native/ezdxf', 'results'):
         (root / folder).mkdir(parents=True)
+    (root / 'generators' / 'authoring_autocad.py').write_bytes((runner.R / 'generators' / 'authoring_autocad.py').read_bytes())
+    (root / 'generators/authoring_common.py').write_bytes((runner.R / 'generators/authoring_common.py').read_bytes())
     monkeypatch.setattr(runner, 'TOPICS', {'first': 'feature_first', 'second': 'feature_second'})
     for topic in ('first', 'second'):
         (root / 'intent' / f'feature_{topic}.json').write_text(json.dumps(dict(intent_id='feature_' + topic, representation_id='reference_1', expected=[])))
@@ -122,7 +124,7 @@ def test_gap_matching_is_exact():
     assert rows[0]['gap'] == 'limitation' and 'gap' not in rows[1] and 'gap' not in rows[2]
 
 
-def test_input_digest_includes_runner_and_helpers(corpus, monkeypatch, tmp_path):
+def test_input_digest_tracks_helpers_and_ignores_runner(corpus, monkeypatch, tmp_path):
     first = runner.inputs(corpus, 'feature_first', 'first')
     (corpus / 'generators/autolisp/common.lsp').write_text('; new helpers')
     assert runner.inputs(corpus, 'feature_first', 'first') != first
@@ -131,7 +133,7 @@ def test_input_digest_includes_runner_and_helpers(corpus, monkeypatch, tmp_path)
     monkeypatch.setattr(runner, '__file__', str(script))
     second = runner.inputs(corpus, 'feature_first', 'first')
     script.write_text('# changed runner')
-    assert runner.inputs(corpus, 'feature_first', 'first') != second
+    assert runner.inputs(corpus, 'feature_first', 'first') == second
 
 
 def test_full_matrix_and_unavailable_topics(tmp_path):

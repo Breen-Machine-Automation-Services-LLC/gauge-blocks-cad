@@ -1,0 +1,620 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"feature_i_dictionaries\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "F130_sortents_a",
+    "command": "layer.new",
+    "params": {
+      "name": "F130_sortents_a",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F130_sortents_a",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SOLID\") (8 . \"F130_sortents_a\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (62 . 256)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"SOLID\") (8 . \"F130_sortents_a\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (62 . 256))"
+    }
+  },
+  {
+    "feature": "F130_sortents_a",
+    "command": "layer.new",
+    "params": {
+      "name": "F130_sortents_d",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F130_sortents_a",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SOLID\") (8 . \"F130_sortents_d\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"SOLID\") (8 . \"F130_sortents_d\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0))"
+    }
+  },
+  {
+    "feature": "F130_sortents_a",
+    "command": "layer.new",
+    "params": {
+      "name": "F130_sortents_c",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F130_sortents_a",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SOLID\") (8 . \"F130_sortents_c\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"SOLID\") (8 . \"F130_sortents_c\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0))"
+    }
+  },
+  {
+    "feature": "F130_sortents_a",
+    "command": "layer.new",
+    "params": {
+      "name": "F130_sortents_b",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F130_sortents_a",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SOLID\") (8 . \"F130_sortents_b\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"SOLID\") (8 . \"F130_sortents_b\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0))"
+    }
+  },
+  {
+    "feature": "F130_sortents_a",
+    "command": "draworder",
+    "params": {
+      "handles": [
+        "101"
+      ],
+      "order": "front"
+    },
+    "response": {
+      "moved": 1
+    }
+  },
+  {
+    "feature": "F130_sortents_a",
+    "command": "draworder",
+    "params": {
+      "handles": [
+        "102"
+      ],
+      "order": "front"
+    },
+    "response": {
+      "moved": 1
+    }
+  },
+  {
+    "feature": "F130_sortents_a",
+    "command": "draworder",
+    "params": {
+      "handles": [
+        "103"
+      ],
+      "order": "front"
+    },
+    "response": {
+      "moved": 1
+    }
+  },
+  {
+    "feature": "F130_sortents_a",
+    "command": "draworder",
+    "params": {
+      "handles": [
+        "100"
+      ],
+      "order": "front"
+    },
+    "response": {
+      "moved": 1
+    }
+  },
+  {
+    "feature": "F130_sortents_a",
+    "command": "properties.set",
+    "params": {
+      "handles": [
+        "100"
+      ],
+      "redraw_order": [
+        "F130_sortents_d",
+        "F130_sortents_c",
+        "F130_sortents_b",
+        "F130_sortents_a"
+      ]
+    },
+    "response": {
+      "changed": 1,
+      "ignored": [
+        "redraw_order"
+      ],
+      "locked": 0
+    }
+  },
+  {
+    "feature": "F130_sortents_b",
+    "command": "layer.new",
+    "params": {
+      "name": "F130_sortents_b",
+      "current": true
+    },
+    "response": {
+      "error": "invalid parameters for `layer.new`: layer `F130_sortents_b` already exists"
+    }
+  },
+  {
+    "feature": "F130_sortents_b",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SOLID\") (8 . \"F130_sortents_b\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (62 . 256)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"SOLID\") (8 . \"F130_sortents_b\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (62 . 256))"
+    }
+  },
+  {
+    "feature": "F130_sortents_c",
+    "command": "layer.new",
+    "params": {
+      "name": "F130_sortents_c",
+      "current": true
+    },
+    "response": {
+      "error": "invalid parameters for `layer.new`: layer `F130_sortents_c` already exists"
+    }
+  },
+  {
+    "feature": "F130_sortents_c",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SOLID\") (8 . \"F130_sortents_c\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (62 . 256)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"SOLID\") (8 . \"F130_sortents_c\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (62 . 256))"
+    }
+  },
+  {
+    "feature": "F130_sortents_d",
+    "command": "layer.new",
+    "params": {
+      "name": "F130_sortents_d",
+      "current": true
+    },
+    "response": {
+      "error": "invalid parameters for `layer.new`: layer `F130_sortents_d` already exists"
+    }
+  },
+  {
+    "feature": "F130_sortents_d",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SOLID\") (8 . \"F130_sortents_d\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (62 . 256)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"SOLID\") (8 . \"F130_sortents_d\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (62 . 256))"
+    }
+  },
+  {
+    "feature": "F131_insert_sorted_block",
+    "command": "layer.new",
+    "params": {
+      "name": "F131_insert_sorted_block",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F131_insert_sorted_block",
+    "command": "attdef",
+    "params": {
+      "tag": "ZEV_TAG",
+      "default": "ZEV_VALUE",
+      "at": [
+        0,
+        0
+      ]
+    },
+    "response": {
+      "handle": "107"
+    }
+  },
+  {
+    "feature": "F131_insert_sorted_block",
+    "command": "block",
+    "params": {
+      "name": "CC_F131_insert_sorted_block",
+      "base": [
+        0,
+        0
+      ],
+      "handles": [
+        "107"
+      ],
+      "keep": "delete"
+    },
+    "response": {
+      "block": "CC_F131_insert_sorted_block",
+      "insert": null
+    }
+  },
+  {
+    "feature": "F131_insert_sorted_block",
+    "command": "insert",
+    "params": {
+      "name": "CC_F131_insert_sorted_block",
+      "at": [
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "rotation": 0,
+      "attribs": {
+        "ZEV_TAG": "ZEV_VALUE"
+      }
+    },
+    "response": {
+      "handle": "109"
+    }
+  },
+  {
+    "feature": "F131_sortents_block_a",
+    "command": "layer.new",
+    "params": {
+      "name": "F131_sortents_block_a",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F131_sortents_block_a",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SOLID\") (8 . \"F131_sortents_block_a\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (62 . 256)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"SOLID\") (8 . \"F131_sortents_block_a\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (62 . 256))"
+    }
+  },
+  {
+    "feature": "F131_sortents_block_a",
+    "command": "layer.new",
+    "params": {
+      "name": "F131_sortents_block_c",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F131_sortents_block_a",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SOLID\") (8 . \"F131_sortents_block_c\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"SOLID\") (8 . \"F131_sortents_block_c\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0))"
+    }
+  },
+  {
+    "feature": "F131_sortents_block_a",
+    "command": "layer.new",
+    "params": {
+      "name": "F131_sortents_block_b",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F131_sortents_block_a",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SOLID\") (8 . \"F131_sortents_block_b\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"SOLID\") (8 . \"F131_sortents_block_b\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0))"
+    }
+  },
+  {
+    "feature": "F131_sortents_block_a",
+    "command": "draworder",
+    "params": {
+      "handles": [
+        "10B"
+      ],
+      "order": "front"
+    },
+    "response": {
+      "moved": 1
+    }
+  },
+  {
+    "feature": "F131_sortents_block_a",
+    "command": "draworder",
+    "params": {
+      "handles": [
+        "10C"
+      ],
+      "order": "front"
+    },
+    "response": {
+      "moved": 1
+    }
+  },
+  {
+    "feature": "F131_sortents_block_a",
+    "command": "draworder",
+    "params": {
+      "handles": [
+        "10A"
+      ],
+      "order": "front"
+    },
+    "response": {
+      "moved": 1
+    }
+  },
+  {
+    "feature": "F131_sortents_block_a",
+    "command": "properties.set",
+    "params": {
+      "handles": [
+        "10A"
+      ],
+      "redraw_order": [
+        "F131_sortents_block_c",
+        "F131_sortents_block_b",
+        "F131_sortents_block_a"
+      ]
+    },
+    "response": {
+      "changed": 1,
+      "ignored": [
+        "redraw_order"
+      ],
+      "locked": 0
+    }
+  },
+  {
+    "feature": "F131_sortents_block_b",
+    "command": "layer.new",
+    "params": {
+      "name": "F131_sortents_block_b",
+      "current": true
+    },
+    "response": {
+      "error": "invalid parameters for `layer.new`: layer `F131_sortents_block_b` already exists"
+    }
+  },
+  {
+    "feature": "F131_sortents_block_b",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SOLID\") (8 . \"F131_sortents_block_b\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (62 . 256)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"SOLID\") (8 . \"F131_sortents_block_b\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (62 . 256))"
+    }
+  },
+  {
+    "feature": "F131_sortents_block_c",
+    "command": "layer.new",
+    "params": {
+      "name": "F131_sortents_block_c",
+      "current": true
+    },
+    "response": {
+      "error": "invalid parameters for `layer.new`: layer `F131_sortents_block_c` already exists"
+    }
+  },
+  {
+    "feature": "F131_sortents_block_c",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SOLID\") (8 . \"F131_sortents_block_c\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (62 . 256)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"SOLID\") (8 . \"F131_sortents_block_c\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (62 . 256))"
+    }
+  },
+  {
+    "feature": "F132_xdict_circle",
+    "command": "layer.new",
+    "params": {
+      "name": "F132_xdict_circle",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F132_xdict_circle",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"CIRCLE\") (8 . \"F132_xdict_circle\") (10 0 0 0) (40 . 4)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"CIRCLE\") (8 . \"F132_xdict_circle\") (10 0 0 0) (40 . 4))"
+    }
+  },
+  {
+    "feature": "F132_xdict_line",
+    "command": "layer.new",
+    "params": {
+      "name": "F132_xdict_line",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F132_xdict_line",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"LINE\") (8 . \"F132_xdict_line\") (10 0 0 0) (11 10 5 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"LINE\") (8 . \"F132_xdict_line\") (10 0 0 0) (11 10 5 0))"
+    }
+  },
+  {
+    "feature": "F132_xdict_line",
+    "command": "properties.set",
+    "params": {
+      "handles": [
+        "110"
+      ],
+      "extension_record": [
+        [
+          1,
+          "entity xrecord string"
+        ],
+        [
+          40,
+          3.25
+        ],
+        [
+          70,
+          7
+        ]
+      ]
+    },
+    "response": {
+      "changed": 1,
+      "ignored": [
+        "extension_record"
+      ],
+      "locked": 0
+    }
+  },
+  {
+    "feature": "F133_dictionary_marker",
+    "command": "layer.new",
+    "params": {
+      "name": "F133_dictionary_marker",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F133_dictionary_marker",
+    "command": "line",
+    "params": {
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0
+        ]
+      ]
+    },
+    "response": {
+      "handles": [
+        "111"
+      ]
+    }
+  },
+  {
+    "feature": "F133_dictionary_marker",
+    "command": "lisp",
+    "params": {
+      "code": "(entmakex '((0 . \"DICTIONARY\") (280 . 1)))"
+    },
+    "response": {
+      "error": "no function definition: ENTMAKEX",
+      "output": [
+        "; error: no function definition: ENTMAKEX"
+      ]
+    }
+  },
+  {
+    "feature": "F134_xdict_owners",
+    "command": "layer.new",
+    "params": {
+      "name": "F134_xdict_owners",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F134_xdict_owners",
+    "command": "line",
+    "params": {
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0
+        ]
+      ]
+    },
+    "response": {
+      "handles": [
+        "112"
+      ]
+    }
+  },
+  {
+    "feature": "F134_xdict_owners",
+    "command": "lisp",
+    "params": {
+      "code": "(entmakex '((0 . \"DICTIONARY\") (280 . 1)))"
+    },
+    "response": {
+      "error": "no function definition: ENTMAKEX",
+      "output": [
+        "; error: no function definition: ENTMAKEX"
+      ]
+    }
+  }
+]

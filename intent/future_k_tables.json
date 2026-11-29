@@ -2,7 +2,7 @@
   "intent_id": "future_k_tables",
   "title": "Tables",
   "representation_id": "reference_1",
-  "description": "Merged title and plain table cells; generator: generators/bricscad/make_bricscad_masters.lsp. Tables: 4 rows by 3 columns, merged title \"Merged Title Row\", header Item/Qty/Note, Widget/12/red, Gadget/7/blue; plain 3 by 2 cells A1/B1, A2/B2, A3/B3. Authored by BricsCAD only; ezdxf has no table writer, so other programs appear as cross-set resavers. The expectation reads the table cell data. The plain table drawn block omits B1 although its cell data holds it.",
+  "description": "Merged title and plain table cells; sources: generators/autolisp/ for AutoCAD LT and BricsCAD, and generators/cadcraft/ command recipes for CADCraft. Tables: 4 rows by 3 columns, merged title \"Merged Title Row\", header Item/Qty/Note, Widget/12/red, Gadget/7/blue; plain 3 by 2 cells A1/B1, A2/B2, A3/B3. AutoCAD LT, BricsCAD, and CADCraft author these tables natively; ezdxf has no table writer. The expectation reads the table cell data. The expectation includes every plain table cell, including B1.",
   "features": [
     "F150_table_merged_title",
     "F151_table_plain"

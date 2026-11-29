@@ -1,0 +1,110 @@
+[
+  {
+    "feature": "scale list",
+    "fields": [
+      "scale.name",
+      "scale.paper_units",
+      "scale.drawing_units"
+    ],
+    "commands": [
+      {
+        "command": "scalelistedit",
+        "params": {
+          "add": {
+            "name": "ZEV_SCALE",
+            "paperUnits": 1.0,
+            "drawingUnits": 5.0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "named view",
+    "fields": [
+      "ZEV_VIEW.height",
+      "ZEV_VIEW.width",
+      "ZEV_VIEW.center"
+    ],
+    "commands": [
+      {
+        "command": "view",
+        "params": {
+          "option": "window",
+          "name": "ZEV_VIEW",
+          "p1": [
+            -14.0,
+            -8.0
+          ],
+          "p2": [
+            16.0,
+            12.0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "feature": "named UCS",
+    "fields": [
+      "ZEV_UCS.origin",
+      "ZEV_UCS.xaxis",
+      "ZEV_UCS.yaxis"
+    ],
+    "commands": [
+      {
+        "command": "ucs",
+        "params": {
+          "origin": [
+            3.0,
+            4.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "command": "ucs",
+        "params": {
+          "option": "named",
+          "action": "save",
+          "name": "ZEV_UCS"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "group",
+    "fields": [
+      "group"
+    ],
+    "commands": [
+      {
+        "command": "line",
+        "params": {
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "group",
+        "params": {
+          "name": "ZEV_GROUP",
+          "handles": [
+            "$h0"
+          ]
+        }
+      }
+    ]
+  }
+]

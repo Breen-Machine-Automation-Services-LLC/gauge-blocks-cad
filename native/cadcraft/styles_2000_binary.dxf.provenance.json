@@ -1,0 +1,15 @@
+{
+  "intent_id": "background_styles",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DXF",
+  "version": "2000",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cadcraft.py",
+    "input_digest": "89db55873b439724db6ab35e0d187e2715e9620846fbdce2c461aa1269006d5f"
+  },
+  "content_digest": "2b7665da94d0961962b3d2a7e285e11aed450afa5b8cd1f656e509a837b40b1b",
+  "ezdxf_based": false
+}

@@ -1,0 +1,1068 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"feature_n_misc\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "F160_polyline2d_width_bulge",
+    "command": "layer.new",
+    "params": {
+      "name": "F160_polyline2d_width_bulge",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F160_polyline2d_width_bulge",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"POLYLINE\") (8 . \"F160_polyline2d_width_bulge\") (66 . 1) (70 . 0) (10 0 0 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "F160_polyline2d_width_bulge",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 0 0 0) (40 . 0.5) (41 . 1.5) (42 . 0) (70 . 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "F160_polyline2d_width_bulge",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 10 0 0) (40 . 1) (41 . 0.2) (42 . 0.5) (70 . 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "F160_polyline2d_width_bulge",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 20 5 0) (40 . 0) (41 . 0) (42 . -0.4) (70 . 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "F160_polyline2d_width_bulge",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 30 0 0) (40 . 0.8) (41 . 0.8) (42 . 0) (70 . 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "F160_polyline2d_width_bulge",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SEQEND\")))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "F161_polyline2d_closed",
+    "command": "layer.new",
+    "params": {
+      "name": "F161_polyline2d_closed",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F161_polyline2d_closed",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"POLYLINE\") (8 . \"F161_polyline2d_closed\") (66 . 1) (70 . 1) (10 0 0 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "F161_polyline2d_closed",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 0 0 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "F161_polyline2d_closed",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 10 0 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "F161_polyline2d_closed",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 10 10 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "F161_polyline2d_closed",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SEQEND\")))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "F162_polyline3d",
+    "command": "layer.new",
+    "params": {
+      "name": "F162_polyline3d",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F162_polyline3d",
+    "command": "3dpoly",
+    "params": {
+      "points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          5
+        ],
+        [
+          20,
+          10,
+          10
+        ]
+      ]
+    },
+    "response": {
+      "handle": "100"
+    }
+  },
+  {
+    "feature": "F163_point",
+    "command": "layer.new",
+    "params": {
+      "name": "F163_point",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F163_point",
+    "command": "point",
+    "params": {
+      "at": [
+        0,
+        0
+      ]
+    },
+    "response": {
+      "handles": [
+        "101"
+      ]
+    }
+  },
+  {
+    "feature": "F164_solid",
+    "command": "layer.new",
+    "params": {
+      "name": "F164_solid",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F164_solid",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SOLID\") (8 . \"F164_solid\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (39 . 2)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"SOLID\") (8 . \"F164_solid\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (39 . 2))"
+    }
+  },
+  {
+    "feature": "F165_scale_marker",
+    "command": "layer.new",
+    "params": {
+      "name": "F165_scale_marker",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F165_scale_marker",
+    "command": "line",
+    "params": {
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0
+        ]
+      ]
+    },
+    "response": {
+      "handles": [
+        "103"
+      ]
+    }
+  },
+  {
+    "feature": "F165_scale_marker",
+    "command": "scalelistedit",
+    "params": {
+      "add": {
+        "name": "N_1_TO_37",
+        "paperUnits": 1,
+        "drawingUnits": 37
+      }
+    },
+    "response": {
+      "current": "1:1",
+      "scales": [
+        {
+          "drawingUnits": 1.0,
+          "name": "1:1",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 2.0,
+          "name": "1:2",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 4.0,
+          "name": "1:4",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 5.0,
+          "name": "1:5",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 8.0,
+          "name": "1:8",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 10.0,
+          "name": "1:10",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 16.0,
+          "name": "1:16",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 20.0,
+          "name": "1:20",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 30.0,
+          "name": "1:30",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 40.0,
+          "name": "1:40",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 50.0,
+          "name": "1:50",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 100.0,
+          "name": "1:100",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "2:1",
+          "paperUnits": 2.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "4:1",
+          "paperUnits": 4.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "8:1",
+          "paperUnits": 8.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "10:1",
+          "paperUnits": 10.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "100:1",
+          "paperUnits": 100.0
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/128\" = 1'-0\"",
+          "paperUnits": 0.0078125
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/64\" = 1'-0\"",
+          "paperUnits": 0.015625
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/32\" = 1'-0\"",
+          "paperUnits": 0.03125
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/16\" = 1'-0\"",
+          "paperUnits": 0.0625
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3/32\" = 1'-0\"",
+          "paperUnits": 0.09375
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/8\" = 1'-0\"",
+          "paperUnits": 0.125
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3/16\" = 1'-0\"",
+          "paperUnits": 0.1875
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/4\" = 1'-0\"",
+          "paperUnits": 0.25
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3/8\" = 1'-0\"",
+          "paperUnits": 0.375
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/2\" = 1'-0\"",
+          "paperUnits": 0.5
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3/4\" = 1'-0\"",
+          "paperUnits": 0.75
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1\" = 1'-0\"",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1-1/2\" = 1'-0\"",
+          "paperUnits": 1.5
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3\" = 1'-0\"",
+          "paperUnits": 3.0
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "6\" = 1'-0\"",
+          "paperUnits": 6.0
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1'-0\" = 1'-0\"",
+          "paperUnits": 12.0
+        },
+        {
+          "drawingUnits": 37.0,
+          "name": "N_1_TO_37",
+          "paperUnits": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "feature": "F165_scale_marker",
+    "command": "scalelistedit",
+    "params": {
+      "add": {
+        "name": "N_5_TO_2",
+        "paperUnits": 5,
+        "drawingUnits": 2
+      }
+    },
+    "response": {
+      "current": "1:1",
+      "scales": [
+        {
+          "drawingUnits": 1.0,
+          "name": "1:1",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 2.0,
+          "name": "1:2",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 4.0,
+          "name": "1:4",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 5.0,
+          "name": "1:5",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 8.0,
+          "name": "1:8",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 10.0,
+          "name": "1:10",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 16.0,
+          "name": "1:16",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 20.0,
+          "name": "1:20",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 30.0,
+          "name": "1:30",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 40.0,
+          "name": "1:40",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 50.0,
+          "name": "1:50",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 100.0,
+          "name": "1:100",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "2:1",
+          "paperUnits": 2.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "4:1",
+          "paperUnits": 4.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "8:1",
+          "paperUnits": 8.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "10:1",
+          "paperUnits": 10.0
+        },
+        {
+          "drawingUnits": 1.0,
+          "name": "100:1",
+          "paperUnits": 100.0
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/128\" = 1'-0\"",
+          "paperUnits": 0.0078125
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/64\" = 1'-0\"",
+          "paperUnits": 0.015625
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/32\" = 1'-0\"",
+          "paperUnits": 0.03125
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/16\" = 1'-0\"",
+          "paperUnits": 0.0625
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3/32\" = 1'-0\"",
+          "paperUnits": 0.09375
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/8\" = 1'-0\"",
+          "paperUnits": 0.125
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3/16\" = 1'-0\"",
+          "paperUnits": 0.1875
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/4\" = 1'-0\"",
+          "paperUnits": 0.25
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3/8\" = 1'-0\"",
+          "paperUnits": 0.375
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1/2\" = 1'-0\"",
+          "paperUnits": 0.5
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3/4\" = 1'-0\"",
+          "paperUnits": 0.75
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1\" = 1'-0\"",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1-1/2\" = 1'-0\"",
+          "paperUnits": 1.5
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "3\" = 1'-0\"",
+          "paperUnits": 3.0
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "6\" = 1'-0\"",
+          "paperUnits": 6.0
+        },
+        {
+          "drawingUnits": 12.0,
+          "name": "1'-0\" = 1'-0\"",
+          "paperUnits": 12.0
+        },
+        {
+          "drawingUnits": 37.0,
+          "name": "N_1_TO_37",
+          "paperUnits": 1.0
+        },
+        {
+          "drawingUnits": 2.0,
+          "name": "N_5_TO_2",
+          "paperUnits": 5.0
+        }
+      ]
+    }
+  },
+  {
+    "feature": "F166_viewport_scaled",
+    "command": "layer.new",
+    "params": {
+      "name": "F166_viewport_scaled",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F166_viewport_scaled",
+    "command": "layout.new",
+    "params": {
+      "name": "F166_viewport_scaled",
+      "viewport": false
+    },
+    "response": {
+      "name": "F166_viewport_scaled",
+      "viewport": null
+    }
+  },
+  {
+    "feature": "F166_viewport_scaled",
+    "command": "layout.set",
+    "params": {
+      "name": "F166_viewport_scaled"
+    },
+    "response": null
+  },
+  {
+    "feature": "F166_viewport_scaled",
+    "command": "mview",
+    "params": {
+      "p1": [
+        0,
+        0
+      ],
+      "p2": [
+        20,
+        20
+      ]
+    },
+    "response": {
+      "viewports": [
+        "104"
+      ]
+    }
+  },
+  {
+    "feature": "F166_viewport_scaled",
+    "command": "properties.set",
+    "params": {
+      "handles": [
+        "104"
+      ],
+      "layer": "F166_viewport_scaled"
+    },
+    "response": {
+      "changed": 1,
+      "ignored": [],
+      "locked": 0
+    }
+  },
+  {
+    "feature": "F166_viewport_scaled",
+    "command": "viewport.set",
+    "params": {
+      "handle": "104",
+      "viewHeight": 40
+    },
+    "response": [
+      {
+        "center": [
+          10.0,
+          10.0
+        ],
+        "clip": null,
+        "frozenLayers": [],
+        "handle": "104",
+        "height": 20.0,
+        "id": 2,
+        "layerColors": [],
+        "locked": false,
+        "on": true,
+        "scale": 0.5,
+        "twist": 0.0,
+        "viewCenter": [
+          10.0,
+          5.0
+        ],
+        "viewHeight": 40.0,
+        "width": 20.0
+      }
+    ]
+  },
+  {
+    "feature": "F167_viewport_twisted",
+    "command": "layer.new",
+    "params": {
+      "name": "F167_viewport_twisted",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F167_viewport_twisted",
+    "command": "layout.new",
+    "params": {
+      "name": "F167_viewport_twisted",
+      "viewport": false
+    },
+    "response": {
+      "name": "F167_viewport_twisted",
+      "viewport": null
+    }
+  },
+  {
+    "feature": "F167_viewport_twisted",
+    "command": "layout.set",
+    "params": {
+      "name": "F167_viewport_twisted"
+    },
+    "response": null
+  },
+  {
+    "feature": "F167_viewport_twisted",
+    "command": "mview",
+    "params": {
+      "p1": [
+        0,
+        0
+      ],
+      "p2": [
+        20,
+        20
+      ]
+    },
+    "response": {
+      "viewports": [
+        "105"
+      ]
+    }
+  },
+  {
+    "feature": "F167_viewport_twisted",
+    "command": "properties.set",
+    "params": {
+      "handles": [
+        "105"
+      ],
+      "layer": "F167_viewport_twisted"
+    },
+    "response": {
+      "changed": 1,
+      "ignored": [],
+      "locked": 0
+    }
+  },
+  {
+    "feature": "F167_viewport_twisted",
+    "command": "viewport.set",
+    "params": {
+      "handle": "105",
+      "viewHeight": 20
+    },
+    "response": [
+      {
+        "center": [
+          10.0,
+          10.0
+        ],
+        "clip": null,
+        "frozenLayers": [],
+        "handle": "105",
+        "height": 20.0,
+        "id": 3,
+        "layerColors": [],
+        "locked": false,
+        "on": true,
+        "scale": 1.0,
+        "twist": 0.0,
+        "viewCenter": [
+          10.0,
+          5.0
+        ],
+        "viewHeight": 20.0,
+        "width": 20.0
+      }
+    ]
+  },
+  {
+    "feature": "F167_viewport_twisted",
+    "command": "mspace",
+    "params": {},
+    "response": {
+      "viewport": "105"
+    }
+  },
+  {
+    "feature": "F167_viewport_twisted",
+    "command": "dview",
+    "params": {
+      "twist": 30
+    },
+    "response": {
+      "twist": 29.999999999999996
+    }
+  },
+  {
+    "feature": "F167_viewport_twisted",
+    "command": "pspace",
+    "params": {},
+    "response": {
+      "space": "paper"
+    }
+  },
+  {
+    "feature": "F168_viewport_frozen",
+    "command": "layer.new",
+    "params": {
+      "name": "F168_viewport_frozen",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F168_viewport_frozen",
+    "command": "layout.new",
+    "params": {
+      "name": "F168_viewport_frozen",
+      "viewport": false
+    },
+    "response": {
+      "name": "F168_viewport_frozen",
+      "viewport": null
+    }
+  },
+  {
+    "feature": "F168_viewport_frozen",
+    "command": "layout.set",
+    "params": {
+      "name": "F168_viewport_frozen"
+    },
+    "response": null
+  },
+  {
+    "feature": "F168_viewport_frozen",
+    "command": "mview",
+    "params": {
+      "p1": [
+        0,
+        0
+      ],
+      "p2": [
+        20,
+        20
+      ]
+    },
+    "response": {
+      "viewports": [
+        "106"
+      ]
+    }
+  },
+  {
+    "feature": "F168_viewport_frozen",
+    "command": "properties.set",
+    "params": {
+      "handles": [
+        "106"
+      ],
+      "layer": "F168_viewport_frozen"
+    },
+    "response": {
+      "changed": 1,
+      "ignored": [],
+      "locked": 0
+    }
+  },
+  {
+    "feature": "F168_viewport_frozen",
+    "command": "viewport.set",
+    "params": {
+      "handle": "106",
+      "viewHeight": 20
+    },
+    "response": [
+      {
+        "center": [
+          10.0,
+          10.0
+        ],
+        "clip": null,
+        "frozenLayers": [],
+        "handle": "106",
+        "height": 20.0,
+        "id": 4,
+        "layerColors": [],
+        "locked": false,
+        "on": true,
+        "scale": 1.0,
+        "twist": 0.0,
+        "viewCenter": [
+          10.0,
+          5.0
+        ],
+        "viewHeight": 20.0,
+        "width": 20.0
+      }
+    ]
+  },
+  {
+    "feature": "F168_viewport_frozen",
+    "command": "layer.new",
+    "params": {
+      "name": "F163_point"
+    },
+    "response": {
+      "error": "invalid parameters for `layer.new`: layer `F163_point` already exists"
+    }
+  },
+  {
+    "feature": "F168_viewport_frozen",
+    "command": "viewport.set",
+    "params": {
+      "handle": "106",
+      "freeze": [
+        "F163_point"
+      ]
+    },
+    "response": [
+      {
+        "center": [
+          10.0,
+          10.0
+        ],
+        "clip": null,
+        "frozenLayers": [
+          "F163_point"
+        ],
+        "handle": "106",
+        "height": 20.0,
+        "id": 4,
+        "layerColors": [],
+        "locked": false,
+        "on": true,
+        "scale": 1.0,
+        "twist": 0.0,
+        "viewCenter": [
+          10.0,
+          5.0
+        ],
+        "viewHeight": 20.0,
+        "width": 20.0
+      }
+    ]
+  },
+  {
+    "feature": "F168_viewport_frozen",
+    "command": "properties.set",
+    "params": {
+      "handles": [
+        "106"
+      ],
+      "frozen_layers": [
+        "F163_point"
+      ]
+    },
+    "response": {
+      "changed": 1,
+      "ignored": [
+        "frozen_layers"
+      ],
+      "locked": 0
+    }
+  },
+  {
+    "feature": "F169_scale_list_marker",
+    "command": "layer.new",
+    "params": {
+      "name": "F169_scale_list_marker",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F169_scale_list_marker",
+    "command": "point",
+    "params": {
+      "at": [
+        0,
+        0
+      ]
+    },
+    "response": {
+      "handles": [
+        "107"
+      ]
+    }
+  },
+  {
+    "feature": "F169_scale_list_marker",
+    "command": "scalelistedit",
+    "params": {
+      "add": {
+        "name": "N_1_TO_37",
+        "paperUnits": 1.0,
+        "drawingUnits": 37.0
+      }
+    },
+    "response": {
+      "error": "invalid parameters for `scalelistedit`: a scale named `N_1_TO_37` already exists"
+    }
+  },
+  {
+    "feature": "F169_scale_list_marker",
+    "command": "scalelistedit",
+    "params": {
+      "add": {
+        "name": "N_5_TO_2",
+        "paperUnits": 5.0,
+        "drawingUnits": 2.0
+      }
+    },
+    "response": {
+      "error": "invalid parameters for `scalelistedit`: a scale named `N_5_TO_2` already exists"
+    }
+  }
+]

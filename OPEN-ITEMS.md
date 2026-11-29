@@ -95,11 +95,9 @@ Observation: BricsCAD writes table, region and solid content as INSERT or POLYLI
 
 ## Table drawing digest reproducibility at DWG 2004 and 2007
 
-Observation: two runs of the BricsCAD table generator give different content digests for the DWG 2004 or the DWG 2007 read-back (varies by run); DWG 2018 and the DXF files match. Evidence: `results/bricscad_generator_rerun_evidence.json` (`k_tables:k_tables_2004_binary.dwg`) and `results/bricscad_regeneration_stability.json`. See `checker/VOLATILE.md`, known exception.
+The `ACDB_RECOMPOSE_DATA` XRECORD contains a handle list whose order can vary in converter read-back. The evidence shows swapped group 330 pointers in handle `38C` (`results/bricscad_generator_rerun_evidence.json`, entry `k_tables:k_tables_2004_binary.dwg`). Converter DWG reads sort the list by integer handle value, so table drawing DWG read-back digests reproduce. See `checker/VOLATILE.md`, known exception.
 
-Compared fields for the unresolved table digest: `results/bricscad_generator_rerun_evidence.json`, `k_tables:k_tables_2004_binary.dwg`, handle `38C`, two group-330 pointers swap from `95, AC` to `AC, 95`; both entities have 12 tags. Header changes are already excluded volatile fields. The evidence does not establish whether pointer order is meaningful, so no additional digest exclusion is applied.
-
-The ODA re-saves of the BricsCAD table drawing vary the same way. Two ODA runs from unchanged inputs gave different content digests for 9 of the 20 `cross/bricscad__oda/k_tables_*` outputs (DWG 2000, 2004, 2007, 2010, 2013 and 2018; DXF 2004 binary, 2010 ASCII and 2018 ASCII), while every field check stayed the same and none of the 20 `k_regions_solids_*` outputs changed.
+ODA File Converter's DXF output of the BricsCAD table drawing can vary between runs, including `cross/bricscad__oda/k_tables_2004_binary.dxf`. Direct DXF reads keep the record as written, so the variation remains in the content digest.
 
 ## AutoCAD LT native authoring gaps
 
@@ -144,9 +142,112 @@ Acceptance: retain explicit capability gaps and use a capable native author for 
 
 Observation: BricsCAD writes the `layers` DXF 2000 per-viewport layer color override as an `ACAD_PROXY_OBJECT`; ezdxf 1.4.4 raises `AttributeError: 'DXFTagStorage' object has no attribute 'tags'` when reading it. `results/native_bricscad_checks.json` records three `reader_error` rows for `vp.color`. Acceptance: independently read the override against the intent and supply an ezdxf fix or report with minimized evidence.
 
-## Native CADCraft drawings
+## Native CADCraft command gaps
 
-Observation: CADCraft has cross-set results in `results/cross_ezdxf__cadcraft_checks.json` and `results/cross_bricscad__cadcraft_checks.json`, plus `results/cross_autocad__cadcraft_checks.json`, fields `file` and `intent_id`, but no native result file or native drawing folder. Acceptance: author drawings from the intents in a public CADCraft build and publish native drawings, provenance, and reader-named measurements.
+Observation: `native/cadcraft/gaps.json` records unavailable `box`, `imageclip`, and `imageadjust` commands; missing REGAPP, DICTADD, and ENTMAKEX functions; and rejected `entmake` forms for dictionary, XRECORD, dictionary-variable, proxy, and old-style polyline content. `results/native_cadcraft_checks.json` attaches measured gaps to the following fields. Counts are raw rows across direct DXF and converted DWG reads.
+
+| Field | Gap rows | Reason in measured rows |
+| --- | ---: | --- |
+| `F142_image_clip_rect.boundary_path` | 18 | unknown command `imageclip` |
+| `F143_image_clip_poly.boundary_path` | 18 | unknown command `imageclip` |
+| `F144_image_adjust.brightness` | 18 | unknown command `imageadjust` |
+| `F144_image_adjust.contrast` | 18 | unknown command `imageadjust` |
+| `F144_image_adjust.fade` | 18 | unknown command `imageadjust` |
+| `F154_solid3d.acis_bbox_size` | 18 | unknown command `box` |
+| `F154_solid3d.acis_body_count` | 18 | unknown command `box` |
+| `F154_solid3d.count` | 18 | unknown command `box` |
+| `F160_polyline2d_width_bulge.vertices` | 18 | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| `F161_polyline2d_closed.flags` | 18 | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| `F180_proxy_entity.opaque_values` | 18 | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| `F181_proxy_entity_b.opaque_values` | 18 | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| `F70_plain.description` | 12 | no function definition: DICTADD |
+| `F71_marker.acad_marker` | 12 | no function definition: DICTADD |
+| `F71_marker.description` | 12 | no function definition: DICTADD |
+| `F72_xrecord.tags` | 18 | no function definition: DICTADD |
+| `F73_dictionaryvar.value` | 18 | no function definition: DICTADD |
+| `SYNTH_OBJ_REF.opaque_values` | 18 | no function definition: DICTADD |
+| `ZEV_APP.name` | 18 | no function definition: REGAPP |
+| `current_style_sheet` | 18 | no function definition: DICTADD |
+| `dictionaryvar` | 18 | no function definition: DICTADD |
+| `identity` | 108 | no function definition: REGAPP |
+| `page_setup_name` | 18 | no function definition: DICTADD |
+| `paper_height` | 18 | no function definition: DICTADD |
+| `paper_width` | 18 | no function definition: DICTADD |
+| `xdata` | 18 | no function definition: REGAPP |
+| `xrecord` | 18 | no function definition: ENTMAKEX |
+
+Acceptance: retain explicit gaps until a supported command route authors each intended value and named readers confirm it, without deriving expectations from saved files.
+
+## Native CADCraft group reactors
+
+Observation: CADCraft's own `named_*.dxf` output writes GROUP members without a persistent reactor back to the group; ezdxf audit repairs this relationship, and `native/cadcraft/audit.json` declares the repair while the drawings remain as written.
+
+## Native CADCraft embedded identity
+
+Observation: `results/native_cadcraft_checks.json`, field `identity`, has 108 gap rows across all six background topics, with reason `no function definition: REGAPP`. `native/cadcraft/gaps.json` declares this gap for all 20 topics, but the feature topics have no attached identity result rows. The declarations do not establish a scored identity gap in every topic. Direct ezdxf inspection of all 240 native CADCraft DXF files finds no `ZEV_IDENTITY` REGAPP table entry. The identity route cannot register the intended application table entry. Acceptance: create the REGAPP entry, preserve the independent intent and representation IDs in a supported location, and score identity in every topic.
+
+## Native CADCraft saved fields
+
+Observation: non-gap rows in `results/native_cadcraft_checks.json` differ or are absent for the following authored features. These are comparisons with independent intents, not proof that the writer caused every difference; DWG includes ODA conversion. The command recipes in `generators/cadcraft/` specify the authored values.
+
+| Field | Status | Raw rows |
+| --- | --- | ---: |
+| `F04_attdef_multiline.has_embedded_mtext` | differs | 3 |
+| `F04_attrib_multiline.has_embedded_mtext` | differs | 3 |
+| `F107_wipeout_in_block.boundary_path` | differs | 18 |
+| `F111_anonymous_block.block_circle_radius` | absent | 18 |
+| `F111_anonymous_block.name` | absent | 18 |
+| `F115_attrib_verify.flags` | differs | 18 |
+| `F116_attrib_preset.flags` | differs | 18 |
+| `F120_attrib_textmirror.text_generation_flag` | differs | 18 |
+| `F130_sortents_a.redraw_order` | differs | 18 |
+| `F131_sortents_block_a.redraw_order` | differs | 18 |
+| `F132_xdict_line.extension_record` | absent | 18 |
+| `F150_table_merged_title.table_cell_text` | differs | 2 |
+| `F152_region.acis_body_count` | absent | 18 |
+| `F152_region.count` | differs | 18 |
+| `F168_viewport_frozen.frozen_layers` | differs | 2 |
+| `F20_hatch_solid_style0.loop_flags` | differs | 18 |
+| `F20_hatch_solid_style1.loop_flags` | differs | 18 |
+| `F20_hatch_solid_style2.loop_flags` | differs | 18 |
+| `F23_hatch_flags7_22.loop_flags` | differs | 18 |
+| `N_1_TO_37.drawing_units` | absent | 18 |
+| `N_1_TO_37.name` | absent | 18 |
+| `N_1_TO_37.paper_units` | absent | 18 |
+| `N_5_TO_2.drawing_units` | absent | 18 |
+| `N_5_TO_2.name` | absent | 18 |
+| `N_5_TO_2.paper_units` | absent | 18 |
+| `scale.drawing_units` | absent | 18 |
+| `scale.name` | absent | 18 |
+| `scale.paper_units` | absent | 18 |
+| `vp.color` | differs | 18 |
+| `vp.freeze` | differs | 2 |
+
+Acceptance: minimize each changed or absent feature, compare direct DXF with named DWG conversion reads, and establish the applicable semantics and an independent rendering or read before attributing loss. Keep alternate hatch flags and normalized boundaries distinct from missing content.
+
+## AutoCAD LT refusal of CADCraft DXF
+
+Observation: `results/cross_cadcraft__autocad_checks.json`, field `open`, records 13 refused DXF outputs: 2 geometry files and 11 blocks files. The blocks diagnostic names WIPEOUT. The rows record these filenames and diagnostics:
+
+| File in `cross/cadcraft__autocad/` | Diagnostic |
+| --- | --- |
+| `b_geometry_2000_ASCII.dxf` | AutoCAD refused to open: The following error was encountered while reading in HATCH starting at line 1588: Premature end of object Invalid or incomplete DXF input -- drawing discarded. |
+| `b_geometry_2000_binary.dxf` | AutoCAD refused to open: The following error was encountered while reading in HATCH starting at byte address 7723: Premature end of object Invalid or incomplete DXF input -- drawing discarded. |
+| `g_blocks_2000_binary.dxf` | AutoCAD refused to open: The following error was encountered while reading in WIPEOUT starting at byte address 15755: Xdata wasn't read Invalid or incomplete DXF input -- drawing discarded. |
+| `g_blocks_2004_ASCII.dxf` | AutoCAD refused to open: The following error was encountered while reading in WIPEOUT starting at line 3164: Xdata wasn't read Invalid or incomplete DXF input -- drawing discarded. |
+| `g_blocks_2004_binary.dxf` | AutoCAD refused to open: The following error was encountered while reading in WIPEOUT starting at byte address 15855: Xdata wasn't read Invalid or incomplete DXF input -- drawing discarded. |
+| `g_blocks_2007_ASCII.dxf` | AutoCAD refused to open: The following error was encountered while reading in WIPEOUT starting at line 3188: Xdata wasn't read Invalid or incomplete DXF input -- drawing discarded. |
+| `g_blocks_2007_binary.dxf` | AutoCAD refused to open: The following error was encountered while reading in WIPEOUT starting at byte address 15903: Xdata wasn't read Invalid or incomplete DXF input -- drawing discarded. |
+| `g_blocks_2010_ASCII.dxf` | AutoCAD refused to open: The following error was encountered while reading in WIPEOUT starting at line 3212: Xdata wasn't read Invalid or incomplete DXF input -- drawing discarded. |
+| `g_blocks_2010_binary.dxf` | AutoCAD refused to open: The following error was encountered while reading in WIPEOUT starting at byte address 15951: Xdata wasn't read Invalid or incomplete DXF input -- drawing discarded. |
+| `g_blocks_2013_ASCII.dxf` | AutoCAD refused to open: The following error was encountered while reading in WIPEOUT starting at line 3212: Xdata wasn't read Invalid or incomplete DXF input -- drawing discarded. |
+| `g_blocks_2013_binary.dxf` | AutoCAD refused to open: The following error was encountered while reading in WIPEOUT starting at byte address 15951: Xdata wasn't read Invalid or incomplete DXF input -- drawing discarded. |
+| `g_blocks_2018_ASCII.dxf` | AutoCAD refused to open: The following error was encountered while reading in WIPEOUT starting at line 3212: Xdata wasn't read Invalid or incomplete DXF input -- drawing discarded. |
+| `g_blocks_2018_binary.dxf` | AutoCAD refused to open: The following error was encountered while reading in WIPEOUT starting at byte address 15951: Xdata wasn't read Invalid or incomplete DXF input -- drawing discarded. |
+
+The same CADCraft source filenames have direct ezdxf field reads in `results/native_cadcraft_checks.json` and measured ODA and BricsCAD re-saves in `results/cross_cadcraft__oda_checks.json` and `results/cross_cadcraft__bricscad_checks.json`. These readers open all 13 sources; changed fields remain recorded separately. Successful re-save does not establish that every intended entity loads.
+
+Acceptance: isolate the minimized entity group codes that trigger each HATCH and WIPEOUT refusal, with exact public AutoCAD LT build and diagnostics, and compare the same minimized inputs in ezdxf, ODA, and BricsCAD.
 
 ## Other drawing programs
 

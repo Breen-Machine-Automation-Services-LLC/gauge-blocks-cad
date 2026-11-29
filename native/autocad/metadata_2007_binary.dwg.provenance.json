@@ -8,7 +8,7 @@
   "encoding": "binary",
   "made_by": {
     "script": "generators/run_autocad.py",
-    "input_digest": "c8601073710ac26603094bf72b9f39bdc3bed3891f793a3c23278aaa735631fc"
+    "input_digest": "dd1f5fc406d0bd2f3a7493401dde5b7104ea5bfc14b280d520fc9cf6f7b17e5a"
   },
   "content_digest": "4ef82bf6e7e2855a9b188d4949aa4669fd5df5e3866b4518bfe05125196a8132",
   "ezdxf_based": false,

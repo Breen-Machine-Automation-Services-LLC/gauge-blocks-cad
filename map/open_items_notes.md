@@ -28,6 +28,6 @@ Observation: BricsCAD writes table, region and solid content as INSERT or POLYLI
 
 ## Table drawing digest reproducibility at DWG 2004 and 2007
 
-Observation: two runs of the BricsCAD table generator give different content digests for the DWG 2004 or the DWG 2007 read-back (varies by run); DWG 2018 and the DXF files match. Evidence: `results/bricscad_generator_rerun_evidence.json` (`k_tables:k_tables_2004_binary.dwg`) and `results/bricscad_regeneration_stability.json`. See `checker/VOLATILE.md`, known exception.
+The `ACDB_RECOMPOSE_DATA` XRECORD contains a handle list whose order can vary in converter read-back. The evidence shows swapped group 330 pointers in handle `38C` (`results/bricscad_generator_rerun_evidence.json`, entry `k_tables:k_tables_2004_binary.dwg`). Converter DWG reads sort the list by integer handle value, so table drawing DWG read-back digests reproduce. See `checker/VOLATILE.md`, known exception.
 
-Compared fields for the unresolved table digest: `results/bricscad_generator_rerun_evidence.json`, `k_tables:k_tables_2004_binary.dwg`, handle `38C`, two group-330 pointers swap from `95, AC` to `AC, 95`; both entities have 12 tags. Header changes are already excluded volatile fields. The evidence does not establish whether pointer order is meaningful, so no additional digest exclusion is applied.
+ODA File Converter's DXF output of the BricsCAD table drawing can vary between runs, including `cross/bricscad__oda/k_tables_2004_binary.dxf`. Direct DXF reads keep the record as written, so the variation remains in the content digest.

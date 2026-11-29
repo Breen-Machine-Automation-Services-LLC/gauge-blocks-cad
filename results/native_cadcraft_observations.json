@@ -1,0 +1,3794 @@
+{
+  "modelspace_entities_by_file": {
+    "k_tables_2000_ASCII.dxf": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2000_binary.dwg": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2000_binary.dxf": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2004_ASCII.dxf": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2004_binary.dwg": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2004_binary.dxf": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2007_ASCII.dxf": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2007_binary.dwg": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2007_binary.dxf": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2010_ASCII.dxf": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2010_binary.dwg": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2010_binary.dxf": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2013_ASCII.dxf": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2013_binary.dwg": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2013_binary.dxf": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2018_ASCII.dxf": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2018_binary.dwg": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_tables_2018_binary.dxf": {
+      "ACAD_TABLE on F150_table_merged_title": 1,
+      "ACAD_TABLE on F151_table_plain": 1
+    },
+    "k_regions_solids_2000_ASCII.dxf": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2000_binary.dwg": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2000_binary.dxf": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2004_ASCII.dxf": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2004_binary.dwg": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2004_binary.dxf": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2007_ASCII.dxf": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2007_binary.dwg": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2007_binary.dxf": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2010_ASCII.dxf": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2010_binary.dwg": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2010_binary.dxf": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2013_ASCII.dxf": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2013_binary.dwg": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2013_binary.dxf": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2018_ASCII.dxf": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2018_binary.dwg": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "k_regions_solids_2018_binary.dxf": {
+      "LWPOLYLINE on F152_region": 1
+    },
+    "a_text_2000_ASCII.dxf": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2000_binary.dwg": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2000_binary.dxf": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2004_ASCII.dxf": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2004_binary.dwg": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2004_binary.dxf": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2007_ASCII.dxf": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2007_binary.dwg": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2007_binary.dxf": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2010_ASCII.dxf": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2010_binary.dwg": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2010_binary.dxf": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2013_ASCII.dxf": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2013_binary.dwg": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2013_binary.dxf": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2018_ASCII.dxf": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2018_binary.dwg": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "a_text_2018_binary.dxf": {
+      "TEXT on F01_text_aligned": 1,
+      "TEXT on F01_text_bottom_center": 1,
+      "TEXT on F01_text_bottom_left": 1,
+      "TEXT on F01_text_bottom_right": 1,
+      "TEXT on F01_text_center": 1,
+      "TEXT on F01_text_fit": 1,
+      "TEXT on F01_text_left": 1,
+      "TEXT on F01_text_middle": 1,
+      "TEXT on F01_text_middle_center": 1,
+      "TEXT on F01_text_middle_left": 1,
+      "TEXT on F01_text_middle_right": 1,
+      "TEXT on F01_text_right": 1,
+      "TEXT on F01_text_top_center": 1,
+      "TEXT on F01_text_top_left": 1,
+      "TEXT on F01_text_top_right": 1,
+      "INSERT on F02_insert": 1,
+      "ATTDEF on F03_attdef_aligned": 1,
+      "ATTDEF on F03_attdef_bottom_center": 1,
+      "ATTDEF on F03_attdef_bottom_left": 1,
+      "ATTDEF on F03_attdef_bottom_right": 1,
+      "ATTDEF on F03_attdef_center": 1,
+      "ATTDEF on F03_attdef_fit": 1,
+      "ATTDEF on F03_attdef_left": 1,
+      "ATTDEF on F03_attdef_middle": 1,
+      "ATTDEF on F03_attdef_middle_center": 1,
+      "ATTDEF on F03_attdef_middle_left": 1,
+      "ATTDEF on F03_attdef_middle_right": 1,
+      "ATTDEF on F03_attdef_right": 1,
+      "ATTDEF on F03_attdef_top_center": 1,
+      "ATTDEF on F03_attdef_top_left": 1,
+      "ATTDEF on F03_attdef_top_right": 1,
+      "ATTDEF on F04_attdef_multiline": 1,
+      "INSERT on F04_attrib_multiline": 1,
+      "INSERT on F05_attrib_aligned": 1,
+      "INSERT on F05_attrib_bottom_center": 1,
+      "INSERT on F05_attrib_bottom_left": 1,
+      "INSERT on F05_attrib_bottom_right": 1,
+      "INSERT on F05_attrib_center": 1,
+      "INSERT on F05_attrib_fit": 1,
+      "INSERT on F05_attrib_left": 1,
+      "INSERT on F05_attrib_middle": 1,
+      "INSERT on F05_attrib_middle_center": 1,
+      "INSERT on F05_attrib_middle_left": 1,
+      "INSERT on F05_attrib_middle_right": 1,
+      "INSERT on F05_attrib_right": 1,
+      "INSERT on F05_attrib_top_center": 1,
+      "INSERT on F05_attrib_top_left": 1,
+      "INSERT on F05_attrib_top_right": 1,
+      "TEXT on F07_style_widthobl": 1,
+      "MTEXT on F10_mtext_tl_width": 1,
+      "MTEXT on F11_mtext_mc_nowidth": 1,
+      "MTEXT on F12_mtext_tl_nowidth": 1,
+      "MTEXT on F13_mtext_mc_width": 1,
+      "TEXT on F14_text_rotated": 1
+    },
+    "b_geometry_2000_ASCII.dxf": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2000_binary.dwg": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2000_binary.dxf": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2004_ASCII.dxf": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2004_binary.dwg": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2004_binary.dxf": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2007_ASCII.dxf": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2007_binary.dwg": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2007_binary.dxf": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2010_ASCII.dxf": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2010_binary.dwg": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2010_binary.dxf": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2013_ASCII.dxf": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2013_binary.dwg": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2013_binary.dxf": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2018_ASCII.dxf": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2018_binary.dwg": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "b_geometry_2018_binary.dxf": {
+      "HATCH on F25_hatch_gradient": 1,
+      "HATCH on F24_hatch_pattern": 1,
+      "HATCH on F23_hatch_flags7_22": 1,
+      "HATCH on F20_hatch_solid_style2": 1,
+      "HATCH on F20_hatch_solid_style1": 1,
+      "HATCH on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style0": 1,
+      "LWPOLYLINE on F20_hatch_solid_style1": 1,
+      "LWPOLYLINE on F20_hatch_solid_style2": 1,
+      "LWPOLYLINE on F23_hatch_flags7_22": 1,
+      "LWPOLYLINE on F24_hatch_pattern": 1,
+      "LWPOLYLINE on F25_hatch_gradient": 1,
+      "LWPOLYLINE on F30_lwpoly_bulge_width": 1,
+      "ARC on F31_arc": 1,
+      "CIRCLE on F32_circle": 1,
+      "ELLIPSE on F33_ellipse": 1,
+      "SPLINE on F34_spline": 1,
+      "LINE on F35_linetype_custom": 1,
+      "LINE on F36_linetype_dashed_ltscale": 1
+    },
+    "c_layouts_2000_ASCII.dxf": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2000_binary.dwg": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2000_binary.dxf": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2004_ASCII.dxf": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2004_binary.dwg": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2004_binary.dxf": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2007_ASCII.dxf": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2007_binary.dwg": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2007_binary.dxf": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2010_ASCII.dxf": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2010_binary.dwg": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2010_binary.dxf": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2013_ASCII.dxf": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2013_binary.dwg": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2013_binary.dxf": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2018_ASCII.dxf": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2018_binary.dwg": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "c_layouts_2018_binary.dxf": {
+      "CIRCLE on F40_model_marker": 1
+    },
+    "d_dimensions_2000_ASCII.dxf": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2000_binary.dwg": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2000_binary.dxf": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2004_ASCII.dxf": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2004_binary.dwg": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2004_binary.dxf": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2007_ASCII.dxf": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2007_binary.dwg": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2007_binary.dxf": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2010_ASCII.dxf": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2010_binary.dwg": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2010_binary.dxf": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2013_ASCII.dxf": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2013_binary.dwg": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2013_binary.dxf": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2018_ASCII.dxf": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2018_binary.dwg": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "d_dimensions_2018_binary.dxf": {
+      "DIMENSION on F50_dim_linear": 1,
+      "DIMENSION on F51_dim_aligned": 1,
+      "DIMENSION on F52_dim_angular": 1,
+      "DIMENSION on F53_dim_radial": 1,
+      "DIMENSION on F54_dim_override_text": 1,
+      "DIMENSION on F55_dim_dimstyle_xdata": 1
+    },
+    "e_objects_2000_ASCII.dxf": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2000_binary.dwg": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2000_binary.dxf": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2004_ASCII.dxf": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2004_binary.dwg": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2004_binary.dxf": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2007_ASCII.dxf": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2007_binary.dwg": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2007_binary.dxf": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2010_ASCII.dxf": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2010_binary.dwg": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2010_binary.dxf": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2013_ASCII.dxf": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2013_binary.dwg": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2013_binary.dxf": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2018_ASCII.dxf": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2018_binary.dwg": {
+      "LINE on F70_plain": 1
+    },
+    "e_objects_2018_binary.dxf": {
+      "LINE on F70_plain": 1
+    },
+    "f_extents_2000_ASCII.dxf": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2000_binary.dwg": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2000_binary.dxf": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2004_ASCII.dxf": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2004_binary.dwg": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2004_binary.dxf": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2007_ASCII.dxf": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2007_binary.dwg": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2007_binary.dxf": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2010_ASCII.dxf": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2010_binary.dwg": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2010_binary.dxf": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2013_ASCII.dxf": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2013_binary.dwg": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2013_binary.dxf": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2018_ASCII.dxf": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2018_binary.dwg": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "f_extents_2018_binary.dxf": {
+      "LINE on F80_extents_line": 1,
+      "INSERT on F81_extents_mtext_block": 1
+    },
+    "g_blocks_2000_ASCII.dxf": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2000_binary.dwg": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2000_binary.dxf": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2004_ASCII.dxf": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2004_binary.dwg": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2004_binary.dxf": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2007_ASCII.dxf": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2007_binary.dwg": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2007_binary.dxf": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2010_ASCII.dxf": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2010_binary.dwg": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2010_binary.dxf": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2013_ASCII.dxf": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2013_binary.dwg": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2013_binary.dxf": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2018_ASCII.dxf": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2018_binary.dwg": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "g_blocks_2018_binary.dxf": {
+      "INSERT on F100_block_basepoint": 1,
+      "INSERT on F101_nested_inner": 1,
+      "INSERT on F101_nested_outer": 1,
+      "INSERT on F102_insert_rotated": 1,
+      "INSERT on F103_insert_mirrored": 1,
+      "INSERT on F104_insert_nonuniform": 1,
+      "INSERT on F105_insert_minsert": 1,
+      "CIRCLE on F106_unused_block": 1,
+      "WIPEOUT on F107_wipeout_in_block": 1,
+      "TEXT on F108_wipeout_block_text": 1,
+      "WIPEOUT on F109_wipeout_model": 1,
+      "DIMENSION on F110_none_arrowhead": 1,
+      "CIRCLE on F111_anonymous_block": 1,
+      "POINT on F112_blockdefs_marker": 1
+    },
+    "h_attributes_2000_ASCII.dxf": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2000_binary.dwg": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2000_binary.dxf": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2004_ASCII.dxf": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2004_binary.dwg": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2004_binary.dxf": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2007_ASCII.dxf": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2007_binary.dwg": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2007_binary.dxf": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2010_ASCII.dxf": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2010_binary.dwg": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2010_binary.dxf": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2013_ASCII.dxf": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2013_binary.dwg": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2013_binary.dxf": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2018_ASCII.dxf": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2018_binary.dwg": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "h_attributes_2018_binary.dxf": {
+      "ATTDEF on F113_attdef_constant": 1,
+      "ATTDEF on F114_attdef_invisible": 1,
+      "INSERT on F114_attrib_invisible": 1,
+      "ATTDEF on F115_attdef_verify": 1,
+      "INSERT on F115_attrib_verify": 1,
+      "ATTDEF on F116_attdef_preset": 1,
+      "INSERT on F116_attrib_preset": 1,
+      "ATTDEF on F117_attdef_lockpos": 1,
+      "INSERT on F117_attrib_lockpos": 1,
+      "INSERT on F118_attdef_rotinsert": 1,
+      "INSERT on F118_attrib_rotinsert": 1,
+      "INSERT on F118_insert_rotinsert": 1,
+      "INSERT on F119_attdef_mirinsert": 1,
+      "INSERT on F119_attrib_mirinsert": 1,
+      "INSERT on F119_insert_mirinsert": 1,
+      "ATTDEF on F120_attdef_textmirror": 1,
+      "INSERT on F120_attrib_textmirror": 1,
+      "ATTDEF on F121_attdef_valuediff": 1,
+      "INSERT on F121_attrib_valuediff": 1,
+      "ATTDEF on F122_attdef_nodef": 1,
+      "ATTDEF on F123_attdef_style_a": 1,
+      "INSERT on F123_attrib_style_a": 1,
+      "INSERT on F123_insert_styles": 1,
+      "ATTDEF on F124_attdef_style_b": 1,
+      "INSERT on F124_attrib_style_b": 1
+    },
+    "i_dictionaries_2000_ASCII.dxf": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2000_binary.dwg": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2000_binary.dxf": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2004_ASCII.dxf": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2004_binary.dwg": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2004_binary.dxf": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2007_ASCII.dxf": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2007_binary.dwg": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2007_binary.dxf": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2010_ASCII.dxf": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2010_binary.dwg": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2010_binary.dxf": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2013_ASCII.dxf": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2013_binary.dwg": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2013_binary.dxf": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2018_ASCII.dxf": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2018_binary.dwg": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "i_dictionaries_2018_binary.dxf": {
+      "SOLID on F130_sortents_d": 2,
+      "SOLID on F130_sortents_c": 2,
+      "SOLID on F130_sortents_b": 2,
+      "SOLID on F130_sortents_a": 1,
+      "INSERT on F131_insert_sorted_block": 1,
+      "SOLID on F131_sortents_block_c": 2,
+      "SOLID on F131_sortents_block_b": 2,
+      "SOLID on F131_sortents_block_a": 1,
+      "CIRCLE on F132_xdict_circle": 1,
+      "LINE on F132_xdict_line": 1,
+      "LINE on F133_dictionary_marker": 1,
+      "LINE on F134_xdict_owners": 1
+    },
+    "j_raster_2000_ASCII.dxf": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2000_binary.dwg": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2000_binary.dxf": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2004_ASCII.dxf": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2004_binary.dwg": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2004_binary.dxf": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2007_ASCII.dxf": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2007_binary.dwg": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2007_binary.dxf": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2010_ASCII.dxf": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2010_binary.dwg": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2010_binary.dxf": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2013_ASCII.dxf": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2013_binary.dwg": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2013_binary.dxf": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2018_ASCII.dxf": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2018_binary.dwg": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "j_raster_2018_binary.dxf": {
+      "IMAGE on F140_image_plain": 1,
+      "IMAGE on F141_image_rotated": 1,
+      "IMAGE on F142_image_clip_rect": 1,
+      "IMAGE on F143_image_clip_poly": 1,
+      "IMAGE on F144_image_adjust": 1
+    },
+    "l_proxy_2000_ASCII.dxf": {},
+    "l_proxy_2000_binary.dwg": {},
+    "l_proxy_2000_binary.dxf": {},
+    "l_proxy_2004_ASCII.dxf": {},
+    "l_proxy_2004_binary.dwg": {},
+    "l_proxy_2004_binary.dxf": {},
+    "l_proxy_2007_ASCII.dxf": {},
+    "l_proxy_2007_binary.dwg": {},
+    "l_proxy_2007_binary.dxf": {},
+    "l_proxy_2010_ASCII.dxf": {},
+    "l_proxy_2010_binary.dwg": {},
+    "l_proxy_2010_binary.dxf": {},
+    "l_proxy_2013_ASCII.dxf": {},
+    "l_proxy_2013_binary.dwg": {},
+    "l_proxy_2013_binary.dxf": {},
+    "l_proxy_2018_ASCII.dxf": {},
+    "l_proxy_2018_binary.dwg": {},
+    "l_proxy_2018_binary.dxf": {},
+    "n_misc_2000_ASCII.dxf": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2000_binary.dwg": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2000_binary.dxf": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2004_ASCII.dxf": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2004_binary.dwg": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2004_binary.dxf": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2007_ASCII.dxf": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2007_binary.dwg": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2007_binary.dxf": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2010_ASCII.dxf": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2010_binary.dwg": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2010_binary.dxf": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2013_ASCII.dxf": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2013_binary.dwg": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2013_binary.dxf": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2018_ASCII.dxf": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2018_binary.dwg": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "n_misc_2018_binary.dxf": {
+      "POLYLINE on F162_polyline3d": 1,
+      "POINT on F163_point": 1,
+      "SOLID on F164_solid": 1,
+      "LINE on F165_scale_marker": 1,
+      "POINT on F169_scale_list_marker": 1
+    },
+    "blocks_2000_ASCII.dxf": {
+      "INSERT on 0": 1
+    },
+    "blocks_2000_binary.dwg": {
+      "INSERT on 0": 1
+    },
+    "blocks_2000_binary.dxf": {
+      "INSERT on 0": 1
+    },
+    "blocks_2004_ASCII.dxf": {
+      "INSERT on 0": 1
+    },
+    "blocks_2004_binary.dwg": {
+      "INSERT on 0": 1
+    },
+    "blocks_2004_binary.dxf": {
+      "INSERT on 0": 1
+    },
+    "blocks_2007_ASCII.dxf": {
+      "INSERT on 0": 1
+    },
+    "blocks_2007_binary.dwg": {
+      "INSERT on 0": 1
+    },
+    "blocks_2007_binary.dxf": {
+      "INSERT on 0": 1
+    },
+    "blocks_2010_ASCII.dxf": {
+      "INSERT on 0": 1
+    },
+    "blocks_2010_binary.dwg": {
+      "INSERT on 0": 1
+    },
+    "blocks_2010_binary.dxf": {
+      "INSERT on 0": 1
+    },
+    "blocks_2013_ASCII.dxf": {
+      "INSERT on 0": 1
+    },
+    "blocks_2013_binary.dwg": {
+      "INSERT on 0": 1
+    },
+    "blocks_2013_binary.dxf": {
+      "INSERT on 0": 1
+    },
+    "blocks_2018_ASCII.dxf": {
+      "INSERT on 0": 1
+    },
+    "blocks_2018_binary.dwg": {
+      "INSERT on 0": 1
+    },
+    "blocks_2018_binary.dxf": {
+      "INSERT on 0": 1
+    },
+    "layers_2000_ASCII.dxf": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2000_binary.dwg": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2000_binary.dxf": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2004_ASCII.dxf": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2004_binary.dwg": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2004_binary.dxf": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2007_ASCII.dxf": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2007_binary.dwg": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2007_binary.dxf": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2010_ASCII.dxf": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2010_binary.dwg": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2010_binary.dxf": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2013_ASCII.dxf": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2013_binary.dwg": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2013_binary.dxf": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2018_ASCII.dxf": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2018_binary.dwg": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "layers_2018_binary.dxf": {
+      "LINE on ZEV_000": 1,
+      "LINE on ZEV_001": 1,
+      "LINE on ZEV_002": 1
+    },
+    "styles_2000_ASCII.dxf": {},
+    "styles_2000_binary.dwg": {},
+    "styles_2000_binary.dxf": {},
+    "styles_2004_ASCII.dxf": {},
+    "styles_2004_binary.dwg": {},
+    "styles_2004_binary.dxf": {},
+    "styles_2007_ASCII.dxf": {},
+    "styles_2007_binary.dwg": {},
+    "styles_2007_binary.dxf": {},
+    "styles_2010_ASCII.dxf": {},
+    "styles_2010_binary.dwg": {},
+    "styles_2010_binary.dxf": {},
+    "styles_2013_ASCII.dxf": {},
+    "styles_2013_binary.dwg": {},
+    "styles_2013_binary.dxf": {},
+    "styles_2018_ASCII.dxf": {},
+    "styles_2018_binary.dwg": {},
+    "styles_2018_binary.dxf": {},
+    "plots_2000_ASCII.dxf": {},
+    "plots_2000_binary.dwg": {},
+    "plots_2000_binary.dxf": {},
+    "plots_2004_ASCII.dxf": {},
+    "plots_2004_binary.dwg": {},
+    "plots_2004_binary.dxf": {},
+    "plots_2007_ASCII.dxf": {},
+    "plots_2007_binary.dwg": {},
+    "plots_2007_binary.dxf": {},
+    "plots_2010_ASCII.dxf": {},
+    "plots_2010_binary.dwg": {},
+    "plots_2010_binary.dxf": {},
+    "plots_2013_ASCII.dxf": {},
+    "plots_2013_binary.dwg": {},
+    "plots_2013_binary.dxf": {},
+    "plots_2018_ASCII.dxf": {},
+    "plots_2018_binary.dwg": {},
+    "plots_2018_binary.dxf": {},
+    "metadata_2000_ASCII.dxf": {},
+    "metadata_2000_binary.dwg": {},
+    "metadata_2000_binary.dxf": {},
+    "metadata_2004_ASCII.dxf": {},
+    "metadata_2004_binary.dwg": {},
+    "metadata_2004_binary.dxf": {},
+    "metadata_2007_ASCII.dxf": {},
+    "metadata_2007_binary.dwg": {},
+    "metadata_2007_binary.dxf": {},
+    "metadata_2010_ASCII.dxf": {},
+    "metadata_2010_binary.dwg": {},
+    "metadata_2010_binary.dxf": {},
+    "metadata_2013_ASCII.dxf": {},
+    "metadata_2013_binary.dwg": {},
+    "metadata_2013_binary.dxf": {},
+    "metadata_2018_ASCII.dxf": {},
+    "metadata_2018_binary.dwg": {},
+    "metadata_2018_binary.dxf": {},
+    "named_2000_ASCII.dxf": {
+      "LINE on 0": 1
+    },
+    "named_2000_binary.dwg": {
+      "LINE on 0": 1
+    },
+    "named_2000_binary.dxf": {
+      "LINE on 0": 1
+    },
+    "named_2004_ASCII.dxf": {
+      "LINE on 0": 1
+    },
+    "named_2004_binary.dwg": {
+      "LINE on 0": 1
+    },
+    "named_2004_binary.dxf": {
+      "LINE on 0": 1
+    },
+    "named_2007_ASCII.dxf": {
+      "LINE on 0": 1
+    },
+    "named_2007_binary.dwg": {
+      "LINE on 0": 1
+    },
+    "named_2007_binary.dxf": {
+      "LINE on 0": 1
+    },
+    "named_2010_ASCII.dxf": {
+      "LINE on 0": 1
+    },
+    "named_2010_binary.dwg": {
+      "LINE on 0": 1
+    },
+    "named_2010_binary.dxf": {
+      "LINE on 0": 1
+    },
+    "named_2013_ASCII.dxf": {
+      "LINE on 0": 1
+    },
+    "named_2013_binary.dwg": {
+      "LINE on 0": 1
+    },
+    "named_2013_binary.dxf": {
+      "LINE on 0": 1
+    },
+    "named_2018_ASCII.dxf": {
+      "LINE on 0": 1
+    },
+    "named_2018_binary.dwg": {
+      "LINE on 0": 1
+    },
+    "named_2018_binary.dxf": {
+      "LINE on 0": 1
+    }
+  },
+  "gaps": {
+    "k_tables": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      }
+    ],
+    "k_regions_solids": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      },
+      {
+        "feature": "F154_solid3d.count",
+        "reason": "unknown command `box`"
+      },
+      {
+        "feature": "F154_solid3d.acis_body_count",
+        "reason": "unknown command `box`"
+      },
+      {
+        "feature": "F154_solid3d.acis_bbox_size",
+        "reason": "unknown command `box`"
+      }
+    ],
+    "a_text": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      }
+    ],
+    "b_geometry": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      }
+    ],
+    "c_layouts": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      }
+    ],
+    "d_dimensions": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      }
+    ],
+    "e_objects": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      },
+      {
+        "feature": "F70_plain.end",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"F70_plain\")))"
+      },
+      {
+        "feature": "F70_plain.description",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"F70_plain\")))"
+      },
+      {
+        "feature": "F70_plain.end",
+        "reason": "no function definition: DICTADD"
+      },
+      {
+        "feature": "F70_plain.description",
+        "reason": "no function definition: DICTADD"
+      },
+      {
+        "feature": "F71_marker.description",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"F71_marker\")))"
+      },
+      {
+        "feature": "F71_marker.acad_marker",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"F71_marker\")))"
+      },
+      {
+        "feature": "F71_marker.description",
+        "reason": "no function definition: DICTADD"
+      },
+      {
+        "feature": "F71_marker.acad_marker",
+        "reason": "no function definition: DICTADD"
+      },
+      {
+        "feature": "F72_xrecord.tags",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"XRECORD\") (1 . \"ZEV_RECORD\") (40 . 12.5) (70 . 42)))"
+      },
+      {
+        "feature": "F72_xrecord.tags",
+        "reason": "no function definition: DICTADD"
+      },
+      {
+        "feature": "F73_dictionaryvar.value",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARYVAR\") (100 . \"DictionaryVariables\") (280 . 0) (1 . \"ZEV_VAR\")))"
+      },
+      {
+        "feature": "F73_dictionaryvar.value",
+        "reason": "no function definition: DICTADD"
+      }
+    ],
+    "f_extents": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      }
+    ],
+    "g_blocks": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      }
+    ],
+    "h_attributes": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      }
+    ],
+    "i_dictionaries": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      },
+      {
+        "feature": "F133_dictionary_marker.layer",
+        "reason": "no function definition: ENTMAKEX"
+      },
+      {
+        "feature": "F134_xdict_owners.layer",
+        "reason": "no function definition: ENTMAKEX"
+      }
+    ],
+    "j_raster": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      },
+      {
+        "feature": "F142_image_clip_rect.layer",
+        "reason": "unknown command `imageclip`"
+      },
+      {
+        "feature": "F142_image_clip_rect.image_size",
+        "reason": "unknown command `imageclip`"
+      },
+      {
+        "feature": "F142_image_clip_rect.boundary_path",
+        "reason": "unknown command `imageclip`"
+      },
+      {
+        "feature": "F143_image_clip_poly.layer",
+        "reason": "unknown command `imageclip`"
+      },
+      {
+        "feature": "F143_image_clip_poly.image_size",
+        "reason": "unknown command `imageclip`"
+      },
+      {
+        "feature": "F143_image_clip_poly.boundary_path",
+        "reason": "unknown command `imageclip`"
+      },
+      {
+        "feature": "F144_image_adjust.brightness",
+        "reason": "unknown command `imageadjust`"
+      },
+      {
+        "feature": "F144_image_adjust.contrast",
+        "reason": "unknown command `imageadjust`"
+      },
+      {
+        "feature": "F144_image_adjust.fade",
+        "reason": "unknown command `imageadjust`"
+      },
+      {
+        "feature": "F144_image_adjust.layer",
+        "reason": "unknown command `imageadjust`"
+      },
+      {
+        "feature": "F144_image_adjust.image_size",
+        "reason": "unknown command `imageadjust`"
+      }
+    ],
+    "l_proxy": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      },
+      {
+        "feature": "F180_proxy_entity.layer",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SYNTH_WIDGET\") (8 . \"F180_proxy_entity\")))"
+      },
+      {
+        "feature": "F180_proxy_entity.opaque_values",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SYNTH_WIDGET\") (8 . \"F180_proxy_entity\")))"
+      },
+      {
+        "feature": "F181_proxy_entity_b.layer",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SYNTH_GADGET\") (8 . \"F181_proxy_entity_b\")))"
+      },
+      {
+        "feature": "F181_proxy_entity_b.opaque_values",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SYNTH_GADGET\") (8 . \"F181_proxy_entity_b\")))"
+      },
+      {
+        "feature": "F182_proxy_object_marker.layer",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SYNTH_OBJECT\") (90 . 3) (40 . 1.25)))"
+      },
+      {
+        "feature": "SYNTH_OBJ_REF.opaque_values",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SYNTH_OBJECT\") (90 . 3) (40 . 1.25)))"
+      },
+      {
+        "feature": "F182_proxy_object_marker.layer",
+        "reason": "no function definition: DICTADD"
+      },
+      {
+        "feature": "SYNTH_OBJ_REF.opaque_values",
+        "reason": "no function definition: DICTADD"
+      }
+    ],
+    "n_misc": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      },
+      {
+        "feature": "F160_polyline2d_width_bulge.vertices",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"POLYLINE\") (8 . \"F160_polyline2d_width_bulge\") (66 . 1) (70 . 0) (10 0 0 0)))"
+      },
+      {
+        "feature": "F160_polyline2d_width_bulge.layer",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"POLYLINE\") (8 . \"F160_polyline2d_width_bulge\") (66 . 1) (70 . 0) (10 0 0 0)))"
+      },
+      {
+        "feature": "F160_polyline2d_width_bulge.vertices",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 0 0 0) (40 . 0.5) (41 . 1.5) (42 . 0) (70 . 0)))"
+      },
+      {
+        "feature": "F160_polyline2d_width_bulge.layer",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 0 0 0) (40 . 0.5) (41 . 1.5) (42 . 0) (70 . 0)))"
+      },
+      {
+        "feature": "F160_polyline2d_width_bulge.vertices",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 10 0 0) (40 . 1) (41 . 0.2) (42 . 0.5) (70 . 0)))"
+      },
+      {
+        "feature": "F160_polyline2d_width_bulge.layer",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 10 0 0) (40 . 1) (41 . 0.2) (42 . 0.5) (70 . 0)))"
+      },
+      {
+        "feature": "F160_polyline2d_width_bulge.vertices",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 20 5 0) (40 . 0) (41 . 0) (42 . -0.4) (70 . 0)))"
+      },
+      {
+        "feature": "F160_polyline2d_width_bulge.layer",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 20 5 0) (40 . 0) (41 . 0) (42 . -0.4) (70 . 0)))"
+      },
+      {
+        "feature": "F160_polyline2d_width_bulge.vertices",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 30 0 0) (40 . 0.8) (41 . 0.8) (42 . 0) (70 . 0)))"
+      },
+      {
+        "feature": "F160_polyline2d_width_bulge.layer",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 30 0 0) (40 . 0.8) (41 . 0.8) (42 . 0) (70 . 0)))"
+      },
+      {
+        "feature": "F160_polyline2d_width_bulge.vertices",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SEQEND\")))"
+      },
+      {
+        "feature": "F160_polyline2d_width_bulge.layer",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SEQEND\")))"
+      },
+      {
+        "feature": "F161_polyline2d_closed.flags",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"POLYLINE\") (8 . \"F161_polyline2d_closed\") (66 . 1) (70 . 1) (10 0 0 0)))"
+      },
+      {
+        "feature": "F161_polyline2d_closed.layer",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"POLYLINE\") (8 . \"F161_polyline2d_closed\") (66 . 1) (70 . 1) (10 0 0 0)))"
+      },
+      {
+        "feature": "F161_polyline2d_closed.flags",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 0 0 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+      },
+      {
+        "feature": "F161_polyline2d_closed.layer",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 0 0 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+      },
+      {
+        "feature": "F161_polyline2d_closed.flags",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 10 0 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+      },
+      {
+        "feature": "F161_polyline2d_closed.layer",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 10 0 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+      },
+      {
+        "feature": "F161_polyline2d_closed.flags",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 10 10 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+      },
+      {
+        "feature": "F161_polyline2d_closed.layer",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 10 10 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+      },
+      {
+        "feature": "F161_polyline2d_closed.flags",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SEQEND\")))"
+      },
+      {
+        "feature": "F161_polyline2d_closed.layer",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SEQEND\")))"
+      }
+    ],
+    "blocks": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      }
+    ],
+    "layers": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      }
+    ],
+    "styles": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      }
+    ],
+    "plots": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      },
+      {
+        "feature": "page_setup_name",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+      },
+      {
+        "feature": "paper_width",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+      },
+      {
+        "feature": "paper_height",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+      },
+      {
+        "feature": "page_setup_name",
+        "reason": "no function definition: DICTADD"
+      },
+      {
+        "feature": "paper_width",
+        "reason": "no function definition: DICTADD"
+      },
+      {
+        "feature": "paper_height",
+        "reason": "no function definition: DICTADD"
+      },
+      {
+        "feature": "current_style_sheet",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+      },
+      {
+        "feature": "current_style_sheet",
+        "reason": "no function definition: DICTADD"
+      }
+    ],
+    "metadata": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      },
+      {
+        "feature": "ZEV_APP.name",
+        "reason": "no function definition: REGAPP"
+      },
+      {
+        "feature": "xdata",
+        "reason": "no function definition: REGAPP"
+      },
+      {
+        "feature": "xrecord",
+        "reason": "no function definition: ENTMAKEX"
+      },
+      {
+        "feature": "dictionaryvar",
+        "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARYVAR\") (100 . \"DictionaryVariables\") (280 . 0) (1 . \"ZEV_VAR_VALUE\")))"
+      },
+      {
+        "feature": "dictionaryvar",
+        "reason": "no function definition: DICTADD"
+      }
+    ],
+    "named": [
+      {
+        "feature": "identity",
+        "reason": "no function definition: REGAPP"
+      }
+    ]
+  }
+}

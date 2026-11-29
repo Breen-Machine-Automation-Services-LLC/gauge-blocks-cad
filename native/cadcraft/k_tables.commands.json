@@ -1,0 +1,95 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"future_k_tables\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "F150_table_merged_title",
+    "command": "layer.new",
+    "params": {
+      "name": "F150_table_merged_title",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F150_table_merged_title",
+    "command": "table",
+    "params": {
+      "at": [
+        0,
+        0
+      ],
+      "rows": 2,
+      "cols": 3,
+      "title": "Merged Title Row",
+      "header": [
+        "Item",
+        "Qty",
+        "Note"
+      ],
+      "cells": [
+        [
+          "Widget",
+          "12",
+          "red"
+        ],
+        [
+          "Gadget",
+          "7",
+          "blue"
+        ]
+      ]
+    },
+    "response": {
+      "handle": "100"
+    }
+  },
+  {
+    "feature": "F151_table_plain",
+    "command": "layer.new",
+    "params": {
+      "name": "F151_table_plain",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F151_table_plain",
+    "command": "table",
+    "params": {
+      "at": [
+        0,
+        0
+      ],
+      "rows": 3,
+      "cols": 2,
+      "cells": [
+        [
+          "A1",
+          "B1"
+        ],
+        [
+          "A2",
+          "B2"
+        ],
+        [
+          "A3",
+          "B3"
+        ]
+      ]
+    },
+    "response": {
+      "handle": "101"
+    }
+  }
+]

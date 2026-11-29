@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_c_layouts",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DWG",
+  "version": "2013",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "8da8ac3b104cacb0ca85ae8d1d90c732d393e2a3f2aad710d9930359337ad199"
+  },
+  "content_digest": "38e6c9b13ab0d646b36104b703c9029e9f4d12ed893f8e45f04076f4014a0581",
+  "ezdxf_based": false,
+  "digest_reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)"
+}

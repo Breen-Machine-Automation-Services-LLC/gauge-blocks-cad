@@ -10,11 +10,11 @@ def check_natives():
  for p in sorted((R/'native').rglob('*.dxf')):
   writer=p.relative_to(R/'native').parts[0]
   side=json.loads(p.with_suffix('.dxf.provenance.json').read_text());d=ezdxf.readfile(p)
-  # Audit can repair the in-memory drawing, so check the loaded digest first.
+  # Audit repairs references, so digest and compare the drawing as read.
   assert digest(d)==side['content_digest'],p
-  assert not d.audit().errors,p
   i=json.loads((R/'intent'/(side['intent_id']+'.json')).read_text())
   rows=compare(d,i,'ezdxf 1.4.4')
+  assert not d.audit().errors,p
   if writer=='ezdxf':
    for row in rows:assert row['status']=='same',f"{p}: {row['field']}"
   else:

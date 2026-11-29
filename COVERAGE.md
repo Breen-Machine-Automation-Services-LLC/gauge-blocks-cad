@@ -18,9 +18,9 @@ Dataset coverage against the [DXF item inventory](standard/dxf-inventory.json). 
 | --- | ---: |
 | included | 33 |
 | partial | 7 |
-| present | 229 |
+| present | 231 |
 | future | 4 |
-| omitted | 58 |
+| omitted | 56 |
 
 ## Cell status counts
 
@@ -74,18 +74,22 @@ Each drawing has a sidecar. Rows are checker results per expected field.
 | Set | Drawings | Formats and encodings | Rows same | Rows differs | Rows absent | Rows not scored | Rows refused | Capability gap rows |
 | --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | cross/autocad__bricscad | 390 | DWG, DXF ASCII, DXF binary | 19897 | 222 | 326 | 0 | 0 | 0 |
-| cross/autocad__cadcraft | 236 | DWG, DXF ASCII | 12134 | 250 | 346 | 0 | 0 | 0 |
+| cross/autocad__cadcraft | 352 | DWG, DXF ASCII, DXF binary | 18267 | 306 | 512 | 0 | 0 | 0 |
 | cross/autocad__oda | 390 | DWG, DXF ASCII, DXF binary | 19893 | 226 | 326 | 0 | 0 | 0 |
 | cross/bricscad__autocad | 400 | DWG, DXF ASCII, DXF binary | 20239 | 160 | 72 | 0 | 0 | 0 |
-| cross/bricscad__cadcraft | 239 | DWG, DXF ASCII | 12355 | 209 | 179 | 0 | 1 | 0 |
-| cross/bricscad__oda | 399 | DWG, DXF ASCII, DXF binary | 20261 | 153 | 60 | 0 | 1 | 0 |
+| cross/bricscad__cadcraft | 359 | DWG, DXF ASCII, DXF binary | 18607 | 247 | 263 | 0 | 1 | 0 |
+| cross/bricscad__oda | 400 | DWG, DXF ASCII, DXF binary | 20272 | 153 | 60 | 0 | 0 | 0 |
+| cross/cadcraft__autocad | 347 | DWG, DXF ASCII, DXF binary | 17738 | 379 | 662 | 0 | 13 | 0 |
+| cross/cadcraft__bricscad | 360 | DWG, DXF ASCII, DXF binary | 18039 | 402 | 684 | 0 | 0 | 0 |
+| cross/cadcraft__oda | 360 | DWG, DXF ASCII, DXF binary | 18087 | 354 | 684 | 0 | 0 | 0 |
 | cross/ezdxf__autocad | 447 | DWG, DXF ASCII, DXF binary | 25808 | 16 | 92 | 0 | 2 | 0 |
 | cross/ezdxf__bricscad | 449 | DWG, DXF ASCII, DXF binary | 25846 | 3 | 91 | 0 | 0 | 0 |
-| cross/ezdxf__cadcraft | 322 | DWG, DXF ASCII | 18601 | 98 | 234 | 0 | 2 | 0 |
+| cross/ezdxf__cadcraft | 430 | DWG, DXF ASCII, DXF binary | 24824 | 124 | 300 | 0 | 2 | 0 |
 | cross/ezdxf__oda | 466 | DWG, DXF ASCII, DXF binary | 26517 | 3 | 100 | 0 | 0 | 0 |
 | cross/oda__bricscad | 449 | DWG, DXF ASCII, DXF binary | 25846 | 3 | 91 | 0 | 0 | 0 |
 | native/autocad | 390 | DWG, DXF ASCII, DXF binary | 26759 | 237 | 105 | 0 | 10 | 381 |
 | native/bricscad | 400 | DWG, DXF ASCII, DXF binary | 27255 | 180 | 33 | 0 | 0 | 72 |
+| native/cadcraft | 360 | DWG, DXF ASCII, DXF binary | 18105 | 228 | 234 | 0 | 0 | 558 |
 | native/ezdxf | 233 | DXF ASCII, DXF binary | 13310 | 0 | 0 | 0 | 0 | 0 |
 
 ## Native authoring refusals and capability gaps
@@ -94,6 +98,150 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 
 | Program | Output | Field | Outcome | Reason |
 | --- | --- | --- | --- | --- |
+| CADCraft | native/cadcraft/metadata_2000_ASCII.dxf | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2000_ASCII.dxf | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2000_ASCII.dxf | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2000_ASCII.dxf | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2000_binary.dwg | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2000_binary.dwg | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2000_binary.dwg | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2000_binary.dwg | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2000_binary.dxf | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2000_binary.dxf | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2000_binary.dxf | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2000_binary.dxf | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2004_ASCII.dxf | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2004_ASCII.dxf | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2004_ASCII.dxf | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2004_ASCII.dxf | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2004_binary.dwg | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2004_binary.dwg | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2004_binary.dwg | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2004_binary.dwg | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2004_binary.dxf | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2004_binary.dxf | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2004_binary.dxf | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2004_binary.dxf | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2007_ASCII.dxf | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2007_ASCII.dxf | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2007_ASCII.dxf | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2007_ASCII.dxf | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2007_binary.dwg | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2007_binary.dwg | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2007_binary.dwg | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2007_binary.dwg | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2007_binary.dxf | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2007_binary.dxf | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2007_binary.dxf | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2007_binary.dxf | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2010_ASCII.dxf | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2010_ASCII.dxf | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2010_ASCII.dxf | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2010_ASCII.dxf | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2010_binary.dwg | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2010_binary.dwg | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2010_binary.dwg | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2010_binary.dwg | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2010_binary.dxf | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2010_binary.dxf | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2010_binary.dxf | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2010_binary.dxf | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2013_ASCII.dxf | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2013_ASCII.dxf | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2013_ASCII.dxf | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2013_ASCII.dxf | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2013_binary.dwg | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2013_binary.dwg | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2013_binary.dwg | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2013_binary.dwg | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2013_binary.dxf | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2013_binary.dxf | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2013_binary.dxf | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2013_binary.dxf | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2018_ASCII.dxf | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2018_ASCII.dxf | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2018_ASCII.dxf | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2018_ASCII.dxf | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2018_binary.dwg | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2018_binary.dwg | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2018_binary.dwg | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2018_binary.dwg | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/metadata_2018_binary.dxf | ZEV_APP.name | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2018_binary.dxf | dictionaryvar | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/metadata_2018_binary.dxf | xdata | capability gap | no function definition: REGAPP |
+| CADCraft | native/cadcraft/metadata_2018_binary.dxf | xrecord | capability gap | no function definition: ENTMAKEX |
+| CADCraft | native/cadcraft/plots_2000_ASCII.dxf | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2000_ASCII.dxf | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2000_ASCII.dxf | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2000_ASCII.dxf | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2000_binary.dwg | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2000_binary.dwg | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2000_binary.dwg | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2000_binary.dwg | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2000_binary.dxf | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2000_binary.dxf | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2000_binary.dxf | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2000_binary.dxf | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2004_ASCII.dxf | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2004_ASCII.dxf | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2004_ASCII.dxf | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2004_ASCII.dxf | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2004_binary.dwg | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2004_binary.dwg | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2004_binary.dwg | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2004_binary.dwg | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2004_binary.dxf | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2004_binary.dxf | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2004_binary.dxf | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2004_binary.dxf | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2007_ASCII.dxf | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2007_ASCII.dxf | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2007_ASCII.dxf | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2007_ASCII.dxf | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2007_binary.dwg | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2007_binary.dwg | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2007_binary.dwg | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2007_binary.dwg | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2007_binary.dxf | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2007_binary.dxf | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2007_binary.dxf | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2007_binary.dxf | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2010_ASCII.dxf | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2010_ASCII.dxf | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2010_ASCII.dxf | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2010_ASCII.dxf | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2010_binary.dwg | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2010_binary.dwg | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2010_binary.dwg | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2010_binary.dwg | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2010_binary.dxf | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2010_binary.dxf | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2010_binary.dxf | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2010_binary.dxf | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2013_ASCII.dxf | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2013_ASCII.dxf | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2013_ASCII.dxf | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2013_ASCII.dxf | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2013_binary.dwg | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2013_binary.dwg | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2013_binary.dwg | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2013_binary.dwg | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2013_binary.dxf | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2013_binary.dxf | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2013_binary.dxf | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2013_binary.dxf | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2018_ASCII.dxf | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2018_ASCII.dxf | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2018_ASCII.dxf | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2018_ASCII.dxf | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2018_binary.dwg | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2018_binary.dwg | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2018_binary.dwg | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2018_binary.dwg | paper_width | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2018_binary.dxf | current_style_sheet | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2018_binary.dxf | page_setup_name | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2018_binary.dxf | paper_height | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/plots_2018_binary.dxf | paper_width | capability gap | no function definition: DICTADD |
 | AutoCAD LT | native/autocad/e_objects_2000_ASCII.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
 | AutoCAD LT | native/autocad/e_objects_2000_ASCII.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
 | AutoCAD LT | native/autocad/e_objects_2000_binary.dwg | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
@@ -166,6 +314,78 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | AutoCAD LT | native/autocad/e_objects_2018_binary.dxf | F71_marker.description | capability gap | AutoCAD LT does not support creating custom visual styles or their ACAD marker; the line is built. |
 | AutoCAD LT | native/autocad/e_objects_2018_binary.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
 | AutoCAD LT | native/autocad/e_objects_2018_binary.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
+| CADCraft | native/cadcraft/e_objects_2000_ASCII.dxf | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2000_ASCII.dxf | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2000_binary.dwg | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2000_binary.dwg | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2000_binary.dxf | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2000_binary.dxf | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2004_ASCII.dxf | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2004_ASCII.dxf | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2004_binary.dwg | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2004_binary.dwg | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2004_binary.dxf | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2004_binary.dxf | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_ASCII.dxf | F70_plain.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_ASCII.dxf | F71_marker.acad_marker | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_ASCII.dxf | F71_marker.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_ASCII.dxf | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_ASCII.dxf | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_binary.dwg | F70_plain.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_binary.dwg | F71_marker.acad_marker | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_binary.dwg | F71_marker.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_binary.dwg | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_binary.dwg | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_binary.dxf | F70_plain.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_binary.dxf | F71_marker.acad_marker | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_binary.dxf | F71_marker.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_binary.dxf | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2007_binary.dxf | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_ASCII.dxf | F70_plain.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_ASCII.dxf | F71_marker.acad_marker | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_ASCII.dxf | F71_marker.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_ASCII.dxf | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_ASCII.dxf | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_binary.dwg | F70_plain.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_binary.dwg | F71_marker.acad_marker | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_binary.dwg | F71_marker.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_binary.dwg | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_binary.dwg | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_binary.dxf | F70_plain.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_binary.dxf | F71_marker.acad_marker | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_binary.dxf | F71_marker.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_binary.dxf | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2010_binary.dxf | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_ASCII.dxf | F70_plain.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_ASCII.dxf | F71_marker.acad_marker | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_ASCII.dxf | F71_marker.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_ASCII.dxf | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_ASCII.dxf | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_binary.dwg | F70_plain.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_binary.dwg | F71_marker.acad_marker | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_binary.dwg | F71_marker.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_binary.dwg | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_binary.dwg | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_binary.dxf | F70_plain.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_binary.dxf | F71_marker.acad_marker | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_binary.dxf | F71_marker.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_binary.dxf | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2013_binary.dxf | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_ASCII.dxf | F70_plain.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_ASCII.dxf | F71_marker.acad_marker | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_ASCII.dxf | F71_marker.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_ASCII.dxf | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_ASCII.dxf | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_binary.dwg | F70_plain.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_binary.dwg | F71_marker.acad_marker | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_binary.dwg | F71_marker.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_binary.dwg | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_binary.dwg | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_binary.dxf | F70_plain.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_binary.dxf | F71_marker.acad_marker | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_binary.dxf | F71_marker.description | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_binary.dxf | F72_xrecord.tags | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/e_objects_2018_binary.dxf | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
 | AutoCAD LT | native/autocad/g_blocks_2000_ASCII.dxf | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
 | AutoCAD LT | native/autocad/g_blocks_2000_ASCII.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
 | AutoCAD LT | native/autocad/g_blocks_2000_binary.dwg | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
@@ -222,6 +442,96 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | AutoCAD LT | native/autocad/i_dictionaries_2018_ASCII.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
 | AutoCAD LT | native/autocad/i_dictionaries_2018_binary.dwg | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
 | AutoCAD LT | native/autocad/i_dictionaries_2018_binary.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| CADCraft | native/cadcraft/j_raster_2000_ASCII.dxf | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2000_ASCII.dxf | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2000_ASCII.dxf | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2000_ASCII.dxf | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2000_ASCII.dxf | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2000_binary.dwg | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2000_binary.dwg | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2000_binary.dwg | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2000_binary.dwg | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2000_binary.dwg | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2000_binary.dxf | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2000_binary.dxf | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2000_binary.dxf | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2000_binary.dxf | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2000_binary.dxf | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2004_ASCII.dxf | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2004_ASCII.dxf | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2004_ASCII.dxf | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2004_ASCII.dxf | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2004_ASCII.dxf | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2004_binary.dwg | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2004_binary.dwg | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2004_binary.dwg | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2004_binary.dwg | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2004_binary.dwg | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2004_binary.dxf | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2004_binary.dxf | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2004_binary.dxf | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2004_binary.dxf | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2004_binary.dxf | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2007_ASCII.dxf | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2007_ASCII.dxf | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2007_ASCII.dxf | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2007_ASCII.dxf | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2007_ASCII.dxf | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2007_binary.dwg | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2007_binary.dwg | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2007_binary.dwg | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2007_binary.dwg | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2007_binary.dwg | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2007_binary.dxf | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2007_binary.dxf | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2007_binary.dxf | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2007_binary.dxf | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2007_binary.dxf | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2010_ASCII.dxf | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2010_ASCII.dxf | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2010_ASCII.dxf | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2010_ASCII.dxf | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2010_ASCII.dxf | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2010_binary.dwg | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2010_binary.dwg | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2010_binary.dwg | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2010_binary.dwg | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2010_binary.dwg | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2010_binary.dxf | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2010_binary.dxf | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2010_binary.dxf | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2010_binary.dxf | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2010_binary.dxf | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2013_ASCII.dxf | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2013_ASCII.dxf | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2013_ASCII.dxf | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2013_ASCII.dxf | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2013_ASCII.dxf | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2013_binary.dwg | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2013_binary.dwg | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2013_binary.dwg | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2013_binary.dwg | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2013_binary.dwg | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2013_binary.dxf | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2013_binary.dxf | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2013_binary.dxf | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2013_binary.dxf | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2013_binary.dxf | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2018_ASCII.dxf | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2018_ASCII.dxf | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2018_ASCII.dxf | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2018_ASCII.dxf | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2018_ASCII.dxf | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2018_binary.dwg | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2018_binary.dwg | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2018_binary.dwg | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2018_binary.dwg | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2018_binary.dwg | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2018_binary.dxf | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2018_binary.dxf | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
+| CADCraft | native/cadcraft/j_raster_2018_binary.dxf | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2018_binary.dxf | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
+| CADCraft | native/cadcraft/j_raster_2018_binary.dxf | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
 | AutoCAD LT | native/autocad/l_proxy_2000_ASCII.dxf | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
 | AutoCAD LT | native/autocad/l_proxy_2000_ASCII.dxf | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
 | AutoCAD LT | native/autocad/l_proxy_2000_binary.dwg | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
@@ -294,6 +604,60 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | BricsCAD | native/bricscad/l_proxy_2018_binary.dwg | F181_proxy_entity_b.opaque_values | capability gap | bricscad: BricsCAD cannot author the SYNTH_GADGET proxy entity: entmakex of the unregistered class returns nil and entmakex of ACAD_PROXY_ENTITY ends the BricsCAD session (probe exit 13). |
 | BricsCAD | native/bricscad/l_proxy_2018_binary.dxf | F180_proxy_entity.opaque_values | capability gap | bricscad: BricsCAD cannot author the SYNTH_WIDGET proxy entity: entmakex of the unregistered class returns nil and entmakex of ACAD_PROXY_ENTITY ends the BricsCAD session (probe exit 13). |
 | BricsCAD | native/bricscad/l_proxy_2018_binary.dxf | F181_proxy_entity_b.opaque_values | capability gap | bricscad: BricsCAD cannot author the SYNTH_GADGET proxy entity: entmakex of the unregistered class returns nil and entmakex of ACAD_PROXY_ENTITY ends the BricsCAD session (probe exit 13). |
+| CADCraft | native/cadcraft/l_proxy_2000_ASCII.dxf | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2000_ASCII.dxf | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2000_ASCII.dxf | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2000_binary.dwg | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2000_binary.dwg | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2000_binary.dwg | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2000_binary.dxf | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2000_binary.dxf | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2000_binary.dxf | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2004_ASCII.dxf | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2004_ASCII.dxf | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2004_ASCII.dxf | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2004_binary.dwg | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2004_binary.dwg | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2004_binary.dwg | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2004_binary.dxf | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2004_binary.dxf | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2004_binary.dxf | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2007_ASCII.dxf | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2007_ASCII.dxf | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2007_ASCII.dxf | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2007_binary.dwg | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2007_binary.dwg | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2007_binary.dwg | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2007_binary.dxf | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2007_binary.dxf | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2007_binary.dxf | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2010_ASCII.dxf | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2010_ASCII.dxf | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2010_ASCII.dxf | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2010_binary.dwg | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2010_binary.dwg | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2010_binary.dwg | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2010_binary.dxf | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2010_binary.dxf | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2010_binary.dxf | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2013_ASCII.dxf | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2013_ASCII.dxf | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2013_ASCII.dxf | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2013_binary.dwg | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2013_binary.dwg | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2013_binary.dwg | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2013_binary.dxf | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2013_binary.dxf | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2013_binary.dxf | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2018_ASCII.dxf | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2018_ASCII.dxf | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2018_ASCII.dxf | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2018_binary.dwg | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2018_binary.dwg | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2018_binary.dwg | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| CADCraft | native/cadcraft/l_proxy_2018_binary.dxf | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
+| CADCraft | native/cadcraft/l_proxy_2018_binary.dxf | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
+| CADCraft | native/cadcraft/l_proxy_2018_binary.dxf | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
 | BricsCAD | native/bricscad/n_misc_2000_ASCII.dxf | F167_viewport_twisted.view_twist_angle | capability gap | bricscad: BricsCAD cannot set a viewport view twist: the viewport has no TwistAngle property, entmod of group 51 returns nil, VIEWTWIST is read-only and DVIEW ends at once in a script; the viewport is built untwisted. |
 | BricsCAD | native/bricscad/n_misc_2000_binary.dwg | F167_viewport_twisted.view_twist_angle | capability gap | bricscad: BricsCAD cannot set a viewport view twist: the viewport has no TwistAngle property, entmod of group 51 returns nil, VIEWTWIST is read-only and DVIEW ends at once in a script; the viewport is built untwisted. |
 | BricsCAD | native/bricscad/n_misc_2000_binary.dxf | F167_viewport_twisted.view_twist_angle | capability gap | bricscad: BricsCAD cannot set a viewport view twist: the viewport has no TwistAngle property, entmod of group 51 returns nil, VIEWTWIST is read-only and DVIEW ends at once in a script; the viewport is built untwisted. |
@@ -312,6 +676,42 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | BricsCAD | native/bricscad/n_misc_2018_ASCII.dxf | F167_viewport_twisted.view_twist_angle | capability gap | bricscad: BricsCAD cannot set a viewport view twist: the viewport has no TwistAngle property, entmod of group 51 returns nil, VIEWTWIST is read-only and DVIEW ends at once in a script; the viewport is built untwisted. |
 | BricsCAD | native/bricscad/n_misc_2018_binary.dwg | F167_viewport_twisted.view_twist_angle | capability gap | bricscad: BricsCAD cannot set a viewport view twist: the viewport has no TwistAngle property, entmod of group 51 returns nil, VIEWTWIST is read-only and DVIEW ends at once in a script; the viewport is built untwisted. |
 | BricsCAD | native/bricscad/n_misc_2018_binary.dxf | F167_viewport_twisted.view_twist_angle | capability gap | bricscad: BricsCAD cannot set a viewport view twist: the viewport has no TwistAngle property, entmod of group 51 returns nil, VIEWTWIST is read-only and DVIEW ends at once in a script; the viewport is built untwisted. |
+| CADCraft | native/cadcraft/n_misc_2000_ASCII.dxf | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2000_ASCII.dxf | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2000_binary.dwg | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2000_binary.dwg | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2000_binary.dxf | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2000_binary.dxf | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2004_ASCII.dxf | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2004_ASCII.dxf | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2004_binary.dwg | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2004_binary.dwg | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2004_binary.dxf | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2004_binary.dxf | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2007_ASCII.dxf | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2007_ASCII.dxf | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2007_binary.dwg | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2007_binary.dwg | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2007_binary.dxf | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2007_binary.dxf | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2010_ASCII.dxf | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2010_ASCII.dxf | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2010_binary.dwg | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2010_binary.dwg | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2010_binary.dxf | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2010_binary.dxf | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2013_ASCII.dxf | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2013_ASCII.dxf | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2013_binary.dwg | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2013_binary.dwg | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2013_binary.dxf | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2013_binary.dxf | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2018_ASCII.dxf | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2018_ASCII.dxf | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2018_binary.dwg | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2018_binary.dwg | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2018_binary.dxf | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| CADCraft | native/cadcraft/n_misc_2018_binary.dxf | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
 | AutoCAD LT | native/autocad/k_regions_solids_2000_ASCII.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
 | AutoCAD LT | native/autocad/k_regions_solids_2000_binary.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
 | AutoCAD LT | native/autocad/k_regions_solids_2004_ASCII.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
@@ -322,6 +722,60 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | AutoCAD LT | native/autocad/k_regions_solids_2010_binary.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
 | AutoCAD LT | native/autocad/k_regions_solids_R12_ASCII.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
 | AutoCAD LT | native/autocad/k_regions_solids_R12_binary.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
+| CADCraft | native/cadcraft/k_regions_solids_2000_ASCII.dxf | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2000_ASCII.dxf | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2000_ASCII.dxf | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2000_binary.dwg | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2000_binary.dwg | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2000_binary.dwg | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2000_binary.dxf | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2000_binary.dxf | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2000_binary.dxf | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2004_ASCII.dxf | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2004_ASCII.dxf | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2004_ASCII.dxf | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2004_binary.dwg | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2004_binary.dwg | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2004_binary.dwg | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2004_binary.dxf | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2004_binary.dxf | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2004_binary.dxf | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2007_ASCII.dxf | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2007_ASCII.dxf | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2007_ASCII.dxf | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2007_binary.dwg | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2007_binary.dwg | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2007_binary.dwg | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2007_binary.dxf | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2007_binary.dxf | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2007_binary.dxf | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2010_ASCII.dxf | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2010_ASCII.dxf | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2010_ASCII.dxf | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2010_binary.dwg | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2010_binary.dwg | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2010_binary.dwg | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2010_binary.dxf | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2010_binary.dxf | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2010_binary.dxf | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2013_ASCII.dxf | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2013_ASCII.dxf | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2013_ASCII.dxf | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2013_binary.dwg | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2013_binary.dwg | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2013_binary.dwg | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2013_binary.dxf | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2013_binary.dxf | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2013_binary.dxf | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2018_ASCII.dxf | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2018_ASCII.dxf | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2018_ASCII.dxf | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2018_binary.dwg | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2018_binary.dwg | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2018_binary.dwg | F154_solid3d.count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2018_binary.dxf | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2018_binary.dxf | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
+| CADCraft | native/cadcraft/k_regions_solids_2018_binary.dxf | F154_solid3d.count | capability gap | unknown command `box` |
 
 ## Not run: the re-saver cannot write the requested format
 
@@ -329,9 +783,9 @@ Capability gaps, recorded in `results/cross_not_run.json`; they are not failed r
 
 | Pair | Outputs not run | Reasons |
 | --- | ---: | --- |
-| autocad__cadcraft | 154 | CADCraft does not write DXF 2000 binary; CADCraft does not write DXF 2004 binary; CADCraft does not write DXF 2007 binary; CADCraft does not write DXF 2010 binary; CADCraft does not write DXF 2013 binary; CADCraft does not write DXF 2018 binary; CADCraft does not write DXF R12 ASCII; CADCraft does not write DXF R12 binary |
-| bricscad__cadcraft | 160 | CADCraft does not write DXF 2000 binary; CADCraft does not write DXF 2004 binary; CADCraft does not write DXF 2007 binary; CADCraft does not write DXF 2010 binary; CADCraft does not write DXF 2013 binary; CADCraft does not write DXF 2018 binary; CADCraft does not write DXF R12 ASCII; CADCraft does not write DXF R12 binary |
+| autocad__cadcraft | 38 | CADCraft does not write DXF R12 ASCII; CADCraft does not write DXF R12 binary |
+| bricscad__cadcraft | 40 | CADCraft does not write DXF R12 ASCII; CADCraft does not write DXF R12 binary |
 | ezdxf__autocad | 17 | AutoCAD LT does not write DWG R12 |
 | ezdxf__bricscad | 17 | BricsCAD does not write DWG R12 |
-| ezdxf__cadcraft | 142 | CADCraft does not write DWG R12; CADCraft does not write DXF 2000 binary; CADCraft does not write DXF 2004 binary; CADCraft does not write DXF 2007 binary; CADCraft does not write DXF 2010 binary; CADCraft does not write DXF 2013 binary; CADCraft does not write DXF 2018 binary; CADCraft does not write DXF R12 ASCII |
+| ezdxf__cadcraft | 34 | CADCraft does not write DWG R12; CADCraft does not write DXF R12 ASCII |
 | oda__bricscad | 17 | BricsCAD does not write DWG R12 |

@@ -179,6 +179,8 @@ python checker/test_phase2.py
 python checker/check_artifacts.py
 ```
 
+The artifact check audits every native DXF and rejects repairs that differ from the writer's per-drawing declarations in `native/<writer>/audit.json`.
+
 These checks do not replace regeneration when you change drawing generation.
 For full verification, `python checker/verify.py` also regenerates outputs and
 requires the configured CAD programs. Say explicitly if you could not run it.

@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_n_misc",
+  "representation_id": "reference_1",
+  "program": "bricscad",
+  "build": "26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+  "format": "DWG",
+  "version": "2004",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "d11479c384b5df03262d3042d17cee23a419e7354b269743f2a95b556a72c0cd"
+  },
+  "content_digest": "25d44d49d8772789411adb0d08803a9409db51fa6e2a215b8f97c55e4c1de6fb",
+  "ezdxf_based": false,
+  "digest_reader": "oda 27.1.0.143450"
+}

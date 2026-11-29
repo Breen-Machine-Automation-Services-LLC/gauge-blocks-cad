@@ -9,6 +9,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from checker.scoring import current, stamp
+from checker.refused_outputs import refused_outputs
 from checker.derived import DERIVED, rebuild
 from programs.privacy import scan_local_paths
 
@@ -46,7 +47,7 @@ for folder in ('native', 'cross'):
             if folder == 'cross':
                 command = f'python regenerate.py --pairs {source}'
             else:
-                option = {'autocad': ' --with-autocad', 'bricscad': ' --with-bricscad'}.get(source, '')
+                option = {'autocad': ' --with-autocad', 'bricscad': ' --with-bricscad', 'cadcraft': ' --with-cadcraft'}.get(source, '')
                 command = f'python regenerate.py{option}'
             fail(path.relative_to(R), 'local path in drawing', command)
 try:
@@ -62,9 +63,10 @@ def check_native_sidecars(program, no_cad=False):
     import ezdxf
     from checker.core import digest
     from programs.adapters import Oda
-    from generators import run_autocad, run_bricscad
+    from generators import run_autocad, run_bricscad, run_cadcraft
     runner, writer = {'autocad': (run_autocad, run_autocad.AutoCad),
-                      'bricscad': (run_bricscad, run_bricscad.BricsCad)}[program]
+                      'bricscad': (run_bricscad, run_bricscad.BricsCad),
+                      'cadcraft': (run_cadcraft, run_cadcraft.CadCraft)}[program]
     folder = R / 'native' / program
     for drawing in sorted(folder.glob('*')):
         if drawing.suffix not in ('.dxf', '.dwg'):
@@ -89,7 +91,13 @@ def check_native_sidecars(program, no_cad=False):
             fail(drawing.relative_to(R), str(exc), command)
 
 
-for native_program in ('autocad', 'bricscad'):
+from checker.native_audit import check_native_audits
+
+for drawing, message in check_native_audits(R):
+    fail(drawing.relative_to(R), message, 'review native writer output and audit declarations')
+
+
+for native_program in ('autocad', 'bricscad', 'cadcraft'):
     check_native_sidecars(native_program, no_cad=args.no_cad)
 
 # Resolve the same source digest and build that each planner uses for refusals.
@@ -98,7 +106,7 @@ refusal_inputs = None
 def refusal_context():
     global refusal_inputs
     if refusal_inputs is None:
-        from generators import run_cross, run_bricscad, run_autocad
+        from generators import run_cross, run_bricscad, run_autocad, run_cadcraft
         from checker.scoring import native_input
         refusal_inputs = {}
         for pair in run_cross.PAIRS:
@@ -110,6 +118,10 @@ def refusal_context():
                 inp = run_bricscad.inputs(R, iid, topic)
                 for dest in run_bricscad._outputs(R, topic):
                     refusal_inputs[dest.relative_to(R).as_posix()] = (inp, run_bricscad.BricsCad.build)
+        for topic, iid in run_cadcraft.TOPICS.items():
+            inp = run_cadcraft.inputs(R, iid, topic)
+            for dest in run_cadcraft._outputs(R, topic):
+                refusal_inputs[dest.relative_to(R).as_posix()] = (inp, run_cadcraft.CadCraft.build)
         for topic, iid in run_autocad.topics(R).items():
             inp = run_autocad.inputs(R, iid, topic)
             for dest in run_autocad._outputs(R, topic):
@@ -120,11 +132,14 @@ def refusal_context():
 owners = {}
 duplicates = set()
 stamps = {}
-for path in sorted((R / 'results').glob('*checks.json')):
+result_paths = set((R / 'results').glob('*checks.json')) | set((R / 'results').glob('cross_*_refused.json'))
+for path in sorted(result_paths):
     try:
         rows = json.loads(path.read_text())
         if not isinstance(rows, list):
             continue
+        for output in refused_outputs(R, rows):
+            fail(output, "output exists for refused rows", "python generators/run_cross.py")
         count = 0
         for row in rows:
             key = tuple(row.get(k) for k in ('file', 'field', 'reader', 'converter'))

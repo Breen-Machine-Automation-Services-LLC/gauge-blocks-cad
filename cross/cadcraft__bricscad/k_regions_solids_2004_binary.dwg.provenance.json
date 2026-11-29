@@ -1,0 +1,16 @@
+{
+  "intent_id": "future_k_regions_solids",
+  "representation_id": "reference_1",
+  "program": "bricscad",
+  "build": "26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+  "format": "DWG",
+  "version": "2004",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "50ce337cdbf53b3c9991d74ed3e462202a300da37335687a109063ac2754d65b"
+  },
+  "content_digest": "387d4a79d4edf4f3f565bbc3dae3647d399a22cb4f5759e97c0f95a9ad397572",
+  "ezdxf_based": false,
+  "digest_reader": "oda 27.1.0.143450"
+}

@@ -1,0 +1,96 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"feature_l_proxy\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "F180_proxy_entity",
+    "command": "layer.new",
+    "params": {
+      "name": "F180_proxy_entity",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F180_proxy_entity",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SYNTH_WIDGET\") (8 . \"F180_proxy_entity\")))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "F180_proxy_entity",
+    "error": "No entity to capture after authoring refusal"
+  },
+  {
+    "feature": "F181_proxy_entity_b",
+    "command": "layer.new",
+    "params": {
+      "name": "F181_proxy_entity_b",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F181_proxy_entity_b",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SYNTH_GADGET\") (8 . \"F181_proxy_entity_b\")))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "F181_proxy_entity_b",
+    "error": "No entity to capture after authoring refusal"
+  },
+  {
+    "feature": "F182_proxy_object_marker",
+    "command": "layer.new",
+    "params": {
+      "name": "F182_proxy_object_marker",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F182_proxy_object_marker",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"SYNTH_OBJECT\") (90 . 3) (40 . 1.25)))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "F182_proxy_object_marker",
+    "command": "lisp",
+    "params": {
+      "code": "(dictadd (namedobjdict) \"SYNTH_OBJ_REF\" (entlast))"
+    },
+    "response": {
+      "error": "no function definition: DICTADD",
+      "output": [
+        "; error: no function definition: DICTADD"
+      ]
+    }
+  }
+]

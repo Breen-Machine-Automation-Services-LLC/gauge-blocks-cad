@@ -1,0 +1,15 @@
+{
+  "intent_id": "background_layers",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DXF",
+  "version": "2018",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cadcraft.py",
+    "input_digest": "83b24cab706ff2ab2e036e94bbefa1c8900c448274a39d0dbd6b07c41ea4265e"
+  },
+  "content_digest": "c07810f788aa4dd631bdaf140f81cb4bb7bcc0b984c1c7b1ee59ab9ee5c61fc7",
+  "ezdxf_based": false
+}

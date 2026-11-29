@@ -1,0 +1,135 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"feature_d_dimensions\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "F50_dim_linear",
+    "command": "layer.new",
+    "params": {
+      "name": "F50_dim_linear",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F50_dim_linear",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"DIMENSION\") (8 . \"F50_dim_linear\") (70 . 32)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"DIMENSION\") (8 . \"F50_dim_linear\") (70 . 32))"
+    }
+  },
+  {
+    "feature": "F51_dim_aligned",
+    "command": "layer.new",
+    "params": {
+      "name": "F51_dim_aligned",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F51_dim_aligned",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"DIMENSION\") (8 . \"F51_dim_aligned\") (70 . 32)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"DIMENSION\") (8 . \"F51_dim_aligned\") (70 . 32))"
+    }
+  },
+  {
+    "feature": "F52_dim_angular",
+    "command": "layer.new",
+    "params": {
+      "name": "F52_dim_angular",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F52_dim_angular",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"DIMENSION\") (8 . \"F52_dim_angular\") (70 . 34)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"DIMENSION\") (8 . \"F52_dim_angular\") (70 . 34))"
+    }
+  },
+  {
+    "feature": "F53_dim_radial",
+    "command": "layer.new",
+    "params": {
+      "name": "F53_dim_radial",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F53_dim_radial",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"DIMENSION\") (8 . \"F53_dim_radial\") (70 . 36)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"DIMENSION\") (8 . \"F53_dim_radial\") (70 . 36))"
+    }
+  },
+  {
+    "feature": "F54_dim_override_text",
+    "command": "layer.new",
+    "params": {
+      "name": "F54_dim_override_text",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F54_dim_override_text",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"DIMENSION\") (8 . \"F54_dim_override_text\") (1 . \"OVR <> mm\")))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"DIMENSION\") (8 . \"F54_dim_override_text\") (1 . \"OVR <> mm\"))"
+    }
+  },
+  {
+    "feature": "F55_dim_dimstyle_xdata",
+    "command": "layer.new",
+    "params": {
+      "name": "F55_dim_dimstyle_xdata",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F55_dim_dimstyle_xdata",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"DIMENSION\") (8 . \"F55_dim_dimstyle_xdata\") (70 . 32)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"DIMENSION\") (8 . \"F55_dim_dimstyle_xdata\") (70 . 32))"
+    }
+  }
+]

@@ -1,0 +1,510 @@
+[
+  {
+    "feature": "F160_polyline2d_width_bulge",
+    "fields": [
+      "F160_polyline2d_width_bulge.vertices",
+      "F160_polyline2d_width_bulge.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F160_polyline2d_width_bulge",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"POLYLINE\") (8 . \"F160_polyline2d_width_bulge\") (66 . 1) (70 . 0) (10 0 0 0)))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 0 0 0) (40 . 0.5) (41 . 1.5) (42 . 0) (70 . 0)))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 10 0 0) (40 . 1) (41 . 0.2) (42 . 0.5) (70 . 0)))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 20 5 0) (40 . 0) (41 . 0) (42 . -0.4) (70 . 0)))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 30 0 0) (40 . 0.8) (41 . 0.8) (42 . 0) (70 . 0)))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"SEQEND\")))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F161_polyline2d_closed",
+    "fields": [
+      "F161_polyline2d_closed.flags",
+      "F161_polyline2d_closed.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F161_polyline2d_closed",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"POLYLINE\") (8 . \"F161_polyline2d_closed\") (66 . 1) (70 . 1) (10 0 0 0)))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 0 0 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 10 0 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 10 10 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"SEQEND\")))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F162_polyline3d",
+    "fields": [
+      "F162_polyline3d.flags",
+      "F162_polyline3d.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F162_polyline3d",
+          "current": true
+        }
+      },
+      {
+        "command": "3dpoly",
+        "params": {
+          "points": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              10,
+              0,
+              5
+            ],
+            [
+              20,
+              10,
+              10
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F163_point",
+    "fields": [
+      "F163_point.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F163_point",
+          "current": true
+        }
+      },
+      {
+        "command": "point",
+        "params": {
+          "at": [
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F164_solid",
+    "fields": [
+      "F164_solid.thickness",
+      "F164_solid.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F164_solid",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"SOLID\") (8 . \"F164_solid\") (10 0 0 0) (11 10 0 0) (12 0 5 0) (13 10 5 0) (39 . 2)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F165_scale_marker",
+    "fields": [
+      "F165_scale_marker.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F165_scale_marker",
+          "current": true
+        }
+      },
+      {
+        "command": "line",
+        "params": {
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ]
+        }
+      },
+      {
+        "command": "scalelistedit",
+        "params": {
+          "add": {
+            "name": "N_1_TO_37",
+            "paperUnits": 1,
+            "drawingUnits": 37
+          }
+        }
+      },
+      {
+        "command": "scalelistedit",
+        "params": {
+          "add": {
+            "name": "N_5_TO_2",
+            "paperUnits": 5,
+            "drawingUnits": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F166_viewport_scaled",
+    "fields": [
+      "F166_viewport_scaled.view_height",
+      "F166_viewport_scaled.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F166_viewport_scaled",
+          "current": true
+        }
+      },
+      {
+        "command": "layout.new",
+        "params": {
+          "name": "F166_viewport_scaled",
+          "viewport": false
+        }
+      },
+      {
+        "command": "layout.set",
+        "params": {
+          "name": "F166_viewport_scaled"
+        }
+      },
+      {
+        "command": "mview",
+        "params": {
+          "p1": [
+            0,
+            0
+          ],
+          "p2": [
+            20,
+            20
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "properties.set",
+        "params": {
+          "handles": [
+            "$h0"
+          ],
+          "layer": "F166_viewport_scaled"
+        }
+      },
+      {
+        "command": "viewport.set",
+        "params": {
+          "handle": "$h0",
+          "viewHeight": 40
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F167_viewport_twisted",
+    "fields": [
+      "F167_viewport_twisted.view_twist_angle",
+      "F167_viewport_twisted.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F167_viewport_twisted",
+          "current": true
+        }
+      },
+      {
+        "command": "layout.new",
+        "params": {
+          "name": "F167_viewport_twisted",
+          "viewport": false
+        }
+      },
+      {
+        "command": "layout.set",
+        "params": {
+          "name": "F167_viewport_twisted"
+        }
+      },
+      {
+        "command": "mview",
+        "params": {
+          "p1": [
+            0,
+            0
+          ],
+          "p2": [
+            20,
+            20
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "properties.set",
+        "params": {
+          "handles": [
+            "$h0"
+          ],
+          "layer": "F167_viewport_twisted"
+        }
+      },
+      {
+        "command": "viewport.set",
+        "params": {
+          "handle": "$h0",
+          "viewHeight": 20
+        }
+      },
+      {
+        "command": "mspace",
+        "params": {}
+      },
+      {
+        "command": "dview",
+        "params": {
+          "twist": 30
+        }
+      },
+      {
+        "command": "pspace",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "feature": "F168_viewport_frozen",
+    "fields": [
+      "F168_viewport_frozen.frozen_layers",
+      "F168_viewport_frozen.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F168_viewport_frozen",
+          "current": true
+        }
+      },
+      {
+        "command": "layout.new",
+        "params": {
+          "name": "F168_viewport_frozen",
+          "viewport": false
+        }
+      },
+      {
+        "command": "layout.set",
+        "params": {
+          "name": "F168_viewport_frozen"
+        }
+      },
+      {
+        "command": "mview",
+        "params": {
+          "p1": [
+            0,
+            0
+          ],
+          "p2": [
+            20,
+            20
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "properties.set",
+        "params": {
+          "handles": [
+            "$h0"
+          ],
+          "layer": "F168_viewport_frozen"
+        }
+      },
+      {
+        "command": "viewport.set",
+        "params": {
+          "handle": "$h0",
+          "viewHeight": 20
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F163_point"
+        }
+      },
+      {
+        "command": "viewport.set",
+        "params": {
+          "handle": "$h0",
+          "freeze": [
+            "F163_point"
+          ]
+        }
+      },
+      {
+        "capture": "$h1"
+      },
+      {
+        "command": "properties.set",
+        "params": {
+          "handles": [
+            "$h1"
+          ],
+          "frozen_layers": [
+            "F163_point"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F169_scale_list_marker",
+    "fields": [
+      "F169_scale_list_marker.layer",
+      "N_1_TO_37.name",
+      "N_1_TO_37.paper_units",
+      "N_1_TO_37.drawing_units",
+      "N_5_TO_2.name",
+      "N_5_TO_2.paper_units",
+      "N_5_TO_2.drawing_units"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F169_scale_list_marker",
+          "current": true
+        }
+      },
+      {
+        "command": "point",
+        "params": {
+          "at": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "command": "scalelistedit",
+        "params": {
+          "add": {
+            "name": "N_1_TO_37",
+            "paperUnits": 1.0,
+            "drawingUnits": 37.0
+          }
+        }
+      },
+      {
+        "command": "scalelistedit",
+        "params": {
+          "add": {
+            "name": "N_5_TO_2",
+            "paperUnits": 5.0,
+            "drawingUnits": 2.0
+          }
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "intent_id": "future_k_regions_solids",
+  "representation_id": "reference_1",
+  "program": "autocad",
+  "build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
+  "format": "DXF",
+  "version": "2007",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "76e8219b77858d7e4ea08194b498f6f42f3bda6243dfacdf0198a3721b944063"
+  },
+  "content_digest": "795f9c6fef1546e7d2c117a796475209dd2ae03d997867fb1ac31e4ab62d204c",
+  "ezdxf_based": false
+}

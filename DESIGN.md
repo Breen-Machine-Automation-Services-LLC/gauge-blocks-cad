@@ -27,6 +27,7 @@ features. 3D modeling and other domains come in later releases.
 4. **Checker** (`checker/`). Reads any file, extracts the intent's fields, and reports same or differs against the
    intent. DXF is read directly; DWG is read through a named converter, and every result row names the reader used. A
    program's own DWG output is not graded only by that same program's converter.
+   Converter-read DWG digests sort the `ACDB_RECOMPOSE_DATA` data handles by integer value; direct DXF reads preserve the written order.
 5. **Results** (`results/`). Measured outcomes per program build, kept apart from the drawings so a project can take
    the drawings without the measurements.
 
@@ -39,6 +40,7 @@ features. 3D modeling and other domains come in later releases.
   the field exists from the start.
 - A provenance record record per file: program and exact build, format and version, encoding (ASCII or binary DXF), how it was
   made (script and input digest), and the intent and representation ids.
+  For AutoCAD LT, BricsCAD, and CADCraft, the native input digest covers scoring fields, authoring sources, and embedded raster assets.
 - File names use no spaces or parentheses (some converters fail silently on them).
 
 ## Programs
@@ -48,10 +50,16 @@ features. 3D modeling and other domains come in later releases.
 | ezdxf (open-source Python library, MIT) | Native writer of background and feature drawings; reader and re-saver | Files it generated are marked as ezdxf-based |
 | ODA File Converter | Reader, converter and re-saver | A target for smooth opening; structured to support ODA development |
 | BricsCAD | Native writer, reader, re-saver | Every topic has a shared AutoLISP source under `generators/autolisp/`; `--with-bricscad` runs a separate native session per topic. Native drawings and measured results cover every dataset topic |
-| CADCraft | Reader and re-saver | Public release or upstream commit only, never local fix builds |
+| CADCraft | Native author of every dataset drawing; reader and re-saver | Command recipes under `generators/cadcraft/`, run by `generators/run_cadcraft.py`; pinned public upstream build |
 | AutoCAD (LT) | Native author of every dataset drawing; re-saver of ezdxf and BricsCAD inputs | AutoLISP under `generators/autolisp/`, driven in a Windows VM; a separate session per native drawing, with one run at a time |
 
+The native DXF audit guard requires every repair to match its writer's per-drawing declaration, including a cause identifying the program's own output.
+
 Only pinned public program builds appear in the published results.
+
+CADCraft authors every topic through command recipes in `generators/cadcraft/` because its LISP evaluator lacks the Visual LISP/COM functions used by the shared AutoLISP sources.
+
+The `cadcraft__oda`, `cadcraft__bricscad`, and `cadcraft__autocad` pairs use native CADCraft drawings as inputs, with direct DXF reads and named DWG converters.
 
 The declared `autocad__oda`, `autocad__cadcraft`, and `autocad__bricscad` pairs use native AutoCAD LT drawings as inputs. They measure whether ODA File Converter, CADCraft, and BricsCAD preserve those drawings on re-save, with fields checked against independent intents by ezdxf and a named conversion step for DWG.
 

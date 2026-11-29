@@ -589096,19 +589096,342 @@
     "shared_engine": false
   },
   {
-    "file": "cross/bricscad__oda/named_2004_binary.dwg",
     "intent_id": "background_named",
-    "field": "open",
+    "field": "identity",
     "reader": "ezdxf 1.4.4",
+    "expected": [
+      "background_named",
+      "reference_1"
+    ],
+    "tolerance": 0,
+    "actual": [
+      "background_named",
+      "reference_1"
+    ],
+    "status": "same",
+    "file": "cross/bricscad__oda/named_2004_binary.dwg",
     "converter": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
     "self_read": false,
-    "status": "refused",
-    "expected": null,
-    "actual": null,
+    "scored_with": {
+      "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
+      "ezdxf": "1.4.4",
+      "versions": {
+        "2000": "AC1015",
+        "2004": "AC1018",
+        "2007": "AC1021",
+        "2010": "AC1024",
+        "2013": "AC1027",
+        "2018": "AC1032",
+        "R12": "AC1009"
+      },
+      "intent": "dd6af91686b9e5c011d85cd9b46a04ea1dfef4d8d60b18e60bdcf304c0e467c3"
+    },
+    "writer_engine": "oda-teigha",
+    "reader_engine": "oda-teigha",
+    "shared_engine": true
+  },
+  {
+    "intent_id": "background_named",
+    "field": "ZEV_VIEW.height",
+    "reader": "ezdxf 1.4.4",
+    "expected": 20.0,
+    "tolerance": 1e-09,
+    "actual": 20.0,
+    "status": "same",
+    "file": "cross/bricscad__oda/named_2004_binary.dwg",
+    "converter": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+    "self_read": false,
+    "scored_with": {
+      "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
+      "ezdxf": "1.4.4",
+      "versions": {
+        "2000": "AC1015",
+        "2004": "AC1018",
+        "2007": "AC1021",
+        "2010": "AC1024",
+        "2013": "AC1027",
+        "2018": "AC1032",
+        "R12": "AC1009"
+      },
+      "intent": "dd6af91686b9e5c011d85cd9b46a04ea1dfef4d8d60b18e60bdcf304c0e467c3"
+    },
+    "writer_engine": "oda-teigha",
+    "reader_engine": "oda-teigha",
+    "shared_engine": true
+  },
+  {
+    "intent_id": "background_named",
+    "field": "ZEV_VIEW.width",
+    "reader": "ezdxf 1.4.4",
+    "expected": 30.0,
+    "tolerance": 1e-09,
+    "actual": 30.0,
+    "status": "same",
+    "file": "cross/bricscad__oda/named_2004_binary.dwg",
+    "converter": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+    "self_read": false,
+    "scored_with": {
+      "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
+      "ezdxf": "1.4.4",
+      "versions": {
+        "2000": "AC1015",
+        "2004": "AC1018",
+        "2007": "AC1021",
+        "2010": "AC1024",
+        "2013": "AC1027",
+        "2018": "AC1032",
+        "R12": "AC1009"
+      },
+      "intent": "dd6af91686b9e5c011d85cd9b46a04ea1dfef4d8d60b18e60bdcf304c0e467c3"
+    },
+    "writer_engine": "oda-teigha",
+    "reader_engine": "oda-teigha",
+    "shared_engine": true
+  },
+  {
+    "intent_id": "background_named",
+    "field": "ZEV_VIEW.center",
+    "reader": "ezdxf 1.4.4",
+    "expected": [
+      1.0,
+      2.0
+    ],
     "tolerance": 0,
-    "detail": "BricsCAD hung or did not reach the file",
-    "attempt_input_digest": "ea10441e633616f272d931511a8b5c5836a277fa6fd959cab4f3fbab005cfc6e",
-    "attempt_build": "27.1.0.143450",
+    "actual": [
+      1.0,
+      2.0
+    ],
+    "status": "same",
+    "file": "cross/bricscad__oda/named_2004_binary.dwg",
+    "converter": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+    "self_read": false,
+    "scored_with": {
+      "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
+      "ezdxf": "1.4.4",
+      "versions": {
+        "2000": "AC1015",
+        "2004": "AC1018",
+        "2007": "AC1021",
+        "2010": "AC1024",
+        "2013": "AC1027",
+        "2018": "AC1032",
+        "R12": "AC1009"
+      },
+      "intent": "dd6af91686b9e5c011d85cd9b46a04ea1dfef4d8d60b18e60bdcf304c0e467c3"
+    },
+    "writer_engine": "oda-teigha",
+    "reader_engine": "oda-teigha",
+    "shared_engine": true
+  },
+  {
+    "intent_id": "background_named",
+    "field": "ZEV_UCS.origin",
+    "reader": "ezdxf 1.4.4",
+    "expected": [
+      3.0,
+      4.0,
+      0.0
+    ],
+    "tolerance": 0,
+    "actual": [
+      3.0,
+      4.0,
+      0.0
+    ],
+    "status": "same",
+    "file": "cross/bricscad__oda/named_2004_binary.dwg",
+    "converter": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+    "self_read": false,
+    "scored_with": {
+      "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
+      "ezdxf": "1.4.4",
+      "versions": {
+        "2000": "AC1015",
+        "2004": "AC1018",
+        "2007": "AC1021",
+        "2010": "AC1024",
+        "2013": "AC1027",
+        "2018": "AC1032",
+        "R12": "AC1009"
+      },
+      "intent": "dd6af91686b9e5c011d85cd9b46a04ea1dfef4d8d60b18e60bdcf304c0e467c3"
+    },
+    "writer_engine": "oda-teigha",
+    "reader_engine": "oda-teigha",
+    "shared_engine": true
+  },
+  {
+    "intent_id": "background_named",
+    "field": "ZEV_UCS.xaxis",
+    "reader": "ezdxf 1.4.4",
+    "expected": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "tolerance": 0,
+    "actual": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "status": "same",
+    "file": "cross/bricscad__oda/named_2004_binary.dwg",
+    "converter": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+    "self_read": false,
+    "scored_with": {
+      "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
+      "ezdxf": "1.4.4",
+      "versions": {
+        "2000": "AC1015",
+        "2004": "AC1018",
+        "2007": "AC1021",
+        "2010": "AC1024",
+        "2013": "AC1027",
+        "2018": "AC1032",
+        "R12": "AC1009"
+      },
+      "intent": "dd6af91686b9e5c011d85cd9b46a04ea1dfef4d8d60b18e60bdcf304c0e467c3"
+    },
+    "writer_engine": "oda-teigha",
+    "reader_engine": "oda-teigha",
+    "shared_engine": true
+  },
+  {
+    "intent_id": "background_named",
+    "field": "ZEV_UCS.yaxis",
+    "reader": "ezdxf 1.4.4",
+    "expected": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "tolerance": 0,
+    "actual": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "status": "same",
+    "file": "cross/bricscad__oda/named_2004_binary.dwg",
+    "converter": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+    "self_read": false,
+    "scored_with": {
+      "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
+      "ezdxf": "1.4.4",
+      "versions": {
+        "2000": "AC1015",
+        "2004": "AC1018",
+        "2007": "AC1021",
+        "2010": "AC1024",
+        "2013": "AC1027",
+        "2018": "AC1032",
+        "R12": "AC1009"
+      },
+      "intent": "dd6af91686b9e5c011d85cd9b46a04ea1dfef4d8d60b18e60bdcf304c0e467c3"
+    },
+    "writer_engine": "oda-teigha",
+    "reader_engine": "oda-teigha",
+    "shared_engine": true
+  },
+  {
+    "intent_id": "background_named",
+    "field": "group",
+    "reader": "ezdxf 1.4.4",
+    "expected": 1,
+    "tolerance": 0,
+    "actual": 1,
+    "status": "same",
+    "file": "cross/bricscad__oda/named_2004_binary.dwg",
+    "converter": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+    "self_read": false,
+    "scored_with": {
+      "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
+      "ezdxf": "1.4.4",
+      "versions": {
+        "2000": "AC1015",
+        "2004": "AC1018",
+        "2007": "AC1021",
+        "2010": "AC1024",
+        "2013": "AC1027",
+        "2018": "AC1032",
+        "R12": "AC1009"
+      },
+      "intent": "dd6af91686b9e5c011d85cd9b46a04ea1dfef4d8d60b18e60bdcf304c0e467c3"
+    },
+    "writer_engine": "oda-teigha",
+    "reader_engine": "oda-teigha",
+    "shared_engine": true
+  },
+  {
+    "intent_id": "background_named",
+    "field": "scale.name",
+    "reader": "ezdxf 1.4.4",
+    "expected": "ZEV_SCALE",
+    "tolerance": 0,
+    "actual": "ZEV_SCALE",
+    "status": "same",
+    "file": "cross/bricscad__oda/named_2004_binary.dwg",
+    "converter": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+    "self_read": false,
+    "scored_with": {
+      "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
+      "ezdxf": "1.4.4",
+      "versions": {
+        "2000": "AC1015",
+        "2004": "AC1018",
+        "2007": "AC1021",
+        "2010": "AC1024",
+        "2013": "AC1027",
+        "2018": "AC1032",
+        "R12": "AC1009"
+      },
+      "intent": "dd6af91686b9e5c011d85cd9b46a04ea1dfef4d8d60b18e60bdcf304c0e467c3"
+    },
+    "writer_engine": "oda-teigha",
+    "reader_engine": "oda-teigha",
+    "shared_engine": true
+  },
+  {
+    "intent_id": "background_named",
+    "field": "scale.paper_units",
+    "reader": "ezdxf 1.4.4",
+    "expected": 1.0,
+    "tolerance": 1e-09,
+    "actual": 1.0,
+    "status": "same",
+    "file": "cross/bricscad__oda/named_2004_binary.dwg",
+    "converter": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+    "self_read": false,
+    "scored_with": {
+      "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
+      "ezdxf": "1.4.4",
+      "versions": {
+        "2000": "AC1015",
+        "2004": "AC1018",
+        "2007": "AC1021",
+        "2010": "AC1024",
+        "2013": "AC1027",
+        "2018": "AC1032",
+        "R12": "AC1009"
+      },
+      "intent": "dd6af91686b9e5c011d85cd9b46a04ea1dfef4d8d60b18e60bdcf304c0e467c3"
+    },
+    "writer_engine": "oda-teigha",
+    "reader_engine": "oda-teigha",
+    "shared_engine": true
+  },
+  {
+    "intent_id": "background_named",
+    "field": "scale.drawing_units",
+    "reader": "ezdxf 1.4.4",
+    "expected": 5.0,
+    "tolerance": 1e-09,
+    "actual": 5.0,
+    "status": "same",
+    "file": "cross/bricscad__oda/named_2004_binary.dwg",
+    "converter": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+    "self_read": false,
     "scored_with": {
       "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
       "ezdxf": "1.4.4",

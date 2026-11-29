@@ -1,0 +1,1840 @@
+[
+  {
+    "feature": "F01_text_aligned",
+    "fields": [
+      "F01_text_aligned.halign",
+      "F01_text_aligned.valign",
+      "F01_text_aligned.height",
+      "F01_text_aligned.layer",
+      "F01_text_aligned.alignment_rotation_error"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_aligned",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_aligned\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 3) (73 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F01_text_bottom_center",
+    "fields": [
+      "F01_text_bottom_center.halign",
+      "F01_text_bottom_center.valign",
+      "F01_text_bottom_center.height",
+      "F01_text_bottom_center.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_bottom_center",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_bottom_center\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 1) (73 . 1)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F01_text_bottom_left",
+    "fields": [
+      "F01_text_bottom_left.halign",
+      "F01_text_bottom_left.valign",
+      "F01_text_bottom_left.height",
+      "F01_text_bottom_left.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_bottom_left",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_bottom_left\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 0) (73 . 1)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F01_text_bottom_right",
+    "fields": [
+      "F01_text_bottom_right.halign",
+      "F01_text_bottom_right.valign",
+      "F01_text_bottom_right.height",
+      "F01_text_bottom_right.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_bottom_right",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_bottom_right\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 2) (73 . 1)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F01_text_center",
+    "fields": [
+      "F01_text_center.halign",
+      "F01_text_center.valign",
+      "F01_text_center.height",
+      "F01_text_center.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_center",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_center\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 1) (73 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F01_text_fit",
+    "fields": [
+      "F01_text_fit.halign",
+      "F01_text_fit.valign",
+      "F01_text_fit.height",
+      "F01_text_fit.layer",
+      "F01_text_fit.alignment_rotation_error",
+      "F01_text_fit.width"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_fit",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_fit\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 5) (73 . 0) (41 . 1.0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F01_text_left",
+    "fields": [
+      "F01_text_left.halign",
+      "F01_text_left.valign",
+      "F01_text_left.height",
+      "F01_text_left.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_left",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_left\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 0) (73 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F01_text_middle",
+    "fields": [
+      "F01_text_middle.halign",
+      "F01_text_middle.valign",
+      "F01_text_middle.height",
+      "F01_text_middle.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_middle",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_middle\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 4) (73 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F01_text_middle_center",
+    "fields": [
+      "F01_text_middle_center.halign",
+      "F01_text_middle_center.valign",
+      "F01_text_middle_center.height",
+      "F01_text_middle_center.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_middle_center",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_middle_center\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 1) (73 . 2)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F01_text_middle_left",
+    "fields": [
+      "F01_text_middle_left.halign",
+      "F01_text_middle_left.valign",
+      "F01_text_middle_left.height",
+      "F01_text_middle_left.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_middle_left",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_middle_left\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 0) (73 . 2)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F01_text_middle_right",
+    "fields": [
+      "F01_text_middle_right.halign",
+      "F01_text_middle_right.valign",
+      "F01_text_middle_right.height",
+      "F01_text_middle_right.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_middle_right",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_middle_right\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 2) (73 . 2)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F01_text_right",
+    "fields": [
+      "F01_text_right.halign",
+      "F01_text_right.valign",
+      "F01_text_right.height",
+      "F01_text_right.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_right",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_right\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 2) (73 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F01_text_top_center",
+    "fields": [
+      "F01_text_top_center.halign",
+      "F01_text_top_center.valign",
+      "F01_text_top_center.height",
+      "F01_text_top_center.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_top_center",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_top_center\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 1) (73 . 3)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F01_text_top_left",
+    "fields": [
+      "F01_text_top_left.halign",
+      "F01_text_top_left.valign",
+      "F01_text_top_left.height",
+      "F01_text_top_left.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_top_left",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_top_left\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 0) (73 . 3)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F01_text_top_right",
+    "fields": [
+      "F01_text_top_right.halign",
+      "F01_text_top_right.valign",
+      "F01_text_top_right.height",
+      "F01_text_top_right.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F01_text_top_right",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F01_text_top_right\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 2) (73 . 3)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F02_insert",
+    "fields": [
+      "F02_insert.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F02_insert",
+          "current": true
+        }
+      },
+      {
+        "command": "attdef",
+        "params": {
+          "tag": "ZEV_TAG",
+          "default": "ZEV_VALUE",
+          "at": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F02_insert",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F02_insert",
+          "at": [
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "rotation": 0,
+          "attribs": {
+            "ZEV_TAG": "ZEV_VALUE"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_aligned",
+    "fields": [
+      "F03_attdef_aligned.halign",
+      "F03_attdef_aligned.valign",
+      "F03_attdef_aligned.height",
+      "F03_attdef_aligned.layer",
+      "F03_attdef_aligned.alignment_rotation_error"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_aligned",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_aligned\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 3) (74 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_bottom_center",
+    "fields": [
+      "F03_attdef_bottom_center.halign",
+      "F03_attdef_bottom_center.valign",
+      "F03_attdef_bottom_center.height",
+      "F03_attdef_bottom_center.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_bottom_center",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_bottom_center\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 1) (74 . 1)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_bottom_left",
+    "fields": [
+      "F03_attdef_bottom_left.halign",
+      "F03_attdef_bottom_left.valign",
+      "F03_attdef_bottom_left.height",
+      "F03_attdef_bottom_left.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_bottom_left",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_bottom_left\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 0) (74 . 1)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_bottom_right",
+    "fields": [
+      "F03_attdef_bottom_right.halign",
+      "F03_attdef_bottom_right.valign",
+      "F03_attdef_bottom_right.height",
+      "F03_attdef_bottom_right.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_bottom_right",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_bottom_right\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 2) (74 . 1)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_center",
+    "fields": [
+      "F03_attdef_center.halign",
+      "F03_attdef_center.valign",
+      "F03_attdef_center.height",
+      "F03_attdef_center.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_center",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_center\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 1) (74 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_fit",
+    "fields": [
+      "F03_attdef_fit.halign",
+      "F03_attdef_fit.valign",
+      "F03_attdef_fit.height",
+      "F03_attdef_fit.layer",
+      "F03_attdef_fit.alignment_rotation_error",
+      "F03_attdef_fit.width"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_fit",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_fit\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 5) (74 . 0) (41 . 1.0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_left",
+    "fields": [
+      "F03_attdef_left.halign",
+      "F03_attdef_left.valign",
+      "F03_attdef_left.height",
+      "F03_attdef_left.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_left",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_left\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 0) (74 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_middle",
+    "fields": [
+      "F03_attdef_middle.halign",
+      "F03_attdef_middle.valign",
+      "F03_attdef_middle.height",
+      "F03_attdef_middle.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_middle",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_middle\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 4) (74 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_middle_center",
+    "fields": [
+      "F03_attdef_middle_center.halign",
+      "F03_attdef_middle_center.valign",
+      "F03_attdef_middle_center.height",
+      "F03_attdef_middle_center.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_middle_center",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_middle_center\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 1) (74 . 2)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_middle_left",
+    "fields": [
+      "F03_attdef_middle_left.halign",
+      "F03_attdef_middle_left.valign",
+      "F03_attdef_middle_left.height",
+      "F03_attdef_middle_left.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_middle_left",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_middle_left\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 0) (74 . 2)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_middle_right",
+    "fields": [
+      "F03_attdef_middle_right.halign",
+      "F03_attdef_middle_right.valign",
+      "F03_attdef_middle_right.height",
+      "F03_attdef_middle_right.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_middle_right",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_middle_right\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 2) (74 . 2)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_right",
+    "fields": [
+      "F03_attdef_right.halign",
+      "F03_attdef_right.valign",
+      "F03_attdef_right.height",
+      "F03_attdef_right.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_right",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_right\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 2) (74 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_top_center",
+    "fields": [
+      "F03_attdef_top_center.halign",
+      "F03_attdef_top_center.valign",
+      "F03_attdef_top_center.height",
+      "F03_attdef_top_center.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_top_center",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_top_center\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 1) (74 . 3)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_top_left",
+    "fields": [
+      "F03_attdef_top_left.halign",
+      "F03_attdef_top_left.valign",
+      "F03_attdef_top_left.height",
+      "F03_attdef_top_left.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_top_left",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_top_left\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 0) (74 . 3)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F03_attdef_top_right",
+    "fields": [
+      "F03_attdef_top_right.halign",
+      "F03_attdef_top_right.valign",
+      "F03_attdef_top_right.height",
+      "F03_attdef_top_right.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F03_attdef_top_right",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F03_attdef_top_right\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 2) (74 . 3)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F04_attdef_multiline",
+    "fields": [
+      "F04_attdef_multiline.has_embedded_mtext",
+      "F04_attdef_multiline.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F04_attdef_multiline",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F04_attdef_multiline\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "properties.set",
+        "params": {
+          "handles": [
+            "$h0"
+          ],
+          "has_embedded_mtext": true
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F04_attrib_multiline",
+    "fields": [
+      "F04_attrib_multiline.has_embedded_mtext",
+      "F04_attrib_multiline.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F04_attrib_multiline",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F04_attrib_multiline\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F04_attrib_multiline",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F04_attrib_multiline",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      },
+      {
+        "capture": "$h1"
+      },
+      {
+        "command": "properties.set",
+        "params": {
+          "handles": [
+            "$h1"
+          ],
+          "has_embedded_mtext": true
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_aligned",
+    "fields": [
+      "F05_attrib_aligned.halign",
+      "F05_attrib_aligned.valign",
+      "F05_attrib_aligned.height",
+      "F05_attrib_aligned.layer",
+      "F05_attrib_aligned.alignment_rotation_error"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_aligned",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_aligned\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 3) (74 . 0)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_aligned",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_aligned",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_bottom_center",
+    "fields": [
+      "F05_attrib_bottom_center.halign",
+      "F05_attrib_bottom_center.valign",
+      "F05_attrib_bottom_center.height",
+      "F05_attrib_bottom_center.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_bottom_center",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_bottom_center\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 1) (74 . 1)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_bottom_center",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_bottom_center",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_bottom_left",
+    "fields": [
+      "F05_attrib_bottom_left.halign",
+      "F05_attrib_bottom_left.valign",
+      "F05_attrib_bottom_left.height",
+      "F05_attrib_bottom_left.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_bottom_left",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_bottom_left\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 0) (74 . 1)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_bottom_left",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_bottom_left",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_bottom_right",
+    "fields": [
+      "F05_attrib_bottom_right.halign",
+      "F05_attrib_bottom_right.valign",
+      "F05_attrib_bottom_right.height",
+      "F05_attrib_bottom_right.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_bottom_right",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_bottom_right\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 2) (74 . 1)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_bottom_right",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_bottom_right",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_center",
+    "fields": [
+      "F05_attrib_center.halign",
+      "F05_attrib_center.valign",
+      "F05_attrib_center.height",
+      "F05_attrib_center.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_center",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_center\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 1) (74 . 0)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_center",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_center",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_fit",
+    "fields": [
+      "F05_attrib_fit.halign",
+      "F05_attrib_fit.valign",
+      "F05_attrib_fit.height",
+      "F05_attrib_fit.layer",
+      "F05_attrib_fit.alignment_rotation_error",
+      "F05_attrib_fit.width"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_fit",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_fit\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 5) (74 . 0) (41 . 1.0)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_fit",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_fit",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_left",
+    "fields": [
+      "F05_attrib_left.halign",
+      "F05_attrib_left.valign",
+      "F05_attrib_left.height",
+      "F05_attrib_left.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_left",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_left\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 0) (74 . 0)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_left",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_left",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_middle",
+    "fields": [
+      "F05_attrib_middle.halign",
+      "F05_attrib_middle.valign",
+      "F05_attrib_middle.height",
+      "F05_attrib_middle.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_middle",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_middle\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 4) (74 . 0)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_middle",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_middle",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_middle_center",
+    "fields": [
+      "F05_attrib_middle_center.halign",
+      "F05_attrib_middle_center.valign",
+      "F05_attrib_middle_center.height",
+      "F05_attrib_middle_center.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_middle_center",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_middle_center\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 1) (74 . 2)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_middle_center",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_middle_center",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_middle_left",
+    "fields": [
+      "F05_attrib_middle_left.halign",
+      "F05_attrib_middle_left.valign",
+      "F05_attrib_middle_left.height",
+      "F05_attrib_middle_left.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_middle_left",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_middle_left\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 0) (74 . 2)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_middle_left",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_middle_left",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_middle_right",
+    "fields": [
+      "F05_attrib_middle_right.halign",
+      "F05_attrib_middle_right.valign",
+      "F05_attrib_middle_right.height",
+      "F05_attrib_middle_right.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_middle_right",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_middle_right\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 2) (74 . 2)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_middle_right",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_middle_right",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_right",
+    "fields": [
+      "F05_attrib_right.halign",
+      "F05_attrib_right.valign",
+      "F05_attrib_right.height",
+      "F05_attrib_right.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_right",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_right\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 2) (74 . 0)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_right",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_right",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_top_center",
+    "fields": [
+      "F05_attrib_top_center.halign",
+      "F05_attrib_top_center.valign",
+      "F05_attrib_top_center.height",
+      "F05_attrib_top_center.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_top_center",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_top_center\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 1) (74 . 3)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_top_center",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_top_center",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_top_left",
+    "fields": [
+      "F05_attrib_top_left.halign",
+      "F05_attrib_top_left.valign",
+      "F05_attrib_top_left.height",
+      "F05_attrib_top_left.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_top_left",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_top_left\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 0) (74 . 3)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_top_left",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_top_left",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F05_attrib_top_right",
+    "fields": [
+      "F05_attrib_top_right.halign",
+      "F05_attrib_top_right.valign",
+      "F05_attrib_top_right.height",
+      "F05_attrib_top_right.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F05_attrib_top_right",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F05_attrib_top_right\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (72 . 2) (74 . 3)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F05_attrib_top_right",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F05_attrib_top_right",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F07_style_widthobl",
+    "fields": [
+      "F07_style_widthobl.text",
+      "F07_style_widthobl.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F07_style_widthobl",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F07_style_widthobl\") (10 0 0 0) (1 . \"Wide oblique\") (40 . 2.5) (11 30 0 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F10_mtext_tl_width",
+    "fields": [
+      "F10_mtext_tl_width.attachment_point",
+      "F10_mtext_tl_width.width",
+      "F10_mtext_tl_width.char_height",
+      "F10_mtext_tl_width.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F10_mtext_tl_width",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"MTEXT\") (8 . \"F10_mtext_tl_width\") (10 0 0 0) (40 . 2.5) (71 . 1) (41 . 40)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F11_mtext_mc_nowidth",
+    "fields": [
+      "F11_mtext_mc_nowidth.attachment_point",
+      "F11_mtext_mc_nowidth.width",
+      "F11_mtext_mc_nowidth.char_height",
+      "F11_mtext_mc_nowidth.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F11_mtext_mc_nowidth",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"MTEXT\") (8 . \"F11_mtext_mc_nowidth\") (10 0 0 0) (40 . 2.5) (71 . 5) (41 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F12_mtext_tl_nowidth",
+    "fields": [
+      "F12_mtext_tl_nowidth.attachment_point",
+      "F12_mtext_tl_nowidth.width",
+      "F12_mtext_tl_nowidth.char_height",
+      "F12_mtext_tl_nowidth.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F12_mtext_tl_nowidth",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"MTEXT\") (8 . \"F12_mtext_tl_nowidth\") (10 0 0 0) (40 . 2.5) (71 . 1) (41 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F13_mtext_mc_width",
+    "fields": [
+      "F13_mtext_mc_width.attachment_point",
+      "F13_mtext_mc_width.width",
+      "F13_mtext_mc_width.char_height",
+      "F13_mtext_mc_width.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F13_mtext_mc_width",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"MTEXT\") (8 . \"F13_mtext_mc_width\") (10 0 0 0) (40 . 2.5) (71 . 5) (41 . 35)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F14_text_rotated",
+    "fields": [
+      "F14_text_rotated.rotation",
+      "F14_text_rotated.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F14_text_rotated",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"TEXT\") (8 . \"F14_text_rotated\") (10 0 0 0) (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (50 . 0.5759586531581288)))"
+        }
+      }
+    ]
+  }
+]

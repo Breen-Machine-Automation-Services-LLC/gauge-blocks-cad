@@ -1,0 +1,15 @@
+{
+  "intent_id": "future_k_tables",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DXF",
+  "version": "2010",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "1cafdfc550f433bd6170cca762ed3e121f36e6009de19f7f0f976b967d1c5fe2"
+  },
+  "content_digest": "9aa7c48b199af030d7afc7f203f66ff9f95edd22bb9ae94f887d17d67d8990d9",
+  "ezdxf_based": false
+}

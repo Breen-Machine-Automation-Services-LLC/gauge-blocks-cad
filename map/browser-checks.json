@@ -102,14 +102,9 @@
       "evidence": true
     },
     {
-      "behavior": "No-source tooltip explains source capability",
+      "behavior": "No-source cells match available source coverage",
       "passed": true,
-      "evidence": true
-    },
-    {
-      "behavior": "No-source cell opens evidence panel",
-      "passed": true,
-      "evidence": true
+      "evidence": 0
     },
     {
       "behavior": "Compatibility collapsed: all topics fit",

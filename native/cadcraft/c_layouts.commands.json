@@ -1,0 +1,225 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"feature_c_layouts\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "F40_model_marker",
+    "command": "layer.new",
+    "params": {
+      "name": "F40_model_marker",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F40_model_marker",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"CIRCLE\") (8 . \"F40_model_marker\") (10 0 0 0) (40 . 20)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"CIRCLE\") (8 . \"F40_model_marker\") (10 0 0 0) (40 . 20))"
+    }
+  },
+  {
+    "feature": "F41_LayoutA",
+    "command": "layer.new",
+    "params": {
+      "name": "F41_LayoutA",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F41_LayoutA",
+    "command": "layout.new",
+    "params": {
+      "name": "F41_LayoutA",
+      "viewport": false
+    },
+    "response": {
+      "name": "F41_LayoutA",
+      "viewport": null
+    }
+  },
+  {
+    "feature": "F41_LayoutA",
+    "command": "layout.set",
+    "params": {
+      "name": "F41_LayoutA"
+    },
+    "response": null
+  },
+  {
+    "feature": "F41_LayoutA",
+    "command": "mview",
+    "params": {
+      "p1": [
+        0,
+        0
+      ],
+      "p2": [
+        20,
+        20
+      ]
+    },
+    "response": {
+      "viewports": [
+        "101"
+      ]
+    }
+  },
+  {
+    "feature": "F41_LayoutA",
+    "command": "properties.set",
+    "params": {
+      "handles": [
+        "101"
+      ],
+      "layer": "F41_LayoutA"
+    },
+    "response": {
+      "changed": 1,
+      "ignored": [],
+      "locked": 0
+    }
+  },
+  {
+    "feature": "F41_LayoutA",
+    "command": "viewport.set",
+    "params": {
+      "handle": "101",
+      "viewHeight": 60
+    },
+    "response": [
+      {
+        "center": [
+          10.0,
+          10.0
+        ],
+        "clip": null,
+        "frozenLayers": [],
+        "handle": "101",
+        "height": 20.0,
+        "id": 2,
+        "layerColors": [],
+        "locked": false,
+        "on": true,
+        "scale": 0.3333333333333333,
+        "twist": 0.0,
+        "viewCenter": [
+          0.0,
+          0.0
+        ],
+        "viewHeight": 60.0,
+        "width": 20.0
+      }
+    ]
+  },
+  {
+    "feature": "F42_LayoutB",
+    "command": "layer.new",
+    "params": {
+      "name": "F42_LayoutB",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F42_LayoutB",
+    "command": "layout.new",
+    "params": {
+      "name": "F42_LayoutB",
+      "viewport": false
+    },
+    "response": {
+      "name": "F42_LayoutB",
+      "viewport": null
+    }
+  },
+  {
+    "feature": "F42_LayoutB",
+    "command": "layout.set",
+    "params": {
+      "name": "F42_LayoutB"
+    },
+    "response": null
+  },
+  {
+    "feature": "F42_LayoutB",
+    "command": "mview",
+    "params": {
+      "p1": [
+        0,
+        0
+      ],
+      "p2": [
+        20,
+        20
+      ]
+    },
+    "response": {
+      "viewports": [
+        "102"
+      ]
+    }
+  },
+  {
+    "feature": "F42_LayoutB",
+    "command": "properties.set",
+    "params": {
+      "handles": [
+        "102"
+      ],
+      "layer": "F42_LayoutB"
+    },
+    "response": {
+      "changed": 1,
+      "ignored": [],
+      "locked": 0
+    }
+  },
+  {
+    "feature": "F42_LayoutB",
+    "command": "viewport.set",
+    "params": {
+      "handle": "102",
+      "viewHeight": 60
+    },
+    "response": [
+      {
+        "center": [
+          10.0,
+          10.0
+        ],
+        "clip": null,
+        "frozenLayers": [],
+        "handle": "102",
+        "height": 20.0,
+        "id": 3,
+        "layerColors": [],
+        "locked": false,
+        "on": true,
+        "scale": 0.3333333333333333,
+        "twist": 0.0,
+        "viewCenter": [
+          0.0,
+          0.0
+        ],
+        "viewHeight": 60.0,
+        "width": 20.0
+      }
+    ]
+  }
+]

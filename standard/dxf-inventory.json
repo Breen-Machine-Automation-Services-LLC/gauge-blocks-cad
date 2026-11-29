@@ -56,7 +56,10 @@
       "intents": [
         "background_blocks",
         "feature_a_text",
-        "feature_h_attributes"
+        "feature_f_extents",
+        "feature_g_blocks",
+        "feature_h_attributes",
+        "feature_i_dictionaries"
       ],
       "note": "128 intent field(s) test this item; see the linked intents for selectors."
     }
@@ -71,7 +74,10 @@
       "intents": [
         "background_blocks",
         "feature_a_text",
-        "feature_h_attributes"
+        "feature_f_extents",
+        "feature_g_blocks",
+        "feature_h_attributes",
+        "feature_i_dictionaries"
       ],
       "note": "126 intent field(s) test this item; see the linked intents for selectors."
     }
@@ -295,6 +301,8 @@
     "dataset": {
       "status": "included",
       "intents": [
+        "background_layers",
+        "background_named",
         "feature_a_text",
         "feature_b_geometry",
         "feature_d_dimensions",
@@ -326,7 +334,8 @@
         "feature_i_dictionaries",
         "feature_j_raster",
         "feature_l_proxy",
-        "feature_n_misc"
+        "feature_n_misc",
+        "future_k_regions_solids"
       ],
       "note": "2 intent field(s) test this item; see the linked intents for selectors."
     }
@@ -528,8 +537,10 @@
         "background_blocks",
         "feature_a_text",
         "feature_b_geometry",
+        "feature_f_extents",
         "feature_g_blocks",
         "feature_h_attributes",
+        "feature_i_dictionaries",
         "feature_n_misc",
         "future_k_regions_solids"
       ],
@@ -3822,9 +3833,30 @@
     "reference_url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-ED26E626-BC45-4256-9914-87E5FFE934B8.htm",
     "versions": "Existed before Release 11; from Release 11 active VPORT entries override these HEADER settings, which OPEN still honors.",
     "dataset": {
-      "status": "omitted",
-      "intents": [],
-      "note": "No intent assertion, native generator-output instance, or item-naming future intent found."
+      "status": "present",
+      "intents": [
+        "background_blocks",
+        "background_layers",
+        "background_metadata",
+        "background_named",
+        "background_plots",
+        "background_styles",
+        "feature_a_text",
+        "feature_b_geometry",
+        "feature_c_layouts",
+        "feature_d_dimensions",
+        "feature_e_objects",
+        "feature_f_extents",
+        "feature_g_blocks",
+        "feature_h_attributes",
+        "feature_i_dictionaries",
+        "feature_j_raster",
+        "feature_l_proxy",
+        "feature_n_misc",
+        "future_k_regions_solids",
+        "future_k_tables"
+      ],
+      "note": "Present in provenance-linked native generator output (including defaults); no intent field tests a property."
     }
   },
   {
@@ -5841,9 +5873,30 @@
     "reference_url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-ED26E626-BC45-4256-9914-87E5FFE934B8.htm",
     "versions": "Existed before Release 11; from Release 11 active VPORT entries override these HEADER settings, which OPEN still honors.",
     "dataset": {
-      "status": "omitted",
-      "intents": [],
-      "note": "No intent assertion, native generator-output instance, or item-naming future intent found."
+      "status": "present",
+      "intents": [
+        "background_blocks",
+        "background_layers",
+        "background_metadata",
+        "background_named",
+        "background_plots",
+        "background_styles",
+        "feature_a_text",
+        "feature_b_geometry",
+        "feature_c_layouts",
+        "feature_d_dimensions",
+        "feature_e_objects",
+        "feature_f_extents",
+        "feature_g_blocks",
+        "feature_h_attributes",
+        "feature_i_dictionaries",
+        "feature_j_raster",
+        "feature_l_proxy",
+        "feature_n_misc",
+        "future_k_regions_solids",
+        "future_k_tables"
+      ],
+      "note": "Present in provenance-linked native generator output (including defaults); no intent field tests a property."
     }
   },
   {
@@ -7437,6 +7490,7 @@
     "dataset": {
       "status": "included",
       "intents": [
+        "background_layers",
         "feature_l_proxy",
         "future_aec_proxy"
       ],
@@ -7596,7 +7650,8 @@
     "dataset": {
       "status": "present",
       "intents": [
-        "feature_d_dimensions"
+        "feature_d_dimensions",
+        "feature_g_blocks"
       ],
       "note": "Present in provenance-linked native generator output (including defaults); no intent field tests a property."
     }
@@ -7768,6 +7823,24 @@
     "dataset": {
       "status": "present",
       "intents": [
+        "background_blocks",
+        "background_layers",
+        "background_metadata",
+        "background_named",
+        "background_plots",
+        "background_styles",
+        "feature_a_text",
+        "feature_b_geometry",
+        "feature_c_layouts",
+        "feature_d_dimensions",
+        "feature_e_objects",
+        "feature_f_extents",
+        "feature_g_blocks",
+        "feature_h_attributes",
+        "feature_i_dictionaries",
+        "feature_j_raster",
+        "feature_l_proxy",
+        "feature_n_misc",
         "future_k_regions_solids",
         "future_k_tables"
       ],

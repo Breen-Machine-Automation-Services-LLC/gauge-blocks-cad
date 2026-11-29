@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_g_blocks",
+  "representation_id": "reference_1",
+  "program": "bricscad",
+  "build": "26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+  "format": "DXF",
+  "version": "2007",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "1af16cf43e37280564933afaca1e44d3cfaee700e32b72924b5689bdbebabdbd"
+  },
+  "content_digest": "a5b49ce41514922579ed9414c3d95291771be16a3e1f2ccf11438ea3c29aa89b",
+  "ezdxf_based": false
+}

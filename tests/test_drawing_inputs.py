@@ -37,6 +37,8 @@ def tree(tmp_path):
             'expected': [{'id': 'count', 'value': 2, 'tolerance': 0,
                           'selector': {'kind': 'layer_count'},
                           'reference': {'basis': 'Invented citation'}}]})
+    (tmp_path / 'native/ezdxf').mkdir(parents=True)
+    (tmp_path / 'native/ezdxf/J_img.png').write_bytes(b'synthetic')
     (tmp_path / 'results').mkdir()
     return tmp_path
 
@@ -71,7 +73,7 @@ def test_orchestration_is_not_a_drawing_input(tree, source):
     ('generators/autolisp/common.lsp', {'future_synthetic'}),
     ('generators/autolisp/bricscad.lsp', {'future_synthetic'}),
     ('generators/autolisp/k_tables.lsp', {'future_synthetic'}),
-    ('generators/run_bricscad.py', {'future_synthetic'}),
+    ('generators/authoring_bricscad.py', {'future_synthetic'}),
 ])
 def test_drawing_code_changes_its_native_inputs(tree, source, affected):
     # Requirement 1 specifies every drawing Python module for ezdxf natives.
@@ -322,6 +324,8 @@ DRAWING_MODULES = {
     'masters_ghijn.py',
 }
 EXCLUDED_MODULES = {
+    'authoring_common.py', 'authoring_autocad.py', 'authoring_bricscad.py', 'authoring_cadcraft.py',
+    'restamp_converter_digests.py', 'restamp_native_inputs.py', 'run_cadcraft.py', 'readme_tables.py',
     'run_bricscad.py', 'run_autocad.py', 'run_cross.py', 'run_features.py',
     'summarize_cross.py', 'write_coverage.py',
 }
@@ -349,7 +353,7 @@ def test_excluded_generator_modules_are_pinned(tree):
             path.write_bytes(original)
     assert excluded == EXCLUDED_MODULES
     assert set(scoring.ORCHESTRATION_MODULES) == {
-        'summarize_cross.py', 'write_coverage.py',
+        'summarize_cross.py', 'write_coverage.py', 'readme_tables.py',
     }
 
 

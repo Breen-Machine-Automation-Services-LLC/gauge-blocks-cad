@@ -1,0 +1,134 @@
+[
+  {
+    "feature": "F50_dim_linear",
+    "fields": [
+      "F50_dim_linear.layer",
+      "F50_dim_linear.dimtype"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F50_dim_linear",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DIMENSION\") (8 . \"F50_dim_linear\") (70 . 32)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F51_dim_aligned",
+    "fields": [
+      "F51_dim_aligned.layer",
+      "F51_dim_aligned.dimtype"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F51_dim_aligned",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DIMENSION\") (8 . \"F51_dim_aligned\") (70 . 32)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F52_dim_angular",
+    "fields": [
+      "F52_dim_angular.layer",
+      "F52_dim_angular.dimtype"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F52_dim_angular",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DIMENSION\") (8 . \"F52_dim_angular\") (70 . 34)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F53_dim_radial",
+    "fields": [
+      "F53_dim_radial.layer",
+      "F53_dim_radial.dimtype"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F53_dim_radial",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DIMENSION\") (8 . \"F53_dim_radial\") (70 . 36)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F54_dim_override_text",
+    "fields": [
+      "F54_dim_override_text.text",
+      "F54_dim_override_text.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F54_dim_override_text",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DIMENSION\") (8 . \"F54_dim_override_text\") (1 . \"OVR <> mm\")))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F55_dim_dimstyle_xdata",
+    "fields": [
+      "F55_dim_dimstyle_xdata.layer",
+      "F55_dim_dimstyle_xdata.dimtype"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F55_dim_dimstyle_xdata",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DIMENSION\") (8 . \"F55_dim_dimstyle_xdata\") (70 . 32)))"
+        }
+      }
+    ]
+  }
+]

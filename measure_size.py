@@ -25,7 +25,7 @@ Measured by `measure_size.py`; bytes include drawings and identity sidecars, and
  text+=f'\nMeasured total: **{total:,} bytes** ({total/1048576:.2f} MiB).\n\n'
  import collections
  agg=collections.defaultdict(lambda:[0,0])
- for sc in list((R/'native').rglob('*.json'))+list((R/'cross').rglob('*.json')):
+ for sc in list((R/'native').rglob('*.provenance.json'))+list((R/'cross').rglob('*.provenance.json')):
   m=json.loads(sc.read_text());d=Path(str(sc).removesuffix('.provenance.json'));k=(m['program'],m['format']+(' '+m['encoding'] if m['format']=='DXF' else ''));agg[k][0]+=1;agg[k][1]+=d.stat().st_size
  text+='Mean drawing size by the program that wrote the file (sidecar program) and format:\n\n| Writer | Format | Files | Mean bytes |\n| --- | --- | ---: | ---: |\n'
  for k,(n,b) in sorted(agg.items()):text+=f'| {display_program(k[0])} | {k[1]} | {n} | {b//n:,} |\n'

@@ -49,3 +49,38 @@ def test_extra_recorded_row_for_empty_drawing_fails(tmp_path, monkeypatch, nativ
     with pytest.raises(AssertionError, match='extra differs from recorded result') as exc:
         verify.check_natives()
     assert drawing in str(exc.value)
+
+
+def test_native_comparison_precedes_audit_repairs(tmp_path, monkeypatch):
+    import ezdxf
+    from checker.core import digest
+
+    native = tmp_path / 'native' / 'synthetic'
+    native.mkdir(parents=True)
+    (tmp_path / 'intent').mkdir()
+    (tmp_path / 'results').mkdir()
+    path = native / 'line.dxf'
+    doc = ezdxf.new('R2000')
+    doc.modelspace().add_line((0, 0), (1, 1), dxfattribs={
+        'layer': 'SYNTHETIC_LINE', 'linetype': 'SYNTHETIC_DASH'})
+    doc.saveas(path)
+    loaded = ezdxf.readfile(path)
+    path.with_suffix('.dxf.provenance.json').write_text(json.dumps({
+        'content_digest': digest(loaded), 'intent_id': 'synthetic'}))
+    (tmp_path / 'intent/synthetic.json').write_text(json.dumps({
+        'intent_id': 'synthetic', 'expected': [{
+            'id': 'line.linetype', 'value': 'SYNTHETIC_DASH', 'tolerance': 0,
+            'versions': ['AC1015'], 'selector': {
+                'kind': 'feature_attr', 'table': 'LINE',
+                'name': 'SYNTHETIC_LINE', 'attr': 'linetype'}}]}))
+    (tmp_path / 'results/native_synthetic_checks.json').write_text(json.dumps([{
+        'file': 'native/synthetic/line.dxf', 'converter': None,
+        'field': 'line.linetype', 'status': 'same',
+        'expected': 'SYNTHETIC_DASH', 'actual': 'SYNTHETIC_DASH'}]))
+    # Audit repairs an undefined reference, so observations must use the loaded value.
+    audit = loaded.audit()
+    assert not audit.errors
+    assert audit.fixes
+    assert next(iter(loaded.modelspace())).dxf.linetype == 'BYLAYER'
+    monkeypatch.setattr(verify, 'R', tmp_path)
+    assert verify.check_natives() == {'synthetic': 1}

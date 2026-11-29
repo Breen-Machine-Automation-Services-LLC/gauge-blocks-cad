@@ -11,8 +11,8 @@ for p in (R / 'results').glob('cross_*checks.json'):
         rows.setdefault(r['file'], []).append(r)
 bad = []; n = 0
 for pair, folder in SRC.items():
-    digests = {json.loads(p.read_text())['content_digest'] for p in (R / folder).glob('*.json')}
-    for sc in sorted((R / 'cross' / pair).glob('*.json')):
+    digests = {json.loads(p.read_text())['content_digest'] for p in (R / folder).glob('*.provenance.json')}
+    for sc in sorted((R / 'cross' / pair).glob('*.provenance.json')):
         m = json.loads(sc.read_text()); n += 1; rel = Path(str(sc).removesuffix('.provenance.json')).relative_to(R).as_posix()
         if m['made_by']['input_digest'] not in digests:
             bad.append(('stale source digest', rel))

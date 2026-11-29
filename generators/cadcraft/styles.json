@@ -1,0 +1,85 @@
+[
+  {
+    "feature": "unused linetype",
+    "fields": [
+      "ZEV_DASH.description",
+      "dash_pattern"
+    ],
+    "commands": [
+      {
+        "command": "linetype",
+        "params": {
+          "text": "*ZEV_DASH,ZEV pattern\nA,0.5,-0.5\n",
+          "load": "ZEV_DASH"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "unused text style",
+    "fields": [
+      "ZEV_TEXT.font",
+      "ZEV_TEXT.height",
+      "ZEV_TEXT.width",
+      "style_usage"
+    ],
+    "commands": [
+      {
+        "command": "style",
+        "params": {
+          "name": "ZEV_TEXT",
+          "font": "txt",
+          "height": 2.5,
+          "widthFactor": 0.8,
+          "current": false
+        }
+      }
+    ]
+  },
+  {
+    "feature": "unused dimension style",
+    "fields": [
+      "ZEV_DIM.dimscale",
+      "ZEV_DIM.dimasz"
+    ],
+    "commands": [
+      {
+        "command": "dimstyle",
+        "params": {
+          "name": "ZEV_DIM",
+          "current": false,
+          "dimscale": 2.0,
+          "dimasz": 3.0
+        }
+      }
+    ]
+  },
+  {
+    "feature": "unused text-bearing linetype",
+    "fields": [
+      "complex.text",
+      "complex.style",
+      "complex.scale",
+      "complex.rotation",
+      "complex.xoffset",
+      "complex.yoffset",
+      "complex.element_type"
+    ],
+    "commands": [
+      {
+        "command": "style",
+        "params": {
+          "name": "ZEV_TEXT",
+          "font": "txt"
+        }
+      },
+      {
+        "command": "linetype",
+        "params": {
+          "text": "*ZEV_TEXT_PATTERN,Synthetic\nA,0.5,[\"ZEV\",ZEV_TEXT,S=0.1,R=0,X=0,Y=0],-0.5\n",
+          "load": "ZEV_TEXT_PATTERN"
+        }
+      }
+    ]
+  }
+]

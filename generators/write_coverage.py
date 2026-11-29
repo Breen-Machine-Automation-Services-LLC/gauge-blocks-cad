@@ -14,6 +14,22 @@ def coverage_display(status):
 ORDER = ['wanted', 'planned', 'partial', 'covered', 'blocked']
 
 
+def current_gaps(root, gaps):
+    """Omit saved capability gaps when the declared output becomes writable."""
+    from checker.scoring import writable
+    kept = {}
+    for key, reason in gaps.items():
+        pair, rel = key.split('|', 1)
+        path = Path(rel)
+        version, encoding = path.stem.rsplit('_', 2)[-2:]
+        # DWG names retain the source encoding; their output encoding is binary.
+        if path.suffix.lower() == '.dwg':
+            encoding = 'binary'
+        if not writable(root, pair.split('__')[1], path.suffix[1:].upper(), version, encoding):
+            kept[key] = reason
+    return kept
+
+
 def main(output=None, page_path=None):
     intents = [json.loads(p.read_text()) for p in sorted((R / 'intent').glob('*.json')) if not p.name.endswith('.schema.json')]
     if page_path is None:
@@ -45,7 +61,7 @@ def main(output=None, page_path=None):
             text += f"| [{i['intent_id']}](intent/{i['intent_id']}.json) | {i['title']} | {coverage_display(s)} | {n} | {'; '.join(summaries[i['intent_id']][1])} |\n"
     files = collections.Counter(); formats = collections.defaultdict(set)
     for folder in ('native', 'cross'):
-        for sc in sorted((R / folder).rglob('*.json')):
+        for sc in sorted((R / folder).rglob('*.provenance.json')):
             m = json.loads(sc.read_text()); where = sc.relative_to(R).parts[:2]
             key = '/'.join(where[:2]) if folder == 'cross' else 'native/' + where[1]
             files[key] += 1; formats[key].add(f"{m['format']} {m['encoding']}" if m['format'] == 'DXF' else 'DWG')
@@ -80,6 +96,7 @@ def main(output=None, page_path=None):
             state = 'capability gap' if row.get('gap') else 'refused'
             text += f'| {program} | {path} | {field or "open"} | {state} | {str(reason).replace("|", "&#124;").replace(chr(10), " ")} |\n'
     nr = json.loads((R / 'results/cross_not_run.json').read_text()) if (R / 'results/cross_not_run.json').exists() else {}
+    nr = current_gaps(R, nr)
     if nr:
         text += '\n## Not run: the re-saver cannot write the requested format\n\nCapability gaps, recorded in `results/cross_not_run.json`; they are not failed rows.\n\n| Pair | Outputs not run | Reasons |\n| --- | ---: | --- |\n'
         by = collections.defaultdict(list)

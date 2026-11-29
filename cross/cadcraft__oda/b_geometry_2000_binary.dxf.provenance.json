@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_b_geometry",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DXF",
+  "version": "2000",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "e92b5f732c6b5ec782cae0ffdd0238727aba93e0acee4e67f307df07038215ae"
+  },
+  "content_digest": "94da81ea91471ad4a6ef7c73b952373110db8bf04554db3892ee05cc4d7e83d5",
+  "ezdxf_based": false
+}

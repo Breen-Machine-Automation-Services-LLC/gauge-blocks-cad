@@ -4,6 +4,7 @@ import hashlib
 import json
 import ezdxf
 from checker.core import applicable_fields
+from programs.outcomes import is_hang
 
 ENGINES = {'autocad': 'autocad', 'ezdxf': 'ezdxf', 'oda': 'oda-teigha', 'bricscad': 'oda-teigha', 'cadcraft': 'cadcraft'}
 
@@ -47,6 +48,7 @@ def load_rows(path):
 ORCHESTRATION_MODULES = {
     'summarize_cross.py': 'Summarizes measured cross-program results.',
     'write_coverage.py': 'Builds coverage reports from intents and measurements.',
+    'readme_tables.py': 'Builds documentation tables from measured results.',
 }
 
 def native_input(root, intent_id, program='ezdxf', script=None, lsp=None, versions=None):
@@ -54,11 +56,14 @@ def native_input(root, intent_id, program='ezdxf', script=None, lsp=None, versio
     from programs.adapters import VERSIONS
     ip = root / 'intent' / (intent_id + '.json')
     intent = scoring_intent(json.loads(ip.read_text()))
-    if program in ('autocad', 'bricscad'):
-        sources = b''.join(p.read_bytes() for p in (script, *lsp))
+    if program in ('autocad', 'bricscad', 'cadcraft'):
+        authoring = (root / 'generators' / ('authoring_' + program + '.py'),
+                     root / 'generators/authoring_common.py', *lsp,
+                     root / 'native/ezdxf/J_img.png')
+        sources = b''.join(p.read_bytes() for p in authoring)
     else:
         sources = b''.join(p.read_bytes() for p in sorted((root / 'generators').glob('*.py'))
-                           if not p.name.startswith('run_') and p.name not in ORCHESTRATION_MODULES)
+                           if not p.name.startswith(('run_', 'authoring_', 'restamp_')) and p.name not in ORCHESTRATION_MODULES)
     cases = [(v, e) for v in (VERSIONS if versions is None else versions)
              if not (v == 'R12' and intent_id == 'background_plots')
              for e in (['ASCII'] if v == 'R12' else ['ASCII', 'binary'])]
@@ -126,7 +131,7 @@ def native_plan(jobs, root, force, build, result, current_fn):
 
 def refusal_current(rows, input_digest, build):
     """A completed refusal remains valid for the same drawing input and writer."""
-    return bool(rows) and all(r.get('status') == 'refused'
+    return bool(rows) and all(not is_hang(r) and r.get('status') == 'refused'
                              and r.get('attempt_input_digest') == input_digest
                              and r.get('attempt_build') == build for r in rows)
 

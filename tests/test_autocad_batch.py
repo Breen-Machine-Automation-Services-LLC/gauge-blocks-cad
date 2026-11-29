@@ -66,7 +66,8 @@ def test_adapter_outcomes(tmp_path, monkeypatch):
         jobs.append((src,tmp_path/f'd{i}.dxf','DXF','2018','ASCII'))
     def fake(tasks, work, tag):
         result={}
-        for i,(src,outs) in enumerate(tasks):
+        for src,outs in tasks:
+            i=int(Path(src).stem.removeprefix("i"))
             out=outs[0][0]
             if i==0: Path(out).write_text('output')
             result[src]={'open': 'err:bad' if i==1 else 'ok','hang':i==2,'saves':{out:'OK' if i==0 else 'SAVE-MISSING'}}

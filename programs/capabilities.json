@@ -350,7 +350,8 @@
     ],
     "formats": {
       "DXF": [
-        "ASCII"
+        "ASCII",
+        "binary"
       ],
       "DWG": [
         "binary"
@@ -414,6 +415,36 @@
       ],
       [
         "DWG",
+        "2018",
+        "binary"
+      ],
+      [
+        "DXF",
+        "2000",
+        "binary"
+      ],
+      [
+        "DXF",
+        "2004",
+        "binary"
+      ],
+      [
+        "DXF",
+        "2007",
+        "binary"
+      ],
+      [
+        "DXF",
+        "2010",
+        "binary"
+      ],
+      [
+        "DXF",
+        "2013",
+        "binary"
+      ],
+      [
+        "DXF",
         "2018",
         "binary"
       ]

@@ -1,0 +1,15 @@
+{
+  "intent_id": "future_k_regions_solids",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DXF",
+  "version": "2018",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "17ed1185c5c2e06e6ddef485d418012cec8c1e709096cf9531f24d33c8c4590b"
+  },
+  "content_digest": "28805563656d5efd0c3971e855c041b1800e697f0da0f98b17f2cb7d68a21b0c",
+  "ezdxf_based": false
+}

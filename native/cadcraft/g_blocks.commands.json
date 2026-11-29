@@ -1,0 +1,713 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"feature_g_blocks\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "F100_block_basepoint",
+    "command": "layer.new",
+    "params": {
+      "name": "F100_block_basepoint",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F100_block_basepoint",
+    "command": "attdef",
+    "params": {
+      "tag": "ZEV_TAG",
+      "default": "ZEV_VALUE",
+      "at": [
+        0,
+        0
+      ]
+    },
+    "response": {
+      "handle": "100"
+    }
+  },
+  {
+    "feature": "F100_block_basepoint",
+    "command": "block",
+    "params": {
+      "name": "G_BASEOFF",
+      "base": [
+        0,
+        0
+      ],
+      "handles": [
+        "100"
+      ],
+      "keep": "delete"
+    },
+    "response": {
+      "block": "G_BASEOFF",
+      "insert": null
+    }
+  },
+  {
+    "feature": "F100_block_basepoint",
+    "command": "insert",
+    "params": {
+      "name": "G_BASEOFF",
+      "at": [
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "rotation": 0,
+      "attribs": {
+        "ZEV_TAG": "ZEV_VALUE"
+      }
+    },
+    "response": {
+      "handle": "102"
+    }
+  },
+  {
+    "feature": "F101_nested_inner",
+    "command": "layer.new",
+    "params": {
+      "name": "F101_nested_inner",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F101_nested_inner",
+    "command": "circle",
+    "params": {
+      "center": [
+        0,
+        0
+      ],
+      "radius": 3
+    },
+    "response": {
+      "handle": "103"
+    }
+  },
+  {
+    "feature": "F101_nested_inner",
+    "command": "block",
+    "params": {
+      "name": "INNER",
+      "base": [
+        0,
+        0
+      ],
+      "handles": [
+        "103"
+      ],
+      "keep": "convert"
+    },
+    "response": {
+      "block": "INNER",
+      "insert": "105"
+    }
+  },
+  {
+    "feature": "F101_nested_outer",
+    "command": "layer.new",
+    "params": {
+      "name": "F101_nested_outer",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F101_nested_outer",
+    "command": "attdef",
+    "params": {
+      "tag": "ZEV_TAG",
+      "default": "ZEV_VALUE",
+      "at": [
+        0,
+        0
+      ]
+    },
+    "response": {
+      "handle": "106"
+    }
+  },
+  {
+    "feature": "F101_nested_outer",
+    "command": "block",
+    "params": {
+      "name": "G_OUTER",
+      "base": [
+        0,
+        0
+      ],
+      "handles": [
+        "106"
+      ],
+      "keep": "delete"
+    },
+    "response": {
+      "block": "G_OUTER",
+      "insert": null
+    }
+  },
+  {
+    "feature": "F101_nested_outer",
+    "command": "insert",
+    "params": {
+      "name": "G_OUTER",
+      "at": [
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "rotation": 0,
+      "attribs": {
+        "ZEV_TAG": "ZEV_VALUE"
+      }
+    },
+    "response": {
+      "handle": "108"
+    }
+  },
+  {
+    "feature": "F102_insert_rotated",
+    "command": "layer.new",
+    "params": {
+      "name": "F102_insert_rotated",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F102_insert_rotated",
+    "command": "attdef",
+    "params": {
+      "tag": "ZEV_TAG",
+      "default": "ZEV_VALUE",
+      "at": [
+        0,
+        0
+      ]
+    },
+    "response": {
+      "handle": "109"
+    }
+  },
+  {
+    "feature": "F102_insert_rotated",
+    "command": "block",
+    "params": {
+      "name": "CC_F102_insert_rotated",
+      "base": [
+        0,
+        0
+      ],
+      "handles": [
+        "109"
+      ],
+      "keep": "delete"
+    },
+    "response": {
+      "block": "CC_F102_insert_rotated",
+      "insert": null
+    }
+  },
+  {
+    "feature": "F102_insert_rotated",
+    "command": "insert",
+    "params": {
+      "name": "CC_F102_insert_rotated",
+      "at": [
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "rotation": 30,
+      "attribs": {
+        "ZEV_TAG": "ZEV_VALUE"
+      }
+    },
+    "response": {
+      "handle": "10B"
+    }
+  },
+  {
+    "feature": "F103_insert_mirrored",
+    "command": "layer.new",
+    "params": {
+      "name": "F103_insert_mirrored",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F103_insert_mirrored",
+    "command": "attdef",
+    "params": {
+      "tag": "ZEV_TAG",
+      "default": "ZEV_VALUE",
+      "at": [
+        0,
+        0
+      ]
+    },
+    "response": {
+      "handle": "10C"
+    }
+  },
+  {
+    "feature": "F103_insert_mirrored",
+    "command": "block",
+    "params": {
+      "name": "CC_F103_insert_mirrored",
+      "base": [
+        0,
+        0
+      ],
+      "handles": [
+        "10C"
+      ],
+      "keep": "delete"
+    },
+    "response": {
+      "block": "CC_F103_insert_mirrored",
+      "insert": null
+    }
+  },
+  {
+    "feature": "F103_insert_mirrored",
+    "command": "insert",
+    "params": {
+      "name": "CC_F103_insert_mirrored",
+      "at": [
+        0,
+        0
+      ],
+      "scale": [
+        -1,
+        1
+      ],
+      "rotation": 0,
+      "attribs": {
+        "ZEV_TAG": "ZEV_VALUE"
+      }
+    },
+    "response": {
+      "handle": "10E"
+    }
+  },
+  {
+    "feature": "F104_insert_nonuniform",
+    "command": "layer.new",
+    "params": {
+      "name": "F104_insert_nonuniform",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F104_insert_nonuniform",
+    "command": "attdef",
+    "params": {
+      "tag": "ZEV_TAG",
+      "default": "ZEV_VALUE",
+      "at": [
+        0,
+        0
+      ]
+    },
+    "response": {
+      "handle": "10F"
+    }
+  },
+  {
+    "feature": "F104_insert_nonuniform",
+    "command": "block",
+    "params": {
+      "name": "CC_F104_insert_nonuniform",
+      "base": [
+        0,
+        0
+      ],
+      "handles": [
+        "10F"
+      ],
+      "keep": "delete"
+    },
+    "response": {
+      "block": "CC_F104_insert_nonuniform",
+      "insert": null
+    }
+  },
+  {
+    "feature": "F104_insert_nonuniform",
+    "command": "insert",
+    "params": {
+      "name": "CC_F104_insert_nonuniform",
+      "at": [
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.5
+      ],
+      "rotation": 0,
+      "attribs": {
+        "ZEV_TAG": "ZEV_VALUE"
+      }
+    },
+    "response": {
+      "handle": "111"
+    }
+  },
+  {
+    "feature": "F105_insert_minsert",
+    "command": "layer.new",
+    "params": {
+      "name": "F105_insert_minsert",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F105_insert_minsert",
+    "command": "attdef",
+    "params": {
+      "tag": "ZEV_TAG",
+      "default": "ZEV_VALUE",
+      "at": [
+        0,
+        0
+      ]
+    },
+    "response": {
+      "handle": "112"
+    }
+  },
+  {
+    "feature": "F105_insert_minsert",
+    "command": "block",
+    "params": {
+      "name": "CC_F105_insert_minsert",
+      "base": [
+        0,
+        0
+      ],
+      "handles": [
+        "112"
+      ],
+      "keep": "delete"
+    },
+    "response": {
+      "block": "CC_F105_insert_minsert",
+      "insert": null
+    }
+  },
+  {
+    "feature": "F105_insert_minsert",
+    "command": "minsert",
+    "params": {
+      "name": "CC_F105_insert_minsert",
+      "at": [
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "rotation": 0,
+      "attribs": {
+        "ZEV_TAG": "ZEV_VALUE"
+      },
+      "rows": 2,
+      "columns": 3,
+      "rowSpacing": 10,
+      "columnSpacing": 10
+    },
+    "response": {
+      "handle": "114"
+    }
+  },
+  {
+    "feature": "F106_unused_block",
+    "command": "layer.new",
+    "params": {
+      "name": "F106_unused_block",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F106_unused_block",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"CIRCLE\") (8 . \"F106_unused_block\") (10 0 0 0) (40 . 2)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"CIRCLE\") (8 . \"F106_unused_block\") (10 0 0 0) (40 . 2))"
+    }
+  },
+  {
+    "feature": "F107_wipeout_in_block",
+    "command": "layer.new",
+    "params": {
+      "name": "F107_wipeout_in_block",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F107_wipeout_in_block",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"WIPEOUT\") (8 . \"F107_wipeout_in_block\")))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"WIPEOUT\") (8 . \"F107_wipeout_in_block\"))"
+    }
+  },
+  {
+    "feature": "F108_wipeout_block_text",
+    "command": "layer.new",
+    "params": {
+      "name": "F108_wipeout_block_text",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F108_wipeout_block_text",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"TEXT\") (8 . \"F108_wipeout_block_text\") (10 0 0 0) (1 . \"OVER WIPE\") (40 . 2.5) (11 30 0 0)))"
+    },
+    "response": {
+      "output": [],
+      "value": "((0 . \"TEXT\") (8 . \"F108_wipeout_block_text\") (10 0 0 0) (1 . \"OVER WIPE\") (40 . 2.5) (11 30 0 0))"
+    }
+  },
+  {
+    "feature": "F109_wipeout_model",
+    "command": "layer.new",
+    "params": {
+      "name": "F109_wipeout_model",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F109_wipeout_model",
+    "command": "wipeout",
+    "params": {
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          10
+        ]
+      ]
+    },
+    "response": {
+      "handle": "118"
+    }
+  },
+  {
+    "feature": "F110_none_arrowhead",
+    "command": "layer.new",
+    "params": {
+      "name": "F110_none_arrowhead",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F110_none_arrowhead",
+    "command": "dimstyle",
+    "params": {
+      "name": "NONE_ARROW",
+      "DIMBLK": "_NONE",
+      "current": true
+    },
+    "response": {
+      "current": "NONE_ARROW",
+      "styles": [
+        "Standard",
+        "NONE_ARROW"
+      ]
+    }
+  },
+  {
+    "feature": "F110_none_arrowhead",
+    "command": "dimlinear",
+    "params": {
+      "p1": [
+        0,
+        0
+      ],
+      "p2": [
+        10,
+        0
+      ],
+      "at": [
+        0,
+        5
+      ]
+    },
+    "response": {
+      "handle": "119"
+    }
+  },
+  {
+    "feature": "F111_anonymous_block",
+    "command": "layer.new",
+    "params": {
+      "name": "F111_anonymous_block",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F111_anonymous_block",
+    "command": "circle",
+    "params": {
+      "center": [
+        0,
+        0
+      ],
+      "radius": 3
+    },
+    "response": {
+      "handle": "11A"
+    }
+  },
+  {
+    "feature": "F111_anonymous_block",
+    "command": "block",
+    "params": {
+      "name": "*U77",
+      "base": [
+        0,
+        0
+      ],
+      "handles": [
+        "11A"
+      ],
+      "keep": "delete"
+    },
+    "response": {
+      "error": "invalid parameters for `block`: invalid block name"
+    }
+  },
+  {
+    "feature": "F111_anonymous_block",
+    "command": "insert",
+    "params": {
+      "name": "*U77",
+      "at": [
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "rotation": 0,
+      "attribs": {
+        "ZEV_TAG": "ZEV_VALUE"
+      }
+    },
+    "response": {
+      "error": "Block \"U77\" not found."
+    }
+  },
+  {
+    "feature": "F112_blockdefs_marker",
+    "command": "layer.new",
+    "params": {
+      "name": "F112_blockdefs_marker",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F112_blockdefs_marker",
+    "command": "circle",
+    "params": {
+      "center": [
+        0,
+        0
+      ],
+      "radius": 3
+    },
+    "response": {
+      "handle": "11B"
+    }
+  },
+  {
+    "feature": "F112_blockdefs_marker",
+    "command": "block",
+    "params": {
+      "name": "UNUSED",
+      "base": [
+        0,
+        0
+      ],
+      "handles": [
+        "11B"
+      ],
+      "keep": "delete"
+    },
+    "response": {
+      "block": "UNUSED",
+      "insert": null
+    }
+  },
+  {
+    "feature": "F112_blockdefs_marker",
+    "command": "point",
+    "params": {
+      "at": [
+        0,
+        0
+      ]
+    },
+    "response": {
+      "handles": [
+        "11D"
+      ]
+    }
+  }
+]

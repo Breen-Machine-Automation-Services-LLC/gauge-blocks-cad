@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_i_dictionaries",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DXF",
+  "version": "2018",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "344c9072ebbac91cc1ea80415f4a4c6e4a4363af96b8ee92e9618a87959e05bf"
+  },
+  "content_digest": "3ba7429290c0acc3366fd919a5d058e6cc9256049bb4b8f71959ad9909ffd7b8",
+  "ezdxf_based": false
+}

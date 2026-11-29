@@ -36,6 +36,8 @@ class MCP:
         self.n = 0
         try:
             self.rpc('initialize', {'protocolVersion': '2025-06-18', 'clientInfo': {'name': 'zev-batch', 'version': '1'}, 'capabilities': {}})
+            from programs.cadcraft_capabilities import validate_saveas
+            validate_saveas(self.call('list_commands'))
         except Exception as ex:
             self.close()
             raise HarnessError(f'MCP server failed to start: {ex}') from ex

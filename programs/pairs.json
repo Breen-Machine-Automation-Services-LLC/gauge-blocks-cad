@@ -53,5 +53,20 @@
     "writer": "autocad",
     "resaver": "bricscad",
     "sources": "native/autocad"
+  },
+  {
+    "writer": "cadcraft",
+    "resaver": "oda",
+    "sources": "native/cadcraft"
+  },
+  {
+    "writer": "cadcraft",
+    "resaver": "bricscad",
+    "sources": "native/cadcraft"
+  },
+  {
+    "writer": "cadcraft",
+    "resaver": "autocad",
+    "sources": "native/cadcraft"
   }
 ]

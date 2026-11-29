@@ -1,0 +1,64 @@
+[
+  {
+    "feature": "registered application",
+    "fields": [
+      "ZEV_APP.name"
+    ],
+    "commands": [
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(regapp \"ZEV_APP\")"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "extended data",
+    "fields": [
+      "xdata"
+    ],
+    "commands": [
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(progn (regapp \"ZEV_APP\") (entmake '((0 . \"LINE\") (10 0 0 0) (11 10 0 0) (-3 (\"ZEV_APP\" (1000 . \"ZEV_DATA\") (1040 . 12.5))))))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "extension dictionary with XRECORD",
+    "fields": [
+      "xrecord"
+    ],
+    "commands": [
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmakex '((0 . \"DICTIONARYVAR\") (1 . \"ZEV_VAR_VALUE\")))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "DICTIONARYVAR",
+    "fields": [
+      "dictionaryvar"
+    ],
+    "commands": [
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DICTIONARYVAR\") (100 . \"DictionaryVariables\") (280 . 0) (1 . \"ZEV_VAR_VALUE\")))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(dictadd (namedobjdict) \"ZEV_VAR\" (entlast))"
+        }
+      }
+    ]
+  }
+]

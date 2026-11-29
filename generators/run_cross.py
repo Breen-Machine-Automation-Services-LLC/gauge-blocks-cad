@@ -2,7 +2,7 @@
 the same format and version, with a sidecar and checker rows per output.
 
 Pairs and source folders are declared in programs/pairs.json. ezdxf sources also produce DWG.
-Binary DXF is written by BricsCAD and ODA only. A request the re-saver cannot write is recorded in
+Binary DXF is written by BricsCAD, ODA, CADCraft, and AutoCAD LT. A request the re-saver cannot write is recorded in
 results/cross_not_run.json (a capability gap), never as a failed row. DWG outputs are read through a configured
 converter: ODA reads BricsCAD- and CADCraft-written DWG, BricsCAD reads ODA-written DWG. Rows go to
 results/cross_<writer>__<resaver>_checks.json after every chunk, and a finished output is skipped on rerun.
@@ -14,6 +14,7 @@ R = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(R))
 import ezdxf
 from checker.scoring import annotate, current, reading_current
 from checker.core import encoding_intent, digest, compare
+from programs.folder_lock import cross_run, cross_sources
 from programs import privacy
 from programs import adapters
 from programs.adapters import VERSIONS, workdir
@@ -120,11 +121,20 @@ def main():
     limit, budget = args.limit, args.budget
     pairs = args.pairs or list(PAIRS)
     t0 = time.time()
-    for pair in pairs:
-        if run_pair(pair, limit, t0, budget):
-            return
+    with cross_sources(R, pairs, PAIRS):
+        for pair in pairs:
+            if run_pair(pair, limit, t0, budget):
+                return
 
 
+def remove_refused_output(dest, rows, retain_unreadable=False):
+    """Published refusals keep no drawing or provenance from an earlier attempt."""
+    if not retain_unreadable and rows and all(row.get('status') == 'refused' for row in rows):
+        dest.unlink(missing_ok=True)
+        dest.with_suffix(dest.suffix + '.provenance.json').unlink(missing_ok=True)
+
+
+@cross_run
 def run_pair(pair, limit=None, t0=0, budget=None, intent=None, reader_name=None, retain_unreadable=False, force=False, root=None, source_root=None, resaver=None, reader=None):
     from checker.scoring import record_score, stamp_refusal, writable
     root=R if root is None else Path(root)
@@ -167,6 +177,7 @@ def run_pair(pair, limit=None, t0=0, budget=None, intent=None, reader_name=None,
             for row in rows:row.update(file=rel,converter=converter,self_read=(fmt=='DWG' and reader.name==resaver.name))
         stamp_refusal(rows,side['content_digest'],resaver.build)
         annotate(rows,root,side['intent_id'],resaver_name,'ezdxf' if fmt=='DXF' else (reader_name or READER[resaver_name]))
+        remove_refused_output(dest, rows, retain_unreadable)
         rows_by_file[rel]=rows
         record_score(rows,root,side['intent_id'],checks_path,rel,f'ezdxf {ezdxf.__version__}',converter)
     if rescore:
@@ -256,7 +267,8 @@ def run_pair(pair, limit=None, t0=0, budget=None, intent=None, reader_name=None,
         finally:
             shutil.rmtree(stage, ignore_errors=True)
         for src, dest, fmt, version, enc, side in chunk:
-            rel=dest.relative_to(root).as_posix();rows=rows_by_file[rel]
+            rel=dest.relative_to(root).as_posix();rows=rows_by_file.get(rel, [])
+            remove_refused_output(dest, rows, retain_unreadable)
             if rows:
                 stamp_refusal(rows,side['content_digest'],resaver.build)
                 record_score(rows,root,rows[0]['intent_id'],checks_path,rel)

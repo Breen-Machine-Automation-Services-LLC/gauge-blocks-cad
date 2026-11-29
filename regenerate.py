@@ -19,6 +19,10 @@ def publish(temp,dest,meta,force=False,doc=None):
   dest.parent.mkdir(parents=True,exist_ok=True);temp.replace(dest)
  if getattr(doc, 'filename', None) and Path(doc.filename) == temp: doc.filename=str(dest)
  if old!=meta:write_json(sc,meta)
+from contextlib import ExitStack
+from programs.folder_lock import native_run, folder_lock
+
+@native_run('ezdxf')
 def run_case(case, cross=True, force=False, root=None, action=None):
  root=ROOT if root is None else Path(root)
  intent,topic,version,encoding,input_digest=case;ez=Ezdxf();oda=Oda();rows=[]
@@ -73,6 +77,7 @@ def plan(intent_id=None, force=False, root=None):
  root=ROOT if root is None else Path(root)
  return native_plan(_jobs(intent_id,root),root,force,Ezdxf.build,root/'results/checks.json',current)
 
+@native_run('ezdxf')
 def run_native(intent_id=None, force=False, root=None):
  from checker.scoring import record_score
  root=ROOT if root is None else Path(root)
@@ -99,7 +104,7 @@ def run_native(intent_id=None, force=False, root=None):
 
 def main():
  import argparse
- from generators import run_features,run_bricscad,run_autocad,run_cross
+ from generators import run_features,run_bricscad,run_autocad,run_cadcraft,run_cross
  parser=argparse.ArgumentParser(description=__doc__)
  parser.add_argument('--intent')
  parser.add_argument('--pairs')
@@ -107,6 +112,7 @@ def main():
  parser.add_argument('--force',action='store_true')
  parser.add_argument('--with-bricscad',action='store_true',help='Author all selected native BricsCAD topics from generators/autolisp and enable BricsCAD re-saves')
  parser.add_argument('--with-autocad',action='store_true')
+ parser.add_argument('--with-cadcraft',action='store_true',help='Author native CADCraft topics and enable CADCraft re-saves of its natives')
  args=parser.parse_args()
  pairs=args.pairs.split(',') if args.pairs else list(run_cross.PAIRS)
  if any(p not in run_cross.PAIRS for p in pairs):parser.error('Unknown declared pair')
@@ -119,8 +125,9 @@ def main():
  if args.intent and not (args.intent in run_bricscad.TOPICS.values() or args.intent in run_autocad.TOPICS.values() or args.intent in {'feature_'+t for t in run_features.TOPICS} or any(j[0]==args.intent for j in _jobs(args.intent,ROOT))):
   parser.error('Intent has no native generator')
  native_ezdxf=not args.pairs or any(p.startswith('ezdxf__') for p in pairs)
+ native_cadcraft=args.with_cadcraft or (bool(args.pairs) and any(p.startswith('cadcraft__') for p in pairs))
  native_bricscad=(args.with_bricscad and not args.pairs) or (bool(args.pairs) and any(p.startswith('bricscad__') for p in pairs))
- pairs=[p for p in pairs if (args.with_bricscad or p.split('__')[1]!='bricscad') and (args.with_autocad or p.split('__')[1]!='autocad')]
+ pairs=[p for p in pairs if (native_cadcraft or not p.startswith('cadcraft__')) and (args.with_bricscad or p.split('__')[1]!='bricscad') and (args.with_autocad or p.split('__')[1]!='autocad')]
  reader=None
  if args.dry_run:
   def report(label,plans):
@@ -130,21 +137,28 @@ def main():
     for rel in combined[kind]:print(f'  {kind}: {rel}')
   if native_ezdxf:report('native',[plan(args.intent,force=args.force,root=ROOT),run_features.plan(args.intent,force=args.force,root=ROOT)])
   if args.with_autocad:report('native autocad',[run_autocad.plan(args.intent,force=args.force,root=ROOT)])
+  if native_cadcraft:report('native cadcraft',[run_cadcraft.plan(args.intent,force=args.force,root=ROOT)])
   if native_bricscad:report('native bricscad',[run_bricscad.plan(args.intent,force=args.force,root=ROOT)])
   for pair in pairs:report(pair,[run_cross.plan(pair,intent_id=args.intent,force=args.force,root=ROOT,reader_name=reader)])
   return
- if native_ezdxf and (not args.intent or args.intent.startswith('background_')):run_native(args.intent,force=args.force,root=ROOT)
- if native_ezdxf and (not args.intent or args.intent.startswith('feature_')):run_features.main(args.intent,force=args.force,root=ROOT)
- if native_bricscad and (not args.intent or args.intent in run_bricscad.TOPICS.values()):run_bricscad.main(args.intent,force=args.force,root=ROOT)
- if args.with_autocad:run_autocad.main(args.intent,force=args.force,root=ROOT)
- for pair in pairs:run_cross.run_pair(pair,intent=args.intent,reader_name=reader,force=args.force,root=ROOT)
- if not args.intent and not args.pairs:
-  barriers=load_rows(ROOT/'results/barriers.json')
-  write_json(ROOT/'results/barriers.json',barriers)
-  rows=load_rows(ROOT/'results/checks.json');audits=load_rows(ROOT/'results/audits.json')
-  from checker.derived import rebuild
-  rebuild()
-  from intent.validate import main as validate
-  validate()
-  print(json.dumps(dict(files=len(audits),fields=len(rows),statuses={s:sum(r['status']==s for r in rows) for s in ('same','differs','absent')},barriers=barriers)))
+ with ExitStack() as locks:
+  for writer, selected in [('ezdxf', native_ezdxf), ('autocad', args.with_autocad),
+                           ('bricscad', native_bricscad), ('cadcraft', native_cadcraft)]:
+   if selected:locks.enter_context(folder_lock(ROOT/'native'/writer))
+  if native_ezdxf and (not args.intent or args.intent.startswith('background_')):run_native(args.intent,force=args.force,root=ROOT)
+  if native_ezdxf and (not args.intent or args.intent.startswith('feature_')):run_features.main(args.intent,force=args.force,root=ROOT)
+  if native_bricscad and (not args.intent or args.intent in run_bricscad.TOPICS.values()):run_bricscad.main(args.intent,force=args.force,root=ROOT)
+  if native_cadcraft:run_cadcraft.main(args.intent,force=args.force,root=ROOT)
+  if args.with_autocad:run_autocad.main(args.intent,force=args.force,root=ROOT)
+  for pair in pairs:run_cross.run_pair(pair,intent=args.intent,reader_name=reader,force=args.force,root=ROOT)
+  if not args.intent and not args.pairs:
+   barriers=load_rows(ROOT/'results/barriers.json')
+   write_json(ROOT/'results/barriers.json',barriers)
+   rows=load_rows(ROOT/'results/checks.json');audits=load_rows(ROOT/'results/audits.json')
+   from checker.derived import rebuild
+   rebuild()
+   from intent.validate import main as validate
+   validate()
+   print(json.dumps(dict(files=len(audits),fields=len(rows),statuses={s:sum(r['status']==s for r in rows) for s in ('same','differs','absent')},barriers=barriers)))
+
 if __name__=='__main__':main()

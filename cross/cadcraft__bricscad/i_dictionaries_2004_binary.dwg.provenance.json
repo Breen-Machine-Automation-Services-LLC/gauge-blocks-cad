@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_i_dictionaries",
+  "representation_id": "reference_1",
+  "program": "bricscad",
+  "build": "26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+  "format": "DWG",
+  "version": "2004",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "b9347b222d8f9f3d02e71f68c5041efae46ef9d2633f7014f63b7be4433c4a5d"
+  },
+  "content_digest": "c480dc6321d027823999d63f47371c85498399ee903f3055f2e63e871c27d46e",
+  "ezdxf_based": false,
+  "digest_reader": "oda 27.1.0.143450"
+}

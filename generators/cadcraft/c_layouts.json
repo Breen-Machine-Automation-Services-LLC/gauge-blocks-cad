@@ -1,0 +1,144 @@
+[
+  {
+    "feature": "F40_model_marker",
+    "fields": [
+      "F40_model_marker.radius",
+      "F40_model_marker.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F40_model_marker",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"CIRCLE\") (8 . \"F40_model_marker\") (10 0 0 0) (40 . 20)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F41_LayoutA",
+    "fields": [
+      "F41_LayoutA.view_height"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F41_LayoutA",
+          "current": true
+        }
+      },
+      {
+        "command": "layout.new",
+        "params": {
+          "name": "F41_LayoutA",
+          "viewport": false
+        }
+      },
+      {
+        "command": "layout.set",
+        "params": {
+          "name": "F41_LayoutA"
+        }
+      },
+      {
+        "command": "mview",
+        "params": {
+          "p1": [
+            0,
+            0
+          ],
+          "p2": [
+            20,
+            20
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "properties.set",
+        "params": {
+          "handles": [
+            "$h0"
+          ],
+          "layer": "F41_LayoutA"
+        }
+      },
+      {
+        "command": "viewport.set",
+        "params": {
+          "handle": "$h0",
+          "viewHeight": 60
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F42_LayoutB",
+    "fields": [
+      "F42_LayoutB.view_height"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F42_LayoutB",
+          "current": true
+        }
+      },
+      {
+        "command": "layout.new",
+        "params": {
+          "name": "F42_LayoutB",
+          "viewport": false
+        }
+      },
+      {
+        "command": "layout.set",
+        "params": {
+          "name": "F42_LayoutB"
+        }
+      },
+      {
+        "command": "mview",
+        "params": {
+          "p1": [
+            0,
+            0
+          ],
+          "p2": [
+            20,
+            20
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "properties.set",
+        "params": {
+          "handles": [
+            "$h0"
+          ],
+          "layer": "F42_LayoutB"
+        }
+      },
+      {
+        "command": "viewport.set",
+        "params": {
+          "handle": "$h0",
+          "viewHeight": 60
+        }
+      }
+    ]
+  }
+]

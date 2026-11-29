@@ -1,0 +1,116 @@
+[
+  {
+    "feature": "F180_proxy_entity",
+    "fields": [
+      "F180_proxy_entity.layer",
+      "F180_proxy_entity.opaque_values"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F180_proxy_entity",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"SYNTH_WIDGET\") (8 . \"F180_proxy_entity\")))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "properties.set",
+        "params": {
+          "handles": [
+            "$h0"
+          ],
+          "opaque_values": [
+            [
+              90,
+              7
+            ],
+            [
+              40,
+              2.5
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F181_proxy_entity_b",
+    "fields": [
+      "F181_proxy_entity_b.layer",
+      "F181_proxy_entity_b.opaque_values"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F181_proxy_entity_b",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"SYNTH_GADGET\") (8 . \"F181_proxy_entity_b\")))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "properties.set",
+        "params": {
+          "handles": [
+            "$h0"
+          ],
+          "opaque_values": [
+            [
+              90,
+              7
+            ],
+            [
+              40,
+              2.5
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F182_proxy_object_marker",
+    "fields": [
+      "F182_proxy_object_marker.layer",
+      "SYNTH_OBJ_REF.opaque_values"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F182_proxy_object_marker",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"SYNTH_OBJECT\") (90 . 3) (40 . 1.25)))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(dictadd (namedobjdict) \"SYNTH_OBJ_REF\" (entlast))"
+        }
+      }
+    ]
+  }
+]

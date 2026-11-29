@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_j_raster",
+  "representation_id": "reference_1",
+  "program": "autocad",
+  "build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
+  "format": "DWG",
+  "version": "2000",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "5ed13a11e0beba590cfca13806ce8380c369fe8843a21b95c476faacb3a426e4"
+  },
+  "content_digest": "684ef052ef1bf6e335b2b02777f0b7cf93d779f53f4750b2d015e03f605ac34e",
+  "ezdxf_based": false,
+  "digest_reader": "oda 27.1.0.143450"
+}

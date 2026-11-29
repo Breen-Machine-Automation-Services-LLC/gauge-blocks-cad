@@ -1,0 +1,149 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"background_plots\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "named page setup",
+    "command": "pagesetup",
+    "params": {
+      "name": "ZEV_SETUP",
+      "width": 210,
+      "height": 297,
+      "plotStyleTable": "None"
+    },
+    "response": {
+      "error": "invalid parameters for `pagesetup`: pass `layout` (model-space page setups are not stored yet)"
+    }
+  },
+  {
+    "feature": "named page setup",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "named page setup",
+    "command": "lisp",
+    "params": {
+      "code": "(dictadd (namedobjdict) \"ZEV_SETUP\" (entlast))"
+    },
+    "response": {
+      "error": "no function definition: DICTADD",
+      "output": [
+        "; error: no function definition: DICTADD"
+      ]
+    }
+  },
+  {
+    "feature": "named page setup",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "named page setup",
+    "command": "lisp",
+    "params": {
+      "code": "(dictadd (namedobjdict) \"ZEV_SETUP\" (entlast))"
+    },
+    "response": {
+      "error": "no function definition: DICTADD",
+      "output": [
+        "; error: no function definition: DICTADD"
+      ]
+    }
+  },
+  {
+    "feature": "named page setup",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "named page setup",
+    "command": "lisp",
+    "params": {
+      "code": "(dictadd (namedobjdict) \"ZEV_SETUP\" (entlast))"
+    },
+    "response": {
+      "error": "no function definition: DICTADD",
+      "output": [
+        "; error: no function definition: DICTADD"
+      ]
+    }
+  },
+  {
+    "feature": "plot-style table reference",
+    "command": "pagesetup",
+    "params": {
+      "name": "ZEV_SETUP",
+      "width": 210,
+      "height": 297,
+      "plotStyleTable": "ZEV_STYLE.ctb"
+    },
+    "response": {
+      "error": "invalid parameters for `pagesetup`: pass `layout` (model-space page setups are not stored yet)"
+    }
+  },
+  {
+    "feature": "plot-style table reference",
+    "command": "lisp",
+    "params": {
+      "code": "(entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+    },
+    "response": {
+      "output": [],
+      "value": "nil"
+    }
+  },
+  {
+    "feature": "plot-style table reference",
+    "command": "lisp",
+    "params": {
+      "code": "(dictadd (namedobjdict) \"ZEV_SETUP\" (entlast))"
+    },
+    "response": {
+      "error": "no function definition: DICTADD",
+      "output": [
+        "; error: no function definition: DICTADD"
+      ]
+    }
+  },
+  {
+    "feature": "empty layout",
+    "command": "layout.new",
+    "params": {
+      "name": "ZEV_EMPTY",
+      "viewport": false
+    },
+    "response": {
+      "name": "ZEV_EMPTY",
+      "viewport": null
+    }
+  }
+]

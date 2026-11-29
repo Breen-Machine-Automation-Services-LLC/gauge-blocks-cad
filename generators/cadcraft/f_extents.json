@@ -1,0 +1,84 @@
+[
+  {
+    "feature": "F80_extents_line",
+    "fields": [
+      "F80_extents_line.end"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F80_extents_line",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"LINE\") (8 . \"F80_extents_line\") (10 0 0 0) (11 17 11 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F81_extents_mtext_block",
+    "fields": [
+      "F81_extents_mtext_block.insert"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F81_extents_mtext_block",
+          "current": true
+        }
+      },
+      {
+        "command": "attdef",
+        "params": {
+          "tag": "ZEV_TAG",
+          "default": "ZEV_VALUE",
+          "at": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F81_extents_mtext_block",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F81_extents_mtext_block",
+          "at": [
+            10,
+            2
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "rotation": 0,
+          "attribs": {
+            "ZEV_TAG": "ZEV_VALUE"
+          }
+        }
+      }
+    ]
+  }
+]

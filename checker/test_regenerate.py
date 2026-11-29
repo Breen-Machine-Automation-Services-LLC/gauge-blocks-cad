@@ -32,14 +32,15 @@ def test_explicit_pairs_require_flags(pair, flag, dry):
     ([], None),
     (['--pairs', 'ezdxf__bricscad', '--with-bricscad'], ['ezdxf__bricscad']),
     (['--pairs', 'ezdxf__autocad', '--with-autocad'], ['ezdxf__autocad']),
+    (['--pairs', 'cadcraft__oda', '--with-cadcraft'], ['cadcraft__oda']),
 ])
 def test_dry_run_pair_selection(args, expected):
     from generators import run_cross
     if expected is None:
-        expected = [p for p in run_cross.PAIRS if p.split('__')[1] not in ('bricscad', 'autocad')]
+        expected = [p for p in run_cross.PAIRS if p.split('__')[1] not in ('bricscad', 'autocad') and not p.startswith('cadcraft__')]
     empty = dict(resave=[], rescore=[], carried=[], gaps=[])
     with contextlib.ExitStack() as stack:
-        for name in ('regenerate.plan', 'generators.run_features.plan', 'generators.run_bricscad.plan', 'generators.run_autocad.plan'):
+        for name in ('regenerate.plan', 'generators.run_features.plan', 'generators.run_bricscad.plan', 'generators.run_autocad.plan', 'generators.run_cadcraft.plan'):
             stack.enter_context(patch(name, return_value=empty))
         planned = stack.enter_context(patch('generators.run_cross.plan', return_value=empty))
         stack.enter_context(patch.object(sys, 'argv', ['regenerate.py', '--dry-run'] + args))

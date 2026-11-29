@@ -1,0 +1,101 @@
+[
+  {
+    "feature": "named page setup",
+    "fields": [
+      "page_setup_name",
+      "paper_width",
+      "paper_height"
+    ],
+    "commands": [
+      {
+        "command": "pagesetup",
+        "params": {
+          "name": "ZEV_SETUP",
+          "width": 210,
+          "height": 297,
+          "plotStyleTable": "None"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(dictadd (namedobjdict) \"ZEV_SETUP\" (entlast))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(dictadd (namedobjdict) \"ZEV_SETUP\" (entlast))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(dictadd (namedobjdict) \"ZEV_SETUP\" (entlast))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "plot-style table reference",
+    "fields": [
+      "current_style_sheet"
+    ],
+    "commands": [
+      {
+        "command": "pagesetup",
+        "params": {
+          "name": "ZEV_SETUP",
+          "width": 210,
+          "height": 297,
+          "plotStyleTable": "ZEV_STYLE.ctb"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(dictadd (namedobjdict) \"ZEV_SETUP\" (entlast))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "empty layout",
+    "fields": [
+      "empty"
+    ],
+    "commands": [
+      {
+        "command": "layout.new",
+        "params": {
+          "name": "ZEV_EMPTY",
+          "viewport": false
+        }
+      }
+    ]
+  }
+]

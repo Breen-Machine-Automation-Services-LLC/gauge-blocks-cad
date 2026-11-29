@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_j_raster",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DXF",
+  "version": "2018",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "35eb50b7be188a41e8c3380e8d4a78ed36c966aa76746abf266bffed34455984"
+  },
+  "content_digest": "cc19e0de3b28044776090031595d43c6b6e73931ef5620c63bd8b558082d196e",
+  "ezdxf_based": false
+}

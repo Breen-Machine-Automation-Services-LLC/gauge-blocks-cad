@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_b_geometry",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DWG",
+  "version": "2004",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cadcraft.py",
+    "input_digest": "9e4563af3c370c25789dc661ca6aad620842a13fb3a890d52a68c69e1de28845"
+  },
+  "content_digest": "a6b2d92c49e73afc9436cd94c01d7da15fe4247c71925a3097af2f8960d9c23a",
+  "ezdxf_based": false,
+  "digest_reader": "oda 27.1.0.143450"
+}

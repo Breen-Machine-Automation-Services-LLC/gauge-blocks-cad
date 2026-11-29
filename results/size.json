@@ -7,10 +7,10 @@
       "total_bytes": 156810925
     },
     "cross/autocad__cadcraft": {
-      "drawings": 236,
-      "drawing_bytes": 24510413,
-      "sidecar_bytes": 120372,
-      "total_bytes": 24630785
+      "drawings": 352,
+      "drawing_bytes": 36987052,
+      "sidecar_bytes": 177224,
+      "total_bytes": 37164276
     },
     "cross/autocad__oda": {
       "drawings": 390,
@@ -25,16 +25,34 @@
       "total_bytes": 37432328
     },
     "cross/bricscad__cadcraft": {
-      "drawings": 239,
-      "drawing_bytes": 18935993,
-      "sidecar_bytes": 121870,
-      "total_bytes": 19057863
+      "drawings": 359,
+      "drawing_bytes": 29451445,
+      "sidecar_bytes": 180706,
+      "total_bytes": 29632151
     },
     "cross/bricscad__oda": {
-      "drawings": 399,
-      "drawing_bytes": 170047268,
-      "sidecar_bytes": 187779,
-      "total_bytes": 170235047
+      "drawings": 400,
+      "drawing_bytes": 170464501,
+      "sidecar_bytes": 188300,
+      "total_bytes": 170652801
+    },
+    "cross/cadcraft__autocad": {
+      "drawings": 347,
+      "drawing_bytes": 36097333,
+      "sidecar_bytes": 182814,
+      "total_bytes": 36280147
+    },
+    "cross/cadcraft__bricscad": {
+      "drawings": 360,
+      "drawing_bytes": 193510216,
+      "sidecar_bytes": 178308,
+      "total_bytes": 193688524
+    },
+    "cross/cadcraft__oda": {
+      "drawings": 360,
+      "drawing_bytes": 32269589,
+      "sidecar_bytes": 170388,
+      "total_bytes": 32439977
     },
     "cross/ezdxf__autocad": {
       "drawings": 447,
@@ -49,10 +67,10 @@
       "total_bytes": 248820175
     },
     "cross/ezdxf__cadcraft": {
-      "drawings": 322,
-      "drawing_bytes": 10245892,
-      "sidecar_bytes": 167014,
-      "total_bytes": 10412906
+      "drawings": 430,
+      "drawing_bytes": 14129793,
+      "sidecar_bytes": 219838,
+      "total_bytes": 14349631
     },
     "cross/ezdxf__oda": {
       "drawings": 466,
@@ -69,27 +87,33 @@
     "native/autocad": {
       "drawings": 390,
       "drawing_bytes": 43638564,
-      "sidecar_bytes": 205537,
-      "total_bytes": 43844101
+      "sidecar_bytes": 205540,
+      "total_bytes": 43844104
     },
     "native/bricscad": {
       "drawings": 400,
       "drawing_bytes": 170433672,
-      "sidecar_bytes": 198740,
-      "total_bytes": 170632412
+      "sidecar_bytes": 198743,
+      "total_bytes": 170632415
+    },
+    "native/cadcraft": {
+      "drawings": 360,
+      "drawing_bytes": 7508464,
+      "sidecar_bytes": 418040,
+      "total_bytes": 7926504
     },
     "native/ezdxf": {
       "drawings": 233,
       "drawing_bytes": 8650291,
-      "sidecar_bytes": 102569,
-      "total_bytes": 8752860
+      "sidecar_bytes": 102572,
+      "total_bytes": 8752863
     }
   },
-  "total_bytes": 1256538939,
+  "total_bytes": 1554336358,
   "estimated_four_program_bytes_by_intent_count": {
-    "19": 1396183346,
-    "40": 2939333360,
-    "80": 5878666720
+    "19": 1396183384,
+    "40": 2939333440,
+    "80": 5878666880
   },
   "assumptions": {
     "baseline_intents": 6,

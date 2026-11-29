@@ -1,0 +1,2615 @@
+[
+  {
+    "feature": "100 mixed-state layers",
+    "fields": [
+      "layer_count",
+      "ZEV_000.color",
+      "ZEV_000.flags",
+      "ZEV_000.linetype",
+      "ZEV_000.plot",
+      "ZEV_000.lineweight",
+      "ZEV_001.color",
+      "ZEV_001.flags",
+      "ZEV_001.linetype",
+      "ZEV_001.plot",
+      "ZEV_001.lineweight",
+      "ZEV_002.color",
+      "ZEV_002.flags",
+      "ZEV_002.linetype",
+      "ZEV_002.plot",
+      "ZEV_002.lineweight",
+      "ZEV_003.color",
+      "ZEV_003.flags",
+      "ZEV_003.linetype",
+      "ZEV_003.plot",
+      "ZEV_003.lineweight",
+      "ZEV_004.color",
+      "ZEV_004.flags",
+      "ZEV_004.linetype",
+      "ZEV_004.plot",
+      "ZEV_004.lineweight",
+      "ZEV_005.color",
+      "ZEV_005.flags",
+      "ZEV_005.linetype",
+      "ZEV_005.plot",
+      "ZEV_005.lineweight",
+      "ZEV_006.color",
+      "ZEV_006.flags",
+      "ZEV_006.linetype",
+      "ZEV_006.plot",
+      "ZEV_006.lineweight",
+      "ZEV_007.color",
+      "ZEV_007.flags",
+      "ZEV_007.linetype",
+      "ZEV_007.plot",
+      "ZEV_007.lineweight",
+      "ZEV_008.color",
+      "ZEV_008.flags",
+      "ZEV_008.linetype",
+      "ZEV_008.plot",
+      "ZEV_008.lineweight",
+      "ZEV_009.color",
+      "ZEV_009.flags",
+      "ZEV_009.linetype",
+      "ZEV_009.plot",
+      "ZEV_009.lineweight",
+      "ZEV_010.color",
+      "ZEV_010.flags",
+      "ZEV_010.linetype",
+      "ZEV_010.plot",
+      "ZEV_010.lineweight",
+      "ZEV_011.color",
+      "ZEV_011.flags",
+      "ZEV_011.linetype",
+      "ZEV_011.plot",
+      "ZEV_011.lineweight",
+      "ZEV_012.color",
+      "ZEV_012.flags",
+      "ZEV_012.linetype",
+      "ZEV_012.plot",
+      "ZEV_012.lineweight",
+      "ZEV_013.color",
+      "ZEV_013.flags",
+      "ZEV_013.linetype",
+      "ZEV_013.plot",
+      "ZEV_013.lineweight",
+      "ZEV_014.color",
+      "ZEV_014.flags",
+      "ZEV_014.linetype",
+      "ZEV_014.plot",
+      "ZEV_014.lineweight",
+      "ZEV_015.color",
+      "ZEV_015.flags",
+      "ZEV_015.linetype",
+      "ZEV_015.plot",
+      "ZEV_015.lineweight",
+      "ZEV_016.color",
+      "ZEV_016.flags",
+      "ZEV_016.linetype",
+      "ZEV_016.plot",
+      "ZEV_016.lineweight",
+      "ZEV_017.color",
+      "ZEV_017.flags",
+      "ZEV_017.linetype",
+      "ZEV_017.plot",
+      "ZEV_017.lineweight",
+      "ZEV_018.color",
+      "ZEV_018.flags",
+      "ZEV_018.linetype",
+      "ZEV_018.plot",
+      "ZEV_018.lineweight",
+      "ZEV_019.color",
+      "ZEV_019.flags",
+      "ZEV_019.linetype",
+      "ZEV_019.plot",
+      "ZEV_019.lineweight",
+      "ZEV_020.color",
+      "ZEV_020.flags",
+      "ZEV_020.linetype",
+      "ZEV_020.plot",
+      "ZEV_020.lineweight",
+      "ZEV_021.color",
+      "ZEV_021.flags",
+      "ZEV_021.linetype",
+      "ZEV_021.plot",
+      "ZEV_021.lineweight",
+      "ZEV_022.color",
+      "ZEV_022.flags",
+      "ZEV_022.linetype",
+      "ZEV_022.plot",
+      "ZEV_022.lineweight",
+      "ZEV_023.color",
+      "ZEV_023.flags",
+      "ZEV_023.linetype",
+      "ZEV_023.plot",
+      "ZEV_023.lineweight",
+      "ZEV_024.color",
+      "ZEV_024.flags",
+      "ZEV_024.linetype",
+      "ZEV_024.plot",
+      "ZEV_024.lineweight",
+      "ZEV_025.color",
+      "ZEV_025.flags",
+      "ZEV_025.linetype",
+      "ZEV_025.plot",
+      "ZEV_025.lineweight",
+      "ZEV_026.color",
+      "ZEV_026.flags",
+      "ZEV_026.linetype",
+      "ZEV_026.plot",
+      "ZEV_026.lineweight",
+      "ZEV_027.color",
+      "ZEV_027.flags",
+      "ZEV_027.linetype",
+      "ZEV_027.plot",
+      "ZEV_027.lineweight",
+      "ZEV_028.color",
+      "ZEV_028.flags",
+      "ZEV_028.linetype",
+      "ZEV_028.plot",
+      "ZEV_028.lineweight",
+      "ZEV_029.color",
+      "ZEV_029.flags",
+      "ZEV_029.linetype",
+      "ZEV_029.plot",
+      "ZEV_029.lineweight",
+      "ZEV_030.color",
+      "ZEV_030.flags",
+      "ZEV_030.linetype",
+      "ZEV_030.plot",
+      "ZEV_030.lineweight",
+      "ZEV_031.color",
+      "ZEV_031.flags",
+      "ZEV_031.linetype",
+      "ZEV_031.plot",
+      "ZEV_031.lineweight",
+      "ZEV_032.color",
+      "ZEV_032.flags",
+      "ZEV_032.linetype",
+      "ZEV_032.plot",
+      "ZEV_032.lineweight",
+      "ZEV_033.color",
+      "ZEV_033.flags",
+      "ZEV_033.linetype",
+      "ZEV_033.plot",
+      "ZEV_033.lineweight",
+      "ZEV_034.color",
+      "ZEV_034.flags",
+      "ZEV_034.linetype",
+      "ZEV_034.plot",
+      "ZEV_034.lineweight",
+      "ZEV_035.color",
+      "ZEV_035.flags",
+      "ZEV_035.linetype",
+      "ZEV_035.plot",
+      "ZEV_035.lineweight",
+      "ZEV_036.color",
+      "ZEV_036.flags",
+      "ZEV_036.linetype",
+      "ZEV_036.plot",
+      "ZEV_036.lineweight",
+      "ZEV_037.color",
+      "ZEV_037.flags",
+      "ZEV_037.linetype",
+      "ZEV_037.plot",
+      "ZEV_037.lineweight",
+      "ZEV_038.color",
+      "ZEV_038.flags",
+      "ZEV_038.linetype",
+      "ZEV_038.plot",
+      "ZEV_038.lineweight",
+      "ZEV_039.color",
+      "ZEV_039.flags",
+      "ZEV_039.linetype",
+      "ZEV_039.plot",
+      "ZEV_039.lineweight",
+      "ZEV_040.color",
+      "ZEV_040.flags",
+      "ZEV_040.linetype",
+      "ZEV_040.plot",
+      "ZEV_040.lineweight",
+      "ZEV_041.color",
+      "ZEV_041.flags",
+      "ZEV_041.linetype",
+      "ZEV_041.plot",
+      "ZEV_041.lineweight",
+      "ZEV_042.color",
+      "ZEV_042.flags",
+      "ZEV_042.linetype",
+      "ZEV_042.plot",
+      "ZEV_042.lineweight",
+      "ZEV_043.color",
+      "ZEV_043.flags",
+      "ZEV_043.linetype",
+      "ZEV_043.plot",
+      "ZEV_043.lineweight",
+      "ZEV_044.color",
+      "ZEV_044.flags",
+      "ZEV_044.linetype",
+      "ZEV_044.plot",
+      "ZEV_044.lineweight",
+      "ZEV_045.color",
+      "ZEV_045.flags",
+      "ZEV_045.linetype",
+      "ZEV_045.plot",
+      "ZEV_045.lineweight",
+      "ZEV_046.color",
+      "ZEV_046.flags",
+      "ZEV_046.linetype",
+      "ZEV_046.plot",
+      "ZEV_046.lineweight",
+      "ZEV_047.color",
+      "ZEV_047.flags",
+      "ZEV_047.linetype",
+      "ZEV_047.plot",
+      "ZEV_047.lineweight",
+      "ZEV_048.color",
+      "ZEV_048.flags",
+      "ZEV_048.linetype",
+      "ZEV_048.plot",
+      "ZEV_048.lineweight",
+      "ZEV_049.color",
+      "ZEV_049.flags",
+      "ZEV_049.linetype",
+      "ZEV_049.plot",
+      "ZEV_049.lineweight",
+      "ZEV_050.color",
+      "ZEV_050.flags",
+      "ZEV_050.linetype",
+      "ZEV_050.plot",
+      "ZEV_050.lineweight",
+      "ZEV_051.color",
+      "ZEV_051.flags",
+      "ZEV_051.linetype",
+      "ZEV_051.plot",
+      "ZEV_051.lineweight",
+      "ZEV_052.color",
+      "ZEV_052.flags",
+      "ZEV_052.linetype",
+      "ZEV_052.plot",
+      "ZEV_052.lineweight",
+      "ZEV_053.color",
+      "ZEV_053.flags",
+      "ZEV_053.linetype",
+      "ZEV_053.plot",
+      "ZEV_053.lineweight",
+      "ZEV_054.color",
+      "ZEV_054.flags",
+      "ZEV_054.linetype",
+      "ZEV_054.plot",
+      "ZEV_054.lineweight",
+      "ZEV_055.color",
+      "ZEV_055.flags",
+      "ZEV_055.linetype",
+      "ZEV_055.plot",
+      "ZEV_055.lineweight",
+      "ZEV_056.color",
+      "ZEV_056.flags",
+      "ZEV_056.linetype",
+      "ZEV_056.plot",
+      "ZEV_056.lineweight",
+      "ZEV_057.color",
+      "ZEV_057.flags",
+      "ZEV_057.linetype",
+      "ZEV_057.plot",
+      "ZEV_057.lineweight",
+      "ZEV_058.color",
+      "ZEV_058.flags",
+      "ZEV_058.linetype",
+      "ZEV_058.plot",
+      "ZEV_058.lineweight",
+      "ZEV_059.color",
+      "ZEV_059.flags",
+      "ZEV_059.linetype",
+      "ZEV_059.plot",
+      "ZEV_059.lineweight",
+      "ZEV_060.color",
+      "ZEV_060.flags",
+      "ZEV_060.linetype",
+      "ZEV_060.plot",
+      "ZEV_060.lineweight",
+      "ZEV_061.color",
+      "ZEV_061.flags",
+      "ZEV_061.linetype",
+      "ZEV_061.plot",
+      "ZEV_061.lineweight",
+      "ZEV_062.color",
+      "ZEV_062.flags",
+      "ZEV_062.linetype",
+      "ZEV_062.plot",
+      "ZEV_062.lineweight",
+      "ZEV_063.color",
+      "ZEV_063.flags",
+      "ZEV_063.linetype",
+      "ZEV_063.plot",
+      "ZEV_063.lineweight",
+      "ZEV_064.color",
+      "ZEV_064.flags",
+      "ZEV_064.linetype",
+      "ZEV_064.plot",
+      "ZEV_064.lineweight",
+      "ZEV_065.color",
+      "ZEV_065.flags",
+      "ZEV_065.linetype",
+      "ZEV_065.plot",
+      "ZEV_065.lineweight",
+      "ZEV_066.color",
+      "ZEV_066.flags",
+      "ZEV_066.linetype",
+      "ZEV_066.plot",
+      "ZEV_066.lineweight",
+      "ZEV_067.color",
+      "ZEV_067.flags",
+      "ZEV_067.linetype",
+      "ZEV_067.plot",
+      "ZEV_067.lineweight",
+      "ZEV_068.color",
+      "ZEV_068.flags",
+      "ZEV_068.linetype",
+      "ZEV_068.plot",
+      "ZEV_068.lineweight",
+      "ZEV_069.color",
+      "ZEV_069.flags",
+      "ZEV_069.linetype",
+      "ZEV_069.plot",
+      "ZEV_069.lineweight",
+      "ZEV_070.color",
+      "ZEV_070.flags",
+      "ZEV_070.linetype",
+      "ZEV_070.plot",
+      "ZEV_070.lineweight",
+      "ZEV_071.color",
+      "ZEV_071.flags",
+      "ZEV_071.linetype",
+      "ZEV_071.plot",
+      "ZEV_071.lineweight",
+      "ZEV_072.color",
+      "ZEV_072.flags",
+      "ZEV_072.linetype",
+      "ZEV_072.plot",
+      "ZEV_072.lineweight",
+      "ZEV_073.color",
+      "ZEV_073.flags",
+      "ZEV_073.linetype",
+      "ZEV_073.plot",
+      "ZEV_073.lineweight",
+      "ZEV_074.color",
+      "ZEV_074.flags",
+      "ZEV_074.linetype",
+      "ZEV_074.plot",
+      "ZEV_074.lineweight",
+      "ZEV_075.color",
+      "ZEV_075.flags",
+      "ZEV_075.linetype",
+      "ZEV_075.plot",
+      "ZEV_075.lineweight",
+      "ZEV_076.color",
+      "ZEV_076.flags",
+      "ZEV_076.linetype",
+      "ZEV_076.plot",
+      "ZEV_076.lineweight",
+      "ZEV_077.color",
+      "ZEV_077.flags",
+      "ZEV_077.linetype",
+      "ZEV_077.plot",
+      "ZEV_077.lineweight",
+      "ZEV_078.color",
+      "ZEV_078.flags",
+      "ZEV_078.linetype",
+      "ZEV_078.plot",
+      "ZEV_078.lineweight",
+      "ZEV_079.color",
+      "ZEV_079.flags",
+      "ZEV_079.linetype",
+      "ZEV_079.plot",
+      "ZEV_079.lineweight",
+      "ZEV_080.color",
+      "ZEV_080.flags",
+      "ZEV_080.linetype",
+      "ZEV_080.plot",
+      "ZEV_080.lineweight",
+      "ZEV_081.color",
+      "ZEV_081.flags",
+      "ZEV_081.linetype",
+      "ZEV_081.plot",
+      "ZEV_081.lineweight",
+      "ZEV_082.color",
+      "ZEV_082.flags",
+      "ZEV_082.linetype",
+      "ZEV_082.plot",
+      "ZEV_082.lineweight",
+      "ZEV_083.color",
+      "ZEV_083.flags",
+      "ZEV_083.linetype",
+      "ZEV_083.plot",
+      "ZEV_083.lineweight",
+      "ZEV_084.color",
+      "ZEV_084.flags",
+      "ZEV_084.linetype",
+      "ZEV_084.plot",
+      "ZEV_084.lineweight",
+      "ZEV_085.color",
+      "ZEV_085.flags",
+      "ZEV_085.linetype",
+      "ZEV_085.plot",
+      "ZEV_085.lineweight",
+      "ZEV_086.color",
+      "ZEV_086.flags",
+      "ZEV_086.linetype",
+      "ZEV_086.plot",
+      "ZEV_086.lineweight",
+      "ZEV_087.color",
+      "ZEV_087.flags",
+      "ZEV_087.linetype",
+      "ZEV_087.plot",
+      "ZEV_087.lineweight",
+      "ZEV_088.color",
+      "ZEV_088.flags",
+      "ZEV_088.linetype",
+      "ZEV_088.plot",
+      "ZEV_088.lineweight",
+      "ZEV_089.color",
+      "ZEV_089.flags",
+      "ZEV_089.linetype",
+      "ZEV_089.plot",
+      "ZEV_089.lineweight",
+      "ZEV_090.color",
+      "ZEV_090.flags",
+      "ZEV_090.linetype",
+      "ZEV_090.plot",
+      "ZEV_090.lineweight",
+      "ZEV_091.color",
+      "ZEV_091.flags",
+      "ZEV_091.linetype",
+      "ZEV_091.plot",
+      "ZEV_091.lineweight",
+      "ZEV_092.color",
+      "ZEV_092.flags",
+      "ZEV_092.linetype",
+      "ZEV_092.plot",
+      "ZEV_092.lineweight",
+      "ZEV_093.color",
+      "ZEV_093.flags",
+      "ZEV_093.linetype",
+      "ZEV_093.plot",
+      "ZEV_093.lineweight",
+      "ZEV_094.color",
+      "ZEV_094.flags",
+      "ZEV_094.linetype",
+      "ZEV_094.plot",
+      "ZEV_094.lineweight",
+      "ZEV_095.color",
+      "ZEV_095.flags",
+      "ZEV_095.linetype",
+      "ZEV_095.plot",
+      "ZEV_095.lineweight",
+      "ZEV_096.color",
+      "ZEV_096.flags",
+      "ZEV_096.linetype",
+      "ZEV_096.plot",
+      "ZEV_096.lineweight",
+      "ZEV_097.color",
+      "ZEV_097.flags",
+      "ZEV_097.linetype",
+      "ZEV_097.plot",
+      "ZEV_097.lineweight",
+      "ZEV_098.color",
+      "ZEV_098.flags",
+      "ZEV_098.linetype",
+      "ZEV_098.plot",
+      "ZEV_098.lineweight",
+      "ZEV_099.color",
+      "ZEV_099.flags",
+      "ZEV_099.linetype",
+      "ZEV_099.plot",
+      "ZEV_099.lineweight"
+    ],
+    "commands": []
+  },
+  {
+    "feature": "unused layers",
+    "fields": [
+      "layer_usage_003",
+      "layer_usage_004",
+      "layer_usage_005",
+      "layer_usage_006",
+      "layer_usage_007",
+      "layer_usage_008",
+      "layer_usage_009",
+      "layer_usage_010",
+      "layer_usage_011",
+      "layer_usage_012",
+      "layer_usage_013",
+      "layer_usage_014",
+      "layer_usage_015",
+      "layer_usage_016",
+      "layer_usage_017",
+      "layer_usage_018",
+      "layer_usage_019",
+      "layer_usage_020",
+      "layer_usage_021",
+      "layer_usage_022",
+      "layer_usage_023",
+      "layer_usage_024",
+      "layer_usage_025",
+      "layer_usage_026",
+      "layer_usage_027",
+      "layer_usage_028",
+      "layer_usage_029",
+      "layer_usage_030",
+      "layer_usage_031",
+      "layer_usage_032",
+      "layer_usage_033",
+      "layer_usage_034",
+      "layer_usage_035",
+      "layer_usage_036",
+      "layer_usage_037",
+      "layer_usage_038",
+      "layer_usage_039",
+      "layer_usage_040",
+      "layer_usage_041",
+      "layer_usage_042",
+      "layer_usage_043",
+      "layer_usage_044",
+      "layer_usage_045",
+      "layer_usage_046",
+      "layer_usage_047",
+      "layer_usage_048",
+      "layer_usage_049",
+      "layer_usage_050",
+      "layer_usage_051",
+      "layer_usage_052",
+      "layer_usage_053",
+      "layer_usage_054",
+      "layer_usage_055",
+      "layer_usage_056",
+      "layer_usage_057",
+      "layer_usage_058",
+      "layer_usage_059",
+      "layer_usage_060",
+      "layer_usage_061",
+      "layer_usage_062",
+      "layer_usage_063",
+      "layer_usage_064",
+      "layer_usage_065",
+      "layer_usage_066",
+      "layer_usage_067",
+      "layer_usage_068",
+      "layer_usage_069",
+      "layer_usage_070",
+      "layer_usage_071",
+      "layer_usage_072",
+      "layer_usage_073",
+      "layer_usage_074",
+      "layer_usage_075",
+      "layer_usage_076",
+      "layer_usage_077",
+      "layer_usage_078",
+      "layer_usage_079",
+      "layer_usage_080",
+      "layer_usage_081",
+      "layer_usage_082",
+      "layer_usage_083",
+      "layer_usage_084",
+      "layer_usage_085",
+      "layer_usage_086",
+      "layer_usage_087",
+      "layer_usage_088",
+      "layer_usage_089",
+      "layer_usage_090",
+      "layer_usage_091",
+      "layer_usage_092",
+      "layer_usage_093",
+      "layer_usage_094",
+      "layer_usage_095",
+      "layer_usage_096",
+      "layer_usage_097",
+      "layer_usage_098",
+      "layer_usage_099"
+    ],
+    "commands": []
+  },
+  {
+    "feature": "three populated layers",
+    "fields": [
+      "layer_usage_000",
+      "layer_usage_001",
+      "layer_usage_002"
+    ],
+    "commands": [
+      {
+        "command": "linetype",
+        "params": {
+          "text": "*ZEV_DASH,ZEV pattern\nA,0.5,-0.5\n",
+          "load": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_000"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_000",
+          "color": 1,
+          "on": false,
+          "frozen": true,
+          "locked": true,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_001"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_001",
+          "color": 2,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_002"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_002",
+          "color": 3,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_003"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_003",
+          "color": 4,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_004"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_004",
+          "color": 5,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_005"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_005",
+          "color": 6,
+          "on": true,
+          "frozen": true,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_006"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_006",
+          "color": 7,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_007"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_007",
+          "color": 1,
+          "on": true,
+          "frozen": false,
+          "locked": true,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_008"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_008",
+          "color": 2,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_009"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_009",
+          "color": 3,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_010"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_010",
+          "color": 4,
+          "on": true,
+          "frozen": true,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_011"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_011",
+          "color": 5,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_012"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_012",
+          "color": 6,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_013"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_013",
+          "color": 7,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_014"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_014",
+          "color": 1,
+          "on": true,
+          "frozen": false,
+          "locked": true,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_015"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_015",
+          "color": 2,
+          "on": true,
+          "frozen": true,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_016"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_016",
+          "color": 3,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_017"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_017",
+          "color": 4,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_018"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_018",
+          "color": 5,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_019"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_019",
+          "color": 6,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_020"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_020",
+          "color": 7,
+          "on": false,
+          "frozen": true,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_021"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_021",
+          "color": 1,
+          "on": true,
+          "frozen": false,
+          "locked": true,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_022"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_022",
+          "color": 2,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_023"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_023",
+          "color": 3,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_024"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_024",
+          "color": 4,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_025"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_025",
+          "color": 5,
+          "on": true,
+          "frozen": true,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_026"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_026",
+          "color": 6,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_027"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_027",
+          "color": 7,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_028"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_028",
+          "color": 1,
+          "on": false,
+          "frozen": false,
+          "locked": true,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_029"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_029",
+          "color": 2,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_030"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_030",
+          "color": 3,
+          "on": true,
+          "frozen": true,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_031"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_031",
+          "color": 4,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_032"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_032",
+          "color": 5,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_033"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_033",
+          "color": 6,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_034"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_034",
+          "color": 7,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_035"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_035",
+          "color": 1,
+          "on": true,
+          "frozen": true,
+          "locked": true,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_036"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_036",
+          "color": 2,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_037"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_037",
+          "color": 3,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_038"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_038",
+          "color": 4,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_039"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_039",
+          "color": 5,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_040"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_040",
+          "color": 6,
+          "on": false,
+          "frozen": true,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_041"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_041",
+          "color": 7,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_042"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_042",
+          "color": 1,
+          "on": true,
+          "frozen": false,
+          "locked": true,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_043"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_043",
+          "color": 2,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_044"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_044",
+          "color": 3,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_045"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_045",
+          "color": 4,
+          "on": true,
+          "frozen": true,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_046"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_046",
+          "color": 5,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_047"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_047",
+          "color": 6,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_048"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_048",
+          "color": 7,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_049"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_049",
+          "color": 1,
+          "on": true,
+          "frozen": false,
+          "locked": true,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_050"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_050",
+          "color": 2,
+          "on": true,
+          "frozen": true,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_051"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_051",
+          "color": 3,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_052"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_052",
+          "color": 4,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_053"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_053",
+          "color": 5,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_054"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_054",
+          "color": 6,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_055"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_055",
+          "color": 7,
+          "on": true,
+          "frozen": true,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_056"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_056",
+          "color": 1,
+          "on": false,
+          "frozen": false,
+          "locked": true,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_057"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_057",
+          "color": 2,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_058"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_058",
+          "color": 3,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_059"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_059",
+          "color": 4,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_060"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_060",
+          "color": 5,
+          "on": false,
+          "frozen": true,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_061"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_061",
+          "color": 6,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_062"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_062",
+          "color": 7,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_063"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_063",
+          "color": 1,
+          "on": true,
+          "frozen": false,
+          "locked": true,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_064"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_064",
+          "color": 2,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_065"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_065",
+          "color": 3,
+          "on": true,
+          "frozen": true,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_066"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_066",
+          "color": 4,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_067"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_067",
+          "color": 5,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_068"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_068",
+          "color": 6,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_069"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_069",
+          "color": 7,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_070"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_070",
+          "color": 1,
+          "on": true,
+          "frozen": true,
+          "locked": true,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_071"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_071",
+          "color": 2,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_072"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_072",
+          "color": 3,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_073"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_073",
+          "color": 4,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_074"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_074",
+          "color": 5,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_075"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_075",
+          "color": 6,
+          "on": true,
+          "frozen": true,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_076"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_076",
+          "color": 7,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_077"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_077",
+          "color": 1,
+          "on": true,
+          "frozen": false,
+          "locked": true,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_078"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_078",
+          "color": 2,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_079"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_079",
+          "color": 3,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_080"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_080",
+          "color": 4,
+          "on": false,
+          "frozen": true,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_081"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_081",
+          "color": 5,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_082"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_082",
+          "color": 6,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_083"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_083",
+          "color": 7,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_084"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_084",
+          "color": 1,
+          "on": false,
+          "frozen": false,
+          "locked": true,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_085"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_085",
+          "color": 2,
+          "on": true,
+          "frozen": true,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_086"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_086",
+          "color": 3,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_087"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_087",
+          "color": 4,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_088"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_088",
+          "color": 5,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_089"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_089",
+          "color": 6,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_090"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_090",
+          "color": 7,
+          "on": true,
+          "frozen": true,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_091"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_091",
+          "color": 1,
+          "on": true,
+          "frozen": false,
+          "locked": true,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_092"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_092",
+          "color": 2,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_093"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_093",
+          "color": 3,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_094"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_094",
+          "color": 4,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_095"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_095",
+          "color": 5,
+          "on": true,
+          "frozen": true,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_096"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_096",
+          "color": 6,
+          "on": false,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_097"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_097",
+          "color": 7,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": true,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_098"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_098",
+          "color": 1,
+          "on": true,
+          "frozen": false,
+          "locked": true,
+          "plot": true,
+          "lineweight": 0.5,
+          "linetype": "Continuous"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_099"
+        }
+      },
+      {
+        "command": "layer.set",
+        "params": {
+          "name": "ZEV_099",
+          "color": 2,
+          "on": true,
+          "frozen": false,
+          "locked": false,
+          "plot": false,
+          "lineweight": 0.25,
+          "linetype": "ZEV_DASH"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"LINE\") (8 . \"ZEV_000\") (10 0 0 0) (11 10 5 0)))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"LINE\") (8 . \"ZEV_001\") (10 0 0 0) (11 10 5 0)))"
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"LINE\") (8 . \"ZEV_002\") (10 0 0 0) (11 10 5 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "paper viewport freeze",
+    "fields": [
+      "vp.freeze"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_001"
+        }
+      },
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "ZEV_002"
+        }
+      },
+      {
+        "command": "layout.new",
+        "params": {
+          "name": "ZEV_PAPER",
+          "viewport": false
+        }
+      },
+      {
+        "command": "layout.set",
+        "params": {
+          "name": "ZEV_PAPER"
+        }
+      },
+      {
+        "command": "mview",
+        "params": {
+          "p1": [
+            0,
+            0
+          ],
+          "p2": [
+            100,
+            100
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "viewport.set",
+        "params": {
+          "handle": "$h0",
+          "freeze": [
+            "ZEV_001"
+          ],
+          "colors": {
+            "ZEV_002": 6
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "paper viewport color override",
+    "fields": [
+      "vp.color"
+    ],
+    "commands": []
+  }
+]

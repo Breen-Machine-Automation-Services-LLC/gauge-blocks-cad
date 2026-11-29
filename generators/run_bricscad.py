@@ -20,8 +20,7 @@ from regenerate import sidecar, publish, write_json
 
 from generators.autolisp import TOPICS
 
-# The image is attached from this fixed folder so the drawings hold the same neutral path on every run (no login name, no random temp folder).
-ASSET_DIR = Path('/dev/shm/gauge-blocks-cad')
+from generators.authoring_bricscad import ASSET_DIR, native_script
 
 def observe(doc):
     seen = Counter()
@@ -43,11 +42,11 @@ def topics(root, intent_id=None):
             and (root / 'intent' / (i + '.json')).is_file()}
 
 
+
+
 def _outputs(root, topic):
-    return sorted(root / 'native/bricscad' / f'{topic}_{v}_{enc}.{fmt}'
-                  for v in VERSIONS for fmt, enc in
-                  [('dxf', 'ASCII'), ('dxf', 'binary'), ('dwg', 'binary')]
-                  if fmt != 'dwg' or v != 'R12')
+    from generators.authoring_bricscad import outputs
+    return outputs(root, topic, VERSIONS)
 
 
 def plan(intent_id=None, force=False, root=None):
@@ -89,17 +88,6 @@ def parse_build(path, work):
     return lines, gaps, saves
 
 
-def native_script(topic, iid, work, root):
-    from programs.autocad_batch import quote
-    folder = root / 'generators/autolisp'
-    return ('(setvar "FILEDIA" 0)\n(setvar "CMDECHO" 0)\n'
-            '(setq *program* "bricscad")\n'
-            f'(setq *out-dir* {quote(str(work / "out") + "/")})\n'
-            f'(setq *asset-dir* {quote(str(ASSET_DIR) + "/")})\n'
-            f'(setq *topic* {quote(topic)})\n(setq *intent* {quote(iid)})\n'
-            + ''.join(f'(load {quote(folder / (name + ".lsp"))})\n'
-                      for name in ('common', 'bricscad', topic))
-            + '(mk-main)\n_.QUIT _Y\n')
 
 
 def mark_gaps(rows, gaps):
@@ -152,6 +140,9 @@ def score_file(source, dest, intent, inp, oda, rebuild, force, scratch):
     return checks, observe(doc)
 
 
+from programs.folder_lock import native_run
+
+@native_run('bricscad')
 def main(intent_id=None, force=False, root=None):
     root = R if root is None else Path(root)
     selected = topics(root, intent_id)
@@ -174,8 +165,8 @@ def main(intent_id=None, force=False, root=None):
         for topic, iid in rebuild:
             session = work / topic
             (session / 'out').mkdir(parents=True)
-            ASSET_DIR.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(root / 'native/ezdxf/J_img.png', ASSET_DIR / 'J_img.png')
+            from generators.authoring_bricscad import stage_raster
+            stage_raster(root, ASSET_DIR)
             rc = run_script(native_script(topic, iid, session, root), session / 'run', 'gen', 600)
             steps[topic], gaps[topic], saves[topic] = parse_build(session / 'out' / (topic + '.build.log'), session)
             topic_work[topic] = session

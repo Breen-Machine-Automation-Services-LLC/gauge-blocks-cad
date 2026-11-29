@@ -102,55 +102,73 @@ Measured with ezdxf 1.4.4, BricsCAD V26 (26.2.07-1), ODA File Converter 27.1.0.1
 A result holds for those builds only, so each [release](DESIGN.md#releases-and-versions) names the builds it measures, and each drawing's provenance record names the build that wrote it.
 [programs/CAPABILITIES.md](programs/CAPABILITIES.md) gives the full build details.
 
-For DXF read directly, with no DWG step, here is how much each re-saving program keeps; each program's counts cover only files it can write (CADCraft writes neither R12 nor binary DXF), so the rows are not a ranking:
+For DXF read directly, with no DWG step, here is how much each re-saving program keeps; each program's counts cover only files it can write (CADCraft writes ASCII DXF, binary DXF, and DWG at every listed version except R12), so the rows are not a ranking:
 
+<!-- readme-table:0 -->
 **Sources written by ezdxf and ODA File Converter**
 
 | Re-saving program | Measured features kept in every file | Files keeping every measured field |
 | --- | ---: | ---: |
 | BricsCAD | 166 of 173 | 88% (412 of 466) |
-| CADCraft | 163 of 173 | 71% (77 of 108) |
+| CADCraft | 163 of 173 | 71% (154 of 216) |
 | ODA File Converter | 166 of 173 | 88% (206 of 233) |
 | AutoCAD LT | 165 of 173 | 91% (212 of 233) |
+<!-- /readme-table:0 -->
 
+<!-- readme-table:1 -->
 **Sources written natively by BricsCAD**
 
 | Re-saving program | Measured features kept in every file | Files keeping every measured field |
 | --- | ---: | ---: |
-| CADCraft | 170 of 176 | 80% (95 of 119) |
+| CADCraft | 170 of 176 | 80% (190 of 238) |
 | ODA File Converter | 175 of 176 | 99% (271 of 274) |
 | AutoCAD LT | 172 of 176 | 91% (250 of 274) |
+<!-- /readme-table:1 -->
 
+<!-- readme-table:2 -->
 **Sources written natively by AutoCAD LT**
 
 | Re-saving program | Measured features kept in every file | Files keeping every measured field |
 | --- | ---: | ---: |
 | BricsCAD | 168 of 170 | 95% (252 of 264) |
-| CADCraft | 164 of 170 | 79% (91 of 115) |
+| CADCraft | 164 of 170 | 79% (182 of 230) |
 | ODA File Converter | 167 of 170 | 94% (248 of 264) |
+<!-- /readme-table:2 -->
 
-A field in either native-source table counts only when that writer's native source drawing's direct DXF read of the field is `same` for the same drawing, version, and encoding.
+<!-- readme-table:3 -->
+**Sources written natively by CADCraft**
 
-Sources: the first table uses [ezdxf-to-bricscad](results/cross_ezdxf__bricscad_checks.json), [ezdxf-to-cadcraft](results/cross_ezdxf__cadcraft_checks.json), [ezdxf-to-oda](results/cross_ezdxf__oda_checks.json), [oda-to-bricscad](results/cross_oda__bricscad_checks.json), [ezdxf-to-autocad](results/cross_ezdxf__autocad_checks.json); the second table uses [bricscad-to-oda](results/cross_bricscad__oda_checks.json), [bricscad-to-cadcraft](results/cross_bricscad__cadcraft_checks.json), [bricscad-to-autocad](results/cross_bricscad__autocad_checks.json), [native BricsCAD checks](results/native_bricscad_checks.json); the third table uses [autocad-to-oda](results/cross_autocad__oda_checks.json), [autocad-to-cadcraft](results/cross_autocad__cadcraft_checks.json), [autocad-to-bricscad](results/cross_autocad__bricscad_checks.json), [native AutoCAD LT checks](results/native_autocad_checks.json). Counts combine DXF versions and ASCII or binary files, and skip values the checker marks as not scored. Reader errors and refused files do not count as kept. They describe these drawings rather than full program support.
+| Re-saving program | Measured features kept in every file | Files keeping every measured field |
+| --- | ---: | ---: |
+| ODA File Converter | 162 of 164 | 95% (204 of 214) |
+| BricsCAD | 158 of 164 | 90% (192 of 214) |
+| AutoCAD LT | 158 of 164 | 85% (181 of 214) |
+<!-- /readme-table:3 -->
+
+A field in each native-source table counts only when that writer's native source drawing's direct DXF read of the field is `same` for the same drawing, version, and encoding.
+
+Sources: the first table uses [ezdxf-to-bricscad](results/cross_ezdxf__bricscad_checks.json), [ezdxf-to-cadcraft](results/cross_ezdxf__cadcraft_checks.json), [ezdxf-to-oda](results/cross_ezdxf__oda_checks.json), [oda-to-bricscad](results/cross_oda__bricscad_checks.json), [ezdxf-to-autocad](results/cross_ezdxf__autocad_checks.json); the second table uses [bricscad-to-oda](results/cross_bricscad__oda_checks.json), [bricscad-to-cadcraft](results/cross_bricscad__cadcraft_checks.json), [bricscad-to-autocad](results/cross_bricscad__autocad_checks.json), [native BricsCAD checks](results/native_bricscad_checks.json); the third table uses [autocad-to-oda](results/cross_autocad__oda_checks.json), [autocad-to-cadcraft](results/cross_autocad__cadcraft_checks.json), [autocad-to-bricscad](results/cross_autocad__bricscad_checks.json), [native AutoCAD LT checks](results/native_autocad_checks.json); the fourth table uses [cadcraft-to-oda](results/cross_cadcraft__oda_checks.json), [cadcraft-to-bricscad](results/cross_cadcraft__bricscad_checks.json), [cadcraft-to-autocad](results/cross_cadcraft__autocad_checks.json), and [native CADCraft checks](results/native_cadcraft_checks.json). Counts combine DXF versions and ASCII or binary files, and skip values the checker marks as not scored. Reader errors and refused files do not count as kept. They describe these drawings rather than full program support.
 A feature groups the values assigned to it by its intent and is kept only if every one of its scored values matches in every file. The file count also checks [identity values](DESIGN.md#identity-of-every-file), which identify the intent and its representation.
 
+<!-- readme-table:4 -->
 | Native author | Drawings authored | Matching field rows | Gap rows |
 | --- | ---: | ---: | ---: |
 | ezdxf | 18 | 13,310 | 0 |
 | AutoCAD LT | 20 | 26,759 | 381 |
 | BricsCAD | 20 | 27,255 | 72 |
-| CADCraft | 0 | 0 | 0 |
+| CADCraft | 20 | 18,105 | 558 |
+<!-- /readme-table:4 -->
 
 A drawing means a distinct intent. Matching field rows count `same` rows across all formats, versions, and reads. Gap rows record features the program cannot create.
 
-Sources: [native AutoCAD checks](results/native_autocad_checks.json), [native observations](results/native_autocad_observations.json), [native BricsCAD checks](results/native_bricscad_checks.json), [background checks](results/checks.json), and [feature checks](results/features_checks.json).
+Sources: [native CADCraft checks](results/native_cadcraft_checks.json), [CADCraft authoring gaps](native/cadcraft/gaps.json), [native AutoCAD checks](results/native_autocad_checks.json), [native observations](results/native_autocad_observations.json), [native BricsCAD checks](results/native_bricscad_checks.json), [background checks](results/checks.json), and [feature checks](results/features_checks.json).
 
 Here is what you can answer today:
 
-- **Can your program read other programs' output and the standard's forms?** Partly: use the independently authored ezdxf, AutoCAD LT, and BricsCAD [native drawings](native/) and the map's Reads columns. Reader-specific measurements are sparse. AutoCAD LT opens and re-saves the declared ezdxf and BricsCAD inputs, with refusals recorded separately. Whether a successful open loads all intended content still needs a dedicated [drawing-load acceptance test](OPEN-ITEMS.md#autocad-drawing-load-acceptance).
-- **Can other programs read your output?** The map's “Program A to program B” view shows round trips through the re-savers above. The `autocad__oda`, `autocad__cadcraft`, and `autocad__bricscad` pairs measure whether other programs keep what AutoCAD LT writes natively, with saved fields checked against the independent intents by ezdxf. They provide measured re-save evidence, with reader errors reported separately; they do not independently establish everything loaded in each program. AutoCAD supplies an independent DWG writing engine; its DWG output is still read through ODA. [Independent reads of ODA-written DWG](OPEN-ITEMS.md#independently-read-oda-written-dwg) remain a gap.
+- **Can your program read other programs' output and the standard's forms?** Partly: use the independently authored ezdxf, AutoCAD LT, BricsCAD, and CADCraft [native drawings](native/) and the map's Reads columns. Reader-specific measurements are sparse. AutoCAD LT opens and re-saves the declared ezdxf, BricsCAD, and CADCraft inputs, with refusals recorded separately. Whether a successful open loads all intended content still needs a dedicated [drawing-load acceptance test](OPEN-ITEMS.md#autocad-drawing-load-acceptance).
+- **Can other programs read your output?** The map's “Program A to program B” view shows round trips through the re-savers above. The `autocad__oda`, `autocad__cadcraft`, and `autocad__bricscad` pairs measure whether other programs keep what AutoCAD LT writes natively; `cadcraft__oda`, `cadcraft__bricscad`, and `cadcraft__autocad` measure CADCraft native sources, with saved fields checked against the independent intents by ezdxf. They provide measured re-save evidence, with reader errors reported separately; they do not independently establish everything loaded in each program. AutoCAD supplies an independent DWG writing engine; its DWG output is still read through ODA. [Independent reads of ODA-written DWG](OPEN-ITEMS.md#independently-read-oda-written-dwg) remain a gap.
 - **Does your program follow the standard?** The [standard inventory](standard/README.md) and “Standard and programs” view link tests to Reference items and distinguish tested properties from partial tests. The inventory lists missing forms; these tests do not establish conformance.
-- **What does each program write for each feature?** Compare [native drawings](native/) from ezdxf, AutoCAD LT, and BricsCAD with their provenance records. AutoCAD LT and BricsCAD each author every dataset drawing natively. ezdxf authors the background and feature drawings. CADCraft has no native drawings yet. [More native writers](DESIGN.md#programs) and [alternative representations](DESIGN.md#later-releases), such as different encodings of center-justified text, remain gaps.
+- **What does each program write for each feature?** Compare [native drawings](native/) from ezdxf, AutoCAD LT, BricsCAD, and CADCraft with their provenance records. AutoCAD LT, BricsCAD, and CADCraft each author every dataset drawing natively. ezdxf authors the background and feature drawings. [More native writers](DESIGN.md#programs) and [alternative representations](DESIGN.md#later-releases), such as different encodings of center-justified text, remain gaps.
 - **Can you automatically check against read and write sets?** Partly: [drawings](native/), [intents](intent/), and the [checker](checker/check.py) give you a read set. The [compatible write set](#why-this-exists) has no derived manifest yet.
 
 A loss counts against a program only when the source drawing read cleanly. “Source not readable” means the source value did not match its intent; “lost in the DWG writer or converter” means the value survives in DXF but fails through DWG, leaving the writer and converter unresolved. Read failures are shown separately; [capability gaps](programs/CAPABILITIES.md), meaning formats or features a program cannot author, are listed rather than counted as failures.
@@ -162,6 +180,7 @@ Read these before relying on a result: each is a way a result can be wrong. [OPE
 - **One reader judges every value.** Manfred Moitzi's [ezdxf](https://github.com/mozman/ezdxf) provides a strong foundation for this work: it writes the ezdxf background and feature drawings from their intents, and it reads every saved file back, across every DXF version and encoding we test. Like any library, it doesn't yet cover every feature. Where we know ezdxf cannot read a feature, the map shows a failed read, meaning the other program's handling of that feature is unknown rather than lost. One example is 3D solid and region data in binary DXF written by BricsCAD at versions 2000 to 2010 ([details](OPEN-ITEMS.md#ezdxf-reads-of-bricscad-binary-dxf-acis-data-before-2013)). Gaps we have not found yet are not flagged.
 - **DWG is judged through a second program.** ezdxf does not read DWG, so another program opens each DWG file and saves it as DXF first: ODA File Converter for DWG written by BricsCAD, CADCraft, or AutoCAD, and BricsCAD for DWG written by ODA File Converter. A DWG result therefore reflects the writer and that conversion together.
 - **BricsCAD and ODA share a DWG library.** Both use the Open Design Alliance's Teigha library. Agreement between them is evidence of consistency within that engine. AutoCAD writes DWG with an independent engine, but its measured DWG output still passes through ODA before ezdxf reads it.
+- **CADCraft authoring has limits.** Command gaps and measured save differences remain in the [native checks](results/native_cadcraft_checks.json) and [open items](OPEN-ITEMS.md). AutoCAD LT refuses some CADCraft-written geometry and blocks DXF files (the blocks diagnostic names WIPEOUT); ezdxf, ODA, and BricsCAD read those sources, with field differences recorded separately.
 - **AutoCAD coverage has limits.** AutoCAD LT is a native author and a re-saver, driven by AutoLISP and scripts in a Windows VM. Native authoring gaps, DXF save refusals, and reader limits are recorded separately. It does not write R12 DWG. It refuses the ezdxf-authored R12 DXF dimensions and nested-blocks inputs, while its own native versions are readable. Its DXF preserves viewport freeze and color settings from 2004 on; at 2000 ezdxf does not read the frozen-layer handles in native AutoCAD DXF, while direct ASCII color survives. Some dictionary entries disappear, and ezdxf cannot read some AutoCAD ACIS data. See the measured cases in [OPEN-ITEMS.md](OPEN-ITEMS.md).
 
 Explore the [map](map/index.html): “Standard and programs” separates reads, writes, and round trips; “Program A to program B” compares a pair; “Detailed coverage and compatibility” shows individual files and fields. You can inspect the evidence in [results/](results/) and follow the gaps in [OPEN-ITEMS.md](OPEN-ITEMS.md).

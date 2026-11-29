@@ -460,7 +460,7 @@ def derived_copy(tmp_path):
     global _CURRENT_NATIVE_MAP
     for name in ('checker', 'generators', 'programs', 'map'):
         shutil.copytree(ROOT / name, tmp_path / name, ignore=shutil.ignore_patterns('__pycache__', 'screens'))
-    for name in ('intent', 'standard', 'cross', 'placeholders'):
+    for name in ('intent', 'standard', 'placeholders'):
         if (ROOT / name).exists():
             (tmp_path / name).symlink_to(ROOT / name, target_is_directory=True)
     for name in ('regenerate.py', 'settings.example.json', 'README.md', 'CONTRIBUTING.md', 'OPEN-ITEMS.md',
@@ -477,10 +477,27 @@ def derived_copy(tmp_path):
     # Source-only generator changes leave published inputs stale until the CAD run.
     # Copy provenance and refusal metadata into the fixture, then rebase only input
     # identities. Drawings and semantic expectations remain linked and untouched.
-    from generators import run_autocad, run_bricscad
+    from generators import run_autocad, run_bricscad, run_cadcraft
+    from programs.outcomes import is_hang
+    # The baseline contains completed answers. Harness hangs remain pending measurements.
+    # Real directories keep removal of fixture links separate from published drawings.
+    shutil.copytree(ROOT / 'cross', tmp_path / 'cross',
+                    copy_function=lambda src, dst: Path(dst).symlink_to(src))
+    for path in (tmp_path / 'results').glob('*checks.json'):
+        rows = json.loads(path.read_text())
+        if not isinstance(rows, list):
+            continue
+        pending = [row for row in rows if is_hang(row)]
+        if pending:
+            path.unlink()
+            path.write_text(json.dumps([row for row in rows if not is_hang(row)]))
+            for row in pending:
+                for name in (row['file'], row['file'] + '.provenance.json'):
+                    (tmp_path / name).unlink(missing_ok=True)
+    runners = {'autocad': run_autocad, 'bricscad': run_bricscad, 'cadcraft': run_cadcraft}
     (tmp_path / 'native').mkdir()
-    for folder in (ROOT / 'native').iterdir():
-        if folder.name != 'autocad':
+    for folder in sorted((ROOT / 'native').iterdir(), key=lambda p: (p.name != 'ezdxf', p.name)):
+        if folder.name not in runners:
             target = tmp_path / 'native' / folder.name
             if folder.is_dir():
                 # rglob must see real directories to discover all source provenance.
@@ -496,12 +513,12 @@ def derived_copy(tmp_path):
                 meta = json.loads(source.read_text())
                 topic = source.name.rsplit('_', 2)[0]
                 old_digest = meta['made_by']['input_digest']
-                new_digest = run_autocad.inputs(tmp_path, meta['intent_id'], topic)
+                new_digest = runners[folder.name].inputs(tmp_path, meta['intent_id'], topic)
                 # Equal-length digests preserve the storage-size baseline as well.
                 dest.write_text(source.read_text().replace(old_digest, new_digest))
             else:
                 dest.symlink_to(source)
-    for runner, program in ((run_autocad, 'autocad'), (run_bricscad, 'bricscad')):
+    for program, runner in runners.items():
         path = tmp_path / 'results' / f'native_{program}_checks.json'
         if not path.exists():
             continue
@@ -512,6 +529,40 @@ def derived_copy(tmp_path):
                 row['attempt_input_digest'] = runner.inputs(tmp_path, row['intent_id'], topic)
         path.unlink()
         path.write_text(json.dumps(rows))
+    # Currency and publication checks need one completed score, one refusal, and sources.
+    # Keep those cases small so each artifact rebuild exercises the complete pipeline.
+    chosen = set()
+    for name in ('cross_ezdxf__oda_checks.json', 'cross_ezdxf__bricscad_checks.json'):
+        chosen.add(json.loads((tmp_path / 'results' / name).read_text())[0]['file'])
+    refusal_rows = json.loads((tmp_path / 'results/cross_ezdxf__cadcraft_checks.json').read_text())
+    chosen.update(row['file'] for row in refusal_rows if row.get('status') == 'refused')
+    source_digests = set()
+    for name in chosen:
+        side = tmp_path / (name + '.provenance.json')
+        if side.exists():
+            source_digests.add(json.loads(side.read_text())['made_by']['input_digest'])
+        else:
+            source_digests.update(row['attempt_input_digest'] for row in refusal_rows if row['file'] == name)
+    for side in (tmp_path / 'native').rglob('*.provenance.json'):
+        if json.loads(side.read_text())['content_digest'] in source_digests:
+            chosen.add(side.relative_to(tmp_path).as_posix().removesuffix('.provenance.json'))
+    for folder in ('native', 'cross'):
+        for path in (tmp_path / folder).rglob('*'):
+            name = path.relative_to(tmp_path).as_posix().removesuffix('.provenance.json')
+            if path.is_file() and path.name.endswith(('.dxf', '.dwg', '.provenance.json')) and name not in chosen:
+                path.unlink()
+    for path in (tmp_path / 'results').glob('*checks.json'):
+        rows = json.loads(path.read_text())
+        if isinstance(rows, list):
+            kept = [row for row in rows if row['file'] in chosen]
+            path.unlink()
+            path.write_text(json.dumps(kept))
+    # Derived reports describe this fixture's files and capabilities.
+    (tmp_path / 'results/size.json').unlink()
+    subprocess.run([sys.executable, str(tmp_path / 'measure_size.py')],
+                   cwd=tmp_path, check=True, capture_output=True, text=True)
+    subprocess.run([sys.executable, '-I', str(tmp_path / 'generators/summarize_cross.py')],
+                   cwd=tmp_path, check=True, capture_output=True, text=True)
     # Rebased native refusal identities affect the map's freshness display.
     # Each copy starts from identical inputs; reuse that baseline before any test edit.
     if _CURRENT_NATIVE_MAP is None:
@@ -520,6 +571,10 @@ def derived_copy(tmp_path):
         _CURRENT_NATIVE_MAP = (tmp_path / 'map/index.html').read_bytes()
     else:
         (tmp_path / 'map/index.html').write_bytes(_CURRENT_NATIVE_MAP)
+    subprocess.run([sys.executable, '-c',
+                    'from generators.write_coverage import main; from pathlib import Path; '
+                    'main(page_path=Path("map/index.html"))'],
+                   cwd=tmp_path, check=True, capture_output=True, text=True)
     return tmp_path
 
 
@@ -688,7 +743,7 @@ def test_ruling11_gap_reason_on_hand_built_undeclared_tuple(tmp_path):
     assert run_cross.gap_reason(tmp_path, 'bricscad', 'DWG', 'R12', 'binary') == 'BricsCAD does not write DWG R12'
     assert run_cross.gap_reason(tmp_path, 'cadcraft', 'DWG', '2013', 'binary') == 'CADCraft does not write DWG 2013'
     # DXF keeps its encoding: it has two.
-    assert run_cross.gap_reason(tmp_path, 'cadcraft', 'DXF', '2000', 'binary') == 'CADCraft does not write DXF 2000 binary'
+    assert run_cross.gap_reason(tmp_path, 'cadcraft', 'DXF', 'R12', 'binary') == 'CADCraft does not write DXF R12 binary'
     assert run_cross.gap_reason(tmp_path, 'bricscad', 'DXF', '2004', 'ASCII') == 'BricsCAD does not write DXF 2004 ASCII'
 
 
@@ -716,8 +771,8 @@ def test_ruling11_results_file_and_map_use_the_same_words_for_the_same_tuple(bui
         assert not DWG_WITH_ENCODING.search(words) and words.endswith('DWG R12'), words
         assert words in recorded, words
         assert words in page_words, words
-    dxf = run_cross.gap_reason(ROOT, 'cadcraft', 'DXF', '2000', 'binary')
-    assert dxf in recorded and dxf in page_words
+    from checker.scoring import writable
+    assert writable(ROOT, 'cadcraft', 'DXF', '2000', 'binary')
 
 
 def test_ruling11_map_and_results_build_the_words_in_one_place():

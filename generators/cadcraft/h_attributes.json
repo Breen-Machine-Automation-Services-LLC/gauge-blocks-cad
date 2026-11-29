@@ -1,0 +1,1095 @@
+[
+  {
+    "feature": "F113_attdef_constant",
+    "fields": [
+      "F113_attdef_constant.flags",
+      "F113_attdef_constant.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F113_attdef_constant",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F113_attdef_constant\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (70 . 2)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F114_attdef_invisible",
+    "fields": [
+      "F114_attdef_invisible.flags",
+      "F114_attdef_invisible.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F114_attdef_invisible",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F114_attdef_invisible\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (70 . 1)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F114_attrib_invisible",
+    "fields": [
+      "F114_attrib_invisible.flags",
+      "F114_attrib_invisible.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F114_attrib_invisible",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F114_attrib_invisible\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (70 . 1)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F114_attrib_invisible",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F114_attrib_invisible",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F115_attdef_verify",
+    "fields": [
+      "F115_attdef_verify.flags",
+      "F115_attdef_verify.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F115_attdef_verify",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F115_attdef_verify\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (70 . 4)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F115_attrib_verify",
+    "fields": [
+      "F115_attrib_verify.flags",
+      "F115_attrib_verify.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F115_attrib_verify",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F115_attrib_verify\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (70 . 4)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F115_attrib_verify",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F115_attrib_verify",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F116_attdef_preset",
+    "fields": [
+      "F116_attdef_preset.flags",
+      "F116_attdef_preset.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F116_attdef_preset",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F116_attdef_preset\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (70 . 8)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F116_attrib_preset",
+    "fields": [
+      "F116_attrib_preset.flags",
+      "F116_attrib_preset.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F116_attrib_preset",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F116_attrib_preset\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (70 . 8)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F116_attrib_preset",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F116_attrib_preset",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F117_attdef_lockpos",
+    "fields": [
+      "F117_attdef_lockpos.flags",
+      "F117_attdef_lockpos.lock_position",
+      "F117_attdef_lockpos.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F117_attdef_lockpos",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F117_attdef_lockpos\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (70 . 0) (280 . 1)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F117_attrib_lockpos",
+    "fields": [
+      "F117_attrib_lockpos.flags",
+      "F117_attrib_lockpos.lock_position",
+      "F117_attrib_lockpos.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F117_attrib_lockpos",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F117_attrib_lockpos\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (70 . 0) (280 . 1)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F117_attrib_lockpos",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F117_attrib_lockpos",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F118_attdef_rotinsert",
+    "fields": [
+      "F118_attdef_rotinsert.flags",
+      "F118_attdef_rotinsert.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F118_attdef_rotinsert",
+          "current": true
+        }
+      },
+      {
+        "command": "attdef",
+        "params": {
+          "tag": "ZEV_TAG",
+          "default": "ZEV_VALUE",
+          "at": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F118_attdef_rotinsert",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F118_attdef_rotinsert",
+          "at": [
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "rotation": 0,
+          "attribs": {
+            "ZEV_TAG": "ZEV_VALUE"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F118_attrib_rotinsert",
+    "fields": [
+      "F118_attrib_rotinsert.flags",
+      "F118_attrib_rotinsert.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F118_attrib_rotinsert",
+          "current": true
+        }
+      },
+      {
+        "command": "attdef",
+        "params": {
+          "tag": "ZEV_TAG",
+          "default": "ZEV_VALUE",
+          "at": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F118_attrib_rotinsert",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F118_attrib_rotinsert",
+          "at": [
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "rotation": 0,
+          "attribs": {
+            "ZEV_TAG": "ZEV_VALUE"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F118_insert_rotinsert",
+    "fields": [
+      "F118_insert_rotinsert.rotation",
+      "F118_insert_rotinsert.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F118_insert_rotinsert",
+          "current": true
+        }
+      },
+      {
+        "command": "attdef",
+        "params": {
+          "tag": "ZEV_TAG",
+          "default": "ZEV_VALUE",
+          "at": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F118_insert_rotinsert",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F118_insert_rotinsert",
+          "at": [
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "rotation": 40,
+          "attribs": {
+            "ZEV_TAG": "ZEV_VALUE"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F119_attdef_mirinsert",
+    "fields": [
+      "F119_attdef_mirinsert.flags",
+      "F119_attdef_mirinsert.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F119_attdef_mirinsert",
+          "current": true
+        }
+      },
+      {
+        "command": "attdef",
+        "params": {
+          "tag": "ZEV_TAG",
+          "default": "ZEV_VALUE",
+          "at": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F119_attdef_mirinsert",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F119_attdef_mirinsert",
+          "at": [
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "rotation": 0,
+          "attribs": {
+            "ZEV_TAG": "ZEV_VALUE"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F119_attrib_mirinsert",
+    "fields": [
+      "F119_attrib_mirinsert.flags",
+      "F119_attrib_mirinsert.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F119_attrib_mirinsert",
+          "current": true
+        }
+      },
+      {
+        "command": "attdef",
+        "params": {
+          "tag": "ZEV_TAG",
+          "default": "ZEV_VALUE",
+          "at": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F119_attrib_mirinsert",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F119_attrib_mirinsert",
+          "at": [
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "rotation": 0,
+          "attribs": {
+            "ZEV_TAG": "ZEV_VALUE"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F119_insert_mirinsert",
+    "fields": [
+      "F119_insert_mirinsert.xscale",
+      "F119_insert_mirinsert.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F119_insert_mirinsert",
+          "current": true
+        }
+      },
+      {
+        "command": "attdef",
+        "params": {
+          "tag": "ZEV_TAG",
+          "default": "ZEV_VALUE",
+          "at": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F119_insert_mirinsert",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F119_insert_mirinsert",
+          "at": [
+            0,
+            0
+          ],
+          "scale": [
+            -1,
+            1
+          ],
+          "rotation": 0,
+          "attribs": {
+            "ZEV_TAG": "ZEV_VALUE"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F120_attdef_textmirror",
+    "fields": [
+      "F120_attdef_textmirror.flags",
+      "F120_attdef_textmirror.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F120_attdef_textmirror",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F120_attdef_textmirror\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (70 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F120_attrib_textmirror",
+    "fields": [
+      "F120_attrib_textmirror.flags",
+      "F120_attrib_textmirror.text_generation_flag",
+      "F120_attrib_textmirror.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F120_attrib_textmirror",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F120_attrib_textmirror\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (70 . 0) (71 . 2)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F120_attrib_textmirror",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F120_attrib_textmirror",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F121_attdef_valuediff",
+    "fields": [
+      "F121_attdef_valuediff.flags",
+      "F121_attdef_valuediff.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F121_attdef_valuediff",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F121_attdef_valuediff\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (70 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F121_attrib_valuediff",
+    "fields": [
+      "F121_attrib_valuediff.flags",
+      "F121_attrib_valuediff.text",
+      "F121_attrib_valuediff.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F121_attrib_valuediff",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F121_attrib_valuediff\") (10 0 0 0) (2 . \"TAG\") (1 . \"CHANGED VALUE 9\") (40 . 2.5) (11 30 0 0) (70 . 0)))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F121_attrib_valuediff",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F121_attrib_valuediff",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "CHANGED VALUE 9"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F122_attdef_nodef",
+    "fields": [
+      "F122_attdef_nodef.flags",
+      "F122_attdef_nodef.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F122_attdef_nodef",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F122_attdef_nodef\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (70 . 0)))"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F123_attdef_style_a",
+    "fields": [
+      "F123_attdef_style_a.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F123_attdef_style_a",
+          "current": true
+        }
+      },
+      {
+        "command": "style",
+        "params": {
+          "name": "H_STYLE_A"
+        }
+      },
+      {
+        "command": "attdef",
+        "params": {
+          "tag": "TAG",
+          "at": [
+            0,
+            0
+          ],
+          "style": "H_STYLE_A"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F123_attrib_style_a",
+    "fields": [
+      "F123_attrib_style_a.style",
+      "F123_attrib_style_a.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F123_attrib_style_a",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F123_attrib_style_a\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (7 . \"H_STYLE_A\")))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F123_attrib_style_a",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F123_attrib_style_a",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F123_insert_styles",
+    "fields": [
+      "F123_insert_styles.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F123_insert_styles",
+          "current": true
+        }
+      },
+      {
+        "command": "attdef",
+        "params": {
+          "tag": "ZEV_TAG",
+          "default": "ZEV_VALUE",
+          "at": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F123_insert_styles",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F123_insert_styles",
+          "at": [
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "rotation": 0,
+          "attribs": {
+            "ZEV_TAG": "ZEV_VALUE"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F124_attdef_style_b",
+    "fields": [
+      "F124_attdef_style_b.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F124_attdef_style_b",
+          "current": true
+        }
+      },
+      {
+        "command": "style",
+        "params": {
+          "name": "H_STYLE_B"
+        }
+      },
+      {
+        "command": "attdef",
+        "params": {
+          "tag": "TAG",
+          "at": [
+            0,
+            0
+          ],
+          "style": "H_STYLE_B"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F124_attrib_style_b",
+    "fields": [
+      "F124_attrib_style_b.style",
+      "F124_attrib_style_b.layer"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F124_attrib_style_b",
+          "current": true
+        }
+      },
+      {
+        "command": "lisp",
+        "params": {
+          "code": "(entmake '((0 . \"ATTDEF\") (8 . \"F124_attrib_style_b\") (10 0 0 0) (2 . \"TAG\") (1 . \"Synthetic\") (40 . 2.5) (11 30 0 0) (7 . \"H_STYLE_B\")))"
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "CC_F124_attrib_style_b",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "CC_F124_attrib_style_b",
+          "at": [
+            0,
+            0
+          ],
+          "attribs": {
+            "TAG": "Synthetic"
+          }
+        }
+      }
+    ]
+  }
+]

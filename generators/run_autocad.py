@@ -32,11 +32,11 @@ def topics(root, intent_id=None):
             and (root / 'intent' / (i + '.json')).is_file()}
 
 
+
+
 def _outputs(root, topic):
-    return sorted(root / 'native/autocad' / f'{topic}_{v}_{enc}.{fmt}'
-                  for v in VERSIONS for fmt, enc in
-                  [('dxf', 'ASCII'), ('dxf', 'binary'), ('dwg', 'binary')]
-                  if fmt != 'dwg' or v != 'R12')
+    from generators.authoring_autocad import outputs
+    return outputs(root, topic, VERSIONS)
 
 
 def plan(intent_id=None, force=False, root=None):
@@ -149,6 +149,9 @@ def score_file(source, dest, intent, inp, oda, rebuild, force, scratch):
     return checks, observe(doc)
 
 
+from programs.folder_lock import native_run
+
+@native_run('autocad')
 def main(intent_id=None, force=False, root=None):
     root = R if root is None else Path(root)
     selected = topics(root, intent_id)
@@ -181,7 +184,8 @@ def main(intent_id=None, force=False, root=None):
         if rebuild:
             for t in ['common', 'autocad'] + [t for t, _ in rebuild]:
                 shutil.copyfile(root / 'generators/autolisp' / (t + '.lsp'), work / (t + '.lsp'))
-            shutil.copyfile(root / 'native/ezdxf/J_img.png', work / 'J_img.png')
+            from generators.authoring_autocad import stage_raster
+            stage_raster(root, work)
             failures = autocad_batch.run_native(rebuild, work)
             history = history_errors(work / 'out', {p.name for topic, _ in rebuild for p in _outputs(root, topic)})
             for topic, _ in rebuild:

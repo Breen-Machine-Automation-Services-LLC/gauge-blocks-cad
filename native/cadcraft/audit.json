@@ -1,0 +1,74 @@
+{
+  "named_2000_ASCII": [
+    {
+      "message": "Entity LINE(#<handle>) in group #<handle> does not have group as persistent reactor",
+      "cause": "CADCraft's own output writes GROUP members without a persistent reactor back to the group."
+    }
+  ],
+  "named_2000_binary": [
+    {
+      "message": "Entity LINE(#<handle>) in group #<handle> does not have group as persistent reactor",
+      "cause": "CADCraft's own output writes GROUP members without a persistent reactor back to the group."
+    }
+  ],
+  "named_2004_ASCII": [
+    {
+      "message": "Entity LINE(#<handle>) in group #<handle> does not have group as persistent reactor",
+      "cause": "CADCraft's own output writes GROUP members without a persistent reactor back to the group."
+    }
+  ],
+  "named_2004_binary": [
+    {
+      "message": "Entity LINE(#<handle>) in group #<handle> does not have group as persistent reactor",
+      "cause": "CADCraft's own output writes GROUP members without a persistent reactor back to the group."
+    }
+  ],
+  "named_2007_ASCII": [
+    {
+      "message": "Entity LINE(#<handle>) in group #<handle> does not have group as persistent reactor",
+      "cause": "CADCraft's own output writes GROUP members without a persistent reactor back to the group."
+    }
+  ],
+  "named_2007_binary": [
+    {
+      "message": "Entity LINE(#<handle>) in group #<handle> does not have group as persistent reactor",
+      "cause": "CADCraft's own output writes GROUP members without a persistent reactor back to the group."
+    }
+  ],
+  "named_2010_ASCII": [
+    {
+      "message": "Entity LINE(#<handle>) in group #<handle> does not have group as persistent reactor",
+      "cause": "CADCraft's own output writes GROUP members without a persistent reactor back to the group."
+    }
+  ],
+  "named_2010_binary": [
+    {
+      "message": "Entity LINE(#<handle>) in group #<handle> does not have group as persistent reactor",
+      "cause": "CADCraft's own output writes GROUP members without a persistent reactor back to the group."
+    }
+  ],
+  "named_2013_ASCII": [
+    {
+      "message": "Entity LINE(#<handle>) in group #<handle> does not have group as persistent reactor",
+      "cause": "CADCraft's own output writes GROUP members without a persistent reactor back to the group."
+    }
+  ],
+  "named_2013_binary": [
+    {
+      "message": "Entity LINE(#<handle>) in group #<handle> does not have group as persistent reactor",
+      "cause": "CADCraft's own output writes GROUP members without a persistent reactor back to the group."
+    }
+  ],
+  "named_2018_ASCII": [
+    {
+      "message": "Entity LINE(#<handle>) in group #<handle> does not have group as persistent reactor",
+      "cause": "CADCraft's own output writes GROUP members without a persistent reactor back to the group."
+    }
+  ],
+  "named_2018_binary": [
+    {
+      "message": "Entity LINE(#<handle>) in group #<handle> does not have group as persistent reactor",
+      "cause": "CADCraft's own output writes GROUP members without a persistent reactor back to the group."
+    }
+  ]
+}

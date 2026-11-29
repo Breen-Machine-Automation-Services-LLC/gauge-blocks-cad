@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_d_dimensions",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DWG",
+  "version": "2007",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cadcraft.py",
+    "input_digest": "6525ca5d1fda1a7a7e4c1a105a8129a44675d123897076353d52543aa7273fbb"
+  },
+  "content_digest": "6d2d9f6d6c9d3aec806de45ca1a894e3b89de418ca60cae8ee7459e5c216eefc",
+  "ezdxf_based": false,
+  "digest_reader": "oda 27.1.0.143450"
+}

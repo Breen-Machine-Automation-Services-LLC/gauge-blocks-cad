@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_f_extents",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DWG",
+  "version": "2018",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "b38c03286edf97f03b12f1379f88ab2beacc6110ce606734e0faa3fabc22c01b"
+  },
+  "content_digest": "e958124b6e2662e7f634e9096d88b35bc8994021164a2b66b66c21af9756490e",
+  "ezdxf_based": false,
+  "digest_reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)"
+}

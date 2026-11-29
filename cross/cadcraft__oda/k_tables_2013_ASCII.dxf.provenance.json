@@ -1,0 +1,15 @@
+{
+  "intent_id": "future_k_tables",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DXF",
+  "version": "2013",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "4e8c31587e16bc221732bda7f9111e669066e33d16f11c3e339f479f9e9afa10"
+  },
+  "content_digest": "95f26f71b4759cc22d33927ad9c9abb9b32e76587cf5861192acf669837c1155",
+  "ezdxf_based": false
+}

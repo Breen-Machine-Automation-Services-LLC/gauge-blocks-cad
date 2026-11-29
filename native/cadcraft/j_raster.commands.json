@@ -1,0 +1,261 @@
+[
+  {
+    "feature": "identity",
+    "command": "lisp",
+    "params": {
+      "code": "(progn (regapp \"ZEV_IDENTITY\") (entmod (append (entget (tblobjname \"BLOCK\" \"*Model_Space\")) '((-3 (\"ZEV_IDENTITY\" (1000 . \"feature_j_raster\") (1000 . \"reference_1\")))))))"
+    },
+    "response": {
+      "error": "no function definition: REGAPP",
+      "output": [
+        "; error: no function definition: REGAPP"
+      ]
+    }
+  },
+  {
+    "feature": "F140_image_plain",
+    "command": "layer.new",
+    "params": {
+      "name": "F140_image_plain",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F140_image_plain",
+    "command": "imageattach",
+    "params": {
+      "path": "J_img.png",
+      "at": [
+        0,
+        0
+      ],
+      "width": 64,
+      "rotation": 0
+    },
+    "response": {
+      "handle": "100",
+      "name": "J_img",
+      "path": "J_img.png",
+      "pixels": [
+        64.0,
+        48.0
+      ],
+      "size": [
+        64.0,
+        48.0
+      ]
+    }
+  },
+  {
+    "feature": "F141_image_rotated",
+    "command": "layer.new",
+    "params": {
+      "name": "F141_image_rotated",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F141_image_rotated",
+    "command": "imageattach",
+    "params": {
+      "path": "J_img.png",
+      "at": [
+        0,
+        0
+      ],
+      "width": 64,
+      "rotation": 30
+    },
+    "response": {
+      "handle": "101",
+      "name": "J_img",
+      "path": "J_img.png",
+      "pixels": [
+        64.0,
+        48.0
+      ],
+      "size": [
+        64.0,
+        48.0
+      ]
+    }
+  },
+  {
+    "feature": "F142_image_clip_rect",
+    "command": "layer.new",
+    "params": {
+      "name": "F142_image_clip_rect",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F142_image_clip_rect",
+    "command": "imageattach",
+    "params": {
+      "path": "J_img.png",
+      "at": [
+        0,
+        0
+      ],
+      "width": 64,
+      "rotation": 0
+    },
+    "response": {
+      "handle": "102",
+      "name": "J_img",
+      "path": "J_img.png",
+      "pixels": [
+        64.0,
+        48.0
+      ],
+      "size": [
+        64.0,
+        48.0
+      ]
+    }
+  },
+  {
+    "feature": "F142_image_clip_rect",
+    "command": "imageclip",
+    "params": {
+      "handle": "102",
+      "points": [
+        [
+          10,
+          10
+        ],
+        [
+          50,
+          40
+        ]
+      ]
+    },
+    "response": {
+      "error": "unknown command `imageclip`"
+    }
+  },
+  {
+    "feature": "F143_image_clip_poly",
+    "command": "layer.new",
+    "params": {
+      "name": "F143_image_clip_poly",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F143_image_clip_poly",
+    "command": "imageattach",
+    "params": {
+      "path": "J_img.png",
+      "at": [
+        0,
+        0
+      ],
+      "width": 64,
+      "rotation": 0
+    },
+    "response": {
+      "handle": "103",
+      "name": "J_img",
+      "path": "J_img.png",
+      "pixels": [
+        64.0,
+        48.0
+      ],
+      "size": [
+        64.0,
+        48.0
+      ]
+    }
+  },
+  {
+    "feature": "F143_image_clip_poly",
+    "command": "imageclip",
+    "params": {
+      "handle": "103",
+      "points": [
+        [
+          10,
+          5
+        ],
+        [
+          54,
+          12
+        ],
+        [
+          60,
+          40
+        ],
+        [
+          30,
+          46
+        ],
+        [
+          4,
+          30
+        ],
+        [
+          10,
+          5
+        ]
+      ]
+    },
+    "response": {
+      "error": "unknown command `imageclip`"
+    }
+  },
+  {
+    "feature": "F144_image_adjust",
+    "command": "layer.new",
+    "params": {
+      "name": "F144_image_adjust",
+      "current": true
+    },
+    "response": null
+  },
+  {
+    "feature": "F144_image_adjust",
+    "command": "imageattach",
+    "params": {
+      "path": "J_img.png",
+      "at": [
+        0,
+        0
+      ],
+      "width": 64,
+      "rotation": 0
+    },
+    "response": {
+      "handle": "104",
+      "name": "J_img",
+      "path": "J_img.png",
+      "pixels": [
+        64.0,
+        48.0
+      ],
+      "size": [
+        64.0,
+        48.0
+      ]
+    }
+  },
+  {
+    "feature": "F144_image_adjust",
+    "command": "imageadjust",
+    "params": {
+      "handles": [
+        "104"
+      ],
+      "brightness": 70,
+      "contrast": 30,
+      "fade": 20
+    },
+    "response": {
+      "error": "unknown command `imageadjust`"
+    }
+  }
+]

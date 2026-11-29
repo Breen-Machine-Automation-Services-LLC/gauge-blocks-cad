@@ -1,0 +1,74 @@
+[
+  {
+    "feature": "F152_region",
+    "fields": [
+      "F152_region.count",
+      "F152_region.acis_body_count"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F152_region",
+          "current": true
+        }
+      },
+      {
+        "command": "rectang",
+        "params": {
+          "p1": [
+            0,
+            0
+          ],
+          "p2": [
+            12,
+            8
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "region",
+        "params": {
+          "handles": [
+            "$h0"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F154_solid3d",
+    "fields": [
+      "F154_solid3d.count",
+      "F154_solid3d.acis_body_count",
+      "F154_solid3d.acis_bbox_size"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F154_solid3d",
+          "current": true
+        }
+      },
+      {
+        "command": "box",
+        "params": {
+          "p1": [
+            0,
+            0,
+            0
+          ],
+          "p2": [
+            12,
+            8,
+            6
+          ]
+        }
+      }
+    ]
+  }
+]

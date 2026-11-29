@@ -1,0 +1,406 @@
+{
+  "k_tables": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    }
+  ],
+  "k_regions_solids": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    },
+    {
+      "feature": "F154_solid3d.count",
+      "reason": "unknown command `box`"
+    },
+    {
+      "feature": "F154_solid3d.acis_body_count",
+      "reason": "unknown command `box`"
+    },
+    {
+      "feature": "F154_solid3d.acis_bbox_size",
+      "reason": "unknown command `box`"
+    }
+  ],
+  "a_text": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    }
+  ],
+  "b_geometry": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    }
+  ],
+  "c_layouts": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    }
+  ],
+  "d_dimensions": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    }
+  ],
+  "e_objects": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    },
+    {
+      "feature": "F70_plain.end",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"F70_plain\")))"
+    },
+    {
+      "feature": "F70_plain.description",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"F70_plain\")))"
+    },
+    {
+      "feature": "F70_plain.end",
+      "reason": "no function definition: DICTADD"
+    },
+    {
+      "feature": "F70_plain.description",
+      "reason": "no function definition: DICTADD"
+    },
+    {
+      "feature": "F71_marker.description",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"F71_marker\")))"
+    },
+    {
+      "feature": "F71_marker.acad_marker",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"F71_marker\")))"
+    },
+    {
+      "feature": "F71_marker.description",
+      "reason": "no function definition: DICTADD"
+    },
+    {
+      "feature": "F71_marker.acad_marker",
+      "reason": "no function definition: DICTADD"
+    },
+    {
+      "feature": "F72_xrecord.tags",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"XRECORD\") (1 . \"ZEV_RECORD\") (40 . 12.5) (70 . 42)))"
+    },
+    {
+      "feature": "F72_xrecord.tags",
+      "reason": "no function definition: DICTADD"
+    },
+    {
+      "feature": "F73_dictionaryvar.value",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARYVAR\") (100 . \"DictionaryVariables\") (280 . 0) (1 . \"ZEV_VAR\")))"
+    },
+    {
+      "feature": "F73_dictionaryvar.value",
+      "reason": "no function definition: DICTADD"
+    }
+  ],
+  "f_extents": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    }
+  ],
+  "g_blocks": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    }
+  ],
+  "h_attributes": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    }
+  ],
+  "i_dictionaries": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    },
+    {
+      "feature": "F133_dictionary_marker.layer",
+      "reason": "no function definition: ENTMAKEX"
+    },
+    {
+      "feature": "F134_xdict_owners.layer",
+      "reason": "no function definition: ENTMAKEX"
+    }
+  ],
+  "j_raster": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    },
+    {
+      "feature": "F142_image_clip_rect.layer",
+      "reason": "unknown command `imageclip`"
+    },
+    {
+      "feature": "F142_image_clip_rect.image_size",
+      "reason": "unknown command `imageclip`"
+    },
+    {
+      "feature": "F142_image_clip_rect.boundary_path",
+      "reason": "unknown command `imageclip`"
+    },
+    {
+      "feature": "F143_image_clip_poly.layer",
+      "reason": "unknown command `imageclip`"
+    },
+    {
+      "feature": "F143_image_clip_poly.image_size",
+      "reason": "unknown command `imageclip`"
+    },
+    {
+      "feature": "F143_image_clip_poly.boundary_path",
+      "reason": "unknown command `imageclip`"
+    },
+    {
+      "feature": "F144_image_adjust.brightness",
+      "reason": "unknown command `imageadjust`"
+    },
+    {
+      "feature": "F144_image_adjust.contrast",
+      "reason": "unknown command `imageadjust`"
+    },
+    {
+      "feature": "F144_image_adjust.fade",
+      "reason": "unknown command `imageadjust`"
+    },
+    {
+      "feature": "F144_image_adjust.layer",
+      "reason": "unknown command `imageadjust`"
+    },
+    {
+      "feature": "F144_image_adjust.image_size",
+      "reason": "unknown command `imageadjust`"
+    }
+  ],
+  "l_proxy": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    },
+    {
+      "feature": "F180_proxy_entity.layer",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SYNTH_WIDGET\") (8 . \"F180_proxy_entity\")))"
+    },
+    {
+      "feature": "F180_proxy_entity.opaque_values",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SYNTH_WIDGET\") (8 . \"F180_proxy_entity\")))"
+    },
+    {
+      "feature": "F181_proxy_entity_b.layer",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SYNTH_GADGET\") (8 . \"F181_proxy_entity_b\")))"
+    },
+    {
+      "feature": "F181_proxy_entity_b.opaque_values",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SYNTH_GADGET\") (8 . \"F181_proxy_entity_b\")))"
+    },
+    {
+      "feature": "F182_proxy_object_marker.layer",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SYNTH_OBJECT\") (90 . 3) (40 . 1.25)))"
+    },
+    {
+      "feature": "SYNTH_OBJ_REF.opaque_values",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SYNTH_OBJECT\") (90 . 3) (40 . 1.25)))"
+    },
+    {
+      "feature": "F182_proxy_object_marker.layer",
+      "reason": "no function definition: DICTADD"
+    },
+    {
+      "feature": "SYNTH_OBJ_REF.opaque_values",
+      "reason": "no function definition: DICTADD"
+    }
+  ],
+  "n_misc": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    },
+    {
+      "feature": "F160_polyline2d_width_bulge.vertices",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"POLYLINE\") (8 . \"F160_polyline2d_width_bulge\") (66 . 1) (70 . 0) (10 0 0 0)))"
+    },
+    {
+      "feature": "F160_polyline2d_width_bulge.layer",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"POLYLINE\") (8 . \"F160_polyline2d_width_bulge\") (66 . 1) (70 . 0) (10 0 0 0)))"
+    },
+    {
+      "feature": "F160_polyline2d_width_bulge.vertices",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 0 0 0) (40 . 0.5) (41 . 1.5) (42 . 0) (70 . 0)))"
+    },
+    {
+      "feature": "F160_polyline2d_width_bulge.layer",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 0 0 0) (40 . 0.5) (41 . 1.5) (42 . 0) (70 . 0)))"
+    },
+    {
+      "feature": "F160_polyline2d_width_bulge.vertices",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 10 0 0) (40 . 1) (41 . 0.2) (42 . 0.5) (70 . 0)))"
+    },
+    {
+      "feature": "F160_polyline2d_width_bulge.layer",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 10 0 0) (40 . 1) (41 . 0.2) (42 . 0.5) (70 . 0)))"
+    },
+    {
+      "feature": "F160_polyline2d_width_bulge.vertices",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 20 5 0) (40 . 0) (41 . 0) (42 . -0.4) (70 . 0)))"
+    },
+    {
+      "feature": "F160_polyline2d_width_bulge.layer",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 20 5 0) (40 . 0) (41 . 0) (42 . -0.4) (70 . 0)))"
+    },
+    {
+      "feature": "F160_polyline2d_width_bulge.vertices",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 30 0 0) (40 . 0.8) (41 . 0.8) (42 . 0) (70 . 0)))"
+    },
+    {
+      "feature": "F160_polyline2d_width_bulge.layer",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F160_polyline2d_width_bulge\") (10 30 0 0) (40 . 0.8) (41 . 0.8) (42 . 0) (70 . 0)))"
+    },
+    {
+      "feature": "F160_polyline2d_width_bulge.vertices",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SEQEND\")))"
+    },
+    {
+      "feature": "F160_polyline2d_width_bulge.layer",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SEQEND\")))"
+    },
+    {
+      "feature": "F161_polyline2d_closed.flags",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"POLYLINE\") (8 . \"F161_polyline2d_closed\") (66 . 1) (70 . 1) (10 0 0 0)))"
+    },
+    {
+      "feature": "F161_polyline2d_closed.layer",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"POLYLINE\") (8 . \"F161_polyline2d_closed\") (66 . 1) (70 . 1) (10 0 0 0)))"
+    },
+    {
+      "feature": "F161_polyline2d_closed.flags",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 0 0 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+    },
+    {
+      "feature": "F161_polyline2d_closed.layer",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 0 0 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+    },
+    {
+      "feature": "F161_polyline2d_closed.flags",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 10 0 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+    },
+    {
+      "feature": "F161_polyline2d_closed.layer",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 10 0 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+    },
+    {
+      "feature": "F161_polyline2d_closed.flags",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 10 10 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+    },
+    {
+      "feature": "F161_polyline2d_closed.layer",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"VERTEX\") (8 . \"F161_polyline2d_closed\") (10 10 10 0) (40 . 0) (41 . 0) (42 . 0) (70 . 0)))"
+    },
+    {
+      "feature": "F161_polyline2d_closed.flags",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SEQEND\")))"
+    },
+    {
+      "feature": "F161_polyline2d_closed.layer",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"SEQEND\")))"
+    }
+  ],
+  "blocks": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    }
+  ],
+  "layers": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    }
+  ],
+  "styles": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    }
+  ],
+  "plots": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    },
+    {
+      "feature": "page_setup_name",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+    },
+    {
+      "feature": "paper_width",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+    },
+    {
+      "feature": "paper_height",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+    },
+    {
+      "feature": "page_setup_name",
+      "reason": "no function definition: DICTADD"
+    },
+    {
+      "feature": "paper_width",
+      "reason": "no function definition: DICTADD"
+    },
+    {
+      "feature": "paper_height",
+      "reason": "no function definition: DICTADD"
+    },
+    {
+      "feature": "current_style_sheet",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARY\") (3 . \"ZEV_SETUP\")))"
+    },
+    {
+      "feature": "current_style_sheet",
+      "reason": "no function definition: DICTADD"
+    }
+  ],
+  "metadata": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    },
+    {
+      "feature": "ZEV_APP.name",
+      "reason": "no function definition: REGAPP"
+    },
+    {
+      "feature": "xdata",
+      "reason": "no function definition: REGAPP"
+    },
+    {
+      "feature": "xrecord",
+      "reason": "no function definition: ENTMAKEX"
+    },
+    {
+      "feature": "dictionaryvar",
+      "reason": "CADCraft entmake returns nil: (entmake '((0 . \"DICTIONARYVAR\") (100 . \"DictionaryVariables\") (280 . 0) (1 . \"ZEV_VAR_VALUE\")))"
+    },
+    {
+      "feature": "dictionaryvar",
+      "reason": "no function definition: DICTADD"
+    }
+  ],
+  "named": [
+    {
+      "feature": "identity",
+      "reason": "no function definition: REGAPP"
+    }
+  ]
+}

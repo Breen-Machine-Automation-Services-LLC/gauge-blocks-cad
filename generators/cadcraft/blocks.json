@@ -1,0 +1,97 @@
+[
+  {
+    "feature": "unused block with attribute definition",
+    "fields": [
+      "ZEV_UNUSED.tag",
+      "ZEV_UNUSED.text",
+      "ZEV_UNUSED.inserts"
+    ],
+    "commands": [
+      {
+        "command": "attdef",
+        "params": {
+          "tag": "ZEV_TAG",
+          "default": "ZEV_VALUE",
+          "at": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "ZEV_UNUSED",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      }
+    ]
+  },
+  {
+    "feature": "used block with attribute",
+    "fields": [
+      "ZEV_USED.tag",
+      "ZEV_USED.text",
+      "ZEV_USED.inserts",
+      "used_attributes"
+    ],
+    "commands": [
+      {
+        "command": "attdef",
+        "params": {
+          "tag": "ZEV_TAG",
+          "default": "ZEV_VALUE",
+          "at": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "block",
+        "params": {
+          "name": "ZEV_USED",
+          "base": [
+            0,
+            0
+          ],
+          "handles": [
+            "$h0"
+          ],
+          "keep": "delete"
+        }
+      },
+      {
+        "command": "insert",
+        "params": {
+          "name": "ZEV_USED",
+          "at": [
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "rotation": 0,
+          "attribs": {
+            "ZEV_TAG": "ZEV_VALUE"
+          }
+        }
+      }
+    ]
+  }
+]

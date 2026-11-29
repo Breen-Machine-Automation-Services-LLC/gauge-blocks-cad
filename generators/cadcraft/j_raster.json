@@ -1,0 +1,215 @@
+[
+  {
+    "feature": "F140_image_plain",
+    "fields": [
+      "F140_image_plain.layer",
+      "F140_image_plain.image_size"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F140_image_plain",
+          "current": true
+        }
+      },
+      {
+        "command": "imageattach",
+        "params": {
+          "path": "$asset",
+          "at": [
+            0,
+            0
+          ],
+          "width": 64,
+          "rotation": 0
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F141_image_rotated",
+    "fields": [
+      "F141_image_rotated.layer",
+      "F141_image_rotated.image_size"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F141_image_rotated",
+          "current": true
+        }
+      },
+      {
+        "command": "imageattach",
+        "params": {
+          "path": "$asset",
+          "at": [
+            0,
+            0
+          ],
+          "width": 64,
+          "rotation": 30
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F142_image_clip_rect",
+    "fields": [
+      "F142_image_clip_rect.layer",
+      "F142_image_clip_rect.image_size",
+      "F142_image_clip_rect.boundary_path"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F142_image_clip_rect",
+          "current": true
+        }
+      },
+      {
+        "command": "imageattach",
+        "params": {
+          "path": "$asset",
+          "at": [
+            0,
+            0
+          ],
+          "width": 64,
+          "rotation": 0
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "imageclip",
+        "params": {
+          "handle": "$h0",
+          "points": [
+            [
+              10,
+              10
+            ],
+            [
+              50,
+              40
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F143_image_clip_poly",
+    "fields": [
+      "F143_image_clip_poly.layer",
+      "F143_image_clip_poly.image_size",
+      "F143_image_clip_poly.boundary_path"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F143_image_clip_poly",
+          "current": true
+        }
+      },
+      {
+        "command": "imageattach",
+        "params": {
+          "path": "$asset",
+          "at": [
+            0,
+            0
+          ],
+          "width": 64,
+          "rotation": 0
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "imageclip",
+        "params": {
+          "handle": "$h0",
+          "points": [
+            [
+              10,
+              5
+            ],
+            [
+              54,
+              12
+            ],
+            [
+              60,
+              40
+            ],
+            [
+              30,
+              46
+            ],
+            [
+              4,
+              30
+            ],
+            [
+              10,
+              5
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "feature": "F144_image_adjust",
+    "fields": [
+      "F144_image_adjust.brightness",
+      "F144_image_adjust.contrast",
+      "F144_image_adjust.fade",
+      "F144_image_adjust.layer",
+      "F144_image_adjust.image_size"
+    ],
+    "commands": [
+      {
+        "command": "layer.new",
+        "params": {
+          "name": "F144_image_adjust",
+          "current": true
+        }
+      },
+      {
+        "command": "imageattach",
+        "params": {
+          "path": "$asset",
+          "at": [
+            0,
+            0
+          ],
+          "width": 64,
+          "rotation": 0
+        }
+      },
+      {
+        "capture": "$h0"
+      },
+      {
+        "command": "imageadjust",
+        "params": {
+          "handles": [
+            "$h0"
+          ],
+          "brightness": 70,
+          "contrast": 30,
+          "fade": 20
+        }
+      }
+    ]
+  }
+]
