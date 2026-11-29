@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_l_proxy",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DXF",
+  "version": "2007",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "5a00575f2c5ecc6b3d392151ce430640138ff7696fc9846c9a0fde6cd59e611f"
+  },
+  "content_digest": "c5730141abcc75b8870b8b765d1d059176694ba087a1b2126cf0152e8dbe01d9",
+  "ezdxf_based": false
+}

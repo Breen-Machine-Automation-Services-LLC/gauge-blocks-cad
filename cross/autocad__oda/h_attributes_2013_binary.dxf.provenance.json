@@ -8,8 +8,8 @@
   "encoding": "binary",
   "made_by": {
     "script": "generators/run_cross.py",
-    "input_digest": "2960ccc3a594a01842b139babcfe58a4a4e6a9919a632900dfd7936bdc14b380"
+    "input_digest": "5a64669b9a425b7fb880ec588d962344eabcf1973ccb4322848154816922a650"
   },
-  "content_digest": "08f033f345873226c2e505a140d5f531e5c5140c327a56fd68a40f9210dbd28c",
+  "content_digest": "6abdea0a625e3a5655e4128744065baac37466213567734a01e69d3afd443d4a",
   "ezdxf_based": false
 }

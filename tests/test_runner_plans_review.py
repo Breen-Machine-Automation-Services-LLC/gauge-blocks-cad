@@ -66,7 +66,7 @@ def test_native_bricscad_missing_refusal_converges(corpus, monkeypatch, retry):
     def no_output(script, *args):
         calls.append(script)
         out = Path(re.search(r'\(setq \*out-dir\* "([^"]+)"\)', script).group(1))
-        (out / 'make_bricscad_masters.log').write_text('Synthetic refusal\n')
+        (out / 'k_tables.build.log').write_text('Synthetic refusal\nend\n')
         return 0
     monkeypatch.setattr(h.bc, 'run_script', no_output)
     run(h, 'bricscad')
@@ -77,7 +77,7 @@ def test_native_bricscad_missing_refusal_converges(corpus, monkeypatch, retry):
     if retry == 'build':
         monkeypatch.setattr(h.bc.BricsCad, 'build', 'synthetic-new-build')
     elif retry == 'input':
-        with h.bc.LSP.open('a') as stream:
+        with (h.root / 'generators/autolisp/bricscad.lsp').open('a') as stream:
             stream.write('\n; synthetic drawing input changed\n')
     work = plan(h, 'bricscad', force=retry == 'force')
     expected = 'carried' if retry == 'unchanged' else 'resave'

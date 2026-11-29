@@ -17,22 +17,18 @@ from programs import privacy, autocad_batch
 from generators.run_bricscad import observe
 from regenerate import sidecar, publish, write_json
 
-TOPICS = {'k_tables': 'future_k_tables', 'k_regions_solids': 'future_k_regions_solids'}
-TOPICS.update({t: 'feature_' + t for t in (
-    'a_text', 'b_geometry', 'c_layouts', 'd_dimensions', 'e_objects', 'f_extents',
-    'g_blocks', 'h_attributes', 'i_dictionaries', 'j_raster', 'l_proxy', 'n_misc')})
-TOPICS.update({t: 'background_' + t for t in ('blocks', 'layers', 'styles', 'plots', 'metadata', 'named')})
+from generators.autolisp import TOPICS
 
 
 def inputs(root, iid, topic):
-    folder = root / 'generators/autocad'
+    folder = root / 'generators/autolisp'
     return native_input(root, iid, 'autocad', Path(__file__),
-                        (folder / 'common.lsp', folder / (topic + '.lsp')))[0]
+                        (folder / 'common.lsp', folder / 'autocad.lsp', folder / (topic + '.lsp')))[0]
 
 
 def topics(root, intent_id=None):
     return {t: i for t, i in TOPICS.items() if (not intent_id or i == intent_id)
-            and (root / 'generators/autocad' / (t + '.lsp')).is_file()
+            and (root / 'generators/autolisp' / (t + '.lsp')).is_file()
             and (root / 'intent' / (i + '.json')).is_file()}
 
 
@@ -183,8 +179,8 @@ def main(intent_id=None, force=False, root=None):
         history = {}
         saves = {}
         if rebuild:
-            for t in ['common'] + [t for t, _ in rebuild]:
-                shutil.copyfile(root / 'generators/autocad' / (t + '.lsp'), work / (t + '.lsp'))
+            for t in ['common', 'autocad'] + [t for t, _ in rebuild]:
+                shutil.copyfile(root / 'generators/autolisp' / (t + '.lsp'), work / (t + '.lsp'))
             shutil.copyfile(root / 'native/ezdxf/J_img.png', work / 'J_img.png')
             failures = autocad_batch.run_native(rebuild, work)
             history = history_errors(work / 'out', {p.name for topic, _ in rebuild for p in _outputs(root, topic)})

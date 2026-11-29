@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_d_dimensions",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DXF",
+  "version": "2004",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "67d590c8c8cb78b473a8caa95502745bb4bfeb8d351265ea8a78df5d75e6d8fb"
+  },
+  "content_digest": "affc58dbccba34aa9529f75d9d543f255cd450c4e77320bd08bfca59228311d1",
+  "ezdxf_based": false
+}

@@ -60,7 +60,7 @@ def corpus(harness, monkeypatch):
     def script(text, *args):
         out = Path(re.search(r'\(setq \*out-dir\* "([^"]+)"\)', text).group(1))
         topic = re.search(r'\(setq \*topic\* "([^"]+)"\)', text).group(1)
-        (out / 'make_bricscad_masters.log').write_text('Synthetic generation\n')
+        (out / 'k_tables.build.log').write_text('Synthetic generation\nend\n')
         for enc, ext in [('ASCII', 'dxf'), ('binary', 'dxf'), ('binary', 'dwg')]:
             (out / f'{topic}_2000_{enc}.{ext}').write_bytes(saved_bytes('bricscad', ext.upper(), '2000', enc))
         return 0

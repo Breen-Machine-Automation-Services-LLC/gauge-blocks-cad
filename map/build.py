@@ -346,7 +346,7 @@ def main(output=None):
         rows = read(p)
         if not isinstance(rows, list): continue
         for row in rows:
-            key = tuple(row.get(k) for k in ('file','field','reader','converter'))
+            key = tuple(row.get(k) for k in ('file','field','reader','converter','attempt_input_digest'))
             if key in seen: continue
             seen.add(key)
             checks[row['file']].append(row)
@@ -377,9 +377,18 @@ def main(output=None):
             raise ValueError(f'Refused result lacks a cross-pair path: {path}')
         pair = target.parts[1]
         writer, resaver = pair.split('__',1)
+        digests = {r.get('attempt_input_digest') for r in measured
+                   if r['status']=='refused' and r.get('attempt_input_digest')}
+        if not digests:
+            raise ValueError(f'Refused result has no attempt input digest: {path}')
+        if len(digests)!=1:
+            raise ValueError(f'Refused result attempt input digests disagree: {path}')
+        digest = next(iter(digests))
         sources = [s for s in files if not s['pair'] and s['program']==writer
-                   and Path(s['path']).stem==target.stem]
-        if len(sources)!=1 or target.suffix.lower() not in ('.dwg','.dxf'):
+                   and Path(s['path']).stem==target.stem and s.get('content_digest')==digest]
+        if len(sources)!=1:
+            raise ValueError(f'Refused result has not exactly one source matching its digest: {path}')
+        if target.suffix.lower() not in ('.dwg','.dxf'):
             raise ValueError(f'Cannot place refused result without source provenance: {path}')
         source = sources[0]
         files.append(dict(source, path=path, pair=pair, program=resaver,

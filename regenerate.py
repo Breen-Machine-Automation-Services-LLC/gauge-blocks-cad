@@ -105,7 +105,7 @@ def main():
  parser.add_argument('--pairs')
  parser.add_argument('--dry-run',action='store_true')
  parser.add_argument('--force',action='store_true')
- parser.add_argument('--with-bricscad',action='store_true')
+ parser.add_argument('--with-bricscad',action='store_true',help='Author all selected native BricsCAD topics from generators/autolisp and enable BricsCAD re-saves')
  parser.add_argument('--with-autocad',action='store_true')
  args=parser.parse_args()
  pairs=args.pairs.split(',') if args.pairs else list(run_cross.PAIRS)

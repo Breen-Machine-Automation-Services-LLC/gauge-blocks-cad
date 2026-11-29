@@ -452,11 +452,15 @@ def test_req6_phase2_check_leaves_the_working_tree_unchanged(tmp_path):
 
 # ----------------------- requirement 8: every derived file rebuilt, stale one fails
 
+_CURRENT_NATIVE_MAP = None
+
+
 def derived_copy(tmp_path):
-    """Throwaway repository: code and derived files copied, large inputs linked."""
+    """Throwaway repository with current native provenance and linked drawings."""
+    global _CURRENT_NATIVE_MAP
     for name in ('checker', 'generators', 'programs', 'map'):
         shutil.copytree(ROOT / name, tmp_path / name, ignore=shutil.ignore_patterns('__pycache__', 'screens'))
-    for name in ('intent', 'standard', 'native', 'cross', 'placeholders'):
+    for name in ('intent', 'standard', 'cross', 'placeholders'):
         if (ROOT / name).exists():
             (tmp_path / name).symlink_to(ROOT / name, target_is_directory=True)
     for name in ('regenerate.py', 'settings.example.json', 'README.md', 'CONTRIBUTING.md', 'OPEN-ITEMS.md',
@@ -469,6 +473,53 @@ def derived_copy(tmp_path):
             shutil.copy(p, tmp_path / 'results' / p.name)
         elif p.is_file():
             (tmp_path / 'results' / p.name).symlink_to(p)
+    # These checker tests need a current baseline for their deliberate currency edits.
+    # Source-only generator changes leave published inputs stale until the CAD run.
+    # Copy provenance and refusal metadata into the fixture, then rebase only input
+    # identities. Drawings and semantic expectations remain linked and untouched.
+    from generators import run_autocad, run_bricscad
+    (tmp_path / 'native').mkdir()
+    for folder in (ROOT / 'native').iterdir():
+        if folder.name != 'autocad':
+            target = tmp_path / 'native' / folder.name
+            if folder.is_dir():
+                # rglob must see real directories to discover all source provenance.
+                shutil.copytree(folder, target, copy_function=lambda src, dst: Path(dst).symlink_to(src))
+            else:
+                target.symlink_to(folder)
+            continue
+        target = tmp_path / 'native' / folder.name
+        target.mkdir()
+        for source in folder.iterdir():
+            dest = target / source.name
+            if source.name.endswith('.provenance.json'):
+                meta = json.loads(source.read_text())
+                topic = source.name.rsplit('_', 2)[0]
+                old_digest = meta['made_by']['input_digest']
+                new_digest = run_autocad.inputs(tmp_path, meta['intent_id'], topic)
+                # Equal-length digests preserve the storage-size baseline as well.
+                dest.write_text(source.read_text().replace(old_digest, new_digest))
+            else:
+                dest.symlink_to(source)
+    for runner, program in ((run_autocad, 'autocad'), (run_bricscad, 'bricscad')):
+        path = tmp_path / 'results' / f'native_{program}_checks.json'
+        if not path.exists():
+            continue
+        rows = json.loads(path.read_text())
+        for row in rows:
+            if row.get('status') == 'refused':
+                topic = Path(row['file']).stem.rsplit('_', 2)[0]
+                row['attempt_input_digest'] = runner.inputs(tmp_path, row['intent_id'], topic)
+        path.unlink()
+        path.write_text(json.dumps(rows))
+    # Rebased native refusal identities affect the map's freshness display.
+    # Each copy starts from identical inputs; reuse that baseline before any test edit.
+    if _CURRENT_NATIVE_MAP is None:
+        subprocess.run([sys.executable, '-I', str(tmp_path / 'map/build.py')],
+                       cwd=tmp_path, check=True, capture_output=True, text=True)
+        _CURRENT_NATIVE_MAP = (tmp_path / 'map/index.html').read_bytes()
+    else:
+        (tmp_path / 'map/index.html').write_bytes(_CURRENT_NATIVE_MAP)
     return tmp_path
 
 

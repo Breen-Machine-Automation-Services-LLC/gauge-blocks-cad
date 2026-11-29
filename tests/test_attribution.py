@@ -88,8 +88,9 @@ def test_repository_cross_scored_fields_have_scored_native_source_at_same_slot()
         if isinstance(data, list):
             rows.extend(data)
     scored = {'same', 'differs', 'absent'}
+    # A reader error still measures an applicable native slot.
     native = {(r['file'], r['field']) for r in rows
-              if r['file'].startswith('native/') and r['status'] in scored}
+              if r['file'].startswith('native/') and r['status'] in scored | {'reader_error'}}
     sources_by_digest = defaultdict(list)
     for path, meta in provenance.items():
         if path.startswith('native/'):

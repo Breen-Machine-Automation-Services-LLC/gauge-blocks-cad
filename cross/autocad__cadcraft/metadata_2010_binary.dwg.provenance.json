@@ -8,9 +8,9 @@
   "encoding": "binary",
   "made_by": {
     "script": "generators/run_cross.py",
-    "input_digest": "c488c543965ab11da3b928afca09f51c2ca1bb9e520e3bcd34de0c222df382eb"
+    "input_digest": "b1749cd7aba2c33207503022685c4d4fdb99f9f8eb29685acab04b0b85bd0de0"
   },
-  "content_digest": "8665e9ba00ca55ba2e174fd2bb6b9d660d74b3ac6a9344f0f80445f739748733",
+  "content_digest": "a0eb80f8b70b9e0e84562cd7aedcb3be9a05f30849e8d360493f9b9529c5441f",
   "ezdxf_based": false,
   "digest_reader": "oda 27.1.0.143450"
 }

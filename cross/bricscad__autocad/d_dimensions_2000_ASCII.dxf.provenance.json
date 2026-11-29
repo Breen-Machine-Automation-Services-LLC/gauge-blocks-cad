@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_d_dimensions",
+  "representation_id": "reference_1",
+  "program": "autocad",
+  "build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
+  "format": "DXF",
+  "version": "2000",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "f71f7e1169ed49ece39473041fb58f3bff96bb801755f2769f1a5b5f145a136f"
+  },
+  "content_digest": "0fa03d9287bf2b38ca85fccdc08f037830323d5d8765864dbb7252c52b49f6aa",
+  "ezdxf_based": false
+}

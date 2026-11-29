@@ -8,9 +8,9 @@
   "encoding": "binary",
   "made_by": {
     "script": "generators/run_bricscad.py",
-    "input_digest": "44508c3321c42548a6fd22ddadcc451babe97d471e84c73ceed5b3a278436192"
+    "input_digest": "bed2bc05c63ca8a6a663ae7e09fcadf7761ff822ee991b79d12f9091220566e6"
   },
-  "content_digest": "fcc988d1aa5dc61f0657da9ef2a381e2e1dc907e0c7d5b0de428c782ad831068",
+  "content_digest": "3379229bb3935fc176be56a2f9e9031b401e3d52da16ee1753b1f56595d44f46",
   "ezdxf_based": false,
-  "digest_reader": "oda Build 27.1.0.143450"
+  "digest_reader": "oda 27.1.0.143450"
 }

@@ -1,0 +1,15 @@
+{
+  "intent_id": "background_blocks",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DXF",
+  "version": "2004",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "58bb284df3a998b2d253af90b515fb60ffda251d4c41b4a4dfd51c776a9e9a19"
+  },
+  "content_digest": "d9e72207b4cf202ea4134313339ed4a7f7d1bf796b7c4ce3aed3a7766d7b4d44",
+  "ezdxf_based": false
+}

@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_h_attributes",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DWG",
+  "version": "2018",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "50891c27bef264eb023f3b694fb43ccc7b94b392dffc2a9492c665fce6394ad2"
+  },
+  "content_digest": "b1497e96c996c820f54302c152c9b2151939bd7a256859ab2ab0055ba54baeb4",
+  "ezdxf_based": false,
+  "digest_reader": "oda 27.1.0.143450"
+}

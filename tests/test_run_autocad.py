@@ -11,13 +11,14 @@ from checker import scoring
 @pytest.fixture
 def corpus(tmp_path, monkeypatch):
     root = tmp_path / 'repo'
-    for folder in ('intent', 'generators/autocad', 'native/ezdxf', 'results'):
+    for folder in ('intent', 'generators/autolisp', 'native/ezdxf', 'results'):
         (root / folder).mkdir(parents=True)
     monkeypatch.setattr(runner, 'TOPICS', {'first': 'feature_first', 'second': 'feature_second'})
     for topic in ('first', 'second'):
         (root / 'intent' / f'feature_{topic}.json').write_text(json.dumps(dict(intent_id='feature_' + topic, representation_id='reference_1', expected=[])))
-        (root / 'generators/autocad' / (topic + '.lsp')).write_text('; synthetic')
-    (root / 'generators/autocad/common.lsp').write_text('; helpers')
+        (root / 'generators/autolisp' / (topic + '.lsp')).write_text('; synthetic')
+    (root / 'generators/autolisp/common.lsp').write_text('; helpers')
+    (root / 'generators/autolisp/autocad.lsp').write_text('; AutoCAD saves')
     (root / 'native/ezdxf/J_img.png').write_bytes(b'synthetic image')
     transfer = tmp_path / 'transfer'
     monkeypatch.setattr(batch, 'TRANSFER', transfer)
@@ -73,7 +74,7 @@ def test_outputs_staleness_gap_and_carry(corpus, monkeypatch):
     observations = json.loads((root / 'results/native_autocad_observations.json').read_text())
     assert observations['template'] == 'acadlt.dwt'
     assert all('<out>' in s for s in observations['generator_steps']['first'] if s.startswith('save'))
-    (root / 'generators/autocad/first.lsp').write_text('; changed')
+    (root / 'generators/autolisp/first.lsp').write_text('; changed')
     assert len(runner.plan(root=root)['resave']) == 5
     assert len(runner.plan(root=root)['carried']) == 5
 
@@ -123,7 +124,7 @@ def test_gap_matching_is_exact():
 
 def test_input_digest_includes_runner_and_helpers(corpus, monkeypatch, tmp_path):
     first = runner.inputs(corpus, 'feature_first', 'first')
-    (corpus / 'generators/autocad/common.lsp').write_text('; new helpers')
+    (corpus / 'generators/autolisp/common.lsp').write_text('; new helpers')
     assert runner.inputs(corpus, 'feature_first', 'first') != first
     script = tmp_path / 'runner.py'
     script.write_text('# synthetic runner')

@@ -8,9 +8,9 @@
   "encoding": "binary",
   "made_by": {
     "script": "generators/run_cross.py",
-    "input_digest": "2e7dcbc1c67b7be28849f02ba2a159196e96d346798b641cccd914a7fbab785f"
+    "input_digest": "ba8ddbbcb9e226f077cff5f334692dc59110a0562a098699d5c31cc982e82ffe"
   },
-  "content_digest": "88590145531d6f330f66821bc35e41852f249ebd69f1724c99c40432bcedfcd5",
+  "content_digest": "39961786965b81b54be1efc45d0e1bbfb1765cde9048f867c1a147b8de16716e",
   "ezdxf_based": false,
   "digest_reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)"
 }

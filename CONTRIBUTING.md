@@ -210,3 +210,11 @@ Re-score with `python regenerate.py --intent <intent_id> --pairs <pair_ids>`;
 `python generators/run_bricscad.py` refreshes native BricsCAD scores.
 Current drawings are read again when their scores are stale, without resaving.
 `python regenerate.py --dry-run` lists resave and rescore counts before running.
+
+Native AutoCAD LT and BricsCAD authoring share `generators/autolisp/`: load
+`common.lsp`, the program file (`autocad.lsp` or `bricscad.lsp`), then the topic.
+Set `*program*` before loading. Use `regenerate.py --with-bricscad` to produce
+native BricsCAD drawings for every topic, one session per topic. Native results
+for every topic are in `results/native_bricscad_checks.json` and
+`results/native_bricscad_observations.json`. Run
+`generators/autolisp/check_lsp.py` with the topic and intent ID for static validation.

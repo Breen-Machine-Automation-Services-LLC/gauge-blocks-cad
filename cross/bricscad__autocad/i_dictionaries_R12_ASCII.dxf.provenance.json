@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_i_dictionaries",
+  "representation_id": "reference_1",
+  "program": "autocad",
+  "build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
+  "format": "DXF",
+  "version": "R12",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "7628e6ad94e36d056055f53c075555888ed1588237934631081802f9e3a66e1c"
+  },
+  "content_digest": "0f12582dc9c7d17e745ce997bc2a0dc012a7023fc61b5c1e02686270707f559a",
+  "ezdxf_based": false
+}

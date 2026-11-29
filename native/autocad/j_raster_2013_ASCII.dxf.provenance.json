@@ -8,8 +8,8 @@
   "encoding": "ASCII",
   "made_by": {
     "script": "generators/run_autocad.py",
-    "input_digest": "ac370a1b5ca287aa98572c400d4d7b52936e33a1f0ad17c170d46ea985e17ba9"
+    "input_digest": "19733ecdd793829b079579c499a6445df0023b6b66bf52c5c8808a263883582a"
   },
-  "content_digest": "db7065b9cda1829b9f2141f2870708a8f39bc2c306181b6b2092624441df4de4",
+  "content_digest": "3bef09ceb2177fbd5bc76b443c4529b3f8080cec60557e3849d17aa05f3507d7",
   "ezdxf_based": false
 }

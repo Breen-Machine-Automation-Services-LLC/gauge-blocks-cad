@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_j_raster",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DWG",
+  "version": "2007",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "eed2b7cd2b44fe7ef4eef8ba49785cd55ed121357ff332d140a00f4666b35370"
+  },
+  "content_digest": "5927aea75a3c5e31041d3fbe9ee5d94cfd0742b479039aab0db35ec89e5b3376",
+  "ezdxf_based": false,
+  "digest_reader": "oda 27.1.0.143450"
+}

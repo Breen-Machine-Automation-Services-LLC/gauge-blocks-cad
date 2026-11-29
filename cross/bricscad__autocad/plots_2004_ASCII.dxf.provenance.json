@@ -1,0 +1,15 @@
+{
+  "intent_id": "background_plots",
+  "representation_id": "reference_1",
+  "program": "autocad",
+  "build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
+  "format": "DXF",
+  "version": "2004",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "7bbe125b65d6c04e7a52329128830cfc55175f60b08933755f6f88d1d8d2bd69"
+  },
+  "content_digest": "b9dbca48cd763b8e443f553c78a174837baaf60b82d6cb4bceac7954e9796b1a",
+  "ezdxf_based": false
+}

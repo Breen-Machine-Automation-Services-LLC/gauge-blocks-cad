@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_e_objects",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DXF",
+  "version": "2013",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "eb133dfe7fc69ec4c13881665e8b908211a4884ec1a2a291d53b8e51af7820db"
+  },
+  "content_digest": "b391bb9ec337eddec4663b357d7afc3d490bab533963850947d101115a1de3f4",
+  "ezdxf_based": false
+}

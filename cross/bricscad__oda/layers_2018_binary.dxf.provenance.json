@@ -1,0 +1,15 @@
+{
+  "intent_id": "background_layers",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DXF",
+  "version": "2018",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "a9b5b17404d6df2e85698ccf36cf51dce45a19efd18d3aaefc012ec78d25ee7d"
+  },
+  "content_digest": "5d3c38c2414a3327b567315c79e5d3795309a302173689d61eb7a760a9660d78",
+  "ezdxf_based": false
+}

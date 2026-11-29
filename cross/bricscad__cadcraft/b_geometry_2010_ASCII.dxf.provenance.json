@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_b_geometry",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DXF",
+  "version": "2010",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "66a5c96827957b58ec4f095da4e43e9e7ac065c6e7afbd1522d25c9b737ff7b0"
+  },
+  "content_digest": "9c64b8cb1cc9aef485cb3bc215a82892d82879e7c01dcdd0dd49b70c4a4c0732",
+  "ezdxf_based": false
+}

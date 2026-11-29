@@ -1,0 +1,105 @@
+;; Blocks drawing (intent feature_g_blocks), authored through shared AutoLISP.
+;; Name of the newest anonymous block (*U<n>) in the block table.
+(defun mk-last-anon (/ r nm last-anon)
+  (setq r (tblnext "BLOCK" T))
+  (while r (setq nm (cdr (assoc 2 r))) (if (wcmatch nm "`*U#*") (setq last-anon nm)) (setq r (tblnext "BLOCK")))
+  last-anon)
+(defun mk-build (doc ms / n ss e a b c old)
+  (foreach n '("F100_block_basepoint" "F101_nested_inner" "F101_nested_outer"
+               "F102_insert_rotated" "F103_insert_mirrored" "F104_insert_nonuniform"
+               "F105_insert_minsert" "F106_unused_block" "F107_wipeout_in_block"
+               "F108_wipeout_block_text" "F109_wipeout_model" "F110_none_arrowhead"
+               "F111_anonymous_block" "F112_blockdefs_marker")
+    (mk-try (strcat "layer " n) (function (lambda () (mk-lay doc n)))))
+
+  (mk-on-layer "F100_block_basepoint" (function (lambda ()
+    (setq ss (ssadd))
+    (setq e (mk-cmd "base circle" (list "_.CIRCLE" (list 5.0 5.0) 3.0)))
+    (if e (ssadd e ss))
+    (setq e (mk-cmd "base line" (list "_.LINE" (list 0.0 0.0) (list 10.0 10.0) "")))
+    (if e (ssadd e ss))
+    (mk-cmd "G_BASEOFF definition" (list "_.-BLOCK" "G_BASEOFF" (list 5.0 5.0) ss ""))
+    (mk-cmd "G_BASEOFF insert" (list "_.-INSERT" "G_BASEOFF" (list 0.0 0.0) 1.0 1.0 0.0)))))
+
+  (mk-on-layer "F101_nested_inner" (function (lambda ()
+    (setq ss (ssadd))
+    (setq e (mk-cmd "inner line" (list "_.LINE" (list 0.0 0.0) (list 4.0 0.0) "")))
+    (if e (ssadd e ss))
+    (setq e (mk-cmd "inner circle" (list "_.CIRCLE" (list 4.0 0.0) 1.0)))
+    (if e (ssadd e ss))
+    (mk-cmd "G_INNER definition" (list "_.-BLOCK" "G_INNER" (list 0.0 0.0) ss "")))))
+  (mk-on-layer "F101_nested_outer" (function (lambda ()
+    (setq ss (ssadd))
+    (setq e (mk-cmd "outer line" (list "_.LINE" (list 0.0 0.0) (list 0.0 6.0) "")))
+    (if e (ssadd e ss))
+    (setq e (mk-cmd "nested insert" (list "_.-INSERT" "G_INNER" (list 3.0 1.0) 1.5 1.5 45.0)))
+    (if e (ssadd e ss))
+    (mk-cmd "G_OUTER definition" (list "_.-BLOCK" "G_OUTER" (list 0.0 0.0) ss ""))
+    (mk-cmd "G_OUTER insert" (list "_.-INSERT" "G_OUTER" (list 30.0 0.0) 1.0 1.0 0.0)))))
+
+  (mk-on-layer "F102_insert_rotated" (function (lambda ()
+    (setq e (mk-cmd "asymmetric outline" (list "_.PLINE" (list 0.0 0.0) (list 6.0 0.0)
+      (list 6.0 2.0) (list 2.0 2.0) (list 2.0 8.0) (list 0.0 8.0) "_Close")))
+    (setq ss (ssadd)) (if e (ssadd e ss))
+    (mk-cmd "G_ASYM definition" (list "_.-BLOCK" "G_ASYM" (list 0.0 0.0) ss ""))
+    (mk-cmd "rotated insert" (list "_.-INSERT" "G_ASYM" (list 60.0 0.0) 1.0 1.0 30.0)))))
+  (mk-on-layer "F103_insert_mirrored" (function (lambda ()
+    (mk-cmd "mirrored insert" (list "_.-INSERT" "G_ASYM" (list 80.0 0.0) -1.0 1.0 0.0)))))
+  (mk-on-layer "F104_insert_nonuniform" (function (lambda ()
+    (setq e (mk-cmd "nonuniform insert" (list "_.-INSERT" "G_ASYM" (list 100.0 0.0) 2.0 0.5 10.0)))
+    (if e (mk-try "nonuniform z scale" (function (lambda ()
+      (vla-put-ZScaleFactor (vlax-ename->vla-object e) 1.5))))))))
+  (mk-on-layer "F105_insert_minsert" (function (lambda ()
+    ;; BricsCAD MINSERT support is unconfirmed by the probe, so retain the shared fallback pending testing.
+    ;; Probed 2026-11-28: the MINSERT command is a silent no-op in AutoCAD LT (its arguments then run as commands), entmake of an
+    ;; INSERT with row and column counts returns nil (ERRNO 36) and vla-AddMInsertBlock fails (SetObjectId). A single insert
+    ;; stands in so the layer is used.
+(if (= *program* "bricscad")
+  (progn
+    ;; BricsCAD has MINSERT: insertion point, X and Y scale, rotation, rows, columns, row distance, column distance.
+    (mk-cmd "F105 minsert array" (list "_.MINSERT" "G_ASYM" (list 0.0 40.0) 1.0 1.0 0.0 2 3 12.0 10.0))
+    (bc-built "F105_insert_minsert"))
+  (progn
+    (mk-cmd "single insert in place of array" (list "_.-INSERT" "G_ASYM" (list 0.0 40.0) 1.0 1.0 0.0))
+  ))
+    (mk-program-gap "gap\tF105_insert_minsert\tAutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused."))))
+
+  (mk-on-layer "F106_unused_block" (function (lambda ()
+    (setq e (mk-cmd "unused circle" (list "_.CIRCLE" (list 0.0 0.0) 2.0)))
+    (setq ss (ssadd)) (if e (ssadd e ss))
+    (mk-cmd "G_UNUSED definition" (list "_.-BLOCK" "G_UNUSED" (list 0.0 0.0) ss "")))))
+  (mk-on-layer "F107_wipeout_in_block" (function (lambda ()
+    (setq e (mk-cmd "block wipeout" (list "_.WIPEOUT" (list 0.0 0.0) (list 12.0 0.0)
+      (list 12.0 5.0) (list 0.0 5.0) "_Close")))
+    (setq ss (ssadd)) (if e (ssadd e ss)))))
+  (mk-on-layer "F108_wipeout_block_text" (function (lambda ()
+    (setq e (mk-cmd "wipeout text" (list "_.TEXT" (list 1.0 1.0) 2.0 0.0 "OVER WIPE")))
+    (if e (ssadd e ss))
+    (setq e (mk-cmd "wipeout line" (list "_.LINE" (list 0.0 0.0) (list 12.0 5.0) "")))
+    (if e (ssadd e ss))
+    (mk-cmd "G_WIPE definition" (list "_.-BLOCK" "G_WIPE" (list 0.0 0.0) ss "")))))
+  (mk-on-layer "F107_wipeout_in_block" (function (lambda ()
+    (mk-cmd "G_WIPE insert" (list "_.-INSERT" "G_WIPE" (list 0.0 70.0) 1.0 1.0 0.0)))))
+  (mk-on-layer "F109_wipeout_model" (function (lambda ()
+    (mk-cmd "model wipeout" (list "_.WIPEOUT" (list 30.0 70.0) (list 40.0 70.0)
+      (list 42.0 76.0) (list 30.0 76.0) "_Close")))))
+
+  (mk-on-layer "F110_none_arrowhead" (function (lambda ()
+    (mk-try "none arrowhead settings" (function (lambda ()
+      (setvar "DIMSAH" 1) (setvar "DIMBLK1" "_NONE") (setvar "DIMBLK2" "_NONE"))))
+    (mk-cmd "G_NONE style" (list "_.-DIMSTYLE" "_Save" "G_NONE"))
+    (mk-cmd "none arrowhead dimension" (list "_.DIMLINEAR" (list 60.0 60.0)
+      (list 90.0 60.0) (list 60.0 70.0))))))
+
+  (mk-on-layer "F111_anonymous_block" (function (lambda ()
+    ;; A block named *U is anonymous: AutoCAD numbers it itself (*U1, ...). -INSERT cannot use such a name, so entmake the INSERT.
+    (mk-try "anonymous block definition" (function (lambda ()
+      (entmake (list (cons 0 "BLOCK") (cons 2 "*U") (cons 70 1) (list 10 0.0 0.0 0.0)))
+      (entmake (list (cons 0 "CIRCLE") (cons 8 "F111_anonymous_block") (list 10 0.0 0.0 0.0) (cons 40 3.0)))
+      (entmake (list (cons 0 "ENDBLK"))))))
+    (mk-log (strcat "anonymous block name\t" (vl-princ-to-string (mk-last-anon))))
+    (mk-try "anonymous insert" (function (lambda ()
+      (entmakex (list (cons 0 "INSERT") (cons 8 "F111_anonymous_block") (cons 2 (mk-last-anon)) (list 10 110.0 70.0 0.0)))))))))
+  (mk-on-layer "F112_blockdefs_marker" (function (lambda ()
+    (mk-cmd "block definitions marker" (list "_.LINE" (list 0.0 -10.0) (list 10.0 -10.0) "")))))
+  (princ))

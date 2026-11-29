@@ -24,3 +24,11 @@ python checker/verify.py
 
 The verification script includes regeneration, so it also requires the configured CAD programs
 and must run in the foreground until it finishes.
+
+Native AutoCAD LT and BricsCAD authoring share `generators/autolisp/`: load
+`common.lsp`, the program file (`autocad.lsp` or `bricscad.lsp`), then the topic.
+Set `*program*` before loading. Use `regenerate.py --with-bricscad` to produce
+native BricsCAD drawings for every topic, one session per topic. Native results
+for every topic are in `results/native_bricscad_checks.json` and
+`results/native_bricscad_observations.json`. Run
+`generators/autolisp/check_lsp.py` with the topic and intent ID for static validation.

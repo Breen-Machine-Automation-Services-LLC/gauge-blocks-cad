@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_i_dictionaries",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DWG",
+  "version": "2013",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "89076dbdd85ffa3a1ede6acc723d378c269ff29d830ff00d9593d6897ee37fb8"
+  },
+  "content_digest": "f3433ebbc6d934721eb2822f3d9a3be5da9ae7f01ae1c8a7d04fe8ab8f4d5692",
+  "ezdxf_based": false,
+  "digest_reader": "oda 27.1.0.143450"
+}

@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_j_raster",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DXF",
+  "version": "2018",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "a97f10fb62da93bc23ec5d82cc1df6efb63636342e97de7ac0ea172156bbb365"
+  },
+  "content_digest": "94ba994cc7dd2829b5c61eab739773bc3df60b42d2b6faa978974d5438bf1637",
+  "ezdxf_based": false
+}

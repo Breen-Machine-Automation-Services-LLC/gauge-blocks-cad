@@ -19,7 +19,8 @@ with tempfile.TemporaryDirectory(prefix='cad-map-refusal-') as folder:
     for name in ('intent/background_blocks.json','native/ezdxf/blocks_2000_ASCII.dxf.provenance.json','native/ezdxf/blocks_2000_ASCII.dxf','map/template.html','programs/capabilities.json','programs/pairs.json'):
         (root/name).write_bytes((ROOT/name).read_bytes())
     refused = 'cross/ezdxf__oda/blocks_2000_ASCII.dwg'
-    (root/'results/checks.json').write_text(json.dumps([dict(file=refused,intent_id='background_blocks',status='refused',reader='test reader',actual='File would not open')]))
+    digest = json.loads((root/'native/ezdxf/blocks_2000_ASCII.dxf.provenance.json').read_text())['content_digest']
+    (root/'results/checks.json').write_text(json.dumps([dict(file=refused,intent_id='background_blocks',status='refused',reader='test reader',actual='File would not open',attempt_input_digest=digest)]))
     builder.ROOT = root
     with contextlib.redirect_stdout(io.StringIO()):
         builder.main()

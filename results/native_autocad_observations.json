@@ -2815,6 +2815,7 @@
   },
   "generator_steps": {
     "k_tables": [
+      "program\tautocad",
       "start\tk_tables\tfuture_k_tables\t26.0s (LMS Tech)",
       "AddTable merged\tok",
       "SetText title\tok",
@@ -2824,7 +2825,7 @@
       "plain: no header row\tok",
       "SetText plain\tok",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/k_tables_2018_ASCII.dxf\tok",
       "save\t<out>/k_tables_2018_binary.dxf\tok",
       "save\t<out>/k_tables_2018_binary.dwg\tok",
@@ -2848,11 +2849,12 @@
       "end"
     ],
     "k_regions_solids": [
+      "program\tautocad",
       "start\tk_regions_solids\tfuture_k_regions_solids\t26.0s (LMS Tech)",
       "AddRegion\tok",
       "BOX\tok",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/k_regions_solids_2018_ASCII.dxf\tok",
       "save\t<out>/k_regions_solids_2018_binary.dxf\tok",
       "save\t<out>/k_regions_solids_2018_binary.dwg\tok",
@@ -2877,6 +2879,7 @@
       "save\t<out>/k_regions_solids.final.dwg\tok"
     ],
     "a_text": [
+      "program\tautocad",
       "start\ta_text\tfeature_a_text\t26.0s (LMS Tech)",
       "layer F01_text_aligned\tok",
       "layer F01_text_bottom_center\tok",
@@ -3013,7 +3016,7 @@
       "F07_style_widthobl\tok",
       "styled text properties\tok",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/a_text_2018_ASCII.dxf\tok",
       "save\t<out>/a_text_2018_binary.dxf\tok",
       "save\t<out>/a_text_2018_binary.dwg\tok",
@@ -3037,6 +3040,7 @@
       "end"
     ],
     "b_geometry": [
+      "program\tautocad",
       "start\tb_geometry\tfeature_b_geometry\t26.0s (LMS Tech)",
       "layer F20_hatch_solid_style0\tok",
       "layer F20_hatch_solid_style1\tok",
@@ -3104,7 +3108,7 @@
       "F36 linetype\tok",
       "F36 scale\tok",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/b_geometry_2018_ASCII.dxf\tok",
       "save\t<out>/b_geometry_2018_binary.dxf\tok",
       "save\t<out>/b_geometry_2018_binary.dwg\tok",
@@ -3128,6 +3132,7 @@
       "end"
     ],
     "c_layouts": [
+      "program\tautocad",
       "start\tc_layouts\tfeature_c_layouts\t26.0s (LMS Tech)",
       "F40_model_marker layer\tok",
       "F40_model_marker circle\tok",
@@ -3159,7 +3164,7 @@
       "return to model\tok",
       "restore layer\tok",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/c_layouts_2018_ASCII.dxf\tok",
       "save\t<out>/c_layouts_2018_binary.dxf\tok",
       "save\t<out>/c_layouts_2018_binary.dwg\tok",
@@ -3183,6 +3188,7 @@
       "end"
     ],
     "d_dimensions": [
+      "program\tautocad",
       "start\td_dimensions\tfeature_d_dimensions\t26.0s (LMS Tech)",
       "layer F50_dim_linear\tok",
       "layer F51_dim_aligned\tok",
@@ -3212,7 +3218,7 @@
       "F55_dim_dimstyle_xdata\tok",
       "F55 layer\tok",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/d_dimensions_2018_ASCII.dxf\tok",
       "save\t<out>/d_dimensions_2018_binary.dxf\tok",
       "save\t<out>/d_dimensions_2018_binary.dwg\tok",
@@ -3236,6 +3242,7 @@
       "end"
     ],
     "e_objects": [
+      "program\tautocad",
       "start\te_objects\tfeature_e_objects\t26.0s (LMS Tech)",
       "layer F70_plain\tok",
       "layer F71_marker\tok",
@@ -3255,7 +3262,7 @@
       "F73_dictionaryvar create\tok",
       "gap\tF73_dictionaryvar\tAutoCAD LT did not create and attach the dictionary variable; the marker point is built.",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/e_objects_2018_ASCII.dxf\tok",
       "save\t<out>/e_objects_2018_binary.dxf\tok",
       "save\t<out>/e_objects_2018_binary.dwg\tok",
@@ -3279,6 +3286,7 @@
       "end"
     ],
     "f_extents": [
+      "program\tautocad",
       "start\tf_extents\tfeature_f_extents\t26.0s (LMS Tech)",
       "F80 layer\tok",
       "F81 layer\tok",
@@ -3290,7 +3298,7 @@
       "F81_extents_mtext_block\tok",
       "F81 insert layer\tok",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/f_extents_2018_ASCII.dxf\tok",
       "save\t<out>/f_extents_2018_binary.dxf\tok",
       "save\t<out>/f_extents_2018_binary.dwg\tok",
@@ -3314,6 +3322,7 @@
       "end"
     ],
     "g_blocks": [
+      "program\tautocad",
       "start\tg_blocks\tfeature_g_blocks\t26.0s (LMS Tech)",
       "layer F100_block_basepoint\tok",
       "layer F101_nested_inner\tok",
@@ -3364,7 +3373,7 @@
       "anonymous insert\tok",
       "block definitions marker\tok",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/g_blocks_2018_ASCII.dxf\tok",
       "save\t<out>/g_blocks_2018_binary.dxf\tok",
       "save\t<out>/g_blocks_2018_binary.dwg\tok",
@@ -3388,6 +3397,7 @@
       "end"
     ],
     "h_attributes": [
+      "program\tautocad",
       "start\th_attributes\tfeature_h_attributes\t26.0s (LMS Tech)",
       "layer F113_attdef_constant\tok",
       "layer F114_attdef_invisible\tok",
@@ -3536,7 +3546,7 @@
       "F123_insert_styles\tok",
       "H_STYLES attributes\tok",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/h_attributes_2018_ASCII.dxf\tok",
       "save\t<out>/h_attributes_2018_binary.dxf\tok",
       "save\t<out>/h_attributes_2018_binary.dwg\tok",
@@ -3560,6 +3570,7 @@
       "end"
     ],
     "i_dictionaries": [
+      "program\tautocad",
       "start\ti_dictionaries\tfeature_i_dictionaries\t26.0s (LMS Tech)",
       "layer F130_sortents_a\tok",
       "layer F130_sortents_b\tok",
@@ -3623,7 +3634,7 @@
       "I_XDBLK extension dictionary\tok",
       "gap\tF134_xdict_owners\tAutoCAD LT refuses layer and block record XRECORDs; their owners are built.",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/i_dictionaries_2018_ASCII.dxf\tok",
       "save\t<out>/i_dictionaries_2018_binary.dxf\tok",
       "save\t<out>/i_dictionaries_2018_binary.dwg\tok",
@@ -3647,6 +3658,7 @@
       "end"
     ],
     "j_raster": [
+      "program\tautocad",
       "start\tj_raster\tfeature_j_raster\t26.0s (LMS Tech)",
       "layer F140_image_plain\tok",
       "attach F140_image_plain\tok",
@@ -3669,7 +3681,7 @@
       "contrast\tok",
       "fade\tok",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/j_raster_2018_ASCII.dxf\tok",
       "save\t<out>/j_raster_2018_binary.dxf\tok",
       "save\t<out>/j_raster_2018_binary.dwg\tok",
@@ -3693,6 +3705,7 @@
       "end"
     ],
     "l_proxy": [
+      "program\tautocad",
       "start\tl_proxy\tfeature_l_proxy\t26.0s (LMS Tech)",
       "layer F180_proxy_entity\tok",
       "layer F181_proxy_entity_b\tok",
@@ -3705,7 +3718,7 @@
       "gap\tF181_proxy_entity_b\tAutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload.",
       "gap\tF182_proxy_object_marker\tAutoCAD LT cannot author the SYNTH_OBJ proxy object and its opaque payload in the root dictionary.",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/l_proxy_2018_ASCII.dxf\tok",
       "save\t<out>/l_proxy_2018_binary.dxf\tok",
       "save\t<out>/l_proxy_2018_binary.dwg\tok",
@@ -3729,6 +3742,7 @@
       "end"
     ],
     "n_misc": [
+      "program\tautocad",
       "start\tn_misc\tfeature_n_misc\t26.0s (LMS Tech)",
       "F160_polyline2d_width_bulge layer\tok",
       "F161_polyline2d_closed layer\tok",
@@ -3789,7 +3803,7 @@
       "F168_viewport_frozen paper space\tok",
       "restore model and layer\tok",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/n_misc_2018_ASCII.dxf\tok",
       "save\t<out>/n_misc_2018_binary.dxf\tok",
       "save\t<out>/n_misc_2018_binary.dwg\tok",
@@ -3813,6 +3827,7 @@
       "end"
     ],
     "blocks": [
+      "program\tautocad",
       "start\tblocks\tbackground_blocks\t26.0s (LMS Tech)",
       "layer ZEV_UNUSED_LAYER\tok",
       "unused block with attribute definition\tok",
@@ -3826,7 +3841,7 @@
       "ZEV_USED insert properties\tok",
       "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/blocks_2018_ASCII.dxf\tok",
       "save\t<out>/blocks_2018_binary.dxf\tok",
       "save\t<out>/blocks_2018_binary.dwg\tok",
@@ -3850,6 +3865,7 @@
       "end"
     ],
     "layers": [
+      "program\tautocad",
       "start\tlayers\tbackground_layers\t26.0s (LMS Tech)",
       "ZEV_DASH linetype\tok",
       "create ZEV_000\tok",
@@ -4430,7 +4446,7 @@
       "leave paper viewport\tok",
       "return to model\tok",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/layers_2018_ASCII.dxf\tok",
       "save\t<out>/layers_2018_binary.dxf\tok",
       "save\t<out>/layers_2018_binary.dwg\tok",
@@ -4454,6 +4470,7 @@
       "end"
     ],
     "styles": [
+      "program\tautocad",
       "start\tstyles\tbackground_styles\t26.0s (LMS Tech)",
       "unused text style\tok",
       "unused linetype\tok",
@@ -4463,7 +4480,7 @@
       "restore dimension settings\tok",
       "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/styles_2018_ASCII.dxf\tok",
       "save\t<out>/styles_2018_binary.dxf\tok",
       "save\t<out>/styles_2018_binary.dwg\tok",
@@ -4487,6 +4504,7 @@
       "end"
     ],
     "plots": [
+      "program\tautocad",
       "start\tplots\tbackground_plots\t26.0s (LMS Tech)",
       "empty layout\tok",
       "empty layout activate\tok",
@@ -4499,7 +4517,7 @@
       "gap\tplot-style table reference\tAutoCAD LT rejected the invented CTB name.",
       "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity.",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/plots_2018_ASCII.dxf\tok",
       "save\t<out>/plots_2018_binary.dxf\tok",
       "save\t<out>/plots_2018_binary.dwg\tok",
@@ -4523,6 +4541,7 @@
       "end"
     ],
     "metadata": [
+      "program\tautocad",
       "start\tmetadata\tbackground_metadata\t26.0s (LMS Tech)",
       "registered application ZEV_APP\tok",
       "metadata point\tok",
@@ -4533,7 +4552,7 @@
       "ZEV_DICT\tok",
       "DICTIONARYVAR create\tok",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/metadata_2018_ASCII.dxf\tok",
       "save\t<out>/metadata_2018_binary.dxf\tok",
       "save\t<out>/metadata_2018_binary.dwg\tok",
@@ -4557,6 +4576,7 @@
       "end"
     ],
     "named": [
+      "program\tautocad",
       "start\tnamed\tbackground_named\t26.0s (LMS Tech)",
       "named view\tok",
       "named UCS\tok",
@@ -4565,7 +4585,7 @@
       "scale list\tok",
       "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity; common.lsp attempts it.",
       "build\tok",
-      "gap\tidentity\tAutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)",
+      "gap\tidentity\tautocad refuses extended data on the model-space BLOCK entity (entmod returns nil)",
       "save\t<out>/named_2018_ASCII.dxf\tok",
       "save\t<out>/named_2018_binary.dxf\tok",
       "save\t<out>/named_2018_binary.dwg\tok",
@@ -4593,37 +4613,37 @@
     "k_tables": [
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "k_regions_solids": [
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "a_text": [
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "b_geometry": [
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "c_layouts": [
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "d_dimensions": [
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "e_objects": [
@@ -4645,13 +4665,13 @@
       },
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "f_extents": [
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "g_blocks": [
@@ -4661,13 +4681,13 @@
       },
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "h_attributes": [
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "i_dictionaries": [
@@ -4689,13 +4709,13 @@
       },
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "j_raster": [
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "l_proxy": [
@@ -4713,13 +4733,13 @@
       },
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "n_misc": [
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "blocks": [
@@ -4729,13 +4749,13 @@
       },
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "layers": [
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "styles": [
@@ -4745,7 +4765,7 @@
       },
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "plots": [
@@ -4759,7 +4779,7 @@
       },
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "metadata": [
@@ -4769,7 +4789,7 @@
       },
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ],
     "named": [
@@ -4779,7 +4799,7 @@
       },
       {
         "feature": "identity",
-        "reason": "AutoCAD LT refuses extended data on the model-space BLOCK entity (entmod returns nil)"
+        "reason": "autocad refuses extended data on the model-space BLOCK entity (entmod returns nil)"
       }
     ]
   },

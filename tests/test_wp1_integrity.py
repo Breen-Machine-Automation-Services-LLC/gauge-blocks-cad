@@ -279,8 +279,9 @@ def runner_case(tmp_path, monkeypatch):
         def read_dwg_many(self, paths):
             return {p: doc for p in paths}
         def save_many(self, jobs):
-            assert not jobs, 'unexpected binary conversion'
-            return {}
+            for _, dest, *_ in jobs:
+                dest.write_text('synthetic converted drawing')
+            return {job[1]: None for job in jobs}
 
     for module, attr in ((regenerate, 'ROOT'), (run_features, 'R'), (run_bricscad, 'R')):
         monkeypatch.setattr(module, attr, tmp_path)
@@ -297,14 +298,15 @@ def runner_case(tmp_path, monkeypatch):
     monkeypatch.setattr(run_bricscad, 'BricsCad', FakeBrics)
     monkeypatch.setattr(run_bricscad, 'TOPICS', {'k_tables': 'synthetic'})
     monkeypatch.setattr(run_bricscad, 'VERSIONS', {'2000': 'AC1015'})
-    lsp = tmp_path / 'generators/synthetic.lsp'
-    lsp.write_text('; synthetic')
-    monkeypatch.setattr(run_bricscad, 'LSP', lsp)
-    monkeypatch.setattr(run_bricscad, 'workdir', lambda prefix: tempfile.mkdtemp(dir=tmp_path, prefix=prefix))
+    folder = tmp_path / 'generators/autolisp'
+    folder.mkdir()
+    for name in ('common', 'bricscad', 'k_tables'):
+        (folder / (name + '.lsp')).write_text('; synthetic')
+    (tmp_path / 'native/ezdxf/J_img.png').write_bytes(b'synthetic')
     def fake_script(script, run, *args):
         out = run.parent / 'out'
-        (out / 'make_bricscad_masters.log').write_text('synthetic')
-        for suffix in ('2000_ASCII.dxf', '2000_binary.dwg'):
+        (out / 'k_tables.build.log').write_text('end\n')
+        for suffix in ('2000_ASCII.dxf', '2000_binary.dxf', '2000_binary.dwg'):
             (out / ('k_tables_' + suffix)).write_text('synthetic drawing')
         return 0
     monkeypatch.setattr(run_bricscad, 'run_script', fake_script)
@@ -351,8 +353,8 @@ def test_runner_engine_fields(runner_case, runner):
         from generators import run_bricscad
         run_bricscad.main()
         rows = json.loads((root / 'results/native_bricscad_checks.json').read_text())
-        for suffix, reader in (('.dxf', 'ezdxf'), ('.dwg', 'oda-teigha')):
-            assert_engines([r for r in rows if r['file'].endswith(suffix)], 'oda-teigha', reader)
+        for converted, reader in ((False, 'ezdxf'), (True, 'oda-teigha')):
+            assert_engines([r for r in rows if bool(r.get('converter')) == converted], 'oda-teigha', reader)
 
 
 @pytest.mark.parametrize('runner', ['native', 'feature'])
@@ -901,7 +903,7 @@ def test_dry_run_counts_bricscad_stale_cohorts(runner_case, monkeypatch, capsys,
     path = root / 'results/native_bricscad_checks.json'
     rows = json.loads(path.read_text())
     label = r'(?:native.*bricscad|bricscad.*native)'
-    count = 2
+    count = 3  # ASCII DXF, binary DXF, and binary DWG at 2000
     for row in rows:
         row['scored_with']['checker'] = 'stale'
     dump(path, rows)
@@ -922,3 +924,52 @@ def test_dry_run_counts_bricscad_stale_cohorts(runner_case, monkeypatch, capsys,
     assert re.search(r'\b0\s+(?:outputs?\s+)?(?:to\s+)?resav', lines), output
     opens.assert_not_called()
     assert before == {p: p.read_bytes() for p in root.rglob('*') if p.is_file()}
+
+
+def test_artifact_check_rejects_utf16_cross_dwg_path(tmp_path, monkeypatch, capsys):
+    script = tmp_path / 'checker/check_artifacts.py'
+    script.parent.mkdir()
+    script.write_text((ROOT / 'checker/check_artifacts.py').read_text())
+    monkeypatch.setattr(sys, 'argv', [str(script), '--no-cad'])
+    dump(tmp_path / 'results/audits.json', [dict(errors=0, fixes=0)] * 77)
+    dump(tmp_path / 'results/digest_evidence.json', [dict(equal=True, one_field_changes_digest=True)] * 13)
+    dump(tmp_path / 'results/checks.json', [])
+    (tmp_path / 'README.md').write_text('Synthetic')
+    seed_derived(tmp_path)
+    drawing = tmp_path / 'cross/synthetic__synthetic/j_raster_2018_binary.dwg'
+    drawing.parent.mkdir(parents=True)
+    drawing.write_bytes('/tmp/synthetic/J_img.png'.encode('utf-16-le'))
+    with pytest.raises(SystemExit):
+        runpy.run_path(str(script), run_name='__main__')
+    assert ('cross/synthetic__synthetic/j_raster_2018_binary.dwg: local path in drawing; '
+            'run python regenerate.py --pairs synthetic__synthetic') in capsys.readouterr().out
+
+
+def test_artifact_check_rejects_stale_bricscad_build(tmp_path, monkeypatch, capsys):
+    from generators import run_bricscad
+    script = tmp_path / 'checker/check_artifacts.py'
+    script.parent.mkdir()
+    script.write_text((ROOT / 'checker/check_artifacts.py').read_text())
+    monkeypatch.setattr(sys, 'argv', [str(script), '--no-cad'])
+    dump(tmp_path / 'results/audits.json', [dict(errors=0, fixes=0)] * 77)
+    dump(tmp_path / 'results/digest_evidence.json', [dict(equal=True, one_field_changes_digest=True)] * 13)
+    dump(tmp_path / 'results/checks.json', [])
+    (tmp_path / 'README.md').write_text('Synthetic')
+    seed_derived(tmp_path)
+    drawing = tmp_path / 'native/bricscad/layers_2000_ASCII.dxf'
+    drawing.parent.mkdir(parents=True)
+    doc = ezdxf.new('R2000')
+    doc.saveas(drawing)
+    from checker.core import digest
+    monkeypatch.setattr(run_bricscad, 'inputs', lambda root, iid, topic: 'synthetic-input')
+    meta = dict(program='bricscad', ezdxf_based=False, intent_id=run_bricscad.TOPICS['layers'],
+                build=run_bricscad.BricsCad.build, content_digest=digest(ezdxf.readfile(drawing)),
+                made_by=dict(script='generators/run_bricscad.py', input_digest='synthetic-input'))
+    sidecar = drawing.with_suffix(drawing.suffix + '.provenance.json')
+    dump(sidecar, meta)
+    runpy.run_path(str(script), run_name='__main__')
+    meta['build'] = 'stale-synthetic-build'
+    dump(sidecar, meta)
+    with pytest.raises(SystemExit):
+        runpy.run_path(str(script), run_name='__main__')
+    assert 'native/bricscad/layers_2000_ASCII.dxf: stale writer build' in capsys.readouterr().out

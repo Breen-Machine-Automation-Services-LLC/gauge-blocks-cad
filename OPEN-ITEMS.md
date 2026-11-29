@@ -44,13 +44,13 @@ Observation: `results/cross_autocad__oda_checks.json`, `results/cross_autocad__c
 
 Observation: opening and re-saving ezdxf and BricsCAD inputs is measured in `results/cross_ezdxf__autocad_checks.json` and `results/cross_bricscad__autocad_checks.json`; refused inputs have field `open`, status `refused`, and a diagnostic in `detail`. Saved fields are compared with the intents by ezdxf, with ODA conversion for DWG. This does not independently establish the content present in the AutoCAD session. See `intent/future_acceptance.json`. Verify that a successful open actually loads the intended drawing content. Record exact public builds and measured evidence. Acceptance requires a native input, sidecar, reader-named results, and populated map cells.
 
-## BricsCAD and CADCraft measurements (phase 2b)
+## BricsCAD and CADCraft measurements
 
 Each entry below is a measured observation with its evidence row in `results/`. None of them names a program defective: the DXF rows use ezdxf as the direct reader, the DWG rows name their converter, and an expected value comes from the intent. Reproduce with the exact builds in `programs/CAPABILITIES.md` (BricsCAD V26 26.2.07-1, CADCraft a70b9b02, ODA 27.1.0.143450, ezdxf 1.4.4).
 
 ## CADCraft DWG 2007 refused by both converters for one drawing
 
-Observation: CADCraft wrote a DWG 2007 for `native/ezdxf/e_objects_2007_ASCII.dxf` that ODA File Converter produced no output for (refused rows `cross/ezdxf__cadcraft/e_objects_2007_ASCII.dwg` and `e_objects_2007_binary.dwg` in `results/cross_ezdxf__cadcraft_checks.json`, field `open`). BricsCAD also refused to open it (`results/dwg2007_second_reader.json`: BricsCAD `E_FAIL`, ODA no output); the 2004 and 2010 files from the same input read in both. The other 2007 files from CADCraft read. The refused drawing is not kept in the repository. This is one measured case of the DWG 2007 container report above, with the writer identified. Both readers use ODA libraries, so it is one engine's verdict. Acceptance: a third DWG reader's result for the same drawing, and the minimized entity that triggers it.
+Observation: CADCraft writes a DWG 2007 for `native/ezdxf/e_objects_2007_ASCII.dxf` for which ODA File Converter produces no output (refused rows `cross/ezdxf__cadcraft/e_objects_2007_ASCII.dwg` and `e_objects_2007_binary.dwg` in `results/cross_ezdxf__cadcraft_checks.json`, field `open`). BricsCAD also refuses to open it (`results/dwg2007_second_reader.json`: BricsCAD `E_FAIL`, ODA no output); the 2004 and 2010 files from the same input read in both. The other 2007 files from CADCraft read. The refused drawing is not kept in the repository. This is one measured case of the DWG 2007 container report above, with the writer identified. Both readers use ODA libraries, so it is one engine's verdict. Acceptance: a third DWG reader's result for the same drawing, and the minimized entity that triggers it.
 
 ## Per-viewport layer settings after resaving
 
@@ -79,7 +79,7 @@ Observation: ezdxf reports `reader_error` for regions and solids at DXF 2007 and
 
 ## CADCraft: scale list entries and polyline widths
 
-Observation: in the CADCraft resave, scale-list entries are absent from the DWG (`cross/ezdxf__cadcraft/named_2000_ASCII.dwg`, fields `scale.name`, `scale.paper_units`, `scale.drawing_units`, ODA reader only) and from the DXF of the misc drawing (`cross/ezdxf__cadcraft/n_misc_2000_ASCII.dxf`, fields `N_1_TO_37.name`, `.paper_units`, `.drawing_units`); the 2D polyline with widths and bulges has no readable vertices (`F160_polyline2d_width_bulge.vertices` absent, 18 rows in all, DXF and DWG). Redraw order of the sorted-entities dictionary is empty (`cross/ezdxf__cadcraft/i_dictionaries_2000_ASCII.dwg`, `F130_sortents_a.redraw_order`, 36 rows), hatch loop flags change (`b_geometry_2000_ASCII.dwg`, `F23_hatch_flags7_22.loop_flags` expected `[7, 22]`, actual `[3, 2]`), and the attribute text generation flag changes (`h_attributes_2000_ASCII.dwg`, `F120_attrib_textmirror.text_generation_flag` 2 to 0). The DWG rows rest on ODA as the only reader; a BricsCAD read of the same DWG would separate writer from reader.
+Observation: in the CADCraft resave, scale-list entries are absent from the DWG (`cross/ezdxf__cadcraft/named_2000_ASCII.dwg`, fields `scale.name`, `scale.paper_units`, `scale.drawing_units`, ODA reader only) and from the DXF of the misc drawing (`cross/ezdxf__cadcraft/n_misc_2000_ASCII.dxf`, fields `N_1_TO_37.name`, `.paper_units`, `.drawing_units`); the 2D polyline with widths and bulges has no readable vertices (`F160_polyline2d_width_bulge.vertices` absent, 18 rows in all, DXF and DWG). Redraw order of the sorted-entities dictionary differs (`cross/ezdxf__cadcraft/i_dictionaries_2000_ASCII.dwg`, `F130_sortents_a.redraw_order`, 18 rows), hatch loop flags change (`b_geometry_2000_ASCII.dwg`, `F23_hatch_flags7_22.loop_flags` expected `[7, 22]`, actual `[3, 2]`), and the attribute text generation flag changes (`h_attributes_2000_ASCII.dwg`, `F120_attrib_textmirror.text_generation_flag` 2 to 0). The DWG rows rest on ODA as the only reader; a BricsCAD read of the same DWG would separate writer from reader.
 
 ## ezdxf reads of BricsCAD binary DXF ACIS data before 2013
 
@@ -91,7 +91,7 @@ Observation: converting `native/bricscad/k_tables_2010_binary.dxf` (and 2013, 20
 
 ## BricsCAD DXF R12
 
-Observation: BricsCAD writes table, region and solid content as INSERT or POLYLINE at R12 (`results/native_bricscad_observations.json`), and upper-cases layer names (`cross/ezdxf__bricscad/a_text_R12_ASCII.dxf`, `F01_text_aligned.layer` expected `F01_text_aligned`, actual `F01_TEXT_ALIGNED`; 134 layer rows in all); the fields looked up by layer name are then absent in R12 rows. Whether upper case is required of R12 names is a Reference question, not settled here.
+Observation: BricsCAD writes table, region and solid content as INSERT or POLYLINE at R12 (`results/native_bricscad_observations.json`), and uppercases layer names (`cross/ezdxf__bricscad/a_text_R12_ASCII.dxf`, `F01_text_aligned.layer` expected `F01_text_aligned`, actual `F01_TEXT_ALIGNED`). Semantic name comparison marks 134 R12 layer rows `same`; two other layer rows are absent. Whether upper case is required of R12 names is a Reference question, not settled here.
 
 ## Table drawing digest reproducibility at DWG 2004 and 2007
 
@@ -99,7 +99,7 @@ Observation: two runs of the BricsCAD table generator give different content dig
 
 Compared fields for the unresolved table digest: `results/bricscad_generator_rerun_evidence.json`, `k_tables:k_tables_2004_binary.dwg`, handle `38C`, two group-330 pointers swap from `95, AC` to `AC, 95`; both entities have 12 tags. Header changes are already excluded volatile fields. The evidence does not establish whether pointer order is meaningful, so no additional digest exclusion is applied.
 
-The ODA resaves of the BricsCAD table drawing vary the same way. Two ODA runs from unchanged inputs gave different content digests for 9 of the 20 `cross/bricscad__oda/k_tables_*` outputs (DWG 2000, 2004, 2007, 2010, 2013 and 2018; DXF 2004 binary, 2010 ASCII and 2018 ASCII), while every field check stayed the same and none of the 20 `k_regions_solids_*` outputs changed.
+The ODA re-saves of the BricsCAD table drawing vary the same way. Two ODA runs from unchanged inputs gave different content digests for 9 of the 20 `cross/bricscad__oda/k_tables_*` outputs (DWG 2000, 2004, 2007, 2010, 2013 and 2018; DXF 2004 binary, 2010 ASCII and 2018 ASCII), while every field check stayed the same and none of the 20 `k_regions_solids_*` outputs changed.
 
 ## AutoCAD LT native authoring gaps
 
@@ -133,9 +133,16 @@ Observation: `results/native_autocad_checks.json`, field `F151_table_plain.table
 
 Observation: non-gap rows in `results/native_autocad_checks.json` show differing hatch `loop_flags` for the solid hatch styles, radial dimension `dimtype`, wipeout and image `boundary_path`, and plots `empty`. AutoCAD writes its own boundary flags, an explicit text-position flag on the radial dimension, a normalized wipeout boundary, image clip coordinates measured from the image's top edge with a pixel-center offset, and the layout's own paper-space viewport. These observations describe alternate forms; the rows alone do not establish equivalent rendering. Acceptance: minimize each form, check the applicable semantics and rendered result independently, and distinguish equivalent representations from actual changes without copying saved values into the intent.
 
-## Native BricsCAD drawings beyond tables and regions-and-solids
+## Native BricsCAD authoring gaps and layer override reads
 
-Observation: `results/native_bricscad_checks.json`, `intent_id` and `file`, contains native measurements only for tables and regions-and-solids. Other drawings have re-save measurements rather than BricsCAD-native authoring. Acceptance: build the remaining intents from scratch in BricsCAD, supply provenance, and measure their native output against independent intents.
+Observation: `results/native_bricscad_observations.json`, `gaps`, and the `gap` fields in `results/native_bricscad_checks.json` record these capability gaps:
+
+- Proxy entities and objects (`l_proxy`): `entmakex` returns nil for the unregistered classes and `ACAD_PROXY_OBJECT`, while creating `ACAD_PROXY_ENTITY` ends the session.
+- Viewport twist (`n_misc`): the viewport has no `TwistAngle` property, group 51 modification returns nil, `VIEWTWIST` is read-only, and `DVIEW` ends immediately in a script.
+
+Acceptance: retain explicit capability gaps and use a capable native author for these features.
+
+Observation: BricsCAD writes the `layers` DXF 2000 per-viewport layer color override as an `ACAD_PROXY_OBJECT`; ezdxf 1.4.4 raises `AttributeError: 'DXFTagStorage' object has no attribute 'tags'` when reading it. `results/native_bricscad_checks.json` records three `reader_error` rows for `vp.color`. Acceptance: independently read the override against the intent and supply an ezdxf fix or report with minimized evidence.
 
 ## Native CADCraft drawings
 
@@ -145,4 +152,9 @@ Observation: CADCraft has cross-set results in `results/cross_ezdxf__cadcraft_ch
 
 Observation: native and cross result filenames in `results/` cover the programs listed in `programs/CAPABILITIES.md`; they provide no measurements for other drawing programs. Acceptance: add a public build and declared capabilities for each proposed program, author synthetic native drawings where supported, and publish provenance and reader-named results for its declared pairs. Independent reading remains a separate requirement.
 
-Release measurements and version lists above were checked with `docs-evidence.txt`, saved with the release working outputs. Its `docs-evidence.json` includes the native raw-tag evidence and result-file digests.
+
+## AutoCAD LT save-record digest reproducibility
+
+Observation: the `ACAD_LAST_SAVED_VERSION_INFO` dictionary entry points to an XRECORD containing the save's `$VERSIONGUID` and save path. The digest includes these varying values. Across two native builds, field statuses match, but all 352 non-R12 digests differ; all 38 R12 digests match, out of 390 provenance records total. Evidence: `content_digest` in `native/autocad/*.provenance.json` compared with the same paths in `HEAD`, and [digest limitations](checker/VOLATILE.md#autocad-lt).
+
+Acceptance: exclude only this record's varying values so two AutoCAD runs from unchanged inputs give equal content digests. Add a test proving a one-field content change still changes the digest; unrelated XRECORD content remains significant.

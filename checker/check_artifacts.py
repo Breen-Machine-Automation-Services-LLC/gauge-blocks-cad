@@ -10,6 +10,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from checker.scoring import current, stamp
 from checker.derived import DERIVED, rebuild
+from programs.privacy import scan_local_paths
 
 R = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
@@ -38,9 +39,16 @@ def evidence(name, predicate, command):
 a = evidence('results/audits.json', lambda x: len(x) == 77 and all(r['errors'] == 0 for r in x), 'python regenerate.py')
 r = evidence('results/checks.json', lambda x: all(row['status'] == 'same' for row in x if row['file'].startswith('native/')), 'python regenerate.py')
 e = evidence('results/digest_evidence.json', lambda x: len(x) == 13 and all(row['equal'] and row['one_field_changes_digest'] for row in x), 'python checker/test_digest.py')
-for path in (R / 'native').rglob('*.dxf'):
-    if bytes([47, 104, 111, 109, 101, 47]) in path.read_bytes() or b'/tmp/' in path.read_bytes():
-        fail(path.relative_to(R), 'local path in drawing', 'python regenerate.py')
+for folder in ('native', 'cross'):
+    for path in (R / folder).rglob('*'):
+        if path.is_file() and path.suffix.lower() in ('.dxf', '.dwg') and scan_local_paths(path.read_bytes()):
+            source = path.relative_to(R).parts[1]
+            if folder == 'cross':
+                command = f'python regenerate.py --pairs {source}'
+            else:
+                option = {'autocad': ' --with-autocad', 'bricscad': ' --with-bricscad'}.get(source, '')
+                command = f'python regenerate.py{option}'
+            fail(path.relative_to(R), 'local path in drawing', command)
 try:
     if '\u2014' in (R / 'README.md').read_text():
         fail('README.md', 'contains an em dash', 'edit README.md')
@@ -54,6 +62,9 @@ def check_native_sidecars(program, no_cad=False):
     import ezdxf
     from checker.core import digest
     from programs.adapters import Oda
+    from generators import run_autocad, run_bricscad
+    runner, writer = {'autocad': (run_autocad, run_autocad.AutoCad),
+                      'bricscad': (run_bricscad, run_bricscad.BricsCad)}[program]
     folder = R / 'native' / program
     for drawing in sorted(folder.glob('*')):
         if drawing.suffix not in ('.dxf', '.dwg'):
@@ -64,11 +75,10 @@ def check_native_sidecars(program, no_cad=False):
             assert meta['program'] == program, 'wrong native writer'
             assert meta['ezdxf_based'] is False, 'wrong native content origin'
             assert meta['made_by']['script'] == f'generators/run_{program}.py', 'wrong native generator'
-            if program == 'autocad':
-                from generators import run_autocad
-                topic = drawing.stem.rsplit('_', 2)[0]
-                assert meta['build'] == run_autocad.AutoCad.build, 'stale writer build'
-                assert meta['made_by']['input_digest'] == run_autocad.inputs(R, meta['intent_id'], topic), 'stale native input'
+            topic = drawing.stem.rsplit('_', 2)[0]
+            assert runner.TOPICS.get(topic) == meta['intent_id'], 'wrong native topic or intent'
+            assert meta['build'] == writer.build, 'stale writer build'
+            assert meta['made_by']['input_digest'] == runner.inputs(R, meta['intent_id'], topic), 'stale native input'
             if no_cad and drawing.suffix == '.dwg':
                 skipped_dwg_digests.append(drawing.relative_to(R).as_posix())
                 continue
@@ -79,7 +89,7 @@ def check_native_sidecars(program, no_cad=False):
             fail(drawing.relative_to(R), str(exc), command)
 
 
-for native_program in ('autocad',):
+for native_program in ('autocad', 'bricscad'):
     check_native_sidecars(native_program, no_cad=args.no_cad)
 
 # Resolve the same source digest and build that each planner uses for refusals.
@@ -97,7 +107,7 @@ def refusal_context():
                 refusal_inputs[dest.relative_to(R).as_posix()] = (side['content_digest'], build)
         for topic, iid in run_bricscad.TOPICS.items():
             if (R / 'intent' / (iid + '.json')).exists():
-                inp = native_input(R, iid, 'bricscad', lsp=R / 'generators/bricscad/make_bricscad_masters.lsp')[0]
+                inp = run_bricscad.inputs(R, iid, topic)
                 for dest in run_bricscad._outputs(R, topic):
                     refusal_inputs[dest.relative_to(R).as_posix()] = (inp, run_bricscad.BricsCad.build)
         for topic, iid in run_autocad.topics(R).items():

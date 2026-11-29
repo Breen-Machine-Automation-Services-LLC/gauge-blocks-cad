@@ -35,7 +35,7 @@ for layer, rows, cols, texts in tables:
         ids.append(fid)
     ff[layer] = ids
 write(dict(intent_id='future_k_tables', title='Tables', representation_id='reference_1',
-           description='Merged title and plain table cells; generator: generators/bricscad/make_bricscad_masters.lsp. Tables: 4 rows by 3 columns, merged title "Merged Title Row", header Item/Qty/Note, Widget/12/red, Gadget/7/blue; plain 3 by 2 cells A1/B1, A2/B2, A3/B3. Authored by BricsCAD only; ezdxf has no table writer, so other programs appear as cross-set resavers. The expectation reads the table cell data. The plain table drawn block omits B1 although its cell data holds it.',
+           description='Merged title and plain table cells; generator: generators/autolisp/k_tables.lsp. Tables: 4 rows by 3 columns, merged title "Merged Title Row", header Item/Qty/Note, Widget/12/red, Gadget/7/blue; plain 3 by 2 cells A1/B1, A2/B2, A3/B3. Native AutoCAD LT and BricsCAD builders share AutoLISP; ezdxf has no table writer. The expectation reads the table cell data. The plain table drawn block omits B1 although its cell data holds it.',
            features=[t[0] for t in tables], expected=expected, feature_fields=ff))
 
 expected = []; ff = {'F152_region': [], 'F154_solid3d': []}
@@ -53,5 +53,5 @@ expected.append(field(fid, [12, 8, 6], 'feature_attr', 'F154_solid3d', '3DSOLID'
                       'DXF Reference; box dimensions from the generator in the intent description, read as a tessellation bounding box', ACIS_VERSIONS, 1e-6,basis_type='synthetic'))
 ff['F154_solid3d'].append(fid)
 write(dict(intent_id='future_k_regions_solids', title='Regions and solids', representation_id='reference_1',
-           description='Circular region radius 10 and box 12 by 8 by 6; generator: generators/bricscad/make_bricscad_masters.lsp. Expected REGION from circle radius 10 and 3DSOLID box dimensions 12 by 8 by 6. Authored by BricsCAD only. The region expectation is the entity count and one ACIS body; its radius cannot be read from ACIS data with the pinned ezdxf.',
+           description='Circular region radius 10 and box 12 by 8 by 6; generator: generators/autolisp/k_regions_solids.lsp. Expected REGION from circle radius 10 and 3DSOLID box dimensions 12 by 8 by 6. Native AutoCAD LT and BricsCAD builders share AutoLISP. The region expectation is the entity count and one ACIS body; its radius cannot be read from ACIS data with the pinned ezdxf.',
            features=['F152_region', 'F154_solid3d'], expected=expected, feature_fields=ff))

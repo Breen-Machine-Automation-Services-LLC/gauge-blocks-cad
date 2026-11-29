@@ -47,12 +47,11 @@ def inputs(root):
                 ('background_synthetic', {}), ('feature_synthetic', {}),
                 ('future_synthetic', dict(program='bricscad',
                     script=root / 'generators/run_bricscad.py',
-                    lsp=root / 'generators/bricscad/make_bricscad_masters.lsp')))}
+                    lsp=tuple(root / 'generators/autolisp' / name for name in ('common.lsp', 'bricscad.lsp', 'k_tables.lsp')))))}
 
 
 @pytest.mark.parametrize('source', [
     'generators/run_cross.py', 'generators/run_features.py',
-    'generators/run_bricscad.py',
     'checker/core.py', 'programs/adapters.py', 'regenerate.py',
     'generators/summarize_cross.py', 'generators/write_coverage.py',
 ])
@@ -69,7 +68,10 @@ def test_orchestration_is_not_a_drawing_input(tree, source):
     ('generators/master_l.py', {'background_synthetic', 'feature_synthetic'}),
     ('generators/masters_abcd.py', {'background_synthetic', 'feature_synthetic'}),
     ('generators/masters_ghijn.py', {'background_synthetic', 'feature_synthetic'}),
-    ('generators/bricscad/make_bricscad_masters.lsp', {'future_synthetic'}),
+    ('generators/autolisp/common.lsp', {'future_synthetic'}),
+    ('generators/autolisp/bricscad.lsp', {'future_synthetic'}),
+    ('generators/autolisp/k_tables.lsp', {'future_synthetic'}),
+    ('generators/run_bricscad.py', {'future_synthetic'}),
 ])
 def test_drawing_code_changes_its_native_inputs(tree, source, affected):
     # Requirement 1 specifies every drawing Python module for ezdxf natives.
@@ -175,7 +177,6 @@ def harness(tree, monkeypatch):
         monkeypatch.setattr(module, 'compare', lambda *a, **kw: [])
         monkeypatch.setattr(module, 'current', lambda *a, **kw: True)
     monkeypatch.setattr(bc, 'BricsCad', FakeBc)
-    monkeypatch.setattr(bc, 'LSP', tree / 'generators/bricscad/make_bricscad_masters.lsp')
     monkeypatch.setattr(bc, 'TOPICS', {'k_tables': 'future_synthetic'})
     monkeypatch.setattr(feature, 'TOPICS', ['synthetic'])
     monkeypatch.setattr(feature, 'build', lambda *a: doc)
@@ -194,20 +195,21 @@ def harness(tree, monkeypatch):
     def fake_script(script, *args):
         import re
         out = Path(re.search(r'\(setq \*out-dir\* "([^"]+)"\)', script).group(1))
-        (out / 'make_bricscad_masters.log').write_text('Synthetic generation\n')
+        (out / 'k_tables.build.log').write_text('Synthetic generation\nend\n')
         for encoding in ('ASCII', 'binary'):
             (out / f'k_tables_2000_{encoding}.dxf').write_bytes(
                 saved_bytes('bricscad', 'DXF', '2000', encoding))
             saved.append(('bricscad', '.dxf', '2000', encoding))
+        (out / 'k_tables_2000_binary.dwg').write_bytes(saved_bytes('bricscad', 'DWG', '2000', 'binary'))
+        saved.append(('bricscad', '.dwg', '2000', 'binary'))
         return 0
     monkeypatch.setattr(bc, 'run_script', fake_script)
     monkeypatch.setattr(bc, 'observe', lambda *a: {})
-    monkeypatch.setattr(bc, 'workdir', cross.workdir)
     monkeypatch.setattr(bc, 'sidecar', regen.sidecar)
     for filename in ('checks', 'audits', 'features_checks', 'features_audits', 'native_bricscad_checks'):
         dump(tree / 'results' / (filename + '.json'), [])
     def seed(iid, topic, program='ezdxf'):
-        kwargs = {} if program == 'ezdxf' else dict(program=program, script=Path(bc.__file__), lsp=bc.LSP)
+        kwargs = {} if program == 'ezdxf' else dict(program=program, script=Path(bc.__file__), lsp=tuple(tree / 'generators/autolisp' / name for name in ('common.lsp', 'bricscad.lsp', 'k_tables.lsp')))
         inp = helper(tree, iid, **kwargs)[0]
         for encoding in ('ASCII', 'binary'):
             dest = tree / 'native' / program / f'{topic}_2000_{encoding}.dxf'
@@ -221,6 +223,13 @@ def harness(tree, monkeypatch):
     seed('feature_synthetic', 'synthetic')
     seed('background_background', 'background')
     seed('future_synthetic', 'k_tables', 'bricscad')
+    source = tree / 'native/bricscad/k_tables_2000_binary.dxf'
+    target = source.with_suffix('.dwg')
+    target.write_bytes(source.read_bytes())
+    meta = json.loads(source.with_suffix('.dxf.provenance.json').read_text())
+    meta['format'] = 'DWG'
+    dump(target.with_suffix('.dwg.provenance.json'), meta)
+    (tree / 'native/ezdxf/J_img.png').write_bytes(b'synthetic')
     for src, dest, fmt, version, enc, side in cross.jobs_for('ezdxf__oda'):
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text('synthetic existing cross drawing')
@@ -289,9 +298,9 @@ def test_force_bricscad_dry_run_counts_selected_natives(harness, monkeypatch, ca
     invoke(h, monkeypatch, '--intent', 'future_synthetic', '--pairs', 'bricscad__oda',
            '--with-bricscad', '--dry-run', '--force')
     output = capsys.readouterr().out
-    assert 'native bricscad: 2 resave, 0 rescore' in output
+    assert 'native bricscad: 3 resave, 0 rescore' in output
     assert 'native:' not in output
-    assert 'bricscad__oda: 2 resave, 0 rescore' in output
+    assert 'bricscad__oda: 3 resave, 0 rescore' in output
     assert not h.saved
 
 
@@ -302,6 +311,7 @@ def test_force_bricscad_runner_resaves_selected_natives(harness, monkeypatch):
     invoke(h, monkeypatch, '--intent', 'future_synthetic', '--pairs', 'bricscad__oda',
            '--with-bricscad', '--force')
     assert sorted(save for save in h.saved if save[0] == 'bricscad') == [
+        ('bricscad', '.dwg', '2000', 'binary'),
         ('bricscad', '.dxf', '2000', 'ASCII'), ('bricscad', '.dxf', '2000', 'binary')]
     assert not any(save[0] == 'ezdxf' for save in h.saved)
 
@@ -441,7 +451,7 @@ def test_bricscad_dry_run_counts_whole_topic_rebuild(harness, monkeypatch, capsy
     assert not h.saved, 'Dry run must never save'
     h.bc.main('future_synthetic')
     rebuilt = [save for save in h.saved if save[0] == 'bricscad']
-    assert len(rebuilt) == 2, 'One stale file must rebuild both files of the topic'
+    assert len(rebuilt) == 3, 'One stale file must rebuild every file of the topic'
     assert count == len(rebuilt), output
 
 

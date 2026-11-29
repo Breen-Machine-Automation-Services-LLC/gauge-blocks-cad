@@ -1,0 +1,17 @@
+;; Proxy drawing (intent feature_l_proxy), authored through shared AutoLISP.
+(defun mk-build (doc ms / c ln)
+  (mk-try "layer F180_proxy_entity" (function (lambda () (mk-lay doc "F180_proxy_entity"))))
+  (mk-try "layer F181_proxy_entity_b" (function (lambda () (mk-lay doc "F181_proxy_entity_b"))))
+  (mk-try "layer F182_proxy_object_marker" (function (lambda () (mk-lay doc "F182_proxy_object_marker"))))
+  (setq c (mk-try "F180 neighbour circle" (function (lambda () (vla-AddCircle ms (mk-pt 20.0 0.0) 2.0)))))
+  (if c (mk-try "F180 neighbour layer" (function (lambda () (vla-put-Layer c "F180_proxy_entity")))))
+  (setq ln (mk-try "F182 marker line" (function (lambda () (vla-AddLine ms (mk-pt 0.0 0.0) (mk-pt 10.0 0.0))))))
+  (if ln (mk-try "F182 marker layer" (function (lambda () (vla-put-Layer ln "F182_proxy_object_marker")))))
+  (if (= *program* "bricscad") (progn
+    (bc-gap "F180_proxy_entity" "BricsCAD cannot author the SYNTH_WIDGET proxy entity: entmakex of the unregistered class returns nil and entmakex of ACAD_PROXY_ENTITY ends the BricsCAD session (probe exit 13).")
+    (bc-gap "F181_proxy_entity_b" "BricsCAD cannot author the SYNTH_GADGET proxy entity: entmakex of the unregistered class returns nil and entmakex of ACAD_PROXY_ENTITY ends the BricsCAD session (probe exit 13).")
+    (bc-gap "F182_proxy_object_marker" "BricsCAD cannot author the SYNTH_OBJ proxy object: entmakex of SYNTH_OBJ and of ACAD_PROXY_OBJECT both return nil.")))
+  (mk-program-gap "gap\tF180_proxy_entity\tAutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload.")
+  (mk-program-gap "gap\tF181_proxy_entity_b\tAutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload.")
+  (mk-program-gap "gap\tF182_proxy_object_marker\tAutoCAD LT cannot author the SYNTH_OBJ proxy object and its opaque payload in the root dictionary.")
+  (princ))

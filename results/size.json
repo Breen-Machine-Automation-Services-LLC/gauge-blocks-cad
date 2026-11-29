@@ -2,39 +2,39 @@
   "measured": {
     "cross/autocad__bricscad": {
       "drawings": 390,
-      "drawing_bytes": 156616383,
+      "drawing_bytes": 156618258,
       "sidecar_bytes": 192667,
-      "total_bytes": 156809050
+      "total_bytes": 156810925
     },
     "cross/autocad__cadcraft": {
       "drawings": 236,
-      "drawing_bytes": 24510336,
+      "drawing_bytes": 24510413,
       "sidecar_bytes": 120372,
-      "total_bytes": 24630708
+      "total_bytes": 24630785
     },
     "cross/autocad__oda": {
       "drawings": 390,
-      "drawing_bytes": 42399469,
+      "drawing_bytes": 42399710,
       "sidecar_bytes": 183757,
-      "total_bytes": 42583226
+      "total_bytes": 42583467
     },
     "cross/bricscad__autocad": {
-      "drawings": 40,
-      "drawing_bytes": 4244555,
-      "sidecar_bytes": 21062,
-      "total_bytes": 4265617
+      "drawings": 400,
+      "drawing_bytes": 37222388,
+      "sidecar_bytes": 209940,
+      "total_bytes": 37432328
     },
     "cross/bricscad__cadcraft": {
-      "drawings": 24,
-      "drawing_bytes": 2026773,
-      "sidecar_bytes": 12348,
-      "total_bytes": 2039121
+      "drawings": 239,
+      "drawing_bytes": 18935993,
+      "sidecar_bytes": 121870,
+      "total_bytes": 19057863
     },
     "cross/bricscad__oda": {
-      "drawings": 40,
-      "drawing_bytes": 16728578,
-      "sidecar_bytes": 18898,
-      "total_bytes": 16747476
+      "drawings": 399,
+      "drawing_bytes": 170047268,
+      "sidecar_bytes": 187779,
+      "total_bytes": 170235047
     },
     "cross/ezdxf__autocad": {
       "drawings": 447,
@@ -68,15 +68,15 @@
     },
     "native/autocad": {
       "drawings": 390,
-      "drawing_bytes": 43638610,
+      "drawing_bytes": 43638564,
       "sidecar_bytes": 205537,
-      "total_bytes": 43844147
+      "total_bytes": 43844101
     },
     "native/bricscad": {
-      "drawings": 40,
-      "drawing_bytes": 16646393,
-      "sidecar_bytes": 20014,
-      "total_bytes": 16666407
+      "drawings": 400,
+      "drawing_bytes": 170433672,
+      "sidecar_bytes": 198740,
+      "total_bytes": 170632412
     },
     "native/ezdxf": {
       "drawings": 233,
@@ -85,7 +85,7 @@
       "total_bytes": 8752860
     }
   },
-  "total_bytes": 898897763,
+  "total_bytes": 1256538939,
   "estimated_four_program_bytes_by_intent_count": {
     "19": 1396183346,
     "40": 2939333360,

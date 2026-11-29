@@ -146,7 +146,9 @@ def native_script(topic, work):
              '(setq *out-dir* ' + quote(win(work / 'out') + '/') + ')',
              '(setq *asset-dir* ' + quote(win(work) + '/') + ')',
              '(setq *topic* ' + quote(name) + ' *intent* ' + quote(intent) + ')',
+             '(setq *program* "autocad")',
              '(load ' + quote(win(work / 'common.lsp')) + ')',
+             '(load ' + quote(win(work / 'autocad.lsp')) + ')',
              '(load ' + quote(win(work / (name + '.lsp'))) + ')', '(mk-main)']
     return '\r\n'.join(lines) + '\r\n'
 

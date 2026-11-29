@@ -1,0 +1,22820 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1015
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$EXTMIN
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$EXTMAX
+ 10
+2.0
+ 20
+0.0
+ 30
+0.0
+  9
+$INSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$LIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$LIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$SNAPUNIT
+ 10
+10.0
+ 20
+10.0
+  9
+$GRIDUNIT
+ 10
+10.0
+ 20
+10.0
+  9
+$ORTHOMODE
+ 70
+0
+  9
+$FILLMODE
+ 70
+1
+  9
+$MIRRTEXT
+ 70
+0
+  9
+$LTSCALE
+ 40
+1.0
+  9
+$ATTMODE
+ 70
+1
+  9
+$TEXTSIZE
+ 40
+2.5
+  9
+$TRACEWID
+ 40
+1.0
+  9
+$CMLSTYLE
+  2
+Standard
+  9
+$CMLJUST
+ 70
+0
+  9
+$CMLSCALE
+ 40
+20.0
+  9
+$TEXTSTYLE
+  7
+Standard
+  9
+$CTABLESTYLE
+  7
+Standard
+  9
+$CLAYER
+  8
+0
+  9
+$CELTYPE
+  6
+ByLayer
+  9
+$CECOLOR
+ 62
+256
+  9
+$CELTSCALE
+ 40
+1.0
+  9
+$DIMSCALE
+ 40
+1.0
+  9
+$DIMSTYLE
+  2
+ISO-25
+  9
+$LUNITS
+ 70
+2
+  9
+$LUPREC
+ 70
+2
+  9
+$AUNITS
+ 70
+0
+  9
+$AUPREC
+ 70
+2
+  9
+$ELEVATION
+ 40
+0.0
+  9
+$THICKNESS
+ 40
+0.0
+  9
+$FILLETRAD
+ 40
+10.0
+  9
+$CHAMFERA
+ 40
+0.0
+  9
+$CHAMFERB
+ 40
+0.0
+  9
+$ANGBASE
+ 50
+0.0
+  9
+$ANGDIR
+ 70
+0
+  9
+$UCSNAME
+  2
+
+  9
+$UCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$PDMODE
+ 70
+0
+  9
+$PDSIZE
+ 40
+0.0
+  9
+$PLINEWID
+ 40
+0.0
+  9
+$CELWEIGHT
+370
+-1
+  9
+$LWDISPLAY
+290
+0
+  9
+$PSTYLEMODE
+290
+1
+  9
+$INSUNITS
+ 70
+4
+  9
+$MEASUREMENT
+ 70
+1
+  9
+$PSLTSCALE
+ 70
+1
+  9
+$VIEWCTR
+ 10
+344.18691588785
+ 20
+148.5
+  9
+$VIEWSIZE
+ 40
+297.0
+  9
+$DIMASZ
+ 40
+2.5
+  9
+$DIMEXO
+ 40
+0.625
+  9
+$DIMEXE
+ 40
+1.25
+  9
+$DIMTXT
+ 40
+2.5
+  9
+$DIMGAP
+ 40
+0.625
+  9
+$DIMDEC
+ 70
+2
+  9
+$DIMADEC
+ 70
+0
+  9
+$DIMLFAC
+ 40
+1.0
+  9
+$DIMTAD
+ 70
+1
+  9
+$DIMTIH
+ 70
+0
+  9
+$DIMTOH
+ 70
+0
+  9
+$DIMBLK
+  1
+
+  9
+$DIMBLK1
+  1
+
+  9
+$DIMBLK2
+  1
+
+  9
+$DIMTSZ
+ 40
+0.0
+  9
+$DIMCLRD
+ 70
+0
+  9
+$DIMCLRE
+ 70
+0
+  9
+$DIMCLRT
+ 70
+0
+  9
+$DIMTFILL
+ 70
+0
+  9
+$DIMTFILLCLR
+ 70
+0
+  9
+$DIMTXSTY
+  7
+Standard
+  9
+$DIMPOST
+  1
+
+  9
+$DIMCEN
+ 40
+2.5
+  9
+$DIMZIN
+ 70
+8
+  9
+$DIMLUNIT
+ 70
+2
+  9
+$DIMTOL
+ 70
+0
+  9
+$DIMTP
+ 40
+0.0
+  9
+$DIMTM
+ 40
+0.0
+  9
+$DIMDLI
+ 40
+3.75
+  9
+$DIMDLE
+ 40
+0.0
+  9
+$DIMJUST
+ 70
+0
+  9
+$DIMRND
+ 40
+0.0
+  9
+$DIMDSEP
+ 70
+44
+  9
+$DIMFRAC
+ 70
+0
+  9
+$DIMLIM
+ 70
+0
+  9
+$DIMTDEC
+ 70
+2
+  9
+$DIMTFAC
+ 40
+1.0
+  9
+$DIMTZIN
+ 70
+8
+  9
+$DIMALT
+ 70
+0
+  9
+$DIMALTF
+ 40
+0.03937007874
+  9
+$DIMALTD
+ 70
+3
+  9
+$DIMAPOST
+  1
+
+  9
+$DIMALTRND
+ 40
+0.0
+  9
+$DIMALTU
+ 70
+2
+  9
+$DIMALTZ
+ 70
+0
+  9
+$DIMAUNIT
+ 70
+0
+  9
+$DIMSE1
+ 70
+0
+  9
+$DIMSE2
+ 70
+0
+  9
+$DIMSD1
+ 70
+0
+  9
+$DIMSD2
+ 70
+0
+  9
+$DIMATFIT
+ 70
+3
+  9
+$DIMTIX
+ 70
+0
+  9
+$DIMSOXD
+ 70
+0
+  9
+$DIMTOFL
+ 70
+1
+  9
+$DIMTMOVE
+ 70
+0
+  9
+$DIMTVP
+ 40
+0.0
+  9
+$DIMTOLJ
+ 70
+0
+  9
+$DIMAZIN
+ 70
+0
+  9
+$DIMARCSYM
+ 70
+0
+  9
+$DIMLDRBLK
+  1
+
+  9
+$DIMLWD
+ 70
+-2
+  9
+$DIMLWE
+ 70
+-2
+  9
+$DIMFXLON
+ 70
+0
+  9
+$DIMFXL
+ 40
+1.0
+  9
+$DIMJOGANG
+ 40
+0.7853981633974483
+  9
+$HANDSEED
+  5
+1581
+  0
+ENDSEC
+  0
+SECTION
+  2
+CLASSES
+  0
+CLASS
+  1
+ACDBDICTIONARYWDFLT
+  2
+AcDbDictionaryWithDefault
+  3
+ObjectDBX Classes
+ 90
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SUN
+  2
+AcDbSun
+  3
+SCENEOE
+ 90
+1153
+280
+0
+281
+0
+  0
+CLASS
+  1
+VISUALSTYLE
+  2
+AcDbVisualStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+280
+0
+281
+0
+  0
+CLASS
+  1
+MATERIAL
+  2
+AcDbMaterial
+  3
+ObjectDBX Classes
+ 90
+1153
+280
+0
+281
+0
+  0
+CLASS
+  1
+SCALE
+  2
+AcDbScale
+  3
+ObjectDBX Classes
+ 90
+1153
+280
+0
+281
+0
+  0
+CLASS
+  1
+TABLESTYLE
+  2
+AcDbTableStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+280
+0
+281
+0
+  0
+CLASS
+  1
+MLEADERSTYLE
+  2
+AcDbMLeaderStyle
+  3
+ACDB_MLEADERSTYLE_CLASS
+ 90
+4095
+280
+0
+281
+0
+  0
+CLASS
+  1
+DICTIONARYVAR
+  2
+AcDbDictionaryVar
+  3
+ObjectDBX Classes
+ 90
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+CELLSTYLEMAP
+  2
+AcDbCellStyleMap
+  3
+ObjectDBX Classes
+ 90
+1152
+280
+0
+281
+0
+  0
+CLASS
+  1
+MENTALRAYRENDERSETTINGS
+  2
+AcDbMentalRayRenderSettings
+  3
+SCENEOE
+ 90
+1024
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBDETAILVIEWSTYLE
+  2
+AcDbDetailViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBSECTIONVIEWSTYLE
+  2
+AcDbSectionViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+280
+0
+281
+0
+  0
+CLASS
+  1
+XRECORD
+  2
+AcDbXrecord
+  3
+ObjectDBX Classes
+ 90
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBPLACEHOLDER
+  2
+AcDbPlaceHolder
+  3
+ObjectDBX Classes
+ 90
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+LAYOUT
+  2
+AcDbLayout
+  3
+ObjectDBX Classes
+ 90
+0
+280
+0
+281
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+VPORT
+  5
+1480
+102
+{ACAD_XDICTIONARY
+360
+1506
+102
+}
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+VPORT
+  5
+1481
+330
+1480
+100
+AcDbSymbolTableRecord
+100
+AcDbViewportTableRecord
+  2
+*Active
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+1.0
+ 21
+1.0
+ 12
+344.18691588785
+ 22
+148.5
+ 13
+0.0
+ 23
+0.0
+ 14
+10.0
+ 24
+10.0
+ 15
+10.0
+ 25
+10.0
+ 16
+0.0
+ 26
+0.0
+ 36
+1.0
+ 17
+0.0
+ 27
+0.0
+ 37
+0.0
+ 40
+297.0
+ 41
+1.6
+ 42
+50.0
+ 50
+0.0
+ 51
+0.0
+ 74
+3
+ 65
+1
+110
+0.0
+120
+0.0
+130
+0.0
+111
+1.0
+121
+0.0
+131
+0.0
+112
+0.0
+122
+1.0
+132
+0.0
+ 79
+0
+146
+0.0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LTYPE
+  5
+1482
+330
+0
+100
+AcDbSymbolTable
+ 70
+4
+  0
+LTYPE
+  5
+1483
+330
+1482
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByBlock
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+-0.0
+  0
+LTYPE
+  5
+1484
+330
+1482
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByLayer
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+-0.0
+  0
+LTYPE
+  5
+1485
+330
+1482
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+Continuous
+ 70
+0
+  3
+Solid line
+ 72
+65
+ 73
+0
+ 40
+-0.0
+  0
+LTYPE
+  5
+1486
+330
+1482
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ZEV_DASH
+ 70
+0
+  3
+ZEV pattern
+ 72
+65
+ 73
+2
+ 40
+1.0
+ 49
+0.5
+ 74
+0
+ 49
+-0.5
+ 74
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  5
+1487
+330
+0
+100
+AcDbSymbolTable
+ 70
+102
+  0
+LAYER
+  5
+1488
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+147B
+  0
+LAYER
+  5
+1489
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Defpoints
+ 70
+0
+ 62
+7
+  6
+Continuous
+290
+0
+370
+-3
+390
+147B
+  0
+LAYER
+  5
+148A
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_000
+ 70
+5
+ 62
+-1
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+148B
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_001
+ 70
+0
+ 62
+2
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+148C
+102
+{ACAD_XDICTIONARY
+360
+1507
+102
+}
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_002
+ 70
+0
+ 62
+3
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+148D
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_003
+ 70
+0
+ 62
+4
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+148E
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_004
+ 70
+0
+ 62
+-5
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+148F
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_005
+ 70
+1
+ 62
+6
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+1490
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_006
+ 70
+0
+ 62
+7
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+1491
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_007
+ 70
+4
+ 62
+1
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+1492
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_008
+ 70
+0
+ 62
+-2
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+1493
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_009
+ 70
+0
+ 62
+3
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+1494
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_010
+ 70
+1
+ 62
+4
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+1495
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_011
+ 70
+0
+ 62
+5
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+1496
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_012
+ 70
+0
+ 62
+-6
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+1497
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_013
+ 70
+0
+ 62
+7
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+1498
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_014
+ 70
+4
+ 62
+1
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+1499
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_015
+ 70
+1
+ 62
+2
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+149A
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_016
+ 70
+0
+ 62
+-3
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+149B
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_017
+ 70
+0
+ 62
+4
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+149C
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_018
+ 70
+0
+ 62
+5
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+149D
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_019
+ 70
+0
+ 62
+6
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+149E
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_020
+ 70
+1
+ 62
+-7
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+149F
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_021
+ 70
+4
+ 62
+1
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14A0
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_022
+ 70
+0
+ 62
+2
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14A1
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_023
+ 70
+0
+ 62
+3
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14A2
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_024
+ 70
+0
+ 62
+-4
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14A3
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_025
+ 70
+1
+ 62
+5
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14A4
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_026
+ 70
+0
+ 62
+6
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14A5
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_027
+ 70
+0
+ 62
+7
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14A6
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_028
+ 70
+4
+ 62
+-1
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14A7
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_029
+ 70
+0
+ 62
+2
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14A8
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_030
+ 70
+1
+ 62
+3
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14A9
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_031
+ 70
+0
+ 62
+4
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14AA
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_032
+ 70
+0
+ 62
+-5
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14AB
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_033
+ 70
+0
+ 62
+6
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14AC
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_034
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14AD
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_035
+ 70
+5
+ 62
+1
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14AE
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_036
+ 70
+0
+ 62
+-2
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14AF
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_037
+ 70
+0
+ 62
+3
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14B0
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_038
+ 70
+0
+ 62
+4
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14B1
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_039
+ 70
+0
+ 62
+5
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14B2
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_040
+ 70
+1
+ 62
+-6
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14B3
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_041
+ 70
+0
+ 62
+7
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14B4
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_042
+ 70
+4
+ 62
+1
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14B5
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_043
+ 70
+0
+ 62
+2
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14B6
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_044
+ 70
+0
+ 62
+-3
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14B7
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_045
+ 70
+1
+ 62
+4
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14B8
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_046
+ 70
+0
+ 62
+5
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14B9
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_047
+ 70
+0
+ 62
+6
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14BA
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_048
+ 70
+0
+ 62
+-7
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14BB
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_049
+ 70
+4
+ 62
+1
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14BC
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_050
+ 70
+1
+ 62
+2
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14BD
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_051
+ 70
+0
+ 62
+3
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14BE
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_052
+ 70
+0
+ 62
+-4
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14BF
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_053
+ 70
+0
+ 62
+5
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14C0
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_054
+ 70
+0
+ 62
+6
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14C1
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_055
+ 70
+1
+ 62
+7
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14C2
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_056
+ 70
+4
+ 62
+-1
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14C3
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_057
+ 70
+0
+ 62
+2
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14C4
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_058
+ 70
+0
+ 62
+3
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14C5
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_059
+ 70
+0
+ 62
+4
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14C6
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_060
+ 70
+1
+ 62
+-5
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14C7
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_061
+ 70
+0
+ 62
+6
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14C8
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_062
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14C9
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_063
+ 70
+4
+ 62
+1
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14CA
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_064
+ 70
+0
+ 62
+-2
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14CB
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_065
+ 70
+1
+ 62
+3
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14CC
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_066
+ 70
+0
+ 62
+4
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14CD
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_067
+ 70
+0
+ 62
+5
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14CE
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_068
+ 70
+0
+ 62
+-6
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14CF
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_069
+ 70
+0
+ 62
+7
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14D0
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_070
+ 70
+5
+ 62
+1
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14D1
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_071
+ 70
+0
+ 62
+2
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14D2
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_072
+ 70
+0
+ 62
+-3
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14D3
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_073
+ 70
+0
+ 62
+4
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14D4
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_074
+ 70
+0
+ 62
+5
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14D5
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_075
+ 70
+1
+ 62
+6
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14D6
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_076
+ 70
+0
+ 62
+-7
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14D7
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_077
+ 70
+4
+ 62
+1
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14D8
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_078
+ 70
+0
+ 62
+2
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14D9
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_079
+ 70
+0
+ 62
+3
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14DA
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_080
+ 70
+1
+ 62
+-4
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14DB
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_081
+ 70
+0
+ 62
+5
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14DC
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_082
+ 70
+0
+ 62
+6
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14DD
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_083
+ 70
+0
+ 62
+7
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14DE
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_084
+ 70
+4
+ 62
+-1
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14DF
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_085
+ 70
+1
+ 62
+2
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14E0
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_086
+ 70
+0
+ 62
+3
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14E1
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_087
+ 70
+0
+ 62
+4
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14E2
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_088
+ 70
+0
+ 62
+-5
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14E3
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_089
+ 70
+0
+ 62
+6
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14E4
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_090
+ 70
+1
+ 62
+7
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14E5
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_091
+ 70
+4
+ 62
+1
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14E6
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_092
+ 70
+0
+ 62
+-2
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14E7
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_093
+ 70
+0
+ 62
+3
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14E8
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_094
+ 70
+0
+ 62
+4
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14E9
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_095
+ 70
+1
+ 62
+5
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14EA
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_096
+ 70
+0
+ 62
+-6
+  6
+Continuous
+290
+0
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14EB
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_097
+ 70
+0
+ 62
+7
+  6
+ZEV_DASH
+370
+25
+390
+147B
+  0
+LAYER
+  5
+14EC
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_098
+ 70
+4
+ 62
+1
+  6
+Continuous
+370
+50
+390
+147B
+  0
+LAYER
+  5
+14ED
+330
+1487
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZEV_099
+ 70
+0
+ 62
+2
+  6
+ZEV_DASH
+290
+0
+370
+25
+390
+147B
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+  5
+14EE
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+STYLE
+  5
+14EF
+330
+14EE
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+0.2
+  3
+arial.ttf
+  4
+
+1001
+ACAD
+1000
+Arial
+1071
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  5
+14F0
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+UCS
+  5
+14F1
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+APPID
+  5
+14F2
+330
+0
+100
+AcDbSymbolTable
+ 70
+8
+  0
+APPID
+  5
+14F3
+330
+14F2
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD
+ 70
+0
+  0
+APPID
+  5
+14F4
+330
+14F2
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+CADCRAFT
+ 70
+0
+  0
+APPID
+  5
+14F5
+330
+14F2
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+AcadAnnotative
+ 70
+0
+  0
+APPID
+  5
+14F6
+330
+14F2
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+AcCmTransparency
+ 70
+0
+  0
+APPID
+  5
+14F7
+330
+14F2
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+AcAecLayerStandard
+ 70
+0
+  0
+APPID
+  5
+157E
+330
+14F2
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD_DSTYLE_DIMJOGGED_JOGANGLE_SYMBOL
+ 70
+0
+  0
+APPID
+  5
+157F
+330
+14F2
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD_MLEADERVER
+ 70
+0
+  0
+APPID
+  5
+1580
+330
+14F2
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ZEV_IDENTITY
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+DIMSTYLE
+  5
+14F8
+330
+0
+100
+AcDbSymbolTable
+ 70
+2
+100
+AcDbDimStyleTable
+ 71
+0
+  0
+DIMSTYLE
+105
+14F9
+330
+14F8
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+Standard
+ 70
+0
+  3
+
+ 40
+1.0
+ 41
+0.18
+ 42
+0.0625
+ 43
+0.38
+ 44
+0.18
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+140
+0.18
+141
+0.09
+142
+0.0
+143
+25.4
+144
+1.0
+146
+1.0
+147
+0.09
+148
+0.0
+ 71
+0
+ 72
+0
+ 73
+1
+ 74
+1
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+0
+170
+0
+171
+2
+176
+0
+177
+0
+178
+0
+179
+0
+271
+4
+272
+4
+273
+2
+275
+0
+276
+0
+277
+2
+278
+46
+280
+0
+284
+0
+285
+0
+340
+14EF
+ 79
+0
+145
+0.0
+172
+0
+174
+0
+175
+0
+279
+0
+281
+0
+282
+0
+283
+1
+289
+3
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+14FA
+330
+14F8
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+ISO-25
+ 70
+0
+  3
+
+ 40
+1.0
+ 41
+2.5
+ 42
+0.625
+ 43
+3.75
+ 44
+1.25
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+140
+2.5
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+1.0
+146
+1.0
+147
+0.625
+148
+0.0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+8
+170
+0
+171
+3
+176
+0
+177
+0
+178
+0
+179
+0
+271
+2
+272
+2
+273
+2
+275
+0
+276
+0
+277
+2
+278
+44
+280
+0
+284
+8
+285
+0
+340
+14EF
+ 79
+0
+145
+0.0
+172
+1
+174
+0
+175
+0
+279
+0
+281
+0
+282
+0
+283
+0
+289
+3
+371
+-2
+372
+-2
+1001
+ACAD_DSTYLE_DIMJOGGED_JOGANGLE_SYMBOL
+1070
+384
+1040
+0.785398163397
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+14FB
+330
+0
+100
+AcDbSymbolTable
+ 70
+4
+  0
+BLOCK_RECORD
+  5
+1457
+330
+14FB
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+340
+147C
+  0
+BLOCK_RECORD
+  5
+1458
+330
+14FB
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+340
+147D
+  0
+BLOCK_RECORD
+  5
+1459
+330
+14FB
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space0
+340
+147E
+  0
+BLOCK_RECORD
+  5
+145A
+330
+14FB
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space1
+340
+147F
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+14FC
+330
+1457
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Model_Space
+  1
+
+1001
+ZEV_IDENTITY
+1000
+background_layers
+1000
+reference_1
+  0
+ENDBLK
+  5
+14FD
+330
+1457
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+14FE
+330
+1458
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space
+  1
+
+  0
+ENDBLK
+  5
+14FF
+330
+1458
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1500
+330
+1459
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space0
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space0
+  1
+
+  0
+ENDBLK
+  5
+1501
+330
+1459
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1502
+330
+145A
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space1
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space1
+  1
+
+  0
+ENDBLK
+  5
+1503
+330
+145A
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockEnd
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+POINT
+  5
+94
+330
+1457
+100
+AcDbEntity
+  8
+ZEV_000
+100
+AcDbPoint
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  0
+POINT
+  5
+96
+330
+1457
+100
+AcDbEntity
+  8
+ZEV_001
+100
+AcDbPoint
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  0
+POINT
+  5
+98
+330
+1457
+100
+AcDbEntity
+  8
+ZEV_002
+100
+AcDbPoint
+ 10
+2.0
+ 20
+0.0
+ 30
+0.0
+  0
+VIEWPORT
+  5
+FE
+102
+{ACAD_XDICTIONARY
+360
+1508
+102
+}
+330
+1458
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbViewport
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 40
+20.0
+ 41
+25.710659898477
+ 68
+1
+ 69
+1
+ 12
+5.0
+ 22
+5.0
+ 45
+25.710659898477
+ 90
+32768
+  0
+VIEWPORT
+  5
+102
+102
+{ACAD_XDICTIONARY
+360
+1509
+102
+}
+330
+1458
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbViewport
+ 10
+5.0
+ 20
+5.0
+ 30
+0.0
+ 40
+10.0
+ 41
+10.0
+ 68
+3
+ 69
+3
+ 12
+1.5
+ 22
+0.0
+ 45
+1.02
+341
+148B
+ 90
+32768
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+145F
+330
+0
+100
+AcDbDictionary
+281
+1
+  3
+ACAD_GROUP
+350
+1460
+  3
+ACAD_LAYOUT
+350
+1461
+  3
+ACAD_MLEADERSTYLE
+350
+1504
+  3
+ACAD_MLINESTYLE
+350
+145B
+  3
+ACAD_PLOTSTYLENAME
+350
+147A
+  3
+ACAD_TABLESTYLE
+350
+1462
+  3
+CADCRAFT_HANDSEED
+350
+1463
+  3
+CADCRAFT_MLEADERSTYLE
+350
+1464
+  3
+ACAD_SCALELIST
+350
+1465
+  3
+ACAD_DETAILVIEWSTYLE
+350
+150A
+  3
+ACAD_MATERIAL
+350
+150B
+  3
+ACAD_PLOTSETTINGS
+350
+150C
+  3
+ACAD_RENDER_ACTIVE_SETTINGS
+350
+150D
+  3
+ACAD_SECTIONVIEWSTYLE
+350
+150E
+  3
+ACAD_VISUALSTYLE
+350
+150F
+  3
+AcDbVariableDictionary
+350
+1510
+  3
+DWGPROPS
+350
+1511
+  0
+DICTIONARY
+  5
+1460
+330
+145F
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+1504
+330
+145F
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+145E
+  0
+MLEADERSTYLE
+  5
+145E
+102
+{ACAD_REACTORS
+330
+1504
+102
+}
+330
+1504
+100
+AcDbMLeaderStyle
+179
+2
+170
+2
+171
+1
+172
+0
+ 90
+2
+ 40
+0.0
+ 41
+0.0
+173
+1
+ 91
+-1056964608
+340
+1483
+ 92
+-2
+290
+1
+ 42
+2.0
+291
+1
+ 43
+8.0
+  3
+
+ 44
+4.0
+300
+
+342
+14EF
+174
+1
+178
+1
+175
+1
+176
+0
+ 93
+-1056964608
+ 45
+4.0
+292
+0
+297
+0
+ 46
+4.0
+ 94
+-1056964608
+ 47
+1.0
+ 49
+1.0
+140
+1.0
+293
+1
+141
+0.0
+294
+1
+177
+0
+142
+1.0
+295
+0
+296
+0
+143
+0.125
+271
+0
+272
+9
+273
+9
+  0
+DICTIONARY
+  5
+145B
+330
+145F
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+145C
+  0
+MLINESTYLE
+  5
+145C
+102
+{ACAD_REACTORS
+330
+145B
+102
+}
+330
+145B
+100
+AcDbMlineStyle
+  2
+Standard
+ 70
+0
+  3
+
+ 62
+256
+ 51
+90.0
+ 52
+90.0
+ 71
+2
+ 49
+0.5
+ 62
+256
+  6
+BYLAYER
+ 49
+-0.5
+ 62
+256
+  6
+BYLAYER
+  0
+DICTIONARY
+  5
+1462
+330
+145F
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+145D
+  0
+TABLESTYLE
+  5
+145D
+102
+{ACAD_REACTORS
+330
+1462
+102
+}
+330
+1462
+100
+AcDbTableStyle
+  3
+
+ 70
+0
+ 71
+0
+ 40
+1.5
+ 41
+1.5
+280
+0
+281
+0
+  7
+Standard
+140
+4.5
+170
+2
+ 62
+0
+ 63
+7
+283
+0
+274
+-2
+275
+-2
+276
+-2
+277
+-2
+278
+-2
+279
+-2
+284
+1
+285
+1
+286
+1
+287
+1
+288
+1
+289
+1
+ 64
+0
+ 65
+0
+ 66
+0
+ 67
+0
+ 68
+0
+ 69
+0
+  7
+Standard
+140
+6.0
+170
+5
+ 62
+0
+ 63
+7
+283
+0
+274
+-2
+275
+-2
+276
+-2
+277
+-2
+278
+-2
+279
+-2
+284
+1
+285
+1
+286
+1
+287
+1
+288
+1
+289
+1
+ 64
+0
+ 65
+0
+ 66
+0
+ 67
+0
+ 68
+0
+ 69
+0
+  7
+Standard
+140
+4.5
+170
+5
+ 62
+0
+ 63
+7
+283
+0
+274
+-2
+275
+-2
+276
+-2
+277
+-2
+278
+-2
+279
+-2
+284
+1
+285
+1
+286
+1
+287
+1
+288
+1
+289
+1
+ 64
+0
+ 65
+0
+ 66
+0
+ 67
+0
+ 68
+0
+ 69
+0
+1001
+CADCRAFT
+1000
+CELLSTYLES
+1000
+{"v":1,"styles":[{"name":"Data","textStyle":"Standard","textHeight":4.5,"textColor":{"kind":"byBlock"},"fill":null,"align":2,"marginH":1.5,"marginV":1.5,"borders":{"top":{"visible":true,"color":{"kind":"byBlock"},"lineweight":"byBlock"},"insideH":{"v
+1000
+isible":true,"color":{"kind":"byBlock"},"lineweight":"byBlock"},"bottom":{"visible":true,"color":{"kind":"byBlock"},"lineweight":"byBlock"},"left":{"visible":true,"color":{"kind":"byBlock"},"lineweight":"byBlock"},"insideV":{"visible":true,"color":{"
+1000
+kind":"byBlock"},"lineweight":"byBlock"},"right":{"visible":true,"color":{"kind":"byBlock"},"lineweight":"byBlock"}},"format":"general","precision":2,"merge":false},{"name":"Header","textStyle":"Standard","textHeight":6.0,"textColor":{"kind":"byBlock
+1000
+"},"fill":null,"align":5,"marginH":1.5,"marginV":1.5,"borders":{"top":{"visible":true,"color":{"kind":"byBlock"},"lineweight":"byBlock"},"insideH":{"visible":true,"color":{"kind":"byBlock"},"lineweight":"byBlock"},"bottom":{"visible":true,"color":{"k
+1000
+ind":"byBlock"},"lineweight":"byBlock"},"left":{"visible":true,"color":{"kind":"byBlock"},"lineweight":"byBlock"},"insideV":{"visible":true,"color":{"kind":"byBlock"},"lineweight":"byBlock"},"right":{"visible":true,"color":{"kind":"byBlock"},"linewei
+1000
+ght":"byBlock"}},"format":"general","precision":2,"merge":false},{"name":"Title","textStyle":"Standard","textHeight":4.5,"textColor":{"kind":"byBlock"},"fill":null,"align":5,"marginH":1.5,"marginV":1.5,"borders":{"top":{"visible":true,"color":{"kind"
+1000
+:"byBlock"},"lineweight":"byBlock"},"insideH":{"visible":true,"color":{"kind":"byBlock"},"lineweight":"byBlock"},"bottom":{"visible":true,"color":{"kind":"byBlock"},"lineweight":"byBlock"},"left":{"visible":true,"color":{"kind":"byBlock"},"lineweight
+1000
+":"byBlock"},"insideV":{"visible":true,"color":{"kind":"byBlock"},"lineweight":"byBlock"},"right":{"visible":true,"color":{"kind":"byBlock"},"lineweight":"byBlock"}},"format":"general","precision":2,"merge":true}]}
+  0
+ACDBDICTIONARYWDFLT
+  5
+147A
+102
+{ACAD_REACTORS
+330
+145F
+102
+}
+330
+145F
+100
+AcDbDictionary
+281
+1
+  3
+Normal
+350
+147B
+100
+AcDbDictionaryWithDefault
+340
+147B
+  0
+ACDBPLACEHOLDER
+  5
+147B
+102
+{ACAD_REACTORS
+330
+147A
+102
+}
+330
+147A
+  0
+XRECORD
+  5
+1463
+102
+{ACAD_REACTORS
+330
+145F
+102
+}
+330
+145F
+100
+AcDbXrecord
+280
+1
+  1
+456
+  0
+XRECORD
+  5
+1464
+102
+{ACAD_REACTORS
+330
+145F
+102
+}
+330
+145F
+100
+AcDbXrecord
+280
+1
+  1
+Standard
+  0
+DICTIONARY
+  5
+1465
+102
+{ACAD_REACTORS
+330
+145F
+102
+}
+330
+145F
+100
+AcDbDictionary
+281
+1
+  3
+S0
+350
+1466
+  3
+S1
+350
+1467
+  3
+S2
+350
+1468
+  3
+S3
+350
+1469
+  3
+S4
+350
+146A
+  3
+S5
+350
+146B
+  3
+S6
+350
+146C
+  3
+S7
+350
+146D
+  3
+S8
+350
+146E
+  3
+S9
+350
+146F
+  3
+S10
+350
+1470
+  3
+S11
+350
+1471
+  3
+S12
+350
+1472
+  3
+S13
+350
+1473
+  3
+S14
+350
+1474
+  3
+S15
+350
+1475
+  3
+S16
+350
+1476
+  3
+S17
+350
+1477
+  3
+S18
+350
+1478
+  3
+S19
+350
+1479
+  0
+SCALE
+  5
+1466
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:1
+140
+1.0
+141
+1.0
+290
+1
+  0
+SCALE
+  5
+1467
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:2
+140
+1.0
+141
+2.0
+290
+0
+  0
+SCALE
+  5
+1468
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:4
+140
+1.0
+141
+4.0
+290
+0
+  0
+SCALE
+  5
+1469
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:5
+140
+1.0
+141
+5.0
+290
+0
+  0
+SCALE
+  5
+146A
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:8
+140
+1.0
+141
+8.0
+290
+0
+  0
+SCALE
+  5
+146B
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:10
+140
+1.0
+141
+10.0
+290
+0
+  0
+SCALE
+  5
+146C
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:16
+140
+1.0
+141
+16.0
+290
+0
+  0
+SCALE
+  5
+146D
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:20
+140
+1.0
+141
+20.0
+290
+0
+  0
+SCALE
+  5
+146E
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:25
+140
+1.0
+141
+25.0
+290
+0
+  0
+SCALE
+  5
+146F
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:30
+140
+1.0
+141
+30.0
+290
+0
+  0
+SCALE
+  5
+1470
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:40
+140
+1.0
+141
+40.0
+290
+0
+  0
+SCALE
+  5
+1471
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:50
+140
+1.0
+141
+50.0
+290
+0
+  0
+SCALE
+  5
+1472
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:100
+140
+1.0
+141
+100.0
+290
+0
+  0
+SCALE
+  5
+1473
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:500
+140
+1.0
+141
+500.0
+290
+0
+  0
+SCALE
+  5
+1474
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+1:1000
+140
+1.0
+141
+1000.0
+290
+0
+  0
+SCALE
+  5
+1475
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+2:1
+140
+2.0
+141
+1.0
+290
+0
+  0
+SCALE
+  5
+1476
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+4:1
+140
+4.0
+141
+1.0
+290
+0
+  0
+SCALE
+  5
+1477
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+8:1
+140
+8.0
+141
+1.0
+290
+0
+  0
+SCALE
+  5
+1478
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+10:1
+140
+10.0
+141
+1.0
+290
+0
+  0
+SCALE
+  5
+1479
+102
+{ACAD_REACTORS
+330
+1465
+102
+}
+330
+1465
+100
+AcDbScale
+ 70
+0
+300
+100:1
+140
+100.0
+141
+1.0
+290
+0
+  0
+DICTIONARY
+  5
+1461
+330
+145F
+100
+AcDbDictionary
+281
+1
+  3
+Model
+350
+147C
+  3
+ZEV_PAPER
+350
+147D
+  3
+Layout1
+350
+147E
+  3
+Layout2
+350
+147F
+  0
+LAYOUT
+  5
+147C
+330
+1461
+100
+AcDbPlotSettings
+  1
+
+  2
+none_device
+  4
+ANSI_A_(8.50_x_11.00_Inches)
+  6
+
+ 40
+6.35
+ 41
+6.35
+ 42
+6.35
+ 43
+6.35
+ 44
+215.9
+ 45
+279.4
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+688
+ 72
+1
+ 73
+1
+ 74
+1
+  7
+
+ 75
+0
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+12.0
+ 21
+9.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+0.0
+ 24
+0.0
+ 34
+0.0
+ 15
+0.0
+ 25
+0.0
+ 35
+0.0
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+0
+330
+1457
+1001
+CADCRAFT
+1000
+PSUNITS
+1002
+{
+1070
+2
+1002
+}
+  0
+LAYOUT
+  5
+147D
+330
+1461
+100
+AcDbPlotSettings
+  1
+
+  2
+none_device
+  4
+ISO_A4_(210.00_x_297.00_MM)
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+210.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+688
+ 72
+1
+ 73
+1
+ 74
+5
+  7
+
+ 75
+16
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+ZEV_PAPER
+ 70
+1
+ 71
+3
+ 10
+-20.0
+ 20
+-7.5
+ 11
+277.0
+ 21
+202.5
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+0.0
+ 24
+0.0
+ 34
+0.0
+ 15
+0.0
+ 25
+0.0
+ 35
+0.0
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+0
+330
+1458
+1001
+CADCRAFT
+1000
+PSUNITS
+1002
+{
+1070
+1
+1002
+}
+  0
+LAYOUT
+  5
+147E
+330
+1461
+100
+AcDbPlotSettings
+  1
+
+  2
+none_device
+  4
+ANSI_A_(8.50_x_11.00_Inches)
+  6
+
+ 40
+0.0
+ 41
+0.0
+ 42
+0.0
+ 43
+0.0
+ 44
+215.9
+ 45
+279.4
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+688
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Layout1
+ 70
+1
+ 71
+1
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+0.0
+ 24
+0.0
+ 34
+0.0
+ 15
+0.0
+ 25
+0.0
+ 35
+0.0
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+0
+330
+1459
+1001
+CADCRAFT
+1000
+PSUNITS
+1002
+{
+1070
+1
+1002
+}
+  0
+LAYOUT
+  5
+147F
+330
+1461
+100
+AcDbPlotSettings
+  1
+
+  2
+none_device
+  4
+ANSI_A_(8.50_x_11.00_Inches)
+  6
+
+ 40
+0.0
+ 41
+0.0
+ 42
+0.0
+ 43
+0.0
+ 44
+215.9
+ 45
+279.4
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+688
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Layout2
+ 70
+1
+ 71
+2
+ 10
+0.0
+ 20
+0.0
+ 11
+0.0
+ 21
+0.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+0.0
+ 24
+0.0
+ 34
+0.0
+ 15
+0.0
+ 25
+0.0
+ 35
+0.0
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+0
+330
+145A
+1001
+CADCRAFT
+1000
+PSUNITS
+1002
+{
+1070
+1
+1002
+}
+  0
+DICTIONARY
+  5
+1506
+330
+1480
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1512
+  0
+DICTIONARY
+  5
+1507
+330
+148C
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ADSK_XREC_LAYER_COLOR_OVR
+360
+1513
+  0
+DICTIONARY
+  5
+1508
+330
+FE
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1514
+  0
+DICTIONARY
+  5
+1509
+330
+102
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1515
+  0
+DICTIONARY
+  5
+150A
+102
+{ACAD_REACTORS
+330
+145F
+102
+}
+330
+145F
+100
+AcDbDictionary
+281
+1
+  3
+Metric50
+350
+1516
+  0
+DICTIONARY
+  5
+150B
+102
+{ACAD_REACTORS
+330
+145F
+102
+}
+330
+145F
+100
+AcDbDictionary
+281
+1
+  3
+ByBlock
+350
+1517
+  3
+ByLayer
+350
+1518
+  3
+Global
+350
+1519
+  0
+DICTIONARY
+  5
+150C
+102
+{ACAD_REACTORS
+330
+145F
+102
+}
+330
+145F
+100
+AcDbDictionary
+281
+1
+  0
+MENTALRAYRENDERSETTINGS
+  5
+150D
+102
+{ACAD_REACTORS
+330
+145F
+102
+}
+330
+145F
+100
+AcDbRenderSettings
+ 90
+2
+  1
+Medium
+290
+1
+290
+1
+290
+1
+290
+1
+  1
+
+  1
+
+ 90
+3
+100
+AcDbMentalRayRenderSettings
+ 90
+2
+ 90
+0
+ 90
+1
+ 70
+2
+ 40
+3.0
+ 40
+3.0
+ 40
+0.050000000745
+ 40
+0.050000000745
+ 40
+0.050000000745
+ 40
+0.050000000745
+ 70
+0
+290
+0
+290
+1
+ 90
+5
+ 90
+5
+ 90
+5
+290
+0
+ 90
+500
+290
+0
+ 40
+1.0
+ 90
+10000
+ 90
+5
+ 90
+5
+ 90
+5
+290
+0
+ 90
+200
+290
+0
+290
+0
+290
+0
+ 40
+0.1
+ 40
+1.0
+ 40
+1500.0
+ 70
+0
+ 70
+0
+ 40
+10.0
+ 70
+0
+ 70
+0
+290
+0
+  1
+
+ 90
+128
+ 70
+0
+ 90
+1048
+290
+0
+ 40
+1.0
+  0
+DICTIONARY
+  5
+150E
+102
+{ACAD_REACTORS
+330
+145F
+102
+}
+330
+145F
+100
+AcDbDictionary
+281
+1
+  3
+Metric50
+350
+151A
+  0
+DICTIONARY
+  5
+150F
+102
+{ACAD_REACTORS
+330
+145F
+102
+}
+330
+145F
+100
+AcDbDictionary
+281
+1
+  3
+2dWireframe
+350
+151B
+  3
+Basic
+350
+151C
+  3
+Brighten
+350
+151D
+  3
+ColorChange
+350
+151E
+  3
+Conceptual
+350
+151F
+  3
+Dim
+350
+1520
+  3
+EdgeColorOff
+350
+1521
+  3
+Facepattern
+350
+1522
+  3
+Flat
+350
+1523
+  3
+FlatWithEdges
+350
+1524
+  3
+Gouraud
+350
+1525
+  3
+GouraudWithEdges
+350
+1526
+  3
+Hidden
+350
+1527
+  3
+JitterOff
+350
+1528
+  3
+Linepattern
+350
+1529
+  3
+Modeling
+350
+152A
+  3
+OverhangOff
+350
+152B
+  3
+Realistic
+350
+152C
+  3
+Shaded
+350
+152D
+  3
+Shaded with edges
+350
+152E
+  3
+Shades of Gray
+350
+152F
+  3
+Sketchy
+350
+1530
+  3
+Thicken
+350
+1531
+  3
+Wireframe
+350
+1532
+  3
+X-Ray
+350
+1533
+  0
+DICTIONARY
+  5
+1510
+102
+{ACAD_REACTORS
+330
+145F
+102
+}
+330
+145F
+100
+AcDbDictionary
+281
+1
+  3
+CANNOSCALE
+350
+1534
+  3
+CENTEREXE
+350
+1535
+  3
+CENTERLTYPEFILE
+350
+1536
+  3
+CMLEADERSTYLE
+350
+1537
+  3
+CTABLESTYLE
+350
+1538
+  3
+CVIEWDETAILSTYLE
+350
+1539
+  3
+CVIEWSECTIONSTYLE
+350
+153A
+  3
+DIMASSOC
+350
+153B
+  3
+HIDETEXT
+350
+153C
+  3
+LIGHTINGUNITS
+350
+153D
+  3
+MSLTSCALE
+350
+153E
+  3
+PSOLHEIGHT
+350
+153F
+  3
+PSOLWIDTH
+350
+1540
+  3
+XCLIPFRAME
+350
+1541
+  0
+XRECORD
+  5
+1511
+102
+{ACAD_REACTORS
+330
+145F
+102
+}
+330
+145F
+100
+AcDbXrecord
+280
+1
+  1
+DWGPROPS COOKIE
+  2
+
+  3
+
+  4
+
+  6
+
+  7
+
+  8
+ZEV_OPERATOR
+  9
+
+300
+=
+301
+=
+302
+=
+303
+=
+304
+=
+305
+=
+306
+=
+307
+=
+308
+=
+309
+=
+ 40
+0.0
+ 41
+2461374.089419572
+ 42
+2461374.089460787
+  1
+
+ 90
+0
+  0
+XRECORD
+  5
+1512
+102
+{ACAD_REACTORS
+330
+1506
+102
+}
+330
+1506
+100
+AcDbXrecord
+280
+1
+102
+VTR_0.000_0.000_1.000_1.000_VISUALSTYLE
+340
+151B
+102
+VTR_0.000_0.000_1.000_1.000_GRIDDISPLAY
+ 70
+3
+102
+VTR_0.000_0.000_1.000_1.000_GRIDMAJOR
+ 70
+5
+102
+VTR_0.000_0.000_1.000_1.000_DEFAULTLIGHTING
+280
+0
+102
+VTR_0.000_0.000_1.000_1.000_DEFAULTLIGHTINGTYPE
+ 70
+1
+102
+VTR_0.000_0.000_1.000_1.000_BRIGHTNESS
+141
+0.0
+102
+VTR_0.000_0.000_1.000_1.000_CONTRAST
+142
+0.0
+  0
+ACAD_PROXY_OBJECT
+  5
+1513
+102
+{ACAD_REACTORS
+330
+1507
+102
+}
+330
+1507
+100
+AcDbProxyObject
+ 90
+499
+ 91
+512
+ 95
+23
+ 70
+0
+ 93
+428
+310
+4CD9800600079ED05114D2D7D3165497D0D3D313D497D3D591549492511153C04080400000000000290041800030D9800040079F5010
+  0
+XRECORD
+  5
+1514
+102
+{ACAD_REACTORS
+330
+1508
+102
+}
+330
+1508
+100
+AcDbXrecord
+280
+1
+102
+VISUALSTYLE
+340
+151B
+102
+GRIDDISPLAY
+ 70
+2
+102
+GRIDMAJOR
+ 70
+5
+102
+DEFAULTLIGHTING
+280
+0
+102
+DEFAULTLIGHTINGTYPE
+ 70
+1
+102
+BRIGHTNESS
+141
+0.0
+102
+CONTRAST
+142
+0.0
+  0
+XRECORD
+  5
+1515
+102
+{ACAD_REACTORS
+330
+1509
+102
+}
+330
+1509
+100
+AcDbXrecord
+280
+1
+102
+VISUALSTYLE
+340
+151B
+102
+GRIDDISPLAY
+ 70
+3
+102
+GRIDMAJOR
+ 70
+5
+102
+DEFAULTLIGHTING
+280
+0
+102
+DEFAULTLIGHTINGTYPE
+ 70
+1
+102
+BRIGHTNESS
+141
+0.0
+102
+CONTRAST
+142
+0.0
+  0
+ACDBDETAILVIEWSTYLE
+  5
+1516
+102
+{ACAD_REACTORS
+330
+150A
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1542
+102
+}
+330
+150A
+100
+AcDbModelDocViewStyle
+ 70
+0
+  3
+Imperial24
+290
+0
+100
+AcDbDetailViewStyle
+ 70
+0
+ 71
+0
+ 90
+3
+ 71
+1
+340
+14EF
+ 40
+5.0
+340
+0
+ 40
+5.0
+300
+
+ 40
+0.36
+280
+1
+ 71
+2
+340
+1485
+ 90
+25
+ 71
+3
+340
+14EF
+ 40
+5.0
+ 90
+0
+ 40
+15.0
+ 90
+1
+300
+%<\AcVar ViewDetailId>% (%<\AcVar ViewScale \f "%sn">%)
+ 71
+4
+340
+1485
+ 90
+25
+340
+1485
+ 90
+25
+280
+0
+  0
+MATERIAL
+  5
+1517
+102
+{ACAD_REACTORS
+330
+150B
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1543
+102
+}
+330
+150B
+100
+AcDbMaterial
+  1
+ByBlock
+ 71
+1
+ 91
+-1023410177
+  0
+MATERIAL
+  5
+1518
+102
+{ACAD_REACTORS
+330
+150B
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1544
+102
+}
+330
+150B
+100
+AcDbMaterial
+  1
+ByLayer
+ 71
+1
+ 91
+-1023410177
+  0
+MATERIAL
+  5
+1519
+102
+{ACAD_REACTORS
+330
+150B
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1545
+102
+}
+330
+150B
+100
+AcDbMaterial
+  1
+Global
+  0
+ACDBSECTIONVIEWSTYLE
+  5
+151A
+102
+{ACAD_REACTORS
+330
+150E
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1546
+102
+}
+330
+150E
+100
+AcDbModelDocViewStyle
+ 70
+0
+  3
+Imperial24
+290
+0
+100
+AcDbSectionViewStyle
+ 70
+0
+ 71
+0
+ 90
+110
+ 71
+1
+340
+14EF
+ 40
+5.0
+340
+0
+340
+0
+ 40
+5.0
+300
+I, O, Q, S, X, Z
+ 40
+10.0
+ 90
+0
+ 40
+2.5
+ 90
+0
+ 71
+2
+340
+1485
+ 90
+25
+340
+1485
+ 90
+50
+ 40
+5.0
+ 40
+2.5
+ 40
+5.0
+ 71
+3
+340
+14EF
+ 40
+5.0
+ 90
+0
+ 40
+15.0
+ 90
+1
+300
+%<\AcVar ViewSectionStartId>%-%<\AcVar ViewSectionEndId>% (%<\AcVar ViewScale \f "%sn">%)
+ 71
+4
+300
+ANSI31
+ 40
+1.0
+ 90
+0
+290
+0
+290
+0
+ 90
+6
+ 40
+0.0
+ 40
+1.570796
+ 40
+0.261799
+ 40
+1.308997
+ 40
+-0.261799
+ 40
+1.832596
+  0
+VISUALSTYLE
+  5
+151B
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1547
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+2dWireframe
+ 70
+4
+ 71
+0
+ 72
+2
+ 73
+0
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+1
+ 91
+4
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+0
+ 66
+257
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+0.0
+173
+0
+291
+0
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+151C
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1548
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Basic
+ 70
+7
+ 71
+1
+ 72
+0
+ 73
+1
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+0
+ 91
+4
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+8
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+0.0
+173
+0
+291
+1
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+151D
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1549
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Brighten
+ 70
+12
+ 71
+2
+ 72
+2
+ 73
+0
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+1
+ 91
+4
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+8
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+50.0
+173
+0
+291
+1
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+151E
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+154A
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+ColorChange
+ 70
+16
+ 71
+2
+ 72
+2
+ 73
+3
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+8
+ 74
+1
+ 91
+4
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+8
+ 66
+8
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+0.0
+173
+0
+291
+1
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+151F
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+154B
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Conceptual
+ 70
+9
+ 71
+3
+ 72
+2
+ 73
+0
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+2
+ 91
+2
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+179.0
+ 92
+8
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+3
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+0.0
+173
+0
+291
+0
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+1520
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+154C
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Dim
+ 70
+11
+ 71
+2
+ 72
+2
+ 73
+0
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+1
+ 91
+4
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+8
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+-50.0
+173
+0
+291
+1
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+1521
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+154D
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+EdgeColorOff
+ 70
+22
+ 71
+2
+ 72
+2
+ 73
+0
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+1
+ 91
+4
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+8
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+0.0
+173
+0
+291
+1
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+1522
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+154E
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Facepattern
+ 70
+15
+ 71
+2
+ 72
+2
+ 73
+0
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+1
+ 91
+4
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+8
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+0.0
+173
+0
+291
+1
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+1523
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+154F
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Flat
+ 70
+0
+ 71
+2
+ 72
+1
+ 73
+1
+ 90
+2
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+0
+ 91
+0
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+8
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+13
+ 44
+0.0
+173
+0
+291
+1
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+1524
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1550
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+FlatWithEdges
+ 70
+1
+ 71
+2
+ 72
+1
+ 73
+1
+ 90
+2
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+1
+ 91
+0
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+0
+ 66
+257
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+13
+ 44
+0.0
+173
+0
+291
+1
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+1525
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1551
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Gouraud
+ 70
+2
+ 71
+2
+ 72
+2
+ 73
+1
+ 90
+2
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+0
+ 91
+0
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+0
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+13
+ 44
+0.0
+173
+0
+291
+1
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+1526
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1552
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+GouraudWithEdges
+ 70
+3
+ 71
+2
+ 72
+2
+ 73
+1
+ 90
+2
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+1
+ 91
+0
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+0
+ 66
+257
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+13
+ 44
+0.0
+173
+0
+291
+1
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+1527
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1553
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Hidden
+ 70
+6
+ 71
+1
+ 72
+2
+ 73
+2
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+2
+ 91
+2
+ 64
+7
+ 65
+257
+ 75
+2
+175
+1
+ 42
+40.0
+ 92
+0
+ 66
+257
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+3
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+0.0
+173
+0
+291
+0
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+1528
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1554
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+JitterOff
+ 70
+20
+ 71
+2
+ 72
+2
+ 73
+0
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+1
+ 91
+4
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+10
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+0.0
+173
+0
+291
+1
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+1529
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1555
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Linepattern
+ 70
+14
+ 71
+2
+ 72
+2
+ 73
+0
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+1
+ 91
+4
+ 64
+7
+ 65
+257
+ 75
+7
+175
+7
+ 42
+1.0
+ 92
+8
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+0.0
+173
+0
+291
+1
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+152A
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1556
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Modeling
+ 70
+10
+ 71
+2
+ 72
+3
+ 73
+0
+ 90
+2
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+2
+ 91
+0
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+180.0
+ 92
+8
+ 66
+8
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+13
+ 44
+0.0
+173
+0
+291
+0
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+152B
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1557
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+OverhangOff
+ 70
+21
+ 71
+2
+ 72
+2
+ 73
+0
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+1
+ 91
+4
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+9
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+0.0
+173
+0
+291
+1
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+152C
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1558
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Realistic
+ 70
+8
+ 71
+2
+ 72
+3
+ 73
+0
+ 90
+2
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+0
+ 91
+0
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+8
+ 66
+257
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+3
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+13
+ 44
+0.0
+173
+0
+291
+0
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+152D
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1559
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Shaded
+ 70
+27
+ 71
+2
+ 72
+2
+ 73
+1
+ 90
+2
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+0
+ 91
+4
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+8
+ 66
+257
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+8
+ 79
+3
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+5
+ 44
+0.0
+173
+0
+291
+0
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+152E
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+155A
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Shaded with edges
+ 70
+26
+ 71
+2
+ 72
+2
+ 73
+1
+ 90
+2
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+1
+ 91
+10
+ 64
+7
+ 65
+257
+ 75
+2
+175
+1
+ 42
+1.0
+ 92
+8
+ 66
+257
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+3
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+5
+ 44
+0.0
+173
+0
+291
+0
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+152F
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+155B
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Shades of Gray
+ 70
+23
+ 71
+2
+ 72
+2
+ 73
+3
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+2
+ 91
+2
+ 64
+7
+ 65
+7
+ 75
+1
+175
+1
+ 42
+40.0
+ 92
+8
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+3
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+0.0
+173
+0
+291
+0
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+1530
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+155C
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Sketchy
+ 70
+24
+ 71
+1
+ 72
+2
+ 73
+2
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+2
+ 91
+2
+ 64
+7
+ 65
+7
+ 75
+1
+175
+1
+ 42
+40.0
+ 92
+11
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+6
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+0.0
+173
+0
+291
+0
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+1531
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+155D
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Thicken
+ 70
+13
+ 71
+2
+ 72
+2
+ 73
+0
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+1
+ 91
+4
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+12
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+5
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+0.0
+173
+0
+291
+1
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+1532
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+155E
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+Wireframe
+ 70
+5
+ 71
+0
+ 72
+2
+ 73
+0
+ 90
+0
+ 40
+0.6
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+1
+ 91
+4
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+0
+ 66
+257
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+3
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+1
+ 44
+0.0
+173
+0
+291
+0
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+VISUALSTYLE
+  5
+1533
+102
+{ACAD_REACTORS
+330
+150F
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+155F
+102
+}
+330
+150F
+100
+AcDbVisualStyle
+  2
+X-Ray
+ 70
+25
+ 71
+2
+ 72
+2
+ 73
+1
+ 90
+1
+ 40
+0.5
+ 41
+30.0
+ 62
+5
+ 63
+7
+ 74
+1
+ 91
+0
+ 64
+7
+ 65
+257
+ 75
+1
+175
+1
+ 42
+1.0
+ 92
+8
+ 66
+7
+ 43
+1.0
+ 76
+1
+ 77
+6
+ 78
+2
+ 67
+7
+ 79
+3
+170
+0
+171
+0
+290
+0
+174
+0
+ 93
+13
+ 44
+0.0
+173
+0
+291
+0
+ 45
+0.0
+1001
+ACAD
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+1000
+AcDbSavedByObjectVersion
+1070
+0
+  0
+DICTIONARYVAR
+  5
+1534
+102
+{ACAD_REACTORS
+330
+1510
+102
+}
+330
+1510
+100
+DictionaryVariables
+280
+0
+  1
+1:1
+  0
+DICTIONARYVAR
+  5
+1535
+102
+{ACAD_REACTORS
+330
+1510
+102
+}
+330
+1510
+100
+DictionaryVariables
+280
+0
+  1
+3.500000
+  0
+DICTIONARYVAR
+  5
+1536
+102
+{ACAD_REACTORS
+330
+1510
+102
+}
+330
+1510
+100
+DictionaryVariables
+280
+0
+  1
+iso.lin
+  0
+DICTIONARYVAR
+  5
+1537
+102
+{ACAD_REACTORS
+330
+1510
+102
+}
+330
+1510
+100
+DictionaryVariables
+280
+0
+  1
+Standard
+  0
+DICTIONARYVAR
+  5
+1538
+102
+{ACAD_REACTORS
+330
+1510
+102
+}
+330
+1510
+100
+DictionaryVariables
+280
+0
+  1
+Standard
+  0
+DICTIONARYVAR
+  5
+1539
+102
+{ACAD_REACTORS
+330
+1510
+102
+}
+330
+1510
+100
+DictionaryVariables
+280
+0
+  1
+Metric50
+  0
+DICTIONARYVAR
+  5
+153A
+102
+{ACAD_REACTORS
+330
+1510
+102
+}
+330
+1510
+100
+DictionaryVariables
+280
+0
+  1
+Metric50
+  0
+DICTIONARYVAR
+  5
+153B
+102
+{ACAD_REACTORS
+330
+1510
+102
+}
+330
+1510
+100
+DictionaryVariables
+280
+0
+  1
+2
+  0
+DICTIONARYVAR
+  5
+153C
+102
+{ACAD_REACTORS
+330
+1510
+102
+}
+330
+1510
+100
+DictionaryVariables
+280
+0
+  1
+1
+  0
+DICTIONARYVAR
+  5
+153D
+102
+{ACAD_REACTORS
+330
+1510
+102
+}
+330
+1510
+100
+DictionaryVariables
+280
+0
+  1
+2
+  0
+DICTIONARYVAR
+  5
+153E
+102
+{ACAD_REACTORS
+330
+1510
+102
+}
+330
+1510
+100
+DictionaryVariables
+280
+0
+  1
+1
+  0
+DICTIONARYVAR
+  5
+153F
+102
+{ACAD_REACTORS
+330
+1510
+102
+}
+330
+1510
+100
+DictionaryVariables
+280
+0
+  1
+80.000000
+  0
+DICTIONARYVAR
+  5
+1540
+102
+{ACAD_REACTORS
+330
+1510
+102
+}
+330
+1510
+100
+DictionaryVariables
+280
+0
+  1
+5.000000
+  0
+DICTIONARYVAR
+  5
+1541
+102
+{ACAD_REACTORS
+330
+1510
+102
+}
+330
+1510
+100
+DictionaryVariables
+280
+0
+  1
+2
+  0
+DICTIONARY
+  5
+1542
+330
+1516
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1560
+  0
+DICTIONARY
+  5
+1543
+330
+1517
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1561
+  0
+DICTIONARY
+  5
+1544
+330
+1518
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1562
+  0
+DICTIONARY
+  5
+1545
+330
+1519
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1563
+  0
+DICTIONARY
+  5
+1546
+330
+151A
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1564
+  0
+DICTIONARY
+  5
+1547
+330
+151B
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1565
+  0
+DICTIONARY
+  5
+1548
+330
+151C
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1566
+  0
+DICTIONARY
+  5
+1549
+330
+151D
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1567
+  0
+DICTIONARY
+  5
+154A
+330
+151E
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1568
+  0
+DICTIONARY
+  5
+154B
+330
+151F
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1569
+  0
+DICTIONARY
+  5
+154C
+330
+1520
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+156A
+  0
+DICTIONARY
+  5
+154D
+330
+1521
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+156B
+  0
+DICTIONARY
+  5
+154E
+330
+1522
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+156C
+  0
+DICTIONARY
+  5
+154F
+330
+1523
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+156D
+  0
+DICTIONARY
+  5
+1550
+330
+1524
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+156E
+  0
+DICTIONARY
+  5
+1551
+330
+1525
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+156F
+  0
+DICTIONARY
+  5
+1552
+330
+1526
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1570
+  0
+DICTIONARY
+  5
+1553
+330
+1527
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1571
+  0
+DICTIONARY
+  5
+1554
+330
+1528
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1572
+  0
+DICTIONARY
+  5
+1555
+330
+1529
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1573
+  0
+DICTIONARY
+  5
+1556
+330
+152A
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1574
+  0
+DICTIONARY
+  5
+1557
+330
+152B
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1575
+  0
+DICTIONARY
+  5
+1558
+330
+152C
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1576
+  0
+DICTIONARY
+  5
+1559
+330
+152D
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1577
+  0
+DICTIONARY
+  5
+155A
+330
+152E
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1578
+  0
+DICTIONARY
+  5
+155B
+330
+152F
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+1579
+  0
+DICTIONARY
+  5
+155C
+330
+1530
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+157A
+  0
+DICTIONARY
+  5
+155D
+330
+1531
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+157B
+  0
+DICTIONARY
+  5
+155E
+330
+1532
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+157C
+  0
+DICTIONARY
+  5
+155F
+330
+1533
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+ACAD_XREC_ROUNDTRIP
+360
+157D
+  0
+XRECORD
+  5
+1560
+102
+{ACAD_REACTORS
+330
+1542
+102
+}
+330
+1542
+100
+AcDbXrecord
+280
+1
+102
+DISPLAYNAME
+  1
+Imperial24
+102
+FLAGS
+ 90
+0
+  0
+XRECORD
+  5
+1561
+102
+{ACAD_REACTORS
+330
+1543
+102
+}
+330
+1543
+100
+AcDbXrecord
+280
+1
+102
+MATERIAL
+148
+0.0
+149
+0.0
+149
+0.0
+ 93
+0
+ 94
+127
+282
+0
+ 72
+1
+ 77
+1
+171
+1
+175
+1
+179
+1
+273
+0
+  0
+XRECORD
+  5
+1562
+102
+{ACAD_REACTORS
+330
+1544
+102
+}
+330
+1544
+100
+AcDbXrecord
+280
+1
+102
+MATERIAL
+148
+0.0
+149
+0.0
+149
+0.0
+ 93
+0
+ 94
+127
+282
+0
+ 72
+1
+ 77
+1
+171
+1
+175
+1
+179
+1
+273
+0
+  0
+XRECORD
+  5
+1563
+102
+{ACAD_REACTORS
+330
+1545
+102
+}
+330
+1545
+100
+AcDbXrecord
+280
+1
+102
+MATERIAL
+148
+0.0
+149
+0.0
+149
+0.0
+ 93
+0
+ 94
+127
+282
+0
+ 72
+1
+ 77
+1
+171
+1
+175
+1
+179
+1
+273
+0
+  0
+XRECORD
+  5
+1564
+102
+{ACAD_REACTORS
+330
+1546
+102
+}
+330
+1546
+100
+AcDbXrecord
+280
+1
+102
+DISPLAYNAME
+  1
+Imperial24
+102
+FLAGS
+ 90
+0
+  0
+XRECORD
+  5
+1565
+102
+{ACAD_REACTORS
+330
+1547
+102
+}
+330
+1547
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+1
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+0
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+1566
+102
+{ACAD_REACTORS
+330
+1548
+102
+}
+330
+1548
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+1567
+102
+{ACAD_REACTORS
+330
+1549
+102
+}
+330
+1549
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+1568
+102
+{ACAD_REACTORS
+330
+154A
+102
+}
+330
+154A
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+1569
+102
+{ACAD_REACTORS
+330
+154B
+102
+}
+330
+154B
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+156A
+102
+{ACAD_REACTORS
+330
+154C
+102
+}
+330
+154C
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+156B
+102
+{ACAD_REACTORS
+330
+154D
+102
+}
+330
+154D
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+0
+102
+RTVSPropertyOp1
+ 70
+0
+102
+RTVSPropertyOp2
+ 70
+0
+102
+RTVSPropertyOp3
+ 70
+0
+102
+RTVSPropertyOp4
+ 70
+0
+102
+RTVSPropertyOp5
+ 70
+0
+102
+RTVSPropertyOp6
+ 70
+0
+102
+RTVSPropertyOp7
+ 70
+0
+102
+RTVSPropertyOp8
+ 70
+0
+102
+RTVSPropertyOp9
+ 70
+0
+102
+RTVSPropertyOp10
+ 70
+0
+102
+RTVSPropertyOp11
+ 70
+0
+102
+RTVSPropertyOp12
+ 70
+0
+102
+RTVSPropertyOp13
+ 70
+0
+102
+RTVSPropertyOp14
+ 70
+2
+102
+RTVSPropertyOp15
+ 70
+0
+102
+RTVSPropertyOp16
+ 70
+0
+102
+RTVSPropertyOp17
+ 70
+0
+102
+RTVSPropertyOp18
+ 70
+0
+102
+RTVSPropertyOp19
+ 70
+0
+102
+RTVSPropertyOp20
+ 70
+0
+102
+RTVSPropertyOp21
+ 70
+0
+102
+RTVSPropertyOp22
+ 70
+0
+102
+RTVSPropertyOp23
+ 70
+0
+102
+RTVSPropertyOp24
+ 70
+0
+102
+RTVSPropertyOp25
+ 70
+0
+102
+RTVSPropertyOp26
+ 70
+0
+102
+RTVSPropertyOp27
+ 70
+0
+102
+RTVSPropertyOp28
+ 70
+0
+102
+RTVSPropertyOp29
+ 70
+0
+102
+RTVSPropertyOp30
+ 70
+0
+102
+RTVSPropertyOp31
+ 70
+0
+102
+RTVSPropertyOp32
+ 70
+0
+102
+RTVSPropertyOp33
+ 70
+0
+102
+RTVSPropertyOp34
+ 70
+0
+102
+RTVSPropertyOp35
+ 70
+0
+102
+RTVSPropertyOp36
+ 70
+0
+102
+RTVSPropertyOp37
+ 70
+0
+102
+RTVSPropertyOp38
+ 70
+0
+102
+RTVSPropertyOp39
+ 70
+0
+102
+RTVSPropertyOp40
+ 70
+0
+102
+RTVSPropertyOp41
+ 70
+0
+102
+RTVSPropertyOp42
+ 70
+0
+102
+RTVSPropertyOp43
+ 70
+0
+102
+RTVSPropertyOp44
+ 70
+0
+102
+RTVSPropertyOp45
+ 70
+0
+102
+RTVSPropertyOp46
+ 70
+0
+102
+RTVSPropertyOp47
+ 70
+0
+102
+RTVSPropertyOp48
+ 70
+0
+102
+RTVSPropertyOp49
+ 70
+0
+102
+RTVSPropertyOp50
+ 70
+0
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+0
+102
+RTVSPropertyOp54
+ 70
+0
+102
+RTVSPropertyOp55
+ 70
+0
+102
+RTVSPropertyOp56
+ 70
+0
+102
+RTVSPropertyOp57
+ 70
+0
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+0
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+0
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+0
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+0
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+0
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+0
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+0
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+0
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+0
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+0
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+0
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+0
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+0
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+0
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+0
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+0
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+0
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+0
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+0
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+0
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+0
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+0
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+0
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+0
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+0
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+0
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+0
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+0
+  0
+XRECORD
+  5
+156C
+102
+{ACAD_REACTORS
+330
+154E
+102
+}
+330
+154E
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+156D
+102
+{ACAD_REACTORS
+330
+154F
+102
+}
+330
+154F
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+156E
+102
+{ACAD_REACTORS
+330
+1550
+102
+}
+330
+1550
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+156F
+102
+{ACAD_REACTORS
+330
+1551
+102
+}
+330
+1551
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+1570
+102
+{ACAD_REACTORS
+330
+1552
+102
+}
+330
+1552
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+1571
+102
+{ACAD_REACTORS
+330
+1553
+102
+}
+330
+1553
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+1572
+102
+{ACAD_REACTORS
+330
+1554
+102
+}
+330
+1554
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+0
+102
+RTVSPropertyOp1
+ 70
+0
+102
+RTVSPropertyOp2
+ 70
+0
+102
+RTVSPropertyOp3
+ 70
+0
+102
+RTVSPropertyOp4
+ 70
+0
+102
+RTVSPropertyOp5
+ 70
+0
+102
+RTVSPropertyOp6
+ 70
+0
+102
+RTVSPropertyOp7
+ 70
+0
+102
+RTVSPropertyOp8
+ 70
+0
+102
+RTVSPropertyOp9
+ 70
+0
+102
+RTVSPropertyOp10
+ 70
+0
+102
+RTVSPropertyOp11
+ 70
+0
+102
+RTVSPropertyOp12
+ 70
+0
+102
+RTVSPropertyOp13
+ 70
+0
+102
+RTVSPropertyOp14
+ 70
+2
+102
+RTVSPropertyOp15
+ 70
+0
+102
+RTVSPropertyOp16
+ 70
+0
+102
+RTVSPropertyOp17
+ 70
+0
+102
+RTVSPropertyOp18
+ 70
+0
+102
+RTVSPropertyOp19
+ 70
+0
+102
+RTVSPropertyOp20
+ 70
+0
+102
+RTVSPropertyOp21
+ 70
+0
+102
+RTVSPropertyOp22
+ 70
+0
+102
+RTVSPropertyOp23
+ 70
+0
+102
+RTVSPropertyOp24
+ 70
+0
+102
+RTVSPropertyOp25
+ 70
+0
+102
+RTVSPropertyOp26
+ 70
+0
+102
+RTVSPropertyOp27
+ 70
+0
+102
+RTVSPropertyOp28
+ 70
+0
+102
+RTVSPropertyOp29
+ 70
+0
+102
+RTVSPropertyOp30
+ 70
+0
+102
+RTVSPropertyOp31
+ 70
+0
+102
+RTVSPropertyOp32
+ 70
+0
+102
+RTVSPropertyOp33
+ 70
+0
+102
+RTVSPropertyOp34
+ 70
+0
+102
+RTVSPropertyOp35
+ 70
+0
+102
+RTVSPropertyOp36
+ 70
+0
+102
+RTVSPropertyOp37
+ 70
+0
+102
+RTVSPropertyOp38
+ 70
+0
+102
+RTVSPropertyOp39
+ 70
+0
+102
+RTVSPropertyOp40
+ 70
+0
+102
+RTVSPropertyOp41
+ 70
+0
+102
+RTVSPropertyOp42
+ 70
+0
+102
+RTVSPropertyOp43
+ 70
+0
+102
+RTVSPropertyOp44
+ 70
+0
+102
+RTVSPropertyOp45
+ 70
+0
+102
+RTVSPropertyOp46
+ 70
+0
+102
+RTVSPropertyOp47
+ 70
+0
+102
+RTVSPropertyOp48
+ 70
+0
+102
+RTVSPropertyOp49
+ 70
+0
+102
+RTVSPropertyOp50
+ 70
+0
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+0
+102
+RTVSPropertyOp54
+ 70
+0
+102
+RTVSPropertyOp55
+ 70
+0
+102
+RTVSPropertyOp56
+ 70
+0
+102
+RTVSPropertyOp57
+ 70
+0
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+0
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+0
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+0
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+0
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+0
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+0
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+0
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+0
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+0
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+0
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+0
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+0
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+0
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+0
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+0
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+0
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+0
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+0
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+0
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+0
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+0
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+0
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+0
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+0
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+0
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+0
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+0
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+0
+  0
+XRECORD
+  5
+1573
+102
+{ACAD_REACTORS
+330
+1555
+102
+}
+330
+1555
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+1574
+102
+{ACAD_REACTORS
+330
+1556
+102
+}
+330
+1556
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+1575
+102
+{ACAD_REACTORS
+330
+1557
+102
+}
+330
+1557
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+0
+102
+RTVSPropertyOp1
+ 70
+0
+102
+RTVSPropertyOp2
+ 70
+0
+102
+RTVSPropertyOp3
+ 70
+0
+102
+RTVSPropertyOp4
+ 70
+0
+102
+RTVSPropertyOp5
+ 70
+0
+102
+RTVSPropertyOp6
+ 70
+0
+102
+RTVSPropertyOp7
+ 70
+0
+102
+RTVSPropertyOp8
+ 70
+0
+102
+RTVSPropertyOp9
+ 70
+0
+102
+RTVSPropertyOp10
+ 70
+0
+102
+RTVSPropertyOp11
+ 70
+0
+102
+RTVSPropertyOp12
+ 70
+0
+102
+RTVSPropertyOp13
+ 70
+0
+102
+RTVSPropertyOp14
+ 70
+2
+102
+RTVSPropertyOp15
+ 70
+0
+102
+RTVSPropertyOp16
+ 70
+0
+102
+RTVSPropertyOp17
+ 70
+0
+102
+RTVSPropertyOp18
+ 70
+0
+102
+RTVSPropertyOp19
+ 70
+0
+102
+RTVSPropertyOp20
+ 70
+0
+102
+RTVSPropertyOp21
+ 70
+0
+102
+RTVSPropertyOp22
+ 70
+0
+102
+RTVSPropertyOp23
+ 70
+0
+102
+RTVSPropertyOp24
+ 70
+0
+102
+RTVSPropertyOp25
+ 70
+0
+102
+RTVSPropertyOp26
+ 70
+0
+102
+RTVSPropertyOp27
+ 70
+0
+102
+RTVSPropertyOp28
+ 70
+0
+102
+RTVSPropertyOp29
+ 70
+0
+102
+RTVSPropertyOp30
+ 70
+0
+102
+RTVSPropertyOp31
+ 70
+0
+102
+RTVSPropertyOp32
+ 70
+0
+102
+RTVSPropertyOp33
+ 70
+0
+102
+RTVSPropertyOp34
+ 70
+0
+102
+RTVSPropertyOp35
+ 70
+0
+102
+RTVSPropertyOp36
+ 70
+0
+102
+RTVSPropertyOp37
+ 70
+0
+102
+RTVSPropertyOp38
+ 70
+0
+102
+RTVSPropertyOp39
+ 70
+0
+102
+RTVSPropertyOp40
+ 70
+0
+102
+RTVSPropertyOp41
+ 70
+0
+102
+RTVSPropertyOp42
+ 70
+0
+102
+RTVSPropertyOp43
+ 70
+0
+102
+RTVSPropertyOp44
+ 70
+0
+102
+RTVSPropertyOp45
+ 70
+0
+102
+RTVSPropertyOp46
+ 70
+0
+102
+RTVSPropertyOp47
+ 70
+0
+102
+RTVSPropertyOp48
+ 70
+0
+102
+RTVSPropertyOp49
+ 70
+0
+102
+RTVSPropertyOp50
+ 70
+0
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+0
+102
+RTVSPropertyOp54
+ 70
+0
+102
+RTVSPropertyOp55
+ 70
+0
+102
+RTVSPropertyOp56
+ 70
+0
+102
+RTVSPropertyOp57
+ 70
+0
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+0
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+0
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+0
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+0
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+0
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+0
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+0
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+0
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+0
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+0
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+0
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+0
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+0
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+0
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+0
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+0
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+0
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+0
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+0
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+0
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+0
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+0
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+0
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+0
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+0
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+0
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+0
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+0
+  0
+XRECORD
+  5
+1576
+102
+{ACAD_REACTORS
+330
+1558
+102
+}
+330
+1558
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+1577
+102
+{ACAD_REACTORS
+330
+1559
+102
+}
+330
+1559
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+1578
+102
+{ACAD_REACTORS
+330
+155A
+102
+}
+330
+155A
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+1579
+102
+{ACAD_REACTORS
+330
+155B
+102
+}
+330
+155B
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+157A
+102
+{ACAD_REACTORS
+330
+155C
+102
+}
+330
+155C
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+157B
+102
+{ACAD_REACTORS
+330
+155D
+102
+}
+330
+155D
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+157C
+102
+{ACAD_REACTORS
+330
+155E
+102
+}
+330
+155E
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+XRECORD
+  5
+157D
+102
+{ACAD_REACTORS
+330
+155F
+102
+}
+330
+155F
+100
+AcDbXrecord
+280
+1
+102
+RTVSPropertyOp0
+ 70
+1
+102
+RTVSPropertyOp1
+ 70
+1
+102
+RTVSPropertyOp2
+ 70
+1
+102
+RTVSPropertyOp3
+ 70
+1
+102
+RTVSPropertyOp4
+ 70
+1
+102
+RTVSPropertyOp5
+ 70
+1
+102
+RTVSPropertyOp6
+ 70
+1
+102
+RTVSPropertyOp7
+ 70
+1
+102
+RTVSPropertyOp8
+ 70
+1
+102
+RTVSPropertyOp9
+ 70
+1
+102
+RTVSPropertyOp10
+ 70
+1
+102
+RTVSPropertyOp11
+ 70
+1
+102
+RTVSPropertyOp12
+ 70
+1
+102
+RTVSPropertyOp13
+ 70
+1
+102
+RTVSPropertyOp14
+ 70
+1
+102
+RTVSPropertyOp15
+ 70
+1
+102
+RTVSPropertyOp16
+ 70
+1
+102
+RTVSPropertyOp17
+ 70
+1
+102
+RTVSPropertyOp18
+ 70
+1
+102
+RTVSPropertyOp19
+ 70
+1
+102
+RTVSPropertyOp20
+ 70
+1
+102
+RTVSPropertyOp21
+ 70
+1
+102
+RTVSPropertyOp22
+ 70
+1
+102
+RTVSPropertyOp23
+ 70
+1
+102
+RTVSPropertyOp24
+ 70
+1
+102
+RTVSPropertyOp25
+ 70
+1
+102
+RTVSPropertyOp26
+ 70
+1
+102
+RTVSPropertyOp27
+ 70
+1
+102
+RTVSPropertyOp28
+ 70
+1
+102
+RTVSPropertyOp29
+ 70
+1
+102
+RTVSPropertyOp30
+ 70
+1
+102
+RTVSPropertyOp31
+ 70
+1
+102
+RTVSPropertyOp32
+ 70
+1
+102
+RTVSPropertyOp33
+ 70
+1
+102
+RTVSPropertyOp34
+ 70
+1
+102
+RTVSPropertyOp35
+ 70
+1
+102
+RTVSPropertyOp36
+ 70
+1
+102
+RTVSPropertyOp37
+ 70
+1
+102
+RTVSPropertyOp38
+ 70
+1
+102
+RTVSPropertyOp39
+ 70
+1
+102
+RTVSPropertyOp40
+ 70
+1
+102
+RTVSPropertyOp41
+ 70
+1
+102
+RTVSPropertyOp42
+ 70
+1
+102
+RTVSPropertyOp43
+ 70
+1
+102
+RTVSPropertyOp44
+ 70
+1
+102
+RTVSPropertyOp45
+ 70
+1
+102
+RTVSPropertyOp46
+ 70
+1
+102
+RTVSPropertyOp47
+ 70
+1
+102
+RTVSPropertyOp48
+ 70
+1
+102
+RTVSPropertyOp49
+ 70
+1
+102
+RTVSPropertyOp50
+ 70
+1
+102
+RTVSPropertyOp51
+ 70
+0
+102
+RTVSPropertyOp52
+ 70
+0
+102
+RTVSPropertyOp53
+ 70
+1
+102
+RTVSPropertyOp54
+ 70
+1
+102
+RTVSPropertyOp55
+ 70
+1
+102
+RTVSPropertyOp56
+ 70
+1
+102
+RTVSPropertyOp57
+ 70
+1
+102
+RTVSPost2010Prop28
+280
+0
+102
+RTVSPost2010PropOp28
+ 70
+1
+102
+RTVSPost2010Prop29
+280
+1
+102
+RTVSPost2010PropOp29
+ 70
+1
+102
+RTVSPost2010Prop30
+280
+1
+102
+RTVSPost2010PropOp30
+ 70
+1
+102
+RTVSPost2010Prop31
+280
+0
+102
+RTVSPost2010PropOp31
+ 70
+1
+102
+RTVSPost2010Prop32
+280
+0
+102
+RTVSPost2010PropOp32
+ 70
+1
+102
+RTVSPost2010Prop33
+280
+0
+102
+RTVSPost2010PropOp33
+ 70
+1
+102
+RTVSPost2010Prop34
+280
+0
+102
+RTVSPost2010PropOp34
+ 70
+1
+102
+RTVSPost2010Prop35
+280
+0
+102
+RTVSPost2010PropOp35
+ 70
+1
+102
+RTVSPost2010Prop36
+280
+0
+102
+RTVSPost2010PropOp36
+ 70
+1
+102
+RTVSPost2010Prop37
+ 90
+50
+102
+RTVSPost2010PropOp37
+ 70
+1
+102
+RTVSPost2010Prop38
+140
+0.0
+102
+RTVSPost2010PropOp38
+ 70
+1
+102
+RTVSPost2010Prop39
+140
+1.0
+102
+RTVSPost2010PropOp39
+ 70
+1
+102
+RTVSPost2010Prop40
+ 90
+0
+102
+RTVSPost2010PropOp40
+ 70
+1
+102
+RTVSPost2010Prop41ColorIndex
+ 90
+18
+102
+RTVSPost2010Prop41ColorRGB
+ 90
+0
+102
+RTVSPost2010PropOp41
+ 70
+1
+102
+RTVSPost2010Prop42
+ 90
+50
+102
+RTVSPost2010PropOp42
+ 70
+1
+102
+RTVSPost2010Prop43
+ 90
+3
+102
+RTVSPost2010PropOp43
+ 70
+1
+102
+RTVSPost2010Prop44ColorIndex
+ 90
+5
+102
+RTVSPost2010Prop44ColorRGB
+ 90
+255
+102
+RTVSPost2010PropOp44
+ 70
+1
+102
+RTVSPost2010Prop45
+280
+0
+102
+RTVSPost2010PropOp45
+ 70
+1
+102
+RTVSPost2010Prop46
+ 90
+50
+102
+RTVSPost2010PropOp46
+ 70
+1
+102
+RTVSPost2010Prop47
+ 90
+50
+102
+RTVSPost2010PropOp47
+ 70
+1
+102
+RTVSPost2010Prop48
+ 90
+50
+102
+RTVSPost2010PropOp48
+ 70
+1
+102
+RTVSPost2010Prop49
+280
+0
+102
+RTVSPost2010PropOp49
+ 70
+1
+102
+RTVSPost2010Prop50
+ 90
+50
+102
+RTVSPost2010PropOp50
+ 70
+1
+102
+RTVSPost2010Prop51ColorIndex
+ 90
+256
+102
+RTVSPost2010Prop51ColorRGB
+ 90
+-16777216
+102
+RTVSPost2010PropOp51
+ 70
+0
+102
+RTVSPost2010Prop52
+140
+1.0
+102
+RTVSPost2010PropOp52
+ 70
+0
+102
+RTVSPost2010Prop53
+ 90
+2
+102
+RTVSPost2010PropOp53
+ 70
+1
+102
+RTVSPost2010Prop54
+  1
+strokes_ogs.tif
+102
+RTVSPost2010PropOp54
+ 70
+1
+102
+RTVSPost2010Prop55
+280
+0
+102
+RTVSPost2010PropOp55
+ 70
+1
+102
+RTVSPost2010Prop56
+140
+1.0
+102
+RTVSPost2010PropOp56
+ 70
+1
+102
+RTVSPost2010Prop57
+140
+1.0
+102
+RTVSPost2010PropOp57
+ 70
+1
+  0
+ENDSEC
+  0
+EOF
