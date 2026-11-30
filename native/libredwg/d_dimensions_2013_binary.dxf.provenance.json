@@ -1,0 +1,18 @@
+{
+  "intent_id": "feature_d_dimensions",
+  "representation_id": "reference_1",
+  "program": "libredwg",
+  "build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
+  "format": "DXF",
+  "version": "2013",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_libredwg.py",
+    "input_digest": "aa679fb98f7aa27285237e609d179041f41bd1ce12743c0d0cceb886b1145230",
+    "route": "dwgwrite -I JSON --as r2013 > dwg2dxf -b --as r2013",
+    "recipe": "generators/libredwg/d_dimensions.py",
+    "recipe_digest": "dee83a8641c067ee5c18356c943f8677cd8a6d263140458ba35dcdefcf09f6aa"
+  },
+  "content_digest": "d076b3fcb65dc56dd84cc84a64efb5c5cfdc8b93b4c451b58dcb611485889904",
+  "ezdxf_based": false
+}

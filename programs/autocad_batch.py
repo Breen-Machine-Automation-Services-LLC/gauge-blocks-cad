@@ -4,6 +4,7 @@ import fcntl
 import json
 import subprocess
 import time
+import uuid
 from pathlib import Path, PureWindowsPath
 from programs.settings import SETTINGS
 
@@ -90,10 +91,110 @@ def status(pid):
     return agent({'execute': 'guest-exec-status', 'arguments': {'pid': pid}})
 
 
+# Search AutoCAD windows and their descendant windows for modal dialogs.
+DIALOG_WINDOWS = r"""Add-Type -AssemblyName UIAutomationClient
+Add-Type -AssemblyName UIAutomationTypes
+$ids = @(Get-Process acadlt -ErrorAction SilentlyContinue | ForEach-Object { $_.Id })
+$windows = [System.Windows.Automation.AutomationElement]::RootElement.FindAll([System.Windows.Automation.TreeScope]::Children, [System.Windows.Automation.Condition]::TrueCondition)
+foreach ($top in $windows) {
+    if ($ids -notcontains $top.Current.ProcessId) { continue }
+    $windowCondition = New-Object System.Windows.Automation.PropertyCondition([System.Windows.Automation.AutomationElement]::ControlTypeProperty, [System.Windows.Automation.ControlType]::Window)
+    $candidates = @($top) + @($top.FindAll([System.Windows.Automation.TreeScope]::Descendants, $windowCondition))
+    foreach ($w in $candidates) {
+    $wp = $null
+    if (-not $w.TryGetCurrentPattern([System.Windows.Automation.WindowPattern]::Pattern, [ref]$wp) -or -not $wp.Current.IsModal) { continue }
+    $children = $w.FindAll([System.Windows.Automation.TreeScope]::Descendants, [System.Windows.Automation.Condition]::TrueCondition)
+    $texts = @($children | Where-Object { $_.Current.ClassName -eq 'Static' -or $_.Current.ControlType -eq [System.Windows.Automation.ControlType]::Text } | ForEach-Object { $_.Current.Name })
+    $buttons = @($children | Where-Object { $_.Current.ClassName -eq 'Button' -or $_.Current.ControlType -eq [System.Windows.Automation.ControlType]::Button })
+"""
+DIALOG_PROBE = DIALOG_WINDOWS + r"""
+    [Console]::OutputEncoding = New-Object System.Text.UTF8Encoding($false)
+    @{title=$w.Current.Name; message=($texts -join ' '); buttons=@($buttons | ForEach-Object { $_.Current.Name }); owner='acadlt'; modal=$true} | ConvertTo-Json -Compress
+    return
+}
+}
+"""
+
+
+def dialog_dismissal(title, message, button):
+    literal = lambda value: "'" + value.replace("'", "''") + "'"
+    return r'''Add-Type @'
+using System;
+using System.Runtime.InteropServices;
+public static class DialogWin32 {
+    [DllImport("user32.dll")]
+    public static extern IntPtr SendMessage(IntPtr hWnd, uint msg, IntPtr wParam, IntPtr lParam);
+}
+'@
+''' + DIALOG_WINDOWS + "\n    if ($w.Current.Name -ne " + literal(title) + " -or ($texts -join ' ') -ne " + literal(message) + ") { return }\n" + "    foreach ($b in $buttons) { if ($b.Current.Name.Replace('&', '') -eq " + literal(button) + r''') {
+        $invoke = $null
+        if ($b.TryGetCurrentPattern([System.Windows.Automation.InvokePattern]::Pattern, [ref]$invoke)) {
+            $invoke.Invoke()
+        } else {
+            [void][DialogWin32]::SendMessage([IntPtr]$b.Current.NativeWindowHandle, 0x00F5, [IntPtr]::Zero, [IntPtr]::Zero)
+        }
+        break
+    } }
+    return
+}
+}
+'''
+
+
+def interactive_dialog(command, work):
+    """Run UI Automation on the user's desktop and return JSON through the share."""
+    token = 'acb-dialog-' + uuid.uuid4().hex
+    script_path = win(Path(work) / (token + '.ps1'))
+    result_path = win(Path(work) / (token + '.json'))
+    literal = lambda value: "'" + value.replace("'", "''") + "'"
+    # The result appears atomically so the guest never reads a partial JSON record.
+    body = ("$ErrorActionPreference = 'Stop'\ntry {\n$result = & {\n" + command
+            + "\n}\nif (-not $result) { $result = 'null' }\n"
+            + "$result | Set-Content -LiteralPath " + literal(result_path + '.tmp')
+            + " -Encoding UTF8\nMove-Item -LiteralPath " + literal(result_path + '.tmp')
+            + " -Destination " + literal(result_path) + " -Force\n} catch {\n"
+            + "'null' | Set-Content -LiteralPath " + literal(result_path + '.tmp')
+            + " -Encoding UTF8\nMove-Item -LiteralPath " + literal(result_path + '.tmp')
+            + " -Destination " + literal(result_path) + " -Force\n}\n")
+    encoded = base64.b64encode(body.encode('utf-8-sig')).decode()
+    return ("$ErrorActionPreference='Stop'; $task=" + literal(token)
+            + "; $script=" + literal(script_path) + "; $result=" + literal(result_path)
+            + "; [IO.File]::WriteAllBytes($script, [Convert]::FromBase64String('" + encoded + "')); "
+            + "$a=New-ScheduledTaskAction -Execute 'C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe' "
+            + "-Argument ('-NoProfile -ExecutionPolicy Bypass -File \"' + $script + '\"'); "
+            + "$p=New-ScheduledTaskPrincipal -UserId " + literal(USER) + " -LogonType Interactive; "
+            + "try { Register-ScheduledTask -TaskName $task -Action $a -Principal $p -Force | Out-Null; "
+            + "& ('Start-' + 'ScheduledTask') -TaskName $task; "
+            + "$deadline=[DateTime]::UtcNow.AddSeconds(20); "
+            + "while (-not (Test-Path -LiteralPath $result) -and [DateTime]::UtcNow -lt $deadline) { Start-Sleep -Milliseconds 100 }; "
+            + "[Console]::OutputEncoding=New-Object System.Text.UTF8Encoding($false); "
+            + "if (Test-Path -LiteralPath $result) { Get-Content -LiteralPath $result -Raw } else { 'null' } "
+            + "} finally { Stop-ScheduledTask -TaskName $task -ErrorAction SilentlyContinue; "
+            + "Unregister-ScheduledTask -TaskName $task -Confirm:$false -ErrorAction SilentlyContinue; "
+            + "Remove-Item -LiteralPath $script,$result,($result + '.tmp') -Force -ErrorAction SilentlyContinue } "
+            + "\n# UI operation: " + command.replace('\n', '\n# '))
+
+
+def probe_dialog(work):
+    pid = powershell(interactive_dialog(DIALOG_PROBE, work))
+    deadline = time.monotonic() + 30
+    while True:
+        state = status(pid)
+        if state.get('exited'):
+            try:
+                return json.loads(base64.b64decode(state.get('out-data', '')).decode('utf-8-sig'))
+            except (ValueError, UnicodeError):
+                return None
+        if time.monotonic() >= deadline:
+            return None
+        time.sleep(1)
+
+
 def run_batch(tasks, work, tag='acb'):
     work = Path(work); work.mkdir(parents=True, exist_ok=True); TRANSFER.mkdir(parents=True, exist_ok=True)
     all_results = {}; todo = list(tasks); chunk = int(SETTINGS.get('autocad_chunk', 40)); stall = float(SETTINGS.get('autocad_stall_seconds', 120))
-    if chunk < 1 or stall <= 0: raise ValueError('Invalid AutoCAD batch settings')
+    probe_delay = min(float(SETTINGS.get('autocad_dialog_probe_seconds', 15)), stall / 2)
+    if chunk < 1 or stall <= 0 or probe_delay <= 0: raise ValueError('Invalid AutoCAD batch settings')
     with (TRANSFER / '.autocad.lock').open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         while todo:
@@ -104,26 +205,50 @@ def run_batch(tasks, work, tag='acb'):
             ps += "$a=New-ScheduledTaskAction -Execute $e -Argument '/b \"" + win(scr) + "\"'; "
             ps += "$p=New-ScheduledTaskPrincipal -UserId '" + USER.replace("'", "''") + "' -LogonType Interactive; "
             ps += "Register-ScheduledTask -TaskName acadrun -Action $a -Principal $p -Force | Out-Null; Start-ScheduledTask -TaskName acadrun; Start-Sleep 5; while (Get-Process acadlt -ErrorAction SilentlyContinue) { Start-Sleep 2 }; Unregister-ScheduledTask -TaskName acadrun -Confirm:$false"
-            pid = powershell(ps); last_lines = 0; last = time.monotonic()
+            dialogs = {}
+            pid = powershell(ps); last_size = 0; last = time.monotonic(); last_probe = last
             while True:
-                lines = log.read_bytes().count(b'\n') if log.exists() else 0
-                if lines != last_lines: last_lines = lines; last = time.monotonic()
+                size = log.stat().st_size if log.exists() else 0
+                if size != last_size: last_size = size; last = time.monotonic()
+                parsed_now = parse_log(log, batch, work)
+                pending = [src for src, outs in batch if src in parsed_now and src not in dialogs and parsed_now[src]['open'] is None]
+                if pending and time.monotonic() - max(last, last_probe) >= probe_delay:
+                    dialog = probe_dialog(work)
+                    last_probe = time.monotonic()
+                    if dialog and dialog.get('owner') == 'acadlt' and dialog.get('modal'):
+                        title, message = dialog.get('title', ''), dialog.get('message', '')
+                        buttons = [b.replace('&', '') for b in dialog.get('buttons', [])]
+                        button = 'Yes' if 'cancel this open' in message.lower() and 'Yes' in buttons else 'OK' if 'OK' in buttons else None
+                        if button:
+                            dialogs[pending[-1]] = {'open': 'err:' + title + ': ' + message, 'saves': {}, 'hang': False}
+                            powershell(interactive_dialog(dialog_dismissal(title, message, button), work))
+                            last = time.monotonic()
                 state = status(pid)
                 if state.get('exited') or time.monotonic() - last >= stall: break
                 time.sleep(1)
-            parsed = parse_log(log, batch, work); all_results.update(parsed)
+            parsed = parse_log(log, batch, work); parsed.update(dialogs); all_results.update(parsed)
             unfinished = [(src, outs) for src, outs in batch if src not in parsed or not ((parsed[src]['open'] or '').startswith('err:') or (parsed[src]['open'] == 'ok' and all(out in parsed[src]['saves'] for out, _ in outs)))]
             if unfinished:
                 stop_pid = powershell('Stop-Process -Name acadlt -Force -ErrorAction SilentlyContinue; Unregister-ScheduledTask -TaskName acadrun -Confirm:$false -ErrorAction SilentlyContinue')
                 deadline = time.monotonic() + 30
+                timeout_reason = None
                 while not status(stop_pid).get('exited'):
-                    if time.monotonic() >= deadline: raise TimeoutError('AutoCAD stop command timed out')
+                    if time.monotonic() >= deadline:
+                        timeout_reason = 'AutoCAD stop command timed out'
+                        break
                     time.sleep(1)
                 while not status(pid).get('exited'):
-                    if time.monotonic() >= deadline: raise TimeoutError('AutoCAD launcher did not exit')
+                    if time.monotonic() >= deadline:
+                        timeout_reason = timeout_reason or 'AutoCAD launcher did not exit'
+                        break
                     time.sleep(1)
-                src = unfinished[0][0]; all_results.setdefault(src, {'open': None, 'saves': {}, 'hang': False})['hang'] = True
-                todo = unfinished[1:] + todo
+                # Canceling an open can stop the script before its next START.
+                restart = bool(dialogs) and unfinished[0][0] not in parsed
+                affected = unfinished + todo if timeout_reason else [] if restart else unfinished[:1]
+                for src, outs in affected:
+                    entry = all_results.setdefault(src, {'open': None, 'saves': {}, 'hang': False})
+                    entry.update(hang=True, reason=timeout_reason or 'AutoCAD stalled waiting for file')
+                todo = [] if timeout_reason else (unfinished if restart else unfinished[1:]) + todo
                 for pattern in ('*.dwl', '*.dwl2'):
                     for path in work.rglob(pattern): path.unlink(missing_ok=True)
     return all_results

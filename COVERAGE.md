@@ -91,6 +91,7 @@ Each drawing has a sidecar. Rows are checker results per expected field.
 | native/bricscad | 400 | DWG, DXF ASCII, DXF binary | 27255 | 180 | 33 | 0 | 0 | 72 |
 | native/cadcraft | 360 | DWG, DXF ASCII, DXF binary | 18105 | 228 | 234 | 0 | 0 | 558 |
 | native/ezdxf | 233 | DXF ASCII, DXF binary | 13310 | 0 | 0 | 0 | 0 | 0 |
+| native/libredwg | 350 | DWG, DXF ASCII, DXF binary | 14627 | 2037 | 2116 | 0 | 279 | 0 |
 
 ## Native authoring refusals and capability gaps
 

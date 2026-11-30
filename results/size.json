@@ -107,18 +107,24 @@
       "drawing_bytes": 8650291,
       "sidecar_bytes": 102572,
       "total_bytes": 8752863
+    },
+    "native/libredwg": {
+      "drawings": 350,
+      "drawing_bytes": 4954419,
+      "sidecar_bytes": 625016,
+      "total_bytes": 5579435
     }
   },
-  "total_bytes": 1554336358,
+  "total_bytes": 1559915793,
   "estimated_four_program_bytes_by_intent_count": {
-    "19": 1396183384,
-    "40": 2939333440,
-    "80": 5878666880
+    "19": 1745229230,
+    "40": 3674166800,
+    "80": 7348333600
   },
   "assumptions": {
     "baseline_intents": 6,
-    "native_streams": 4,
-    "cross_streams": 12,
+    "native_streams": 5,
+    "cross_streams": 15,
     "native_baseline": "ezdxf",
     "cross_baseline": "ezdxf__oda"
   }

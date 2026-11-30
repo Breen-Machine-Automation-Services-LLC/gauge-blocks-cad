@@ -1,0 +1,29 @@
+{
+  "intent_id": "feature_g_blocks",
+  "representation_id": "reference_1",
+  "program": "libredwg",
+  "build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
+  "format": "DWG",
+  "version": "2010",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_libredwg.py",
+    "input_digest": "307f8a206657e8bd4cc1d96d2b6e4dbc9624a5ca3b256d7ecfcef0d1d82ec71c",
+    "route": "dwgwrite -I JSON --as r2010",
+    "recipe": "generators/libredwg/g_blocks.py",
+    "recipe_digest": "893bdbe4d0f42298014f168ab1d27ceec782f5b797453c6ed103921877712df7"
+  },
+  "content_digest": "13f18a7cc7b8d7a6cd347fb99849a90d5d10f1cb84d88179594ff1c7fc42d153",
+  "ezdxf_based": false,
+  "digest_reader": "libredwg 0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb) (self-read)",
+  "independent_readers_refused": [
+    {
+      "reader": "oda 27.1.0.143450",
+      "message": "ODA produced no output"
+    },
+    {
+      "reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+      "message": "BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error "
+    }
+  ]
+}

@@ -49,7 +49,7 @@ from checker.core import SAT_READ_CAUSE
 ROOT = Path(__file__).resolve().parents[1]
 HARNESS = ROOT / 'tests/compact_map_harness.js'
 BASELINE_TEMPLATE = ROOT / 'tests/fixtures/wp10_baseline_template.html'
-NAMES = {'autocad': 'AutoCAD LT', 'ezdxf': 'ezdxf', 'oda': 'ODA File Converter', 'bricscad': 'BricsCAD', 'cadcraft': 'CADCraft'}
+NAMES = {'libredwg': 'LibreDWG', 'autocad': 'AutoCAD LT', 'ezdxf': 'ezdxf', 'oda': 'ODA File Converter', 'bricscad': 'BricsCAD', 'cadcraft': 'CADCraft'}
 CHECK, CROSS, DOT = {'✓', '✔'}, {'×', '✗', '✕', '✘'}, {'·', '•', '∙', '⋅'}
 CHECK_STATUSES = ('kept', 'measured', 'native drawing', 'included', 'present')
 CROSS_STATUSES = ('capability gap', 'reader_error', 'refused', 'unreadable by reader', 'source not readable')

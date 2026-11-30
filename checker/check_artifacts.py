@@ -1,6 +1,7 @@
 """Check published evidence, score currency, uniqueness and derived files."""
 from pathlib import Path
 from tempfile import TemporaryDirectory
+import shutil
 from contextlib import redirect_stdout
 from io import StringIO
 import argparse
@@ -47,7 +48,7 @@ for folder in ('native', 'cross'):
             if folder == 'cross':
                 command = f'python regenerate.py --pairs {source}'
             else:
-                option = {'autocad': ' --with-autocad', 'bricscad': ' --with-bricscad', 'cadcraft': ' --with-cadcraft'}.get(source, '')
+                option = {'libredwg': ' --with-libredwg', 'autocad': ' --with-autocad', 'bricscad': ' --with-bricscad', 'cadcraft': ' --with-cadcraft'}.get(source, '')
                 command = f'python regenerate.py{option}'
             fail(path.relative_to(R), 'local path in drawing', command)
 try:
@@ -63,8 +64,8 @@ def check_native_sidecars(program, no_cad=False):
     import ezdxf
     from checker.core import digest
     from programs.adapters import Oda
-    from generators import run_autocad, run_bricscad, run_cadcraft
-    runner, writer = {'autocad': (run_autocad, run_autocad.AutoCad),
+    from generators import run_autocad, run_bricscad, run_cadcraft, run_libredwg
+    runner, writer = {'libredwg': (run_libredwg, run_libredwg.LibreDwg), 'autocad': (run_autocad, run_autocad.AutoCad),
                       'bricscad': (run_bricscad, run_bricscad.BricsCad),
                       'cadcraft': (run_cadcraft, run_cadcraft.CadCraft)}[program]
     folder = R / 'native' / program
@@ -79,17 +80,70 @@ def check_native_sidecars(program, no_cad=False):
             assert meta['made_by']['script'] == f'generators/run_{program}.py', 'wrong native generator'
             topic = drawing.stem.rsplit('_', 2)[0]
             assert runner.TOPICS.get(topic) == meta['intent_id'], 'wrong native topic or intent'
-            assert meta['build'] == writer.build, 'stale writer build'
+            assert isinstance(meta['build'], str) and meta['build'], 'missing writer build'
+            if program != 'libredwg':
+                assert meta['build'] == writer.build, 'stale writer build'
             assert meta['made_by']['input_digest'] == runner.inputs(R, meta['intent_id'], topic), 'stale native input'
+            if program == 'libredwg':
+                from generators.libredwg import builder
+                source = R / 'generators/libredwg' / (topic + '.py')
+                if not source.exists():
+                    source = source.with_suffix('.json')
+                assert source.is_file(), 'missing authored recipe'
+                assert meta['made_by'].get('recipe') == source.relative_to(R).as_posix(), 'wrong authored recipe'
+                assert meta['made_by'].get('recipe_digest') == builder.recipe_digest(topic, R), 'stale recipe digest'
+            if program == 'libredwg' and meta.get('independent_readers_refused') and not meta.get('scored_through'):
+                from checker.refused_outputs import refused_outputs
+                rows = json.loads((R / 'results/native_libredwg_checks.json').read_text())
+                assert drawing.relative_to(R).as_posix() not in refused_outputs(R, rows), 'unmatched independent reader refusal'
+                if 'sha256' in meta.get('digest_reader', ''):
+                    import hashlib
+                    assert hashlib.sha256(drawing.read_bytes()).hexdigest() == meta['content_digest'], 'native byte digest mismatch'
+                    continue
             if no_cad and drawing.suffix == '.dwg':
                 skipped_dwg_digests.append(drawing.relative_to(R).as_posix())
                 continue
-            doc = Oda().read_dwg_many([drawing])[drawing] if drawing.suffix == '.dwg' else ezdxf.readfile(drawing)
+            if program == 'libredwg' and meta.get('independent_readers_refused') and not meta.get('scored_through'):
+                from io import StringIO
+                from programs.libredwg_launch import Launcher
+                from generators.authoring_libredwg import installation, environment
+                from programs.settings import SETTINGS
+                from checker.refused_outputs import refused_outputs
+                rows = json.loads((R / 'results/native_libredwg_checks.json').read_text())
+                assert drawing.relative_to(R).as_posix() not in refused_outputs(R, rows), 'unmatched independent reader refusal'
+                try:
+                    prefix, _ = installation()
+                except RuntimeError:
+                    skipped_dwg_digests.append(drawing.relative_to(R).as_posix())
+                    continue
+                with TemporaryDirectory(prefix='libredwg-digest-', dir=R / 'results') as tmp:
+                    staging = Path(tmp)
+                    source = staging / drawing.name
+                    shutil.copyfile(drawing, source)
+                    result = Launcher().run([str(prefix / 'bin/dwgread'), '-O', 'DXF', str(source)], staging,
+                                            environment(prefix, staging), SETTINGS.get('libredwg_timeout_seconds', 120))
+                    assert not result.timed_out and result.returncode == 0, 'self-read failed'
+                    assert not any(line.startswith('ERROR') for line in (result.stdout + '\n' + result.stderr).splitlines()), 'self-read error'
+                    doc = ezdxf.read(StringIO(result.stdout))
+            else:
+                if drawing.suffix == '.dwg' and meta.get('scored_through', '').startswith('autocad '):
+                    from programs.adapters import AutoCad
+                    with TemporaryDirectory(prefix='autocad-digest-', dir=R / 'results') as tmp:
+                        target = Path(tmp) / 'read.dxf'
+                        error = AutoCad().save_many([(drawing, target, 'DXF', '2018', 'ASCII')])[target]
+                        assert error is None, str(error)
+                        doc = ezdxf.readfile(target)
+                else:
+                    doc = Oda().read_dwg_many([drawing])[drawing] if drawing.suffix == '.dwg' else ezdxf.readfile(drawing)
             assert not isinstance(doc, str), str(doc)
             assert digest(doc) == meta['content_digest'], 'native content digest mismatch'
         except (OSError, ValueError, KeyError, AssertionError, RuntimeError, ezdxf.DXFError) as exc:
             fail(drawing.relative_to(R), str(exc), command)
 
+
+from checker.native_gaps import check_native_gaps
+for drawing, message in check_native_gaps(R):
+    fail(drawing.relative_to(R), message, 'python generators/run_libredwg.py')
 
 from checker.native_audit import check_native_audits
 
@@ -97,7 +151,7 @@ for drawing, message in check_native_audits(R):
     fail(drawing.relative_to(R), message, 'review native writer output and audit declarations')
 
 
-for native_program in ('autocad', 'bricscad', 'cadcraft'):
+for native_program in ('autocad', 'bricscad', 'cadcraft', 'libredwg'):
     check_native_sidecars(native_program, no_cad=args.no_cad)
 
 # Resolve the same source digest and build that each planner uses for refusals.
@@ -106,7 +160,7 @@ refusal_inputs = None
 def refusal_context():
     global refusal_inputs
     if refusal_inputs is None:
-        from generators import run_cross, run_bricscad, run_autocad, run_cadcraft
+        from generators import run_cross, run_bricscad, run_autocad, run_cadcraft, run_libredwg
         from checker.scoring import native_input
         refusal_inputs = {}
         for pair in run_cross.PAIRS:
@@ -126,6 +180,15 @@ def refusal_context():
             inp = run_autocad.inputs(R, iid, topic)
             for dest in run_autocad._outputs(R, topic):
                 refusal_inputs[dest.relative_to(R).as_posix()] = (inp, run_autocad.AutoCad.build)
+        native_builds = {json.loads(p.read_text()).get('build') for p in (R / 'native/libredwg').glob('*.provenance.json')}
+        native_builds.discard(None)
+        refusal_build = next(iter(native_builds)) if len(native_builds) == 1 else run_libredwg.LibreDwg.build
+        for topic, iid in run_libredwg.topics(R).items():
+            inp = run_libredwg.inputs(R, iid, topic)
+            for dest in run_libredwg._outputs(R, topic):
+                sidecar = dest.with_suffix(dest.suffix + '.provenance.json')
+                provenance = json.loads(sidecar.read_text()) if sidecar.exists() else {}
+                refusal_inputs[dest.relative_to(R).as_posix()] = (inp, provenance.get('build', refusal_build))
     return refusal_inputs
 
 
@@ -139,8 +202,11 @@ for path in sorted(result_paths):
         if not isinstance(rows, list):
             continue
         for output in refused_outputs(R, rows):
-            fail(output, "output exists for refused rows", "python generators/run_cross.py")
+            fail(output, "output exists for refused rows", "python generators/run_libredwg.py" if output.startswith('native/libredwg/') else "python generators/run_cross.py")
         count = 0
+        from programs.privacy import scan_local_paths
+        if scan_local_paths(json.dumps(rows).encode()):
+            fail(path.relative_to(R), 'local path in results', 'scrub result details')
         for row in rows:
             key = tuple(row.get(k) for k in ('file', 'field', 'reader', 'converter'))
             previous = owners.setdefault(key, path.name)

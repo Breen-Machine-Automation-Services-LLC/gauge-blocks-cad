@@ -259,3 +259,18 @@ Observation: native and cross result filenames in `results/` cover the programs 
 Observation: the `ACAD_LAST_SAVED_VERSION_INFO` dictionary entry points to an XRECORD containing the save's `$VERSIONGUID` and save path. The digest includes these varying values. Across two native builds, field statuses match, but all 352 non-R12 digests differ; all 38 R12 digests match, out of 390 provenance records total. Evidence: `content_digest` in `native/autocad/*.provenance.json` compared with the same paths in `HEAD`, and [digest limitations](checker/VOLATILE.md#autocad-lt).
 
 Acceptance: exclude only this record's varying values so two AutoCAD runs from unchanged inputs give equal content digests. Add a test proving a one-field content change still changes the digest; unrelated XRECORD content remains significant.
+
+## LibreDWG native authoring
+
+Viewport layer color override (`vp.color`) has no verified authoring recipe. Its
+measured differences remain plain differences, without a capability-gap mark.
+The native runner lists every unexplained row in its observations. Independent
+ODA refusal counts by DWG version and full-corpus counts are pending the
+conductor's run; scratch DXF checks do not establish DWG reader fidelity.
+
+LibreDWG independent review follow-ups that change scoring or publication semantics:
+
+- Minor 6: Include ODA and BricsCAD build identities in reader-refusal currency so a reader upgrade schedules a new independent read.
+- Minor 7: Define attribution when direct binary DXF loses a value but ODA's conversion reports it as same. Conversion can substitute defaults, so a same converted result alone does not prove preservation.
+- Minor 9: Decide whether retained DWG refusal provenance must require both ODA and BricsCAD explicitly. Current matching accepts any nonempty declared reader set with exactly matching refusal rows.
+- Minor 10: Decide whether a changed recipe must replace native bytes when LibreDWG's self-read content digest is unchanged. Current publication retains bytes for an unchanged semantic digest.

@@ -122,9 +122,9 @@ def harness(tree, monkeypatch):
     Existing outputs have current input digests, builds and scores.
     """
     import regenerate as regen
-    from generators import run_features as feature, run_bricscad as bc, run_cross as cross
+    from generators import run_features as feature, run_bricscad as bc, run_cross as cross, run_libredwg as ld
     from programs import adapters
-    modules = (regen, feature, bc, cross)
+    modules = (regen, feature, bc, cross, ld)
     def forbidden(*args, **kwargs):
         raise AssertionError('External process launch is forbidden in WP1b tests')
     monkeypatch.setattr(subprocess, 'Popen', forbidden)
@@ -324,6 +324,7 @@ DRAWING_MODULES = {
     'masters_ghijn.py',
 }
 EXCLUDED_MODULES = {
+    'authoring_libredwg.py', 'run_libredwg.py',
     'authoring_common.py', 'authoring_autocad.py', 'authoring_bricscad.py', 'authoring_cadcraft.py',
     'restamp_converter_digests.py', 'restamp_native_inputs.py', 'run_cadcraft.py', 'readme_tables.py',
     'run_bricscad.py', 'run_autocad.py', 'run_cross.py', 'run_features.py',

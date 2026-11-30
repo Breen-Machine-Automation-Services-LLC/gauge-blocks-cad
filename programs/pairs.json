@@ -68,5 +68,10 @@
     "writer": "cadcraft",
     "resaver": "autocad",
     "sources": "native/cadcraft"
+  },
+  {
+    "writer": "libredwg",
+    "resaver": "oda",
+    "sources": "native/libredwg"
   }
 ]

@@ -321,6 +321,18 @@
    "writer_or_converter": 0,
    "unreadable_by_reader": 0,
    "not_measured": 0
+  },
+  "libredwg__oda": {
+   "total": 0,
+   "kept": 0,
+   "changed": 0,
+   "lost": 0,
+   "refused": 0,
+   "capability_gap": 0,
+   "source_not_readable": 0,
+   "writer_or_converter": 0,
+   "unreadable_by_reader": 0,
+   "not_measured": 0
   }
  },
  "not_run_capability_gap": {

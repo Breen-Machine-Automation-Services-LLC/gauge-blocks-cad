@@ -1,0 +1,18 @@
+{
+  "intent_id": "background_layers",
+  "representation_id": "reference_1",
+  "program": "libredwg",
+  "build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
+  "format": "DXF",
+  "version": "2000",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_libredwg.py",
+    "input_digest": "191b814e80834aa5ea8d03c629a3d8240771a393b2020d28f2a12945cda8e07d",
+    "route": "dwgwrite -I JSON --as r2000 > dwg2dxf -b --as r2000",
+    "recipe": "generators/libredwg/layers.py",
+    "recipe_digest": "7f4fed2e9202529e44b9f8a0751af61f91485a1bf87b7a7422ec50deef368b3d"
+  },
+  "content_digest": "f554f38a6db23028eed19bc4fc677fd0be59ef1462351e218c1f12cc673cb89c",
+  "ezdxf_based": false
+}

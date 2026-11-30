@@ -104,13 +104,14 @@ def run_native(intent_id=None, force=False, root=None):
 
 def main():
  import argparse
- from generators import run_features,run_bricscad,run_autocad,run_cadcraft,run_cross
+ from generators import run_features,run_bricscad,run_autocad,run_cadcraft,run_cross,run_libredwg
  parser=argparse.ArgumentParser(description=__doc__)
  parser.add_argument('--intent')
  parser.add_argument('--pairs')
  parser.add_argument('--dry-run',action='store_true')
  parser.add_argument('--force',action='store_true')
  parser.add_argument('--with-bricscad',action='store_true',help='Author all selected native BricsCAD topics from generators/autolisp and enable BricsCAD re-saves')
+ parser.add_argument('--with-libredwg',action='store_true')
  parser.add_argument('--with-autocad',action='store_true')
  parser.add_argument('--with-cadcraft',action='store_true',help='Author native CADCraft topics and enable CADCraft re-saves of its natives')
  args=parser.parse_args()
@@ -124,6 +125,7 @@ def main():
  if args.intent and not (ROOT/'intent'/f'{args.intent}.json').is_file():parser.error('Unknown intent')
  if args.intent and not (args.intent in run_bricscad.TOPICS.values() or args.intent in run_autocad.TOPICS.values() or args.intent in {'feature_'+t for t in run_features.TOPICS} or any(j[0]==args.intent for j in _jobs(args.intent,ROOT))):
   parser.error('Intent has no native generator')
+ native_libredwg=args.with_libredwg or (bool(args.pairs) and any(p.startswith('libredwg__') for p in pairs))
  native_ezdxf=not args.pairs or any(p.startswith('ezdxf__') for p in pairs)
  native_cadcraft=args.with_cadcraft or (bool(args.pairs) and any(p.startswith('cadcraft__') for p in pairs))
  native_bricscad=(args.with_bricscad and not args.pairs) or (bool(args.pairs) and any(p.startswith('bricscad__') for p in pairs))
@@ -138,16 +140,18 @@ def main():
   if native_ezdxf:report('native',[plan(args.intent,force=args.force,root=ROOT),run_features.plan(args.intent,force=args.force,root=ROOT)])
   if args.with_autocad:report('native autocad',[run_autocad.plan(args.intent,force=args.force,root=ROOT)])
   if native_cadcraft:report('native cadcraft',[run_cadcraft.plan(args.intent,force=args.force,root=ROOT)])
+  if native_libredwg:report('native libredwg',[run_libredwg.plan(args.intent,force=args.force,root=ROOT,with_autocad=args.with_autocad)])
   if native_bricscad:report('native bricscad',[run_bricscad.plan(args.intent,force=args.force,root=ROOT)])
   for pair in pairs:report(pair,[run_cross.plan(pair,intent_id=args.intent,force=args.force,root=ROOT,reader_name=reader)])
   return
  with ExitStack() as locks:
   for writer, selected in [('ezdxf', native_ezdxf), ('autocad', args.with_autocad),
-                           ('bricscad', native_bricscad), ('cadcraft', native_cadcraft)]:
+                           ('libredwg', native_libredwg), ('bricscad', native_bricscad), ('cadcraft', native_cadcraft)]:
    if selected:locks.enter_context(folder_lock(ROOT/'native'/writer))
   if native_ezdxf and (not args.intent or args.intent.startswith('background_')):run_native(args.intent,force=args.force,root=ROOT)
   if native_ezdxf and (not args.intent or args.intent.startswith('feature_')):run_features.main(args.intent,force=args.force,root=ROOT)
   if native_bricscad and (not args.intent or args.intent in run_bricscad.TOPICS.values()):run_bricscad.main(args.intent,force=args.force,root=ROOT)
+  if native_libredwg:run_libredwg.main(args.intent,force=args.force,root=ROOT,with_autocad=args.with_autocad)
   if native_cadcraft:run_cadcraft.main(args.intent,force=args.force,root=ROOT)
   if args.with_autocad:run_autocad.main(args.intent,force=args.force,root=ROOT)
   for pair in pairs:run_cross.run_pair(pair,intent=args.intent,reader_name=reader,force=args.force,root=ROOT)

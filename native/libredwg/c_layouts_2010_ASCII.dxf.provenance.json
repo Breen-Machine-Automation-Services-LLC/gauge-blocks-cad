@@ -1,0 +1,18 @@
+{
+  "intent_id": "feature_c_layouts",
+  "representation_id": "reference_1",
+  "program": "libredwg",
+  "build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
+  "format": "DXF",
+  "version": "2010",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_libredwg.py",
+    "input_digest": "53bc3ce4ea2e4010b66bb64965b830a83aff1f335bcc194786814085a2d7ae57",
+    "route": "dwgwrite -I JSON --as r2010 > dwg2dxf --as r2010",
+    "recipe": "generators/libredwg/c_layouts.py",
+    "recipe_digest": "3f072b2c35161cd11ef06e062ebd94b72d6ca2b015a9c5bea3fc3a4cbd97ef28"
+  },
+  "content_digest": "0e231b6b2e059e67dde8c2829415c709e0922954b7f36780440787923ff15da4",
+  "ezdxf_based": false
+}
