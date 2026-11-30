@@ -135,3 +135,15 @@ The authoring declarations below come from `native/cadcraft/gaps.json`; a declar
 | metadata | `dictionaryvar` | CADCraft entmake returns nil: (entmake '((0 . "DICTIONARYVAR") (100 . "DictionaryVariables") (280 . 0) (1 . "ZEV_VAR_VALUE"))) |
 | metadata | `dictionaryvar` | no function definition: DICTADD |
 | named | `identity` | no function definition: REGAPP |
+
+## LibreDWG
+
+LibreDWG 0.15 is the public GNU release, built locally and identified at runtime by the library SHA-256. Native authoring uses our own JSON with `dwgwrite -I JSON`, followed by `dwg2dxf` for ASCII and binary DXF. `dwgadd` supplies authored templates and `dwgread` supplies observations and self-read digests when readers refuse. The adapter refuses re-saving foreign drawings.
+
+Outputs cover DWG 2000 through 2018, ASCII DXF R12 through 2018, and binary DXF 2000 through 2018. Binary R12 DXF is not writable: measured exports retain a BLOCK_RECORD table or fail during export. The 20 refused outputs and export logs are preserved in the external release evidence packet `evidence/binary-r12/`, with original hashes in `BINARY-R12-GAPS.json` in that packet. The runner plans 19 cells per topic, 380 across 20 topics, and attempts no binary R12 export. This unwritable format is not a field capability gap. R12 DXF comes from the 2000 DWG. The measured routing facts are: `dxfwrite` relabels headers without downgrading structure; exit zero does not prove a file exists or is valid; binary DXF angle fields read back in radians; and R12 down-conversion keeps attributes lost by direct R12 DWG authoring. Values are scored as written.
+
+ODA File Converter and BricsCAD provide DWG read attempts; their failures remain reader refusals. Privacy scanning gates every publication; the separate capability survey found zero privacy hits in 492 outputs.
+
+DWG refused by every reader remains native evidence with a LibreDWG self-read content digest, or a SHA-256 file-byte digest when self-reading fails. Provenance lists each reader and its refusal message; matching open-refusal rows carry no field scores or gap marks. Reports distinguish authored cells, cells refused by every reader, measured field capability gaps, and unwritable format cells.
+
+The production run measured 120 DWG cells refused by both ODA File Converter and BricsCAD. No DWG field has an independent score. ASCII R12 exports carrying R13+ structures are writer failures and are removed.

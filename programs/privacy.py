@@ -77,3 +77,12 @@ def assert_clean(path):
     if hits:
         details = ', '.join(f'{token} ({encoding})' for token, encoding in hits)
         raise PrivacyError(f'{path}: found {details}; the writer was not neutralized (see programs/CAPABILITIES.md)')
+
+
+def scrub_detail(value):
+    """Replace local filenames in published reader and tool messages."""
+    import re
+    text = re.sub(r"(?:[A-Za-z]:[\\/]|/)[^\s\"'<>]+", "<out>", str(value))
+    if scan_local_paths(text.encode()):
+        raise PrivacyError("Local path remains in result detail")
+    return text

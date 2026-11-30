@@ -1,0 +1,18 @@
+{
+  "intent_id": "background_styles",
+  "representation_id": "reference_1",
+  "program": "libredwg",
+  "build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
+  "format": "DXF",
+  "version": "2018",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_libredwg.py",
+    "input_digest": "6bb3c7b9cc72deafcb9cdde1dc8e3c9e3659cc23f37a94c3adefd9d3d07ec7f4",
+    "route": "dwgwrite -I JSON --as r2018 > dwg2dxf --as r2018",
+    "recipe": "generators/libredwg/styles.py",
+    "recipe_digest": "c501a6f6764ce96052f3d65c4406edc1864f054d971db7c0265946992bf38c7e"
+  },
+  "content_digest": "8e9f4ff53c42a64260337d36d67f7331b542588405cb1dd112ebc6e51ad5d34c",
+  "ezdxf_based": false
+}

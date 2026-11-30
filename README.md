@@ -13,7 +13,7 @@ It helps you answer:
 4. What does each program write for each feature?
 5. Is there a read set and a write set I can check my program against automatically?
 
-The read set is here now: the drawings in this repository, covering the variety of forms we have collected. A write set will follow in a later release, derived from measured results: forms every measured program reads back intact, with the most widely compatible form used where a standard is silent.
+The read set is here now: the drawings in this repository, covering the variety of forms we have collected. The read set excludes a LibreDWG DWG only when every tried independent reader refused it and no reader is left untried. Its sidecar has a nonempty `independent_readers_refused`, an empty `independent_readers_not_tried`, and no `scored_through` reader. A write set will follow in a later release, derived from measured results: forms every measured program reads back intact, with the most widely compatible form used where a standard is silent.
 
 ## What this is
 
@@ -98,7 +98,9 @@ See the [coverage table](COVERAGE.md) for details: **measured** means a file exi
 Native checks compare each writer's own output with its intent. Cross checks measure drawings re-saved by another program; ezdxf 1.4.4 compares its fields (each value it reads, such as a text rotation) with the drawing's intent.
 A native result tells you how a program writes a feature; a cross result tells you whether it survives a re-save, as ezdxf reads it.
 
-Measured with ezdxf 1.4.4, BricsCAD V26 (26.2.07-1), ODA File Converter 27.1.0.143450, CADCraft upstream commit a70b9b02, and AutoCAD LT 2027.1.
+LibreDWG 0.15 native authoring is available through `--with-libredwg`; all 120 DWG cells were refused by ODA File Converter and BricsCAD, so DWG fields have no independent scores.
+
+Measured with ezdxf 1.4.4, BricsCAD V26 (26.2.07-1), ODA File Converter 27.1.0.143450, CADCraft upstream commit a70b9b02, and AutoCAD LT 2027.1.; LibreDWG 0.15
 A result holds for those builds only, so each [release](DESIGN.md#releases-and-versions) names the builds it measures, and each drawing's provenance record names the build that wrote it.
 [programs/CAPABILITIES.md](programs/CAPABILITIES.md) gives the full build details.
 
@@ -217,3 +219,15 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) for contribution and regeneration steps,
 
 Made by Breen Machine Automation Services.
 Code and data: [MIT](LICENSE-MIT) OR [Apache-2.0](LICENSE-APACHE), at your option.
+
+LibreDWG authors DWG 2000 through 2018 and ASCII DXF R12 through 2018 and binary DXF 2000 through 2018
+from synthetic JSON recipes under `generators/libredwg/`. Run
+`python regenerate.py --with-libredwg --with-autocad` with the configured installation and readers.
+AutoCAD LT is tried after ODA and BricsCAD refuse a DWG. Without `--with-autocad`,
+the sidecar records AutoCAD LT in `independent_readers_not_tried`. A successful
+AutoCAD conversion records `scored_through` and preserves the earlier refusals. Source measurements are written to `results/native_libredwg_checks.json`
+and `results/native_libredwg_observations.json`.
+
+LibreDWG is GPLv3 software invoked only as separate command-line programs. No
+LibreDWG code, headers, or library enter this MIT/Apache repository. Its output
+files are our data.

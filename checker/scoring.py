@@ -7,7 +7,7 @@ from checker.core import applicable_fields
 from programs.outcomes import is_hang
 from checker.json_io import write_json
 
-ENGINES = {'autocad': 'autocad', 'ezdxf': 'ezdxf', 'oda': 'oda-teigha', 'bricscad': 'oda-teigha', 'cadcraft': 'cadcraft'}
+ENGINES = {'libredwg': 'libredwg', 'autocad': 'autocad', 'ezdxf': 'ezdxf', 'oda': 'oda-teigha', 'bricscad': 'oda-teigha', 'cadcraft': 'cadcraft'}
 
 def scoring_intent(intent):
     """Serialize the expected fields that affect scoring and drawing inputs."""
@@ -68,7 +68,10 @@ def native_input(root, intent_id, program='ezdxf', script=None, lsp=None, versio
     from programs.adapters import VERSIONS
     ip = root / 'intent' / (intent_id + '.json')
     intent = scoring_intent(json.loads(ip.read_text()))
-    if program in ('autocad', 'bricscad', 'cadcraft'):
+    if program == 'libredwg':
+        authoring = (root / 'generators/authoring_libredwg.py', root / 'generators/run_libredwg.py', *lsp, root / 'native/ezdxf/J_img.png')
+        sources = b''.join(p.read_bytes() for p in authoring)
+    elif program in ('autocad', 'bricscad', 'cadcraft'):
         authoring = (root / 'generators' / ('authoring_' + program + '.py'),
                      root / 'generators/authoring_common.py', *lsp,
                      root / 'native/ezdxf/J_img.png')

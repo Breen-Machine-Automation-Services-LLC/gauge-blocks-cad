@@ -5,12 +5,13 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-NAMES = {'bricscad': 'BricsCAD', 'cadcraft': 'CADCraft', 'oda': 'ODA File Converter', 'autocad': 'AutoCAD LT', 'ezdxf': 'ezdxf'}
+NAMES = {'libredwg': 'LibreDWG', 'bricscad': 'BricsCAD', 'cadcraft': 'CADCraft', 'oda': 'ODA File Converter', 'autocad': 'AutoCAD LT', 'ezdxf': 'ezdxf'}
 GROUPS = [
     ('Sources written by ezdxf and ODA File Converter', [('bricscad', ['ezdxf', 'oda']), ('cadcraft', ['ezdxf']), ('oda', ['ezdxf']), ('autocad', ['ezdxf'])]),
     ('Sources written natively by BricsCAD', [(p, ['bricscad']) for p in ('cadcraft', 'oda', 'autocad')]),
     ('Sources written natively by AutoCAD LT', [(p, ['autocad']) for p in ('bricscad', 'cadcraft', 'oda')]),
     ('Sources written natively by CADCraft', [(p, ['cadcraft']) for p in ('oda', 'bricscad', 'autocad')]),
+    ('Sources written natively by LibreDWG', [('oda', ['libredwg'])]),
 ]
 
 
@@ -42,7 +43,7 @@ def preservation(root, writers, resaver):
         for row in load(root, f'results/cross_{writer}__{resaver}_checks.json'):
             if not direct(row) or row.get('gap') or row['status'] == 'not_scored':
                 continue
-            if writer in ('bricscad', 'autocad', 'cadcraft') and row.get('field') != 'open' and key(row) not in baseline:
+            if writer in ('bricscad', 'autocad', 'cadcraft', 'libredwg') and row.get('field') != 'open' and key(row) not in baseline:
                 continue
             kept = row['status'] == 'same'
             files[row['file']].append(kept)
@@ -64,13 +65,13 @@ def tables(root=ROOT):
             text += f'| {NAMES[program]} | {kept} of {total} | {round(100 * good / count) if count else 0}% ({good} of {count}) |\n'
         output[title] = text.rstrip()
     text = '| Native author | Drawings authored | Matching field rows | Gap rows |\n| --- | ---: | ---: | ---: |\n'
-    for writer in ('ezdxf', 'autocad', 'bricscad', 'cadcraft'):
+    for writer in ('ezdxf', 'autocad', 'bricscad', 'cadcraft', 'libredwg'):
         rows = load(root, f'results/native_{writer}_checks.json') if writer != 'ezdxf' else load(root, 'results/checks.json') + load(root, 'results/features_checks.json')
         rows = [r for r in rows if r['file'].startswith(f'native/{writer}/')]
         # Attached gaps count once per measured row, not once per reason.
         gaps = load(root, f'native/{writer}/gaps.json')
-        if gaps:
-            declared = {item['feature'] for items in gaps.values() for item in items}
+        if gaps or writer == 'libredwg':
+            declared = {item['feature'] for items in (gaps or {}).values() for item in items}
             assert all(r.get('field') in declared for r in rows if r.get('gap')), writer
         same = sum(r['status'] == 'same' and not r.get('gap') for r in rows)
         gap_count = sum(bool(r.get('gap')) for r in rows)
@@ -82,12 +83,23 @@ def tables(root=ROOT):
         topics[topic] = topics.get(topic, 0) + 1
     for topic, count in sorted(topics.items()):
         text += f'| {topic} | {count} |\n'
+    if (root / 'results/native_libredwg_checks.json').exists():
+        from generators.run_libredwg import summary
+        rows = load(root, 'results/native_libredwg_checks.json')
+        topic_count = len({r['intent_id'] for r in rows})
+        counts = summary(root, rows, topic_count)
+        text += '\nLibreDWG cells and capabilities:\n\n| Measure | Count |\n| --- | ---: |\n'
+        for label, count in counts.items():
+            text += f'| {label.capitalize()} | {count:,} |\n'
     output['Native authors'] = text.rstrip()
     return output
 
 
 def update(text, generated):
-    for index, (title, table) in enumerate(generated.items()):
+    titles = [title for title, _ in GROUPS[:-1]] + ['Native authors', GROUPS[-1][0]]
+    markers = {title: index for index, title in enumerate(titles)}
+    for title, table in generated.items():
+        index = markers[title]
         start, end = f'<!-- readme-table:{index} -->', f'<!-- /readme-table:{index} -->'
         if start in text:
             left, rest = text.split(start, 1)
@@ -102,7 +114,10 @@ def update(text, generated):
             finish = text.index('\n\n', text.index('| ---', begin))
             text = text[:begin] + start + '\n' + table + '\n' + end + text[finish:]
         else:
-            begin = text.index('A field in either native-source table')
+            anchor = 'A field in each native-source table'
+            if anchor not in text:
+                anchor = 'A field in either native-source table'
+            begin = text.index(anchor)
             text = text[:begin] + start + '\n' + table + '\n' + end + '\n\n' + text[begin:]
     return text
 

@@ -1,0 +1,18 @@
+{
+  "intent_id": "feature_b_geometry",
+  "representation_id": "reference_1",
+  "program": "libredwg",
+  "build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
+  "format": "DXF",
+  "version": "2007",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_libredwg.py",
+    "input_digest": "192fa0f55aceeceada5bc2f3765dc84541de2194384b3b14631b8edf82a8d4bf",
+    "route": "dwgwrite -I JSON --as r2007 > dwg2dxf -b --as r2007",
+    "recipe": "generators/libredwg/b_geometry.py",
+    "recipe_digest": "d8578d5813ba9c56428e97887680b970d5307ee28c6e56ce1c3fe2f80764de5f"
+  },
+  "content_digest": "971197e9a36b8ea41434eec5a52a52c59d735f59b2f81832cb131541d33c5663",
+  "ezdxf_based": false
+}

@@ -1,0 +1,18 @@
+{
+  "intent_id": "future_k_tables",
+  "representation_id": "reference_1",
+  "program": "libredwg",
+  "build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
+  "format": "DXF",
+  "version": "2004",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_libredwg.py",
+    "input_digest": "e1577a1640b8b2dd8f8e47a47dce5fcb9e395a337607dfbb519d58092faeb36b",
+    "route": "dwgwrite -I JSON --as r2004 > dwg2dxf --as r2004",
+    "recipe": "generators/libredwg/k_tables.py",
+    "recipe_digest": "1d91795f8c896f437bfac78f330394fa2cd98104469e04d70959422fca6acb3b"
+  },
+  "content_digest": "6c6dbc864980fbfdd8f8853a6bf5dcccd47c400dbc3ce54ff6e6cd9320a15804",
+  "ezdxf_based": false
+}

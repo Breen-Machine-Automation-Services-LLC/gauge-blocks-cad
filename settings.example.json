@@ -12,5 +12,9 @@
   "autocad_transfer_windows": "Z:\\",
   "autocad_user": "bmas",
   "autocad_stall_seconds": 120,
-  "autocad_chunk": 40
+  "autocad_chunk": 40,
+  "libredwg_prefix": "/opt/libredwg",
+  "libredwg_timeout_seconds": 120,
+  "libredwg_topic_timeout_seconds": 600,
+  "libredwg_expected_version": "0.15"
 }

@@ -1,0 +1,18 @@
+{
+  "intent_id": "background_plots",
+  "representation_id": "reference_1",
+  "program": "libredwg",
+  "build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
+  "format": "DXF",
+  "version": "2010",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_libredwg.py",
+    "input_digest": "c792630f77c38e4f1e2f841636dab2bb10d3b5753f2a9bd76f7c6883f4e05212",
+    "route": "dwgwrite -I JSON --as r2010 > dwg2dxf --as r2010",
+    "recipe": "generators/libredwg/plots.py",
+    "recipe_digest": "01576cc62934ae4e16e0348b1e6fa4b1b15a256a07aca75042d37aa65c1b5acb"
+  },
+  "content_digest": "9d7fb3502fe4fed40e2621550efbf271e9ac028132a8ead6be141e5dcc47f24c",
+  "ezdxf_based": false
+}

@@ -1,0 +1,29 @@
+{
+  "intent_id": "feature_j_raster",
+  "representation_id": "reference_1",
+  "program": "libredwg",
+  "build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
+  "format": "DWG",
+  "version": "2004",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_libredwg.py",
+    "input_digest": "dac0f01bffa45430186fd54206a6c4250d8ea3c421ff4964a714c91656185510",
+    "route": "dwgwrite -I JSON --as r2004",
+    "recipe": "generators/libredwg/j_raster.py",
+    "recipe_digest": "325f9d5dbbd8e7482ad792c185c004c525467770abbe263841d95ae66545d416"
+  },
+  "content_digest": "79f750b83133c9f2abd65ecef28ff8ebbf8a8395a8108ed142bab85debfc6b36",
+  "ezdxf_based": false,
+  "digest_reader": "libredwg 0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb) (self-read)",
+  "independent_readers_refused": [
+    {
+      "reader": "oda 27.1.0.143450",
+      "message": "ODA produced no output"
+    },
+    {
+      "reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+      "message": "BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error "
+    }
+  ]
+}

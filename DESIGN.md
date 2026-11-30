@@ -31,6 +31,8 @@ features. 3D modeling and other domains come in later releases.
 5. **Results** (`results/`). Measured outcomes per program build, kept apart from the drawings so a project can take
    the drawings without the measurements.
 
+The read set excludes a LibreDWG DWG only when every tried independent reader refused it and no reader is left untried. Its sidecar has a nonempty `independent_readers_refused`, an empty `independent_readers_not_tried`, and no `scored_through` reader.
+
 ## Identity of every file
 
 - `intent_id`: what the drawing means.
@@ -40,7 +42,7 @@ features. 3D modeling and other domains come in later releases.
   the field exists from the start.
 - A provenance record record per file: program and exact build, format and version, encoding (ASCII or binary DXF), how it was
   made (script and input digest), and the intent and representation ids.
-  For AutoCAD LT, BricsCAD, and CADCraft, the native input digest covers scoring fields, authoring sources, and embedded raster assets.
+  For AutoCAD LT, BricsCAD, CADCraft, and LibreDWG, the native input digest covers scoring fields, authoring sources, and embedded raster assets.
 - File names use no spaces or parentheses (some converters fail silently on them).
 
 ## Programs
@@ -52,6 +54,7 @@ features. 3D modeling and other domains come in later releases.
 | BricsCAD | Native writer, reader, re-saver | Every established topic has a shared AutoLISP source under `generators/autolisp/`; `--with-bricscad` runs a separate native session per topic. Native drawings and measured results cover the established topics |
 | CADCraft | Native author of the established topics; reader and re-saver | Command recipes under `generators/cadcraft/`, run by `generators/run_cadcraft.py`; pinned public upstream build |
 | AutoCAD (LT) | Native author of the established topics; re-saver of ezdxf and BricsCAD inputs | AutoLISP under `generators/autolisp/`, driven in a Windows VM; a separate session per native drawing, with one run at a time |
+| LibreDWG | Native author of the established topics; its DWG is read by ODA File Converter, then BricsCAD, then AutoCAD LT | Recipes under `generators/libredwg/`, run as separate command-line tools by `generators/run_libredwg.py`; 0.15, GNU release, local build identified by library hash |
 
 The native DXF audit guard requires every repair to match its writer's per-drawing declaration, including a cause identifying the program's own output.
 

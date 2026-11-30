@@ -222,3 +222,9 @@ container, MTEXT variant, and header settings topics currently have ezdxf native
 only. Native results for supported topics are in `results/native_bricscad_checks.json` and
 `results/native_bricscad_observations.json`. Run
 `generators/autolisp/check_lsp.py` with the topic and intent ID for static validation.
+
+For LibreDWG native authoring, configure `libredwg_prefix` and run
+`python regenerate.py --with-libredwg`. Use `--intent <id>` to select one topic.
+The runner invokes LibreDWG as separate programs and launches ODA and BricsCAD
+as DWG readers. Both readers refused all 120 production DWG cells;
+those cells carry refusal rows rather than field scores. Binary R12 DXF is not writable. A missing installation or unexpected version aborts before authoring.

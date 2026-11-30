@@ -44,6 +44,6 @@ def check_native_audits(root):
                     failures.append((path, f'undeclared audit repair ({count}): {message}'))
                 for message, count in (expected - actual).items():
                     failures.append((path, f'declared audit repair no longer occurs ({count}): {message}'))
-            except (OSError, ezdxf.DXFError) as exc:
+            except (OSError, ezdxf.DXFError, AttributeError, IndexError) as exc:
                 failures.append((path, f'audit failed: {exc}'))
     return failures

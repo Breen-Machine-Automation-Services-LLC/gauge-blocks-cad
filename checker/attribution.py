@@ -89,7 +89,7 @@ class Attribution:
         return result
 
 def display_program(value):
-    names = {'autocad': 'AutoCAD LT', 'oda': 'ODA File Converter', 'bricscad': 'BricsCAD', 'cadcraft': 'CADCraft'}
+    names = {'libredwg': 'LibreDWG', 'autocad': 'AutoCAD LT', 'oda': 'ODA File Converter', 'bricscad': 'BricsCAD', 'cadcraft': 'CADCraft'}
     parts = value.split(' ', 1)
     return names.get(parts[0], parts[0]) + (' ' + parts[1] if len(parts) > 1 else '')
 

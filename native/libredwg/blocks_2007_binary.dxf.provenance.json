@@ -1,0 +1,18 @@
+{
+  "intent_id": "background_blocks",
+  "representation_id": "reference_1",
+  "program": "libredwg",
+  "build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
+  "format": "DXF",
+  "version": "2007",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_libredwg.py",
+    "input_digest": "a54bb982c97767b5a3c85064e9d36d022c6508714cbcfd1b026a0186ffdac598",
+    "route": "dwgwrite -I JSON --as r2007 > dwg2dxf -b --as r2007",
+    "recipe": "generators/libredwg/blocks.py",
+    "recipe_digest": "5749f384bf321494983c9eac0dfcc5a4e26d8079ec71f0453eb0ca8d0926a810"
+  },
+  "content_digest": "2dfcdb58143ebdb43fb318d108ffd0c0072fff691a95eb0e4b4f3e412754ebb3",
+  "ezdxf_based": false
+}

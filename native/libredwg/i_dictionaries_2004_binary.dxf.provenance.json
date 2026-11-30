@@ -1,0 +1,18 @@
+{
+  "intent_id": "feature_i_dictionaries",
+  "representation_id": "reference_1",
+  "program": "libredwg",
+  "build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
+  "format": "DXF",
+  "version": "2004",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_libredwg.py",
+    "input_digest": "046b9fe8e0c6c15c0801ced050112025580398847016bd4f1ad830f925445685",
+    "route": "dwgwrite -I JSON --as r2004 > dwg2dxf -b --as r2004",
+    "recipe": "generators/libredwg/i_dictionaries.py",
+    "recipe_digest": "04f83fb18c106fc3375b2aca4d0aec5e31657e0f20d57940bcf13369e77f0ff6"
+  },
+  "content_digest": "ad912b5f7f5c85ef31dd03ab1c08953c9c4c130b78037f764e4a19a60be9f659",
+  "ezdxf_based": false
+}

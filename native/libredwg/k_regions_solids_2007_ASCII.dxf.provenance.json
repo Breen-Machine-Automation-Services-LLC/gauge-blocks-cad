@@ -1,0 +1,18 @@
+{
+  "intent_id": "future_k_regions_solids",
+  "representation_id": "reference_1",
+  "program": "libredwg",
+  "build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
+  "format": "DXF",
+  "version": "2007",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_libredwg.py",
+    "input_digest": "5dbf6534f9195822299c91a5d324f18096ef693d587b9aed1473a78ef5477e3d",
+    "route": "dwgwrite -I JSON --as r2007 > dwg2dxf --as r2007",
+    "recipe": "generators/libredwg/k_regions_solids.py",
+    "recipe_digest": "f48db03a638675fa16734edcccf3df6cbc419638fb4e44a64fd8ed00ca571a85"
+  },
+  "content_digest": "a38c1f63d4f2bda80c572b3fab71b4460d82eec8a27e595c800fd486393dec78",
+  "ezdxf_based": false
+}

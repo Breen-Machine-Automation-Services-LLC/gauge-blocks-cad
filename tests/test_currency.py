@@ -138,7 +138,7 @@ def test_ruling16_current_results_plan_hangs_and_unmeasured_outputs(tmp_path):
     gaps = json.loads((ROOT / 'results/cross_not_run.json').read_text())
     for pair in run_cross.PAIRS:
         work = run_cross.plan(pair)
-        if (pair.endswith('__autocad') or pair.startswith('cadcraft__')) and not (ROOT / 'results' / f'cross_{pair}_checks.json').exists():
+        if not (ROOT / 'results' / f'cross_{pair}_checks.json').exists():
             assert work['resave'], pair
             continue
         binary_retries = {key.split('|', 1)[1] for key in gaps

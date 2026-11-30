@@ -200,6 +200,12 @@ class AutoCad:
     shutil.copyfile(produced,dest);results[dest]=None
   finally:shutil.rmtree(work,ignore_errors=True)
   return results
+class _AuthoringVersions:
+ # Per-program sources load only when their version capabilities are requested.
+ def __get__(self, instance, owner):
+  from importlib import import_module
+  return import_module('generators.authoring_' + owner.name).SAVEAS_VERSIONS
+
 class CadCraft:
  def __init__(self, binary=None, build=None, scratch_root=None):
   if binary is not None: self.binary = str(binary)
@@ -210,7 +216,7 @@ class CadCraft:
  name='cadcraft'
  build='a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)'
  binary=SETTINGS['cadcraft_binary']
- from generators.authoring_cadcraft import SAVEAS_VERSIONS
+ SAVEAS_VERSIONS = _AuthoringVersions()
  def open(self,path):return Path(path)
  def save(self,source,path,format,version,encoding):
   r=self.save_many([(source,path,format,version,encoding)])[path]
@@ -244,3 +250,26 @@ class CadCraft:
     shutil.rmtree(tmp,ignore_errors=True)
   return results
 ADAPTERS={'ezdxf':Ezdxf,'oda':Oda,'bricscad':BricsCad,'cadcraft':CadCraft,'autocad':AutoCad}
+
+class _LibreDwgBuild:
+ def __get__(self, instance, owner):
+  import hashlib
+  library = Path(SETTINGS.get('libredwg_prefix', '/opt/libredwg')) / 'lib/libredwg.so'
+  version = os.environ.get('LIBREDWG_EXPECTED_VERSION', SETTINGS.get('libredwg_expected_version', '0.15'))
+  if not library.is_file():
+   return version + ' (installation unavailable)'
+  sha = hashlib.sha256(library.read_bytes()).hexdigest()[:16]
+  return f'{version} (GNU release, local build, libredwg.so sha256 {sha})'
+
+class LibreDwg:
+ name = engine = 'libredwg'
+ build = _LibreDwgBuild()
+ refusal = 'LibreDWG is authoring-only in this release: it does not re-save other programs files'
+ def open(self, path):
+  return Path(path)
+ def save(self, source, path, format, version, encoding):
+  raise ValueError(self.refusal)
+ def save_many(self, jobs):
+  return {job[1]: self.refusal for job in jobs}
+
+ADAPTERS['libredwg'] = LibreDwg

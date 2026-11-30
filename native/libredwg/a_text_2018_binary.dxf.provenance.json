@@ -1,0 +1,18 @@
+{
+  "intent_id": "feature_a_text",
+  "representation_id": "reference_1",
+  "program": "libredwg",
+  "build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
+  "format": "DXF",
+  "version": "2018",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_libredwg.py",
+    "input_digest": "8ccd07e08f2d5f45e9cd5ec6d186b263b8b5c22ec37424cb3b0abce9568e122f",
+    "route": "dwgwrite -I JSON --as r2018 > dwg2dxf -b --as r2018",
+    "recipe": "generators/libredwg/a_text.py",
+    "recipe_digest": "05e2465007403e7645f92243b71a12fa70502dacf6315337451d2277b385f251"
+  },
+  "content_digest": "85144b5d6e1fbb6cf2c8f253f4e7a6e95f268f50162dd1bc13f907af9d0809d8",
+  "ezdxf_based": false
+}
