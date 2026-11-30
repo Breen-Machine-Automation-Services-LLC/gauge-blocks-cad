@@ -11,6 +11,9 @@ from marionette_driver.wait import Wait
 from marionette_driver.marionette import Actions
 
 ROOT = Path(__file__).resolve().parents[1]
+import sys
+sys.path.insert(0, str(ROOT))
+from checker.json_io import dumps as published_dumps
 (ROOT/'logs/screens').mkdir(parents=True, exist_ok=True)
 m = Marionette(port=int(os.environ.get('MARIONETTE_PORT', '2838')))
 m.start_session()
@@ -183,7 +186,7 @@ m.navigate((ROOT/'map/index.html').as_uri())
 check_new_views('dark')
 check('Dark scheme media query and surface apply', 'return matchMedia("(prefers-color-scheme: dark)").matches && getComputedStyle(document.documentElement).backgroundColor==="rgb(26, 26, 25)"')
 shot('dark-mode')
-(ROOT/'map/browser-checks.json').write_text(json.dumps(dict(browser=m.session_capabilities.get('browserVersion'),checks=results),indent=2)+'\n')
+(ROOT/'map/browser-checks.json').write_text(published_dumps(dict(browser=m.session_capabilities.get('browserVersion'),checks=results), path=ROOT/'map/browser-checks.json', indent=2) + '\n')
 m.delete_session()
 
 print(f"{len(results)} Firefox acceptance checks passed")

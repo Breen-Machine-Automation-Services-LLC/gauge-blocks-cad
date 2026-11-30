@@ -1,0 +1,1725 @@
+{
+  "intent_id": "feature_r_mtext_variants",
+  "representation_id": "reference_1",
+  "title": "Multiline text commands and anchors",
+  "description": "Invented stored MTEXT fixtures: attachment_point/3, attachment_point/6, attachment_point/7, attachment_point/8, attachment_point/9, inline/f, inline/F, inline/T, inline/%5C, inline/L, inline/l, inline/Q, inline/M, inline/N, inline/c, inline/O, inline/o, inline/~, inline/%7D, inline/K, inline/d, inline/D, columns/1.",
+  "features": [
+    "F220_mtext_attach_3",
+    "F221_mtext_attach_6",
+    "F222_mtext_attach_7",
+    "F223_mtext_attach_8",
+    "F224_mtext_attach_9",
+    "F225_mtext_font_name",
+    "F226_mtext_font_file",
+    "F227_mtext_tracking",
+    "F228_mtext_backslash",
+    "F229_mtext_underline",
+    "F230_mtext_oblique",
+    "F231_mtext_multibyte",
+    "F232_mtext_column_break",
+    "F233_mtext_true_color",
+    "F234_mtext_overline",
+    "F235_mtext_nonbreaking_space",
+    "F236_mtext_closing_brace",
+    "F237_mtext_strikethrough",
+    "F238_mtext_code_d_lower",
+    "F239_mtext_code_d_upper",
+    "F240_mtext_static_columns"
+  ],
+  "expected": [
+    {
+      "id": "F220_mtext_attach_3.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F220_mtext_attach_3",
+        "attr": "name"
+      },
+      "value": "F220_mtext_attach_3",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F220_mtext_attach_3.attachment_point",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "MTEXT",
+        "name": "F220_mtext_attach_3",
+        "attr": "attachment_point"
+      },
+      "value": 3,
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; attachment_point",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F220_mtext_attach_3.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F220_mtext_attach_3",
+        "attr": "commands"
+      },
+      "value": [],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F221_mtext_attach_6.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F221_mtext_attach_6",
+        "attr": "name"
+      },
+      "value": "F221_mtext_attach_6",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F221_mtext_attach_6.attachment_point",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "MTEXT",
+        "name": "F221_mtext_attach_6",
+        "attr": "attachment_point"
+      },
+      "value": 6,
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; attachment_point",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F222_mtext_attach_7.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F222_mtext_attach_7",
+        "attr": "name"
+      },
+      "value": "F222_mtext_attach_7",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F222_mtext_attach_7.attachment_point",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "MTEXT",
+        "name": "F222_mtext_attach_7",
+        "attr": "attachment_point"
+      },
+      "value": 7,
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; attachment_point",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F223_mtext_attach_8.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F223_mtext_attach_8",
+        "attr": "name"
+      },
+      "value": "F223_mtext_attach_8",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F223_mtext_attach_8.attachment_point",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "MTEXT",
+        "name": "F223_mtext_attach_8",
+        "attr": "attachment_point"
+      },
+      "value": 8,
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; attachment_point",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F224_mtext_attach_9.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F224_mtext_attach_9",
+        "attr": "name"
+      },
+      "value": "F224_mtext_attach_9",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F224_mtext_attach_9.attachment_point",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "MTEXT",
+        "name": "F224_mtext_attach_9",
+        "attr": "attachment_point"
+      },
+      "value": 9,
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; attachment_point",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F225_mtext_font_name.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F225_mtext_font_name",
+        "attr": "name"
+      },
+      "value": "F225_mtext_font_name",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F225_mtext_font_name.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F225_mtext_font_name",
+        "attr": "commands"
+      },
+      "value": [
+        "f"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F225_mtext_font_name.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F225_mtext_font_name",
+        "attr": "text"
+      },
+      "value": "\\fZEV Sans|b1|i0|c0|p34;ZEV note",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F226_mtext_font_file.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F226_mtext_font_file",
+        "attr": "name"
+      },
+      "value": "F226_mtext_font_file",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F226_mtext_font_file.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F226_mtext_font_file",
+        "attr": "commands"
+      },
+      "value": [
+        "F"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F226_mtext_font_file.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F226_mtext_font_file",
+        "attr": "text"
+      },
+      "value": "\\Fzevfont.shx;ZEV note",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F227_mtext_tracking.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F227_mtext_tracking",
+        "attr": "name"
+      },
+      "value": "F227_mtext_tracking",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F227_mtext_tracking.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F227_mtext_tracking",
+        "attr": "commands"
+      },
+      "value": [
+        "T"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F227_mtext_tracking.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F227_mtext_tracking",
+        "attr": "text"
+      },
+      "value": "\\T1.25;ZEV note",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F228_mtext_backslash.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F228_mtext_backslash",
+        "attr": "name"
+      },
+      "value": "F228_mtext_backslash",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F228_mtext_backslash.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F228_mtext_backslash",
+        "attr": "commands"
+      },
+      "value": [
+        "\\"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F228_mtext_backslash.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F228_mtext_backslash",
+        "attr": "text"
+      },
+      "value": "ZEV\\\\note",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F229_mtext_underline.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F229_mtext_underline",
+        "attr": "name"
+      },
+      "value": "F229_mtext_underline",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F229_mtext_underline.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F229_mtext_underline",
+        "attr": "commands"
+      },
+      "value": [
+        "L",
+        "l"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F229_mtext_underline.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F229_mtext_underline",
+        "attr": "text"
+      },
+      "value": "\\LZEV under\\l ZEV plain",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F230_mtext_oblique.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F230_mtext_oblique",
+        "attr": "name"
+      },
+      "value": "F230_mtext_oblique",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F230_mtext_oblique.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F230_mtext_oblique",
+        "attr": "commands"
+      },
+      "value": [
+        "Q"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F230_mtext_oblique.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F230_mtext_oblique",
+        "attr": "text"
+      },
+      "value": "\\Q12;ZEV note",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F231_mtext_multibyte.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F231_mtext_multibyte",
+        "attr": "name"
+      },
+      "value": "F231_mtext_multibyte",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F231_mtext_multibyte.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F231_mtext_multibyte",
+        "attr": "commands"
+      },
+      "value": [
+        "M"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F231_mtext_multibyte.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F231_mtext_multibyte",
+        "attr": "text"
+      },
+      "value": "ZEV \\M+18140 note",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F232_mtext_column_break.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F232_mtext_column_break",
+        "attr": "name"
+      },
+      "value": "F232_mtext_column_break",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F232_mtext_column_break.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F232_mtext_column_break",
+        "attr": "commands"
+      },
+      "value": [
+        "N"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F232_mtext_column_break.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F232_mtext_column_break",
+        "attr": "text"
+      },
+      "value": "ZEV first\\NZEV second",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F233_mtext_true_color.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F233_mtext_true_color",
+        "attr": "name"
+      },
+      "value": "F233_mtext_true_color",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F233_mtext_true_color.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F233_mtext_true_color",
+        "attr": "commands"
+      },
+      "value": [
+        "c"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F233_mtext_true_color.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F233_mtext_true_color",
+        "attr": "text"
+      },
+      "value": "\\c16711680;ZEV note",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F234_mtext_overline.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F234_mtext_overline",
+        "attr": "name"
+      },
+      "value": "F234_mtext_overline",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F234_mtext_overline.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F234_mtext_overline",
+        "attr": "commands"
+      },
+      "value": [
+        "O",
+        "o"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F234_mtext_overline.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F234_mtext_overline",
+        "attr": "text"
+      },
+      "value": "\\OZEV over\\o ZEV plain",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F235_mtext_nonbreaking_space.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F235_mtext_nonbreaking_space",
+        "attr": "name"
+      },
+      "value": "F235_mtext_nonbreaking_space",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F235_mtext_nonbreaking_space.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F235_mtext_nonbreaking_space",
+        "attr": "commands"
+      },
+      "value": [
+        "~"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F235_mtext_nonbreaking_space.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F235_mtext_nonbreaking_space",
+        "attr": "text"
+      },
+      "value": "ZEV\\~note",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F236_mtext_closing_brace.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F236_mtext_closing_brace",
+        "attr": "name"
+      },
+      "value": "F236_mtext_closing_brace",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F236_mtext_closing_brace.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F236_mtext_closing_brace",
+        "attr": "commands"
+      },
+      "value": [
+        "}"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F236_mtext_closing_brace.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F236_mtext_closing_brace",
+        "attr": "text"
+      },
+      "value": "ZEV\\}note",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F237_mtext_strikethrough.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F237_mtext_strikethrough",
+        "attr": "name"
+      },
+      "value": "F237_mtext_strikethrough",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F237_mtext_strikethrough.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F237_mtext_strikethrough",
+        "attr": "commands"
+      },
+      "value": [
+        "K",
+        "k"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F237_mtext_strikethrough.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F237_mtext_strikethrough",
+        "attr": "text"
+      },
+      "value": "\\KZEV struck\\k ZEV plain",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F238_mtext_code_d_lower.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F238_mtext_code_d_lower",
+        "attr": "name"
+      },
+      "value": "F238_mtext_code_d_lower",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F238_mtext_code_d_lower.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F238_mtext_code_d_lower",
+        "attr": "commands"
+      },
+      "value": [
+        "d"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F238_mtext_code_d_lower.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F238_mtext_code_d_lower",
+        "attr": "text"
+      },
+      "value": "\\dZEV note",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F239_mtext_code_d_upper.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F239_mtext_code_d_upper",
+        "attr": "name"
+      },
+      "value": "F239_mtext_code_d_upper",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F239_mtext_code_d_upper.commands",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F239_mtext_code_d_upper",
+        "attr": "commands"
+      },
+      "value": [
+        "D"
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; commands",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F239_mtext_code_d_upper.text",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F239_mtext_code_d_upper",
+        "attr": "text"
+      },
+      "value": "\\DZEV note",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented content. The 2024 MTEXT page documents no inline codes; this field asserts preservation of the stored string and its command characters, not their formatting meaning.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F240_mtext_static_columns.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F240_mtext_static_columns",
+        "attr": "name"
+      },
+      "value": "F240_mtext_static_columns",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F240_mtext_static_columns.column_type",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F240_mtext_static_columns",
+        "attr": "column_type"
+      },
+      "value": 1,
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; column_type",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F240_mtext_static_columns.column_count",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F240_mtext_static_columns",
+        "attr": "column_count"
+      },
+      "value": 2,
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; column_count",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F240_mtext_static_columns.column_width",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F240_mtext_static_columns",
+        "attr": "column_width"
+      },
+      "value": 20.0,
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; column_width",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F240_mtext_static_columns.column_gutter_width",
+      "selector": {
+        "kind": "mtext_content",
+        "name": "F240_mtext_static_columns",
+        "attr": "column_gutter_width"
+      },
+      "value": 2.0,
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; column_gutter_width",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    }
+  ],
+  "feature_fields": {
+    "F220_mtext_attach_3": [
+      "F220_mtext_attach_3.layer",
+      "F220_mtext_attach_3.attachment_point",
+      "F220_mtext_attach_3.commands"
+    ],
+    "F221_mtext_attach_6": [
+      "F221_mtext_attach_6.layer",
+      "F221_mtext_attach_6.attachment_point"
+    ],
+    "F222_mtext_attach_7": [
+      "F222_mtext_attach_7.layer",
+      "F222_mtext_attach_7.attachment_point"
+    ],
+    "F223_mtext_attach_8": [
+      "F223_mtext_attach_8.layer",
+      "F223_mtext_attach_8.attachment_point"
+    ],
+    "F224_mtext_attach_9": [
+      "F224_mtext_attach_9.layer",
+      "F224_mtext_attach_9.attachment_point"
+    ],
+    "F225_mtext_font_name": [
+      "F225_mtext_font_name.layer",
+      "F225_mtext_font_name.commands",
+      "F225_mtext_font_name.text"
+    ],
+    "F226_mtext_font_file": [
+      "F226_mtext_font_file.layer",
+      "F226_mtext_font_file.commands",
+      "F226_mtext_font_file.text"
+    ],
+    "F227_mtext_tracking": [
+      "F227_mtext_tracking.layer",
+      "F227_mtext_tracking.commands",
+      "F227_mtext_tracking.text"
+    ],
+    "F228_mtext_backslash": [
+      "F228_mtext_backslash.layer",
+      "F228_mtext_backslash.commands",
+      "F228_mtext_backslash.text"
+    ],
+    "F229_mtext_underline": [
+      "F229_mtext_underline.layer",
+      "F229_mtext_underline.commands",
+      "F229_mtext_underline.text"
+    ],
+    "F230_mtext_oblique": [
+      "F230_mtext_oblique.layer",
+      "F230_mtext_oblique.commands",
+      "F230_mtext_oblique.text"
+    ],
+    "F231_mtext_multibyte": [
+      "F231_mtext_multibyte.layer",
+      "F231_mtext_multibyte.commands",
+      "F231_mtext_multibyte.text"
+    ],
+    "F232_mtext_column_break": [
+      "F232_mtext_column_break.layer",
+      "F232_mtext_column_break.commands",
+      "F232_mtext_column_break.text"
+    ],
+    "F233_mtext_true_color": [
+      "F233_mtext_true_color.layer",
+      "F233_mtext_true_color.commands",
+      "F233_mtext_true_color.text"
+    ],
+    "F234_mtext_overline": [
+      "F234_mtext_overline.layer",
+      "F234_mtext_overline.commands",
+      "F234_mtext_overline.text"
+    ],
+    "F235_mtext_nonbreaking_space": [
+      "F235_mtext_nonbreaking_space.layer",
+      "F235_mtext_nonbreaking_space.commands",
+      "F235_mtext_nonbreaking_space.text"
+    ],
+    "F236_mtext_closing_brace": [
+      "F236_mtext_closing_brace.layer",
+      "F236_mtext_closing_brace.commands",
+      "F236_mtext_closing_brace.text"
+    ],
+    "F237_mtext_strikethrough": [
+      "F237_mtext_strikethrough.layer",
+      "F237_mtext_strikethrough.commands",
+      "F237_mtext_strikethrough.text"
+    ],
+    "F238_mtext_code_d_lower": [
+      "F238_mtext_code_d_lower.layer",
+      "F238_mtext_code_d_lower.commands",
+      "F238_mtext_code_d_lower.text"
+    ],
+    "F239_mtext_code_d_upper": [
+      "F239_mtext_code_d_upper.layer",
+      "F239_mtext_code_d_upper.commands",
+      "F239_mtext_code_d_upper.text"
+    ],
+    "F240_mtext_static_columns": [
+      "F240_mtext_static_columns.layer",
+      "F240_mtext_static_columns.column_type",
+      "F240_mtext_static_columns.column_count",
+      "F240_mtext_static_columns.column_width",
+      "F240_mtext_static_columns.column_gutter_width"
+    ]
+  }
+}

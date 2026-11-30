@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_o_containers",
+  "representation_id": "reference_1",
+  "program": "bricscad",
+  "build": "26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+  "format": "DXF",
+  "version": "2004",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "8fc9640e5243794d49326d7e610011dc738e4031d7e5d26822c5ccc43e76b375"
+  },
+  "content_digest": "51bcda6910defbc35ac5226ad2e411c90227ff1ed62cc4b6cba06f308cdb63e7",
+  "ezdxf_based": true
+}

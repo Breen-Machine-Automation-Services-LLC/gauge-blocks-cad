@@ -259,3 +259,10 @@ Observation: native and cross result filenames in `results/` cover the programs 
 Observation: the `ACAD_LAST_SAVED_VERSION_INFO` dictionary entry points to an XRECORD containing the save's `$VERSIONGUID` and save path. The digest includes these varying values. Across two native builds, field statuses match, but all 352 non-R12 digests differ; all 38 R12 digests match, out of 390 provenance records total. Evidence: `content_digest` in `native/autocad/*.provenance.json` compared with the same paths in `HEAD`, and [digest limitations](checker/VOLATILE.md#autocad-lt).
 
 Acceptance: exclude only this record's varying values so two AutoCAD runs from unchanged inputs give equal content digests. Add a test proving a one-field content change still changes the digest; unrelated XRECORD content remains significant.
+
+## Wave 1a open edges
+
+- SEQEND placement cannot detect an INSERT that retains ATTRIB but loses only SEQEND because ezdxf synthesizes SEQEND on load; raw-tag evidence is needed.
+- `$HANDLING` is deferred to a separate intent because it needs its own applicability and serialized-value contract.
+- `gaps.py` `ATTR_FORMS` needs a follow-on update for the newly measured forms.
+- `feature_o_containers`, `feature_r_mtext_variants`, and `feature_w_header_settings` remain partly measured because only ezdxf natives exist; other native writers and cross pairs await measurement.

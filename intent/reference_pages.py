@@ -106,3 +106,5 @@ PAGES = {'3DFACE': 'https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/fil
 
 # Section fallback: SCALE has no item page in the cataloged contents.
 PAGES['OBJECTS'] = 'https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-2D71EE99-A6BE-4060-9B43-808CF1E201C6.htm'
+
+PAGES.update(HEADER='https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm', LEGACY_HEADER='https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-ED26E626-BC45-4256-9914-87E5FFE934B8.htm')

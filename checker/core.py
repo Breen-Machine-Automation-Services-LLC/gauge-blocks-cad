@@ -1,3 +1,4 @@
+from checker.selector_kinds import lookup
 import hashlib,json,math,re
 from pathlib import Path
 import ezdxf.math
@@ -174,7 +175,9 @@ def acis_value(entity, attr, public=False):
   bodies=acis.load(data)
  if not bodies:raise KeyError('ACIS entity has no decodable body')
  if attr=='acis_body_count':return len(bodies)
- box=ezdxf.math.BoundingBox([v for m in acis.mesh_from_body(bodies[0]) for v in m.vertices])
+ vertices=[v for m in acis.mesh_from_body(bodies[0]) for v in m.vertices]
+ if not vertices:raise KeyError('Missing ACIS mesh vertices')
+ box=ezdxf.math.BoundingBox(vertices)
  return list(box.size)
 
 def resolve_object(obj, *steps):
@@ -190,6 +193,7 @@ def resolve_object(obj, *steps):
  return obj
 
 def extract(d,s):
+ if handler:=lookup(s['kind']):return handler.extract(d,s)
  kind=s['kind'];name=s.get('name');attr=s.get('attr')
  if kind=='feature_attr':
   e=feature_entity(d,s)
@@ -266,6 +270,7 @@ def equal(a,b,tol):
  if isinstance(a,list) and isinstance(b,list):return len(a)==len(b) and all(equal(x,y,tol) for x,y in zip(a,b))
  return a==b
 def semantic_equal(d,f,actual):
+ if handler:=lookup(f['selector']['kind']):return handler.semantic_equal(d,f,actual)
  s=f['selector'];kind=s['kind'];attr=s.get('attr');expected=f['value'];tol=f['tolerance']
  if kind=='feature_attr' and s.get('table')=='INSERT' and attr=='name' and re.fullmatch(r'\*U[0-9]+',expected,re.I):
   b=symbol_item(d.blocks,actual)

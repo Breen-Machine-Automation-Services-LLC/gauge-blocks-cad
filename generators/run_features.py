@@ -2,7 +2,19 @@
 from pathlib import Path
 import sys,json,hashlib
 R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
-from generators.features import TOPICS,build
+from generators.features import TOPICS as OLD_TOPICS, build as old_build
+from generators.ezdxf_topics import TOPICS as NEW_TOPICS
+TOPICS = {**OLD_TOPICS, **NEW_TOPICS}
+
+def build(topic, version):
+ return NEW_TOPICS[topic](version) if topic in NEW_TOPICS else old_build(topic, version)
+
+def finish(topic, path, version, encoding):
+ if topic in NEW_TOPICS:
+  import importlib
+  module = importlib.import_module(NEW_TOPICS[topic].__module__)
+  if hasattr(module, 'finish'):
+   module.finish(path, version, encoding)
 from programs.adapters import Ezdxf,VERSIONS
 from checker.scoring import annotate, current, load_rows, native_input
 from checker.core import encoding_intent, compare
@@ -46,11 +58,12 @@ def main(intent_id=None, force=False, root=None):
   else:
    d=build(topic,version)
    with tempfile.TemporaryDirectory(dir=root/'results') as td:
-    tmp=Path(td)/'drawing.dxf';ez.save(d,tmp,'DXF',version,encoding);loaded=ez.open(tmp)
+    tmp=Path(td)/'drawing.dxf';ez.save(d,tmp,'DXF',version,encoding);finish(topic,tmp,version,encoding);loaded=ez.open(tmp)
     meta=sidecar(dest,loaded,intent,ez,version,encoding,inp)
     checks=compare(loaded, encoding_intent(intent, encoding), 'ezdxf '+ez.build, None)
     audit=loaded.audit();errors=len(audit.errors);fixes=len(audit.fixes)
-    assert not errors and not fixes,(topic,version,audit.errors,audit.fixes)
+    assert not errors and not fixes,(topic,version,encoding,audit.errors,audit.fixes)
+    assert all(x['status']=='same' for x in checks),(topic,version,encoding,checks)
     meta['made_by']['script']='generators/run_features.py';publish(tmp,dest,meta,force=force)
   for row in checks:row.update(file=rel,converter=None,self_read=False)
   assert all(x['status']=='same' for x in checks),(topic,version,checks)

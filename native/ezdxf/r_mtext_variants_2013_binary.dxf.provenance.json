@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_r_mtext_variants",
+  "representation_id": "reference_1",
+  "program": "ezdxf",
+  "build": "1.4.4",
+  "format": "DXF",
+  "version": "2013",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_features.py",
+    "input_digest": "3e73b09639eb832f356801df85fd3677337a30f4ed066a1cd7eeedf882ced281"
+  },
+  "content_digest": "ea69f3acb1d7557bc3fb5127b56c487da12d1b3c8c216094a10a4e9df0edd97d",
+  "ezdxf_based": true
+}

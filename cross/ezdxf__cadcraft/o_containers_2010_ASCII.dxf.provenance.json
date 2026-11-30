@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_o_containers",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DXF",
+  "version": "2010",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "38be5e98b43dccafbd7688c1bf17d636aad1e393201f4519da2583fa6ff1dde9"
+  },
+  "content_digest": "466917c39881fb2d5f730cb5b50b7b6fa9aea977c87f34bd4c2a4aeb79f82cdd",
+  "ezdxf_based": true
+}

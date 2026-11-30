@@ -55,34 +55,34 @@
       "total_bytes": 32439977
     },
     "cross/ezdxf__autocad": {
-      "drawings": 447,
-      "drawing_bytes": 39826757,
-      "sidecar_bytes": 237415,
-      "total_bytes": 40064172
+      "drawings": 518,
+      "drawing_bytes": 45664398,
+      "sidecar_bytes": 275621,
+      "total_bytes": 45940019
     },
     "cross/ezdxf__bricscad": {
-      "drawings": 449,
-      "drawing_bytes": 248594577,
-      "sidecar_bytes": 225598,
-      "total_bytes": 248820175
+      "drawings": 524,
+      "drawing_bytes": 289776977,
+      "sidecar_bytes": 263539,
+      "total_bytes": 290040516
     },
     "cross/ezdxf__cadcraft": {
-      "drawings": 430,
-      "drawing_bytes": 14129793,
-      "sidecar_bytes": 219838,
-      "total_bytes": 14349631
+      "drawings": 502,
+      "drawing_bytes": 15643536,
+      "sidecar_bytes": 256900,
+      "total_bytes": 15900436
     },
     "cross/ezdxf__oda": {
-      "drawings": 466,
-      "drawing_bytes": 33605272,
-      "sidecar_bytes": 218775,
-      "total_bytes": 33824047
+      "drawings": 544,
+      "drawing_bytes": 38863211,
+      "sidecar_bytes": 257007,
+      "total_bytes": 39120218
     },
     "cross/oda__bricscad": {
-      "drawings": 449,
-      "drawing_bytes": 249212901,
-      "sidecar_bytes": 224950,
-      "total_bytes": 249437851
+      "drawings": 524,
+      "drawing_bytes": 290489923,
+      "sidecar_bytes": 262891,
+      "total_bytes": 290752814
     },
     "native/autocad": {
       "drawings": 390,
@@ -103,17 +103,17 @@
       "total_bytes": 7926504
     },
     "native/ezdxf": {
-      "drawings": 233,
-      "drawing_bytes": 8650291,
-      "sidecar_bytes": 102572,
-      "total_bytes": 8752863
+      "drawings": 272,
+      "drawing_bytes": 9479925,
+      "sidecar_bytes": 120137,
+      "total_bytes": 9600062
     }
   },
-  "total_bytes": 1554336358,
+  "total_bytes": 1650441684,
   "estimated_four_program_bytes_by_intent_count": {
-    "19": 1396183384,
-    "40": 2939333440,
-    "80": 5878666880
+    "19": 1608169069,
+    "40": 3385619093,
+    "80": 6771238187
   },
   "assumptions": {
     "baseline_intents": 6,

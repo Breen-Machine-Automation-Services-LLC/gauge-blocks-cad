@@ -11,6 +11,7 @@ import sys
 
 R = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R))
+from checker.json_io import dumps as published_dumps
 from checker.scoring import scoring_intent
 from generators.autolisp import TOPICS
 
@@ -158,6 +159,7 @@ def restamp(root, program):
                     text = text.replace(a['attempt_input_digest'], b['attempt_input_digest'])
         if json.loads(text) != after:
             raise AssertionError('Serialized JSON changes unexpected fields')
+        published_dumps(after, path=path)
         path.write_text(text)
         if without_digest(json.loads(path.read_text()), sidecar) != without_digest(before, sidecar):
             raise AssertionError('Rewritten JSON differs outside allowed keys')

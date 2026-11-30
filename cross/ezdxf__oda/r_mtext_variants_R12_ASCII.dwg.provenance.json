@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_r_mtext_variants",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DWG",
+  "version": "R12",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "3fe4bdaff80fb9a7b6551f2df5bd68f136f70e7d81e660ddae3cb49044482230"
+  },
+  "content_digest": "047db233bf8d7cb17d65ecbfb62dfa6ef7558cd0b1539412cd1cb264cf7e6609",
+  "ezdxf_based": true,
+  "digest_reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)"
+}

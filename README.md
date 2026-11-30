@@ -153,10 +153,36 @@ A feature groups the values assigned to it by its intent and is kept only if eve
 <!-- readme-table:4 -->
 | Native author | Drawings authored | Matching field rows | Gap rows |
 | --- | ---: | ---: | ---: |
-| ezdxf | 18 | 13,310 | 0 |
+| ezdxf | 21 | 15,351 | 0 |
 | AutoCAD LT | 20 | 26,759 | 381 |
 | BricsCAD | 20 | 27,255 | 72 |
 | CADCraft | 20 | 18,105 | 558 |
+
+Native ezdxf topics:
+
+| Topic | Files |
+| --- | ---: |
+| background_blocks | 13 |
+| background_layers | 13 |
+| background_metadata | 13 |
+| background_named | 13 |
+| background_plots | 12 |
+| background_styles | 13 |
+| feature_a_text | 13 |
+| feature_b_geometry | 13 |
+| feature_c_layouts | 13 |
+| feature_d_dimensions | 13 |
+| feature_e_objects | 13 |
+| feature_f_extents | 13 |
+| feature_g_blocks | 13 |
+| feature_h_attributes | 13 |
+| feature_i_dictionaries | 13 |
+| feature_j_raster | 13 |
+| feature_l_proxy | 13 |
+| feature_n_misc | 13 |
+| feature_o_containers | 13 |
+| feature_r_mtext_variants | 13 |
+| feature_w_header_settings | 13 |
 <!-- /readme-table:4 -->
 
 A drawing means a distinct intent. Matching field rows count `same` rows across all formats, versions, and reads. Gap rows record features the program cannot create.
@@ -168,7 +194,7 @@ Here is what you can answer today:
 - **Can your program read other programs' output and the standard's forms?** Partly: use the independently authored ezdxf, AutoCAD LT, BricsCAD, and CADCraft [native drawings](native/) and the map's Reads columns. Reader-specific measurements are sparse. AutoCAD LT opens and re-saves the declared ezdxf, BricsCAD, and CADCraft inputs, with refusals recorded separately. Whether a successful open loads all intended content still needs a dedicated [drawing-load acceptance test](OPEN-ITEMS.md#autocad-drawing-load-acceptance).
 - **Can other programs read your output?** The map's “Program A to program B” view shows round trips through the re-savers above. The `autocad__oda`, `autocad__cadcraft`, and `autocad__bricscad` pairs measure whether other programs keep what AutoCAD LT writes natively; `cadcraft__oda`, `cadcraft__bricscad`, and `cadcraft__autocad` measure CADCraft native sources, with saved fields checked against the independent intents by ezdxf. They provide measured re-save evidence, with reader errors reported separately; they do not independently establish everything loaded in each program. AutoCAD supplies an independent DWG writing engine; its DWG output is still read through ODA. [Independent reads of ODA-written DWG](OPEN-ITEMS.md#independently-read-oda-written-dwg) remain a gap.
 - **Does your program follow the standard?** The [standard inventory](standard/README.md) and “Standard and programs” view link tests to Reference items and distinguish tested properties from partial tests. The inventory lists missing forms; these tests do not establish conformance.
-- **What does each program write for each feature?** Compare [native drawings](native/) from ezdxf, AutoCAD LT, BricsCAD, and CADCraft with their provenance records. AutoCAD LT, BricsCAD, and CADCraft each author every dataset drawing natively. ezdxf authors the background and feature drawings. [More native writers](DESIGN.md#programs) and [alternative representations](DESIGN.md#later-releases), such as different encodings of center-justified text, remain gaps.
+- **What does each program write for each feature?** Compare [native drawings](native/) from ezdxf, AutoCAD LT, BricsCAD, and CADCraft with their provenance records. AutoCAD LT, BricsCAD, and CADCraft author the established topics natively; the wave 1a container, MTEXT variant, and header settings topics currently have ezdxf natives only. ezdxf authors the background and feature drawings. [More native writers](DESIGN.md#programs) and [alternative representations](DESIGN.md#later-releases), such as different encodings of center-justified text, remain gaps.
 - **Can you automatically check against read and write sets?** Partly: [drawings](native/), [intents](intent/), and the [checker](checker/check.py) give you a read set. The [compatible write set](#why-this-exists) has no derived manifest yet.
 
 A loss counts against a program only when the source drawing read cleanly. “Source not readable” means the source value did not match its intent; “lost in the DWG writer or converter” means the value survives in DXF but fails through DWG, leaving the writer and converter unresolved. Read failures are shown separately; [capability gaps](programs/CAPABILITIES.md), meaning formats or features a program cannot author, are listed rather than counted as failures.
@@ -187,7 +213,7 @@ Explore the [map](map/index.html): “Standard and programs” separates reads, 
 
 ## Contributing and regenerating
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) for contribution and regeneration steps, [AGENTS.md](AGENTS.md) for coding-agent instructions, and [DESIGN.md](DESIGN.md) for the design. Regeneration needs the CAD programs installed and configured. Add `--with-autocad` to `regenerate.py` to author native AutoCAD drawings, or use `generators/run_autocad.py`. AutoLISP sources live in `generators/autolisp/`; each drawing uses its own session. Add `--with-bricscad` to author every topic natively in BricsCAD with the same sources, or use `generators/run_bricscad.py`. Native BricsCAD drawings cover every dataset topic, with [checks](results/native_bricscad_checks.json) and [observations](results/native_bricscad_observations.json).
+Read [CONTRIBUTING.md](CONTRIBUTING.md) for contribution and regeneration steps, [AGENTS.md](AGENTS.md) for coding-agent instructions, and [DESIGN.md](DESIGN.md) for the design. Regeneration needs the CAD programs installed and configured. Add `--with-autocad` to `regenerate.py` to author native AutoCAD drawings, or use `generators/run_autocad.py`. AutoLISP sources live in `generators/autolisp/`; each drawing uses its own session. Add `--with-bricscad` to author supported topics natively in BricsCAD with the same sources, or use `generators/run_bricscad.py`. Native BricsCAD drawings cover the established topics, excluding the three ezdxf-only wave 1a topics, with [checks](results/native_bricscad_checks.json) and [observations](results/native_bricscad_observations.json).
 
 Made by Breen Machine Automation Services.
 Code and data: [MIT](LICENSE-MIT) OR [Apache-2.0](LICENSE-APACHE), at your option.

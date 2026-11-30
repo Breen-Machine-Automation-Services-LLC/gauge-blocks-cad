@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_r_mtext_variants",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DXF",
+  "version": "2010",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "131c381c1a168fdf895340bb46565d4d8a0b74ad1d26031b4ae5fa53478e6d44"
+  },
+  "content_digest": "36e37be9a5f18c412e1d95e6629bd70c8a62e219661d695b9d4e42ddb5ca4b13",
+  "ezdxf_based": true
+}

@@ -39,7 +39,7 @@ def evidence(name, predicate, command):
 
 a = evidence('results/audits.json', lambda x: len(x) == 77 and all(r['errors'] == 0 for r in x), 'python regenerate.py')
 r = evidence('results/checks.json', lambda x: all(row['status'] == 'same' for row in x if row['file'].startswith('native/')), 'python regenerate.py')
-e = evidence('results/digest_evidence.json', lambda x: len(x) == 13 and all(row['equal'] and row['one_field_changes_digest'] for row in x), 'python checker/test_digest.py')
+e = evidence('results/digest_evidence.json', lambda x: len(x) == 13 and all(row['equal'] and row['one_field_changes_digest'] for row in x), 'python checker/probe_digest.py')
 for folder in ('native', 'cross'):
     for path in (R / folder).rglob('*'):
         if path.is_file() and path.suffix.lower() in ('.dxf', '.dwg') and scan_local_paths(path.read_bytes()):

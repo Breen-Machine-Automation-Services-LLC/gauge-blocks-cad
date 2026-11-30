@@ -8,6 +8,7 @@ import base64
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from checker.attribution import Attribution, outcome, counts, BUCKETS, reading_label, display_program
+from checker.json_io import dumps as published_dumps
 from checker.core import SAT_READ_CAUSE
 from generators.run_cross import gap_reason
 
@@ -87,13 +88,22 @@ def _cell(status, item, program, evidence, label=None, pair=None, **extra):
                 evidence=evidence, detail_link='#detailed?' + urlencode(query), **extra)
 
 
+def _field_matches_item(field, item):
+    selector = field.get('selector', {})
+    if selector and item['kind'] == 'header':
+        return selector['kind'] == 'header_value' and selector['name'] == item['name']
+    if selector.get('kind') == 'container_entity':
+        return item['kind'] == 'entity' and item['name'] in (selector['table'], selector.get('parent'))
+    return field.get('reference', {}).get('url') == item['reference_url']
+
+
 def _item_features(intent, item):
     for feature in intent.get('features', [intent['title']]):
         if feature.lower() == 'file identity':
             continue
         fields = set(intent.get('feature_fields', {}).get(feature, []))
         expected = [e for e in intent.get('expected', []) if not fields or e['id'] in fields]
-        if any(e.get('reference', {}).get('url') == item['reference_url'] for e in expected):
+        if any(_field_matches_item(e, item) for e in expected):
             yield feature
 
 
@@ -103,7 +113,7 @@ def _refused_open(row):
 
 def _item_evidence(item, intents, rows):
     fields = {iid: {e['id'] for e in intents.get(iid, {}).get('expected', [])
-                    if e.get('reference', {}).get('url') == item['reference_url']}
+                    if _field_matches_item(e, item)}
               for iid in item['dataset']['intents']}
     return [r for r in rows if r.get('field') in fields.get(r.get('intent_id'), set())
             or (r.get('intent_id') in fields and _refused_open(r))]
@@ -212,7 +222,11 @@ def main_view_rows(root, _inputs=None):
                             len(r['file'].split('/')) > 2 and r['file'].split('/')[0] == 'cross' and r['file'].split('/')[1] in pairs]
                 measured = []
                 for iid in ids:
-                    intent = intents.get(iid, {})
+                    if iid not in intents:
+                        if Path(root).resolve() != ROOT.resolve():
+                            continue
+                        raise ValueError('Inventory references missing intent: ' + iid)
+                    intent = intents[iid]
                     for feature in _item_features(intent, item):
                         rs = _feature_rows(intent, feature, evidence)
                         if any(r['status'] != 'not_scored' for r in rs):
@@ -323,8 +337,8 @@ def _page_evidence(data):
     data['evidence_fields'] = fields
 
 
-def serialize_data(data):
-    return json.dumps(data, ensure_ascii=False, separators=(',', ':'))
+def serialize_data(data, path=None):
+    return published_dumps(data, path=path if path is not None else ROOT/'map/index.html', ensure_ascii=False, separators=(',', ':'))
 
 
 def main(output=None):
@@ -478,9 +492,11 @@ def main(output=None):
     from collections import Counter
     print('Coverage cells:', dict(Counter(c['coverage'] for t in topics for f in t['features'] for c in f['cells'])))
     template = (ROOT/'map/template.html').read_text()
-    compressed = gzip.compress(serialize_data(data).encode('utf-8'), mtime=0)
+    destination = Path(output) if output else ROOT/'map/index.html'
+    serialized = serialize_data(data) if output is None else serialize_data(data, path=destination)
+    compressed = gzip.compress(serialized.encode('utf-8'), mtime=0)
     payload = json.dumps(base64.b64encode(compressed).decode('ascii'))
-    (Path(output) if output else ROOT/'map/index.html').write_text(template.replace('/*DATA*/', payload))
+    destination.write_text(template.replace('/*DATA*/', payload))
     print(f'{len(topics)} topics; {sum(len(t["features"]) for t in topics)} features; {sum(map(len,checks.values()))} measured fields')
 
 if __name__=='__main__':

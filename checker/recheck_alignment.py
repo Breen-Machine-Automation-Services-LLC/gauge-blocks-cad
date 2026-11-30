@@ -7,6 +7,7 @@ d=json.loads((R/'intent/feature_a_text.json').read_text())
 new=[f for f in d['expected'] if f['id'].endswith('.alignment_rotation_error') or '_fit.width' in f['id']]
 import sys
 sys.path.insert(0,str(R))
+from checker.json_io import write_json
 import ezdxf
 from checker.core import compare,equal
 changes=[]
@@ -37,5 +38,5 @@ for p in (R/'results').glob('*checks.json'):
      old=r['status'];r['tolerance']=f['tolerance'];r['status']='same' if equal(r['actual'],f['value'],f['tolerance']) else 'differs'
      if old!=r['status']:changes.append(dict(file=path,field=r['field'],before=old,after=r['status']))
      modified=True
- if modified:p.write_text(json.dumps(rows,indent=2)+'\n')
-(R/'results/alignment_recheck.json').write_text(json.dumps(changes,indent=2)+'\n');print('Changed field rows',len(changes))
+ if modified:write_json(p, rows, indent=2)
+write_json(R/'results/alignment_recheck.json', changes, indent=2);print('Changed field rows',len(changes))

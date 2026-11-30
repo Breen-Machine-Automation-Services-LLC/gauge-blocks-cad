@@ -1,4 +1,7 @@
 """Assign authored expectation bases and owning DXF item pages before saving."""
+from pathlib import Path
+import runpy
+
 try:
     from .reference_pages import PAGES
 except ImportError:
@@ -18,7 +21,21 @@ def author_references(intent):
         basis_type = ref['basis_type']
         if basis_type not in {'synthetic', 'normative', 'application_semantics', 'compatibility_policy'}:
             raise ValueError(f'Invalid authored basis type: {basis_type}')
-        if kind == 'feature_attr':
+        if kind == 'container_entity':
+            item = selector['table']
+        elif kind == 'mtext_content':
+            item = 'MTEXT'
+        elif kind == 'header_value':
+            catalog = runpy.run_path(str(Path(__file__).resolve().parents[1] / 'standard/reference_catalog.py'))
+            name = selector['name'].lstrip('$')
+            legacy = name in catalog['LEGACY_NAMES'].split()
+            listed = legacy or name in catalog['HEADER_NAMES'].split()
+            item = 'LEGACY_HEADER' if legacy else 'HEADER'
+            fallback = "Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure."
+            basis = basis.replace(fallback, '').rstrip('; .') + '.'
+            if not listed:
+                basis += ' ' + fallback
+        elif kind == 'feature_attr':
             item = ALIASES.get(selector['table'], selector['table'])
             if attr == 'alignment_rotation_error':
                 ref['section'] = item + '; groups 10,11,50,72: alignment rotation'

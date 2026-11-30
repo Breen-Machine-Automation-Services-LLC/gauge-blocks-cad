@@ -75,6 +75,13 @@ def tables(root=ROOT):
         same = sum(r['status'] == 'same' and not r.get('gap') for r in rows)
         gap_count = sum(bool(r.get('gap')) for r in rows)
         text += f'| {NAMES[writer]} | {len({r["intent_id"] for r in rows})} | {same:,} | {gap_count:,} |\n'
+    text += '\nNative ezdxf topics:\n\n| Topic | Files |\n| --- | ---: |\n'
+    topics = {}
+    for sidecar in sorted((root / 'native/ezdxf').glob('*.provenance.json')):
+        topic = json.loads(sidecar.read_text())['intent_id']
+        topics[topic] = topics.get(topic, 0) + 1
+    for topic, count in sorted(topics.items()):
+        text += f'| {topic} | {count} |\n'
     output['Native authors'] = text.rstrip()
     return output
 

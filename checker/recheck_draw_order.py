@@ -4,11 +4,12 @@ from collections import Counter,defaultdict
 import argparse,json
 import ezdxf
 from checker.core import compare
+from checker.json_io import write_json
 
 ROOT=Path(__file__).resolve().parents[1]
 FIELDS={'F130_sortents_a.redraw_order','F131_sortents_block_a.redraw_order'}
 
-def write(path,data):path.write_text(json.dumps(data,indent=2)+'\n')
+def write(path,data):write_json(path, data, indent=2)
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('--runs',required=True,type=Path);a=p.parse_args()

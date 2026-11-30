@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_o_containers",
+  "representation_id": "reference_1",
+  "program": "cadcraft",
+  "build": "a70b9b02 (upstream main, cadcraft-cli 0.21.0-dev)",
+  "format": "DWG",
+  "version": "2004",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "a38c7771bef212ae0fc68f687c3ef63ec4b0cee4a1fd0c4e7b8d1a05b3b47d43"
+  },
+  "content_digest": "b342818662c8a3c5e251efa044a4c99eaff309179c64235026b518960c59d5c1",
+  "ezdxf_based": true,
+  "digest_reader": "oda 27.1.0.143450"
+}

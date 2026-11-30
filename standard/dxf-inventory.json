@@ -41,9 +41,10 @@
       "status": "included",
       "intents": [
         "feature_b_geometry",
-        "feature_d_dimensions"
+        "feature_d_dimensions",
+        "feature_o_containers"
       ],
-      "note": "2 intent field(s) test this item; see the linked intents for selectors."
+      "note": "6 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -59,9 +60,10 @@
         "feature_f_extents",
         "feature_g_blocks",
         "feature_h_attributes",
-        "feature_i_dictionaries"
+        "feature_i_dictionaries",
+        "feature_o_containers"
       ],
-      "note": "128 intent field(s) test this item; see the linked intents for selectors."
+      "note": "132 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -77,9 +79,10 @@
         "feature_f_extents",
         "feature_g_blocks",
         "feature_h_attributes",
-        "feature_i_dictionaries"
+        "feature_i_dictionaries",
+        "feature_o_containers"
       ],
-      "note": "126 intent field(s) test this item; see the linked intents for selectors."
+      "note": "134 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -107,6 +110,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -135,9 +141,10 @@
         "feature_d_dimensions",
         "feature_g_blocks",
         "feature_i_dictionaries",
-        "feature_l_proxy"
+        "feature_l_proxy",
+        "feature_o_containers"
       ],
-      "note": "10 intent field(s) test this item; see the linked intents for selectors."
+      "note": "14 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -159,9 +166,10 @@
       "intents": [
         "background_styles",
         "feature_d_dimensions",
-        "feature_g_blocks"
+        "feature_g_blocks",
+        "feature_o_containers"
       ],
-      "note": "13 intent field(s) test this item; see the linked intents for selectors. Linear, aligned, angular and radial fields exist; ordinate and diameter forms are not authored."
+      "note": "21 intent field(s) test this item; see the linked intents for selectors. Linear, aligned, angular and radial fields exist; ordinate and diameter forms are not authored."
     }
   },
   {
@@ -171,9 +179,10 @@
     "dataset": {
       "status": "partial",
       "intents": [
-        "feature_b_geometry"
+        "feature_b_geometry",
+        "feature_o_containers"
       ],
-      "note": "2 intent field(s) test this item; see the linked intents for selectors. An elliptical arc is authored; no full-ellipse fixture."
+      "note": "10 intent field(s) test this item; see the linked intents for selectors. An elliptical arc is authored; no full-ellipse fixture."
     }
   },
   {
@@ -201,6 +210,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -226,9 +238,10 @@
     "dataset": {
       "status": "partial",
       "intents": [
-        "feature_b_geometry"
+        "feature_b_geometry",
+        "feature_o_containers"
       ],
-      "note": "22 intent field(s) test this item; see the linked intents for selectors. Solid, island, pattern and gradient fields exist; edge-path and associative forms are not authored."
+      "note": "30 intent field(s) test this item; see the linked intents for selectors. Solid, island, pattern and gradient fields exist; edge-path and associative forms are not authored."
     }
   },
   {
@@ -268,10 +281,11 @@
         "feature_g_blocks",
         "feature_h_attributes",
         "feature_i_dictionaries",
+        "feature_o_containers",
         "future_k_regions_solids",
         "future_k_tables"
       ],
-      "note": "28 intent field(s) test this item; see the linked intents for selectors."
+      "note": "35 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -279,9 +293,11 @@
     "name": "LEADER",
     "reference_url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-396B2369-F89F-47D7-8223-8B7FB794F9F3.htm",
     "dataset": {
-      "status": "omitted",
-      "intents": [],
-      "note": "No intent assertion, native generator-output instance, or item-naming future intent found."
+      "status": "included",
+      "intents": [
+        "feature_o_containers"
+      ],
+      "note": "8 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -313,9 +329,10 @@
         "feature_i_dictionaries",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
         "future_k_tables"
       ],
-      "note": "9 intent field(s) test this item; see the linked intents for selectors."
+      "note": "13 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -335,9 +352,10 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
         "future_k_regions_solids"
       ],
-      "note": "2 intent field(s) test this item; see the linked intents for selectors."
+      "note": "6 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -395,6 +413,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -423,9 +444,11 @@
         "feature_d_dimensions",
         "feature_f_extents",
         "feature_g_blocks",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
         "future_k_tables"
       ],
-      "note": "25 intent field(s) test this item; see the linked intents for selectors."
+      "note": "109 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -457,7 +480,7 @@
     "name": "POINT",
     "reference_url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-9C6AD32D-769D-4213-85A4-CA9CCB5C5317.htm",
     "dataset": {
-      "status": "present",
+      "status": "included",
       "intents": [
         "background_layers",
         "background_metadata",
@@ -465,9 +488,10 @@
         "feature_d_dimensions",
         "feature_e_objects",
         "feature_g_blocks",
-        "feature_n_misc"
+        "feature_n_misc",
+        "feature_o_containers"
       ],
-      "note": "Present in provenance-linked native generator output (including defaults); no intent field tests a property."
+      "note": "4 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -480,9 +504,10 @@
         "feature_b_geometry",
         "feature_g_blocks",
         "feature_n_misc",
+        "feature_o_containers",
         "future_k_regions_solids"
       ],
-      "note": "6 intent field(s) test this item; see the linked intents for selectors. 2D width/bulge and 3D forms occur; polyface and polygon-mesh forms are not authored."
+      "note": "11 intent field(s) test this item; see the linked intents for selectors. 2D width/bulge and 3D forms occur; polyface and polygon-mesh forms are not authored."
     }
   },
   {
@@ -502,9 +527,10 @@
     "dataset": {
       "status": "partial",
       "intents": [
+        "feature_o_containers",
         "future_k_regions_solids"
       ],
-      "note": "4 intent field(s) test this item; see the linked intents for selectors. Entity count and ACIS body count tested; the intended circle radius is not tested."
+      "note": "12 intent field(s) test this item; see the linked intents for selectors. Entity count and ACIS body count tested; the intended circle radius is not tested."
     }
   },
   {
@@ -532,7 +558,7 @@
     "name": "SEQEND",
     "reference_url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-FD4FAA74-1F6D-45F6-B132-BF0C4BE6CC3B.htm",
     "dataset": {
-      "status": "present",
+      "status": "included",
       "intents": [
         "background_blocks",
         "feature_a_text",
@@ -542,9 +568,10 @@
         "feature_h_attributes",
         "feature_i_dictionaries",
         "feature_n_misc",
+        "feature_o_containers",
         "future_k_regions_solids"
       ],
-      "note": "Present in provenance-linked native generator output (including defaults); no intent field tests a property."
+      "note": "2 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -573,9 +600,10 @@
         "feature_i_dictionaries",
         "feature_j_raster",
         "feature_l_proxy",
-        "feature_n_misc"
+        "feature_n_misc",
+        "feature_o_containers"
       ],
-      "note": "18 intent field(s) test this item; see the linked intents for selectors."
+      "note": "22 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -585,9 +613,10 @@
     "dataset": {
       "status": "partial",
       "intents": [
-        "feature_b_geometry"
+        "feature_b_geometry",
+        "feature_o_containers"
       ],
-      "note": "2 intent field(s) test this item; see the linked intents for selectors. Fit-point fixture only; no independent rational/control-point form."
+      "note": "10 intent field(s) test this item; see the linked intents for selectors. Fit-point fixture only; no independent rational/control-point form."
     }
   },
   {
@@ -693,9 +722,10 @@
         "feature_b_geometry",
         "feature_g_blocks",
         "feature_n_misc",
+        "feature_o_containers",
         "future_k_regions_solids"
       ],
-      "note": "1 intent field(s) test this item; see the linked intents for selectors."
+      "note": "4 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -760,6 +790,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -791,6 +824,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -822,6 +858,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -853,6 +892,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -884,6 +926,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -915,6 +960,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -946,6 +994,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -977,6 +1028,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1008,6 +1062,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1039,6 +1096,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1070,6 +1130,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1111,6 +1174,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1142,6 +1208,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1173,6 +1242,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1204,6 +1276,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1235,6 +1310,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1266,6 +1344,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1297,6 +1378,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1328,6 +1412,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1359,6 +1446,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1391,6 +1481,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1422,6 +1515,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1453,6 +1549,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1484,6 +1583,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1515,6 +1617,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1546,6 +1651,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1577,6 +1685,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1608,6 +1719,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1639,6 +1753,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1670,6 +1787,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1701,6 +1821,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1733,6 +1856,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1764,6 +1890,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1795,6 +1924,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1826,6 +1958,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1857,6 +1992,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1888,6 +2026,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1919,6 +2060,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1950,6 +2094,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -1981,6 +2128,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2012,6 +2162,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2043,6 +2196,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2074,6 +2230,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2105,6 +2264,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2136,6 +2298,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2167,6 +2332,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2198,6 +2366,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2229,6 +2400,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2260,6 +2434,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2291,6 +2468,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2332,6 +2512,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2363,6 +2546,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2394,6 +2580,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2425,6 +2614,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2456,6 +2648,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2487,6 +2682,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2518,6 +2716,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2549,6 +2750,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2580,6 +2784,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2611,6 +2818,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2642,6 +2852,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2673,6 +2886,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2704,6 +2920,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2735,6 +2954,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2766,6 +2988,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2797,6 +3022,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2828,6 +3056,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2859,6 +3090,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2890,6 +3124,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2921,6 +3158,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2952,6 +3192,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -2983,6 +3226,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3014,6 +3260,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3045,6 +3294,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3076,6 +3328,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3107,6 +3362,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3138,6 +3396,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3169,6 +3430,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3200,6 +3464,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3231,6 +3498,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3262,6 +3532,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3293,6 +3566,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3324,6 +3600,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3355,6 +3634,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3386,6 +3668,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3417,6 +3702,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3448,6 +3736,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3479,6 +3770,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3510,6 +3804,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3551,6 +3848,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3582,6 +3882,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3613,6 +3916,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3644,6 +3950,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3675,6 +3984,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3706,6 +4018,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3748,6 +4063,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3779,6 +4097,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3810,6 +4131,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3822,9 +4146,11 @@
     "reference_url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-ED26E626-BC45-4256-9914-87E5FFE934B8.htm",
     "versions": "Existed before Release 11; from Release 11 active VPORT entries override these HEADER settings, which OPEN still honors.",
     "dataset": {
-      "status": "omitted",
-      "intents": [],
-      "note": "No intent assertion, native generator-output instance, or item-naming future intent found."
+      "status": "included",
+      "intents": [
+        "feature_w_header_settings"
+      ],
+      "note": "1 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -3884,6 +4210,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3915,6 +4244,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3946,6 +4278,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -3977,6 +4312,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4008,6 +4346,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4039,6 +4380,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4070,6 +4414,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4101,6 +4448,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4194,6 +4544,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4225,6 +4578,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4256,6 +4612,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4287,6 +4646,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4318,6 +4680,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4349,6 +4714,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4380,6 +4748,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4411,6 +4782,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4442,6 +4816,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4473,6 +4850,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4504,6 +4884,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4535,6 +4918,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4566,6 +4952,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4597,6 +4986,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4628,6 +5020,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4659,6 +5054,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4690,6 +5088,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4721,6 +5122,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4752,6 +5156,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4783,6 +5190,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4814,6 +5224,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4845,6 +5258,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4876,6 +5292,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4907,6 +5326,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4938,6 +5360,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -4969,6 +5394,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5000,6 +5428,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5031,6 +5462,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5062,6 +5496,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5093,6 +5530,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5124,6 +5564,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5155,6 +5598,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5186,6 +5632,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5217,6 +5666,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5248,6 +5700,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5279,6 +5734,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5310,6 +5768,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5341,6 +5802,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5372,6 +5836,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5403,6 +5870,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5434,6 +5904,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5465,6 +5938,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5496,6 +5972,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5527,6 +6006,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5558,6 +6040,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5589,6 +6074,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5620,6 +6108,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5651,6 +6142,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5682,6 +6176,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5713,6 +6210,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5744,6 +6244,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5775,6 +6278,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5806,6 +6312,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5862,9 +6371,11 @@
     "reference_url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-ED26E626-BC45-4256-9914-87E5FFE934B8.htm",
     "versions": "Existed before Release 11; from Release 11 active VPORT entries override these HEADER settings, which OPEN still honors.",
     "dataset": {
-      "status": "omitted",
-      "intents": [],
-      "note": "No intent assertion, native generator-output instance, or item-naming future intent found."
+      "status": "included",
+      "intents": [
+        "feature_w_header_settings"
+      ],
+      "note": "1 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -5925,6 +6436,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5956,6 +6470,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -5987,6 +6504,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6018,6 +6538,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6049,6 +6572,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6080,6 +6606,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6111,6 +6640,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6142,6 +6674,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6173,6 +6708,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6204,6 +6742,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6235,6 +6776,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6266,6 +6810,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6297,6 +6844,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6328,6 +6878,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6359,6 +6912,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6390,6 +6946,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6421,6 +6980,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6452,6 +7014,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6483,6 +7048,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6514,6 +7082,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6545,6 +7116,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6576,6 +7150,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6607,6 +7184,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6638,6 +7218,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6669,6 +7252,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6700,6 +7286,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6731,6 +7320,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6762,6 +7354,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6793,6 +7388,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6824,6 +7422,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6855,6 +7456,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6886,6 +7490,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6917,6 +7524,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6948,6 +7558,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -6979,6 +7592,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7010,6 +7626,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7041,6 +7660,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7072,6 +7694,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7103,6 +7728,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7134,6 +7762,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7165,6 +7796,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7196,6 +7830,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7227,6 +7864,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7258,6 +7898,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7289,6 +7932,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7320,6 +7966,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7332,9 +7981,11 @@
     "reference_url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-ED26E626-BC45-4256-9914-87E5FFE934B8.htm",
     "versions": "Existed before Release 11; from Release 11 active VPORT entries override these HEADER settings, which OPEN still honors.",
     "dataset": {
-      "status": "omitted",
-      "intents": [],
-      "note": "No intent assertion, native generator-output instance, or item-naming future intent found."
+      "status": "included",
+      "intents": [
+        "feature_w_header_settings"
+      ],
+      "note": "1 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -7354,9 +8005,11 @@
     "reference_url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-ED26E626-BC45-4256-9914-87E5FFE934B8.htm",
     "versions": "Existed before Release 11; from Release 11 active VPORT entries override these HEADER settings, which OPEN still honors.",
     "dataset": {
-      "status": "omitted",
-      "intents": [],
-      "note": "No intent assertion, native generator-output instance, or item-naming future intent found."
+      "status": "included",
+      "intents": [
+        "feature_w_header_settings"
+      ],
+      "note": "1 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -7384,6 +8037,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7415,6 +8071,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7446,6 +8105,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7477,6 +8139,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7522,6 +8187,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7563,6 +8231,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7606,6 +8277,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7637,6 +8311,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7768,6 +8445,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7809,6 +8489,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -7872,6 +8555,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -8206,6 +8892,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -8237,6 +8926,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -8268,6 +8960,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -8299,10 +8994,13 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
-      "note": "1376 intent field(s) test this item; see the linked intents for selectors."
+      "note": "1470 intent field(s) test this item; see the linked intents for selectors."
     }
   },
   {
@@ -8330,6 +9028,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -8361,6 +9062,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -8392,6 +9096,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -8423,6 +9130,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],
@@ -8454,6 +9164,9 @@
         "feature_j_raster",
         "feature_l_proxy",
         "feature_n_misc",
+        "feature_o_containers",
+        "feature_r_mtext_variants",
+        "feature_w_header_settings",
         "future_k_regions_solids",
         "future_k_tables"
       ],

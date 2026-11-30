@@ -52,3 +52,8 @@ equality and rejects deliberately invalid inventory mutations.
 The cataloged OBJECTS contents and historical nested topics contain no SCALE item
 page. Scale-list fields cite the recorded OBJECTS section URL and explicitly state
 this limitation. SCALE is not added as a documented Reference item.
+
+A shared HEADER or legacy HEADER page citation credits no header item by itself.
+Only a `header_value` selector naming the variable credits that inventory item.
+Unknown variable names remain in `noncatalog_assertions` rather than gaining a
+catalog entry.

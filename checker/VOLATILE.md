@@ -17,11 +17,11 @@ Additional observed volatility in ezdxf 1.4.4:
 * `EZDXF_META` dictionary entries `CREATED_BY_EZDXF` and `WRITTEN_BY_EZDXF` are DICTIONARYVAR strings containing the library version and a timestamp. Only the value tag (code 1) of those two entries is excluded. Unrelated DICTIONARYVAR values remain significant.
 * R12 stores those metadata values as code-1000 strings following the corresponding keys in the `EZDXF` application XDATA on the model-space BLOCK. Only those values in that application are excluded; other XDATA, including the identity, remains significant.
 
-`test_digest.py` saves the same metadata input twice at least one second apart for all six modern versions in ASCII and binary, plus R12 ASCII. `results/digest_evidence.json` records the observed header differences and equality/sensitivity results. A point-location field mutation must change the digest in every case. `checker/verify.py` also regenerates all topics from scratch and verifies that every drawing and provenance record retains identical bytes and modification time.
+`probe_digest.py` saves the same metadata input twice at least one second apart for all six modern versions in ASCII and binary, plus R12 ASCII. `results/digest_evidence.json` records the observed header differences and equality/sensitivity results. A point-location field mutation must change the digest in every case. `checker/verify.py` also regenerates all topics from scratch and verifies that every drawing and provenance record retains identical bytes and modification time.
 
-Two saves of the same 2018 ASCII input with ODA File Converter build 27.1.0.143450, more than two seconds apart, differ in `$TDUPDATE` and `$TDUUPDATE`; exported entity tags match. Both headers are excluded. The two content digests match, and changing a point location changes the digest. Reproduce with `checker/test_oda_digest.py`; the observed values are in `results/oda_digest_evidence.json`. This sample does not establish that all ODA versions and drawings have no other volatile fields.
+Two saves of the same 2018 ASCII input with ODA File Converter build 27.1.0.143450, more than two seconds apart, differ in `$TDUPDATE` and `$TDUUPDATE`; exported entity tags match. Both headers are excluded. The two content digests match, and changing a point location changes the digest. Reproduce with `checker/probe_oda_digest.py`; the observed values are in `results/oda_digest_evidence.json`. This sample does not establish that all ODA versions and drawings have no other volatile fields.
 
-ODA's 2000 DXF output also stores drawing-properties timestamps in an XRECORD marked `DWGPROPS COOKIE`. Two saves change its code 42 value, in addition to update headers. Codes 41 and 42 in that specific record represent creation and update times and are excluded; other XRECORD values remain significant. `checker/test_oda_2000_digest.py` and `results/oda_2000_digest_evidence.json` record the test.
+ODA's 2000 DXF output also stores drawing-properties timestamps in an XRECORD marked `DWGPROPS COOKIE`. Two saves change its code 42 value, in addition to update headers. Codes 41 and 42 in that specific record represent creation and update times and are excluded; other XRECORD values remain significant. `checker/probe_oda_2000_digest.py` and `results/oda_2000_digest_evidence.json` record the test.
 
 ## BricsCAD and CADCraft
 
@@ -32,7 +32,7 @@ ODA's 2000 DXF output also stores drawing-properties timestamps in an XRECORD ma
 | BricsCAD | `$TDCREATE`, `$TDUPDATE`, `$TDUUPDATE`, `$VERSIONGUID`, `$TDINDWG`, `$TDUSRTIMER`, `$FINGERPRINTGUID` | The `DWGPROPS COOKIE` XRECORD at 2000 only (codes 41 and 42), the same record ODA changes | Equal in all 16 cases |
 | CADCraft | `$TDCREATE`, `$TDUPDATE`, `$TDUUPDATE`, `$VERSIONGUID`, `$FINGERPRINTGUID` | None | Equal in all 12 cases |
 
-Every varying field on that input is excluded. Two regenerations of the BricsCAD region and solid generator (`results/bricscad_generator_rerun_evidence.json`) identify two more volatile fields, excluded for ACIS entities only (`REGION`, `3DSOLID`, `BODY`): the per-save unique id in group code 2 (a `{GUID}`), and the build timestamp in the ACIS data header (SAT text or SAB binary, blanked before hashing). With these exclusions, the sampled region and solid digests match across two runs (DXF 2018 and DWG 2004); `checker/test_digest.py` checks digest sensitivity.
+Every varying field on that input is excluded. Two regenerations of the BricsCAD region and solid generator (`results/bricscad_generator_rerun_evidence.json`) identify two more volatile fields, excluded for ACIS entities only (`REGION`, `3DSOLID`, `BODY`): the per-save unique id in group code 2 (a `{GUID}`), and the build timestamp in the ACIS data header (SAT text or SAB binary, blanked before hashing). With these exclusions, the sampled region and solid digests match across two runs (DXF 2018 and DWG 2004); `checker/probe_digest.py` checks digest sensitivity.
 
 **Known exception.** The converter can return the `ACDB_RECOMPOSE_DATA` XRECORD handle list in a varying order for the table drawing. The swapped group 330 pointers appear in `results/bricscad_generator_rerun_evidence.json`, entry `k_tables:k_tables_2004_binary.dwg`. Converter DWG reads sort the handles by integer value, so table drawing DWG read-back digests reproduce. ODA File Converter's DXF output of the BricsCAD table drawing can vary between runs; direct DXF reads keep the record as written, so the variation remains in the content digest.
 
@@ -57,11 +57,14 @@ Every result carries `scored_with`, with SHA-256 values `checker` for
 for canonical expected fields without reference metadata, plus `ezdxf` for
 the installed ezdxf version
 and `versions` for the complete version mapping passed to `compare()`.
+Intents using registered extension kinds also include `extensions`, the SHA-256
+digest of all Python sources under `checker/selector_kinds/`, including paths.
 `checker/scoring.py` computes this stamp. Reader and converter build strings
 are checked separately when deciding whether a cross output needs re-scoring.
 `not_scored` is limited to ambiguous dictionary keys or application names,
 unsupported query forms or operands, unsupported selector kinds, and unsupported
-draw-order layouts. These raise `CheckerLimit`; `detail` gives the reason.
+draw-order layouts, ambiguous MTEXT or LEADER selections, and unsupported
+extension attributes. These raise `CheckerLimit`; `detail` gives the reason.
 Shared object resolution reports missing gradients, extension dictionaries and
 alignment points as `absent`; missing selected entities, attributes and decodable
 ACIS bodies are also absent. Unexpected library exceptions produce `reader_error`
@@ -82,7 +85,8 @@ filters to resave after changes to save mechanics outside the drawing input dige
 These mechanics include the author shield and font folder handling in
 `programs/bricscad_batch.py`, the external `bcad_run.sh` wrapper, BricsCAD
 setvars in `generators/run_bricscad.py`, and the hardcoded BricsCAD build
-constant in `programs/adapters.py`. Use `--force` after changing any of them.
+constant in `programs/adapters.py`, and the finish-hook dispatch in
+`generators/run_features.py`. Use `--force` after changing any of them.
 
 
 Each runner exposes a read-only `plan(intent_id=None, force=False, root=None)`

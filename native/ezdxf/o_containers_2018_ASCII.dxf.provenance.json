@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_o_containers",
+  "representation_id": "reference_1",
+  "program": "ezdxf",
+  "build": "1.4.4",
+  "format": "DXF",
+  "version": "2018",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_features.py",
+    "input_digest": "2b05da39f7a44ce1e8e34fb710597cf2f85a7c61f6a93336bf9700f09bf56726"
+  },
+  "content_digest": "73dd465b5167f600c8d2e26b2dda89f74ed0fb24c6a3c898c32ab49ab12264cf",
+  "ezdxf_based": true
+}

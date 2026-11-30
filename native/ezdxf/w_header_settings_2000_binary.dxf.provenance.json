@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_w_header_settings",
+  "representation_id": "reference_1",
+  "program": "ezdxf",
+  "build": "1.4.4",
+  "format": "DXF",
+  "version": "2000",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_features.py",
+    "input_digest": "7bc45a323e3b9e35dea141d609dfd48ad4c1f2e21d6b71d32736185c2829c32a"
+  },
+  "content_digest": "d7732916234f12cd97d68786cc3d4040ee8fb46a3cdb160ea330a6425a683fcd",
+  "ezdxf_based": true
+}

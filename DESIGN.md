@@ -49,15 +49,17 @@ features. 3D modeling and other domains come in later releases.
 |---|---|---|
 | ezdxf (open-source Python library, MIT) | Native writer of background and feature drawings; reader and re-saver | Files it generated are marked as ezdxf-based |
 | ODA File Converter | Reader, converter and re-saver | A target for smooth opening; structured to support ODA development |
-| BricsCAD | Native writer, reader, re-saver | Every topic has a shared AutoLISP source under `generators/autolisp/`; `--with-bricscad` runs a separate native session per topic. Native drawings and measured results cover every dataset topic |
-| CADCraft | Native author of every dataset drawing; reader and re-saver | Command recipes under `generators/cadcraft/`, run by `generators/run_cadcraft.py`; pinned public upstream build |
-| AutoCAD (LT) | Native author of every dataset drawing; re-saver of ezdxf and BricsCAD inputs | AutoLISP under `generators/autolisp/`, driven in a Windows VM; a separate session per native drawing, with one run at a time |
+| BricsCAD | Native writer, reader, re-saver | Every established topic has a shared AutoLISP source under `generators/autolisp/`; `--with-bricscad` runs a separate native session per topic. Native drawings and measured results cover the established topics |
+| CADCraft | Native author of the established topics; reader and re-saver | Command recipes under `generators/cadcraft/`, run by `generators/run_cadcraft.py`; pinned public upstream build |
+| AutoCAD (LT) | Native author of the established topics; re-saver of ezdxf and BricsCAD inputs | AutoLISP under `generators/autolisp/`, driven in a Windows VM; a separate session per native drawing, with one run at a time |
 
 The native DXF audit guard requires every repair to match its writer's per-drawing declaration, including a cause identifying the program's own output.
 
 Only pinned public program builds appear in the published results.
 
-CADCraft authors every topic through command recipes in `generators/cadcraft/` because its LISP evaluator lacks the Visual LISP/COM functions used by the shared AutoLISP sources.
+The wave 1a container, MTEXT variant, and header settings topics currently have ezdxf natives only. New ezdxf topic generators belong in `generators/ezdxf_topics/` to preserve existing topics' input digests.
+
+CADCraft authors the established topics through command recipes in `generators/cadcraft/` because its LISP evaluator lacks the Visual LISP/COM functions used by the shared AutoLISP sources.
 
 The `cadcraft__oda`, `cadcraft__bricscad`, and `cadcraft__autocad` pairs use native CADCraft drawings as inputs, with direct DXF reads and named DWG converters.
 

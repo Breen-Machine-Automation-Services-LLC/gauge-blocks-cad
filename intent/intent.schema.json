@@ -75,7 +75,10 @@
                   "xdata",
                   "xrecord",
                   "group",
-                  "feature_attr"
+                  "feature_attr",
+                  "container_entity",
+                  "mtext_content",
+                  "header_value"
                 ]
               },
               "table": {
@@ -91,6 +94,20 @@
                 "minLength": 1
               },
               "dictionary": {
+                "type": "string",
+                "minLength": 1
+              },
+              "container": {
+                "enum": [
+                  "block",
+                  "paper"
+                ]
+              },
+              "space": {
+                "type": "string",
+                "minLength": 1
+              },
+              "parent": {
                 "type": "string",
                 "minLength": 1
               }
@@ -247,6 +264,160 @@
                     "attr"
                   ]
                 }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "container_entity"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "table",
+                    "name",
+                    "container",
+                    "space",
+                    "attr"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "mtext_content"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "name",
+                    "attr"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "header_value"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "name"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "container_entity"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "attr": {
+                      "enum": [
+                        "placement",
+                        "vertices"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "table": {
+                            "enum": [
+                              "ATTRIB",
+                              "VERTEX",
+                              "SEQEND"
+                            ]
+                          }
+                        }
+                      },
+                      "then": {
+                        "required": [
+                          "parent"
+                        ]
+                      },
+                      "else": {
+                        "not": {
+                          "required": [
+                            "parent"
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "attr": {
+                            "const": "vertices"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "table": {
+                            "const": "LEADER"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "mtext_content"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "attr": {
+                      "enum": [
+                        "commands",
+                        "text",
+                        "column_type",
+                        "column_count",
+                        "column_width",
+                        "column_gutter_width"
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "header_value"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "pattern": "^\\$[A-Z0-9]+$"
+                    }
+                  },
+                  "not": {
+                    "required": [
+                      "attr"
+                    ]
+                  }
+                }
               }
             ]
           },
@@ -308,6 +479,11 @@
             "minItems": 1,
             "uniqueItems": true
           },
+          "relative_tolerance": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
           "recomputed_width_relative_tolerance": {
             "type": "number",
             "minimum": 0,
@@ -322,7 +498,34 @@
           "tolerance",
           "versions"
         ],
-        "additionalProperties": false
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "selector": {
+                  "properties": {
+                    "kind": {
+                      "const": "header_value"
+                    }
+                  }
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "relative_tolerance"
+              ]
+            },
+            "else": {
+              "not": {
+                "required": [
+                  "relative_tolerance"
+                ]
+              }
+            }
+          }
+        ]
       },
       "minItems": 1
     }

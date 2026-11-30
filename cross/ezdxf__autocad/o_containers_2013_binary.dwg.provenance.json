@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_o_containers",
+  "representation_id": "reference_1",
+  "program": "autocad",
+  "build": "AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
+  "format": "DWG",
+  "version": "2013",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "41070fccd9233eb4ef8b77481822748b46b699d48e92b6f9c741836747d81459"
+  },
+  "content_digest": "1b4bd7f9da7a0ca962d40ec38e8e91e16add2aa894e14b1d9cbbb88ee5a18b34",
+  "ezdxf_based": true,
+  "digest_reader": "oda 27.1.0.143450"
+}

@@ -1,0 +1,2506 @@
+{
+  "intent_id": "feature_o_containers",
+  "representation_id": "reference_1",
+  "title": "Entity placements in blocks and paper space",
+  "description": "Invented container fixtures. Keys: entity/block/HATCH; entity/block/SPLINE; entity/block/ATTRIB; entity/block/ELLIPSE; entity/block/DIMENSION; entity/block/REGION; entity/block/LEADER; entity/paper/INSERT; entity/paper/SEQEND; entity/paper/ATTRIB; entity/paper/MTEXT; entity/paper/LWPOLYLINE; entity/paper/LINE; entity/paper/ATTDEF; entity/paper/ARC; entity/paper/POINT; entity/paper/HATCH; entity/paper/CIRCLE; entity/paper/ELLIPSE; entity/paper/SPLINE; entity/paper/DIMENSION; entity/paper/POLYLINE; entity/paper/VERTEX; entity/paper/SOLID; entity/paper/REGION; entity/paper/LEADER; ",
+  "features": [
+    "F190_block_hatch",
+    "F191_block_spline",
+    "F192_block_attrib",
+    "F193_block_ellipse",
+    "F194_block_dimension",
+    "F195_block_region",
+    "F196_block_leader",
+    "F197_paper_insert",
+    "F198_paper_seqend",
+    "F199_paper_attrib",
+    "F200_paper_mtext",
+    "F201_paper_lwpolyline",
+    "F202_paper_line",
+    "F203_paper_attdef",
+    "F204_paper_arc",
+    "F205_paper_point",
+    "F206_paper_hatch",
+    "F207_paper_circle",
+    "F208_paper_ellipse",
+    "F209_paper_spline",
+    "F210_paper_dimension",
+    "F211_paper_polyline",
+    "F212_paper_vertex",
+    "F213_paper_solid",
+    "F214_paper_region",
+    "F215_paper_leader"
+  ],
+  "expected": [
+    {
+      "id": "F190_block_hatch.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F190_block_hatch",
+        "attr": "name"
+      },
+      "value": "F190_block_hatch",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F190_block_hatch.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "HATCH",
+        "name": "F190_block_hatch",
+        "container": "block",
+        "space": "ZEV_CONTAINER",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "block",
+          "ZEV_CONTAINER"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HATCH; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-C6C71CED-CE0F-4184-82A5-07AD6241F15B.htm"
+      }
+    },
+    {
+      "id": "F190_block_hatch.pattern_angle",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "HATCH",
+        "name": "F190_block_hatch",
+        "attr": "pattern_angle"
+      },
+      "value": 15.0,
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HATCH; pattern_angle",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-C6C71CED-CE0F-4184-82A5-07AD6241F15B.htm"
+      }
+    },
+    {
+      "id": "F191_block_spline.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F191_block_spline",
+        "attr": "name"
+      },
+      "value": "F191_block_spline",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F191_block_spline.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "SPLINE",
+        "name": "F191_block_spline",
+        "container": "block",
+        "space": "ZEV_CONTAINER",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "block",
+          "ZEV_CONTAINER"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "SPLINE; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-E1F884F8-AA90-4864-A215-3182D47A9C74.htm"
+      }
+    },
+    {
+      "id": "F191_block_spline.fit_points",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "SPLINE",
+        "name": "F191_block_spline",
+        "attr": "fit_points"
+      },
+      "value": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          8,
+          2,
+          0
+        ],
+        [
+          11,
+          5,
+          0
+        ]
+      ],
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "SPLINE; fit_points",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-E1F884F8-AA90-4864-A215-3182D47A9C74.htm"
+      }
+    },
+    {
+      "id": "F192_block_attrib.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F192_block_attrib",
+        "attr": "name"
+      },
+      "value": "F192_block_attrib",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F192_block_attrib.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "ATTRIB",
+        "name": "F192_block_attrib",
+        "container": "block",
+        "space": "ZEV_CONTAINER",
+        "attr": "placement",
+        "parent": "INSERT"
+      },
+      "value": [
+        [
+          "block",
+          "ZEV_CONTAINER"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "ATTRIB; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-7DD8B495-C3F8-48CD-A766-14F9D7D0DD9B.htm"
+      }
+    },
+    {
+      "id": "F192_block_attrib.text",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "ATTRIB",
+        "name": "F192_block_attrib",
+        "attr": "text"
+      },
+      "value": "ZEV block value",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "ATTRIB; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-7DD8B495-C3F8-48CD-A766-14F9D7D0DD9B.htm"
+      }
+    },
+    {
+      "id": "F193_block_ellipse.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F193_block_ellipse",
+        "attr": "name"
+      },
+      "value": "F193_block_ellipse",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F193_block_ellipse.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "ELLIPSE",
+        "name": "F193_block_ellipse",
+        "container": "block",
+        "space": "ZEV_CONTAINER",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "block",
+          "ZEV_CONTAINER"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "ELLIPSE; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-107CB04F-AD4D-4D2F-8EC9-AC90888063AB.htm"
+      }
+    },
+    {
+      "id": "F193_block_ellipse.ratio",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "ELLIPSE",
+        "name": "F193_block_ellipse",
+        "attr": "ratio"
+      },
+      "value": 0.6,
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "ELLIPSE; ratio",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-107CB04F-AD4D-4D2F-8EC9-AC90888063AB.htm"
+      }
+    },
+    {
+      "id": "F194_block_dimension.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F194_block_dimension",
+        "attr": "name"
+      },
+      "value": "F194_block_dimension",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F194_block_dimension.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "DIMENSION",
+        "name": "F194_block_dimension",
+        "container": "block",
+        "space": "ZEV_CONTAINER",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "block",
+          "ZEV_CONTAINER"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "DIMENSION; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-239A1BDD-7459-4BB9-8DD7-08EC79BF1EB0.htm"
+      }
+    },
+    {
+      "id": "F194_block_dimension.dimtype",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "DIMENSION",
+        "name": "F194_block_dimension",
+        "attr": "dimtype"
+      },
+      "value": 32,
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "DIMENSION; dimtype",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-239A1BDD-7459-4BB9-8DD7-08EC79BF1EB0.htm"
+      }
+    },
+    {
+      "id": "F195_block_region.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F195_block_region",
+        "attr": "name"
+      },
+      "value": "F195_block_region",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F195_block_region.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "REGION",
+        "name": "F195_block_region",
+        "container": "block",
+        "space": "ZEV_CONTAINER",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "block",
+          "ZEV_CONTAINER"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "REGION; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-644BF0F0-FD79-4C5E-AD5A-0053FCC5A5A4.htm"
+      }
+    },
+    {
+      "id": "F195_block_region.acis_bbox_size",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "REGION",
+        "name": "F195_block_region",
+        "attr": "acis_bbox_size"
+      },
+      "value": [
+        4,
+        3,
+        0
+      ],
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "REGION; acis_bbox_size",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-644BF0F0-FD79-4C5E-AD5A-0053FCC5A5A4.htm"
+      }
+    },
+    {
+      "id": "F196_block_leader.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F196_block_leader",
+        "attr": "name"
+      },
+      "value": "F196_block_leader",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F196_block_leader.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "LEADER",
+        "name": "F196_block_leader",
+        "container": "block",
+        "space": "ZEV_CONTAINER",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "block",
+          "ZEV_CONTAINER"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "LEADER; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-396B2369-F89F-47D7-8223-8B7FB794F9F3.htm"
+      }
+    },
+    {
+      "id": "F196_block_leader.vertices",
+      "selector": {
+        "kind": "container_entity",
+        "table": "LEADER",
+        "name": "F196_block_leader",
+        "container": "block",
+        "space": "ZEV_CONTAINER",
+        "attr": "vertices"
+      },
+      "value": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          5,
+          0
+        ],
+        [
+          9,
+          5,
+          0
+        ]
+      ],
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "LEADER; vertices",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-396B2369-F89F-47D7-8223-8B7FB794F9F3.htm"
+      }
+    },
+    {
+      "id": "F197_paper_insert.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F197_paper_insert",
+        "attr": "name"
+      },
+      "value": "F197_paper_insert",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F197_paper_insert.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "INSERT",
+        "name": "F197_paper_insert",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "INSERT; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-28FA4CFB-9D5E-4880-9F11-36C97578252F.htm"
+      }
+    },
+    {
+      "id": "F197_paper_insert.rotation",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "INSERT",
+        "name": "F197_paper_insert",
+        "attr": "rotation"
+      },
+      "value": 20.0,
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "INSERT; rotation",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-28FA4CFB-9D5E-4880-9F11-36C97578252F.htm"
+      }
+    },
+    {
+      "id": "F198_paper_seqend.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F198_paper_seqend",
+        "attr": "name"
+      },
+      "value": "F198_paper_seqend",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F198_paper_seqend.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "SEQEND",
+        "name": "F198_paper_seqend",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement",
+        "parent": "INSERT"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "SEQEND; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-FD4FAA74-1F6D-45F6-B132-BF0C4BE6CC3B.htm"
+      }
+    },
+    {
+      "id": "F199_paper_attrib.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F199_paper_attrib",
+        "attr": "name"
+      },
+      "value": "F199_paper_attrib",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F199_paper_attrib.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "ATTRIB",
+        "name": "F199_paper_attrib",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement",
+        "parent": "INSERT"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "ATTRIB; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-7DD8B495-C3F8-48CD-A766-14F9D7D0DD9B.htm"
+      }
+    },
+    {
+      "id": "F199_paper_attrib.text",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "ATTRIB",
+        "name": "F199_paper_attrib",
+        "attr": "text"
+      },
+      "value": "ZEV paper value",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "ATTRIB; text",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-7DD8B495-C3F8-48CD-A766-14F9D7D0DD9B.htm"
+      }
+    },
+    {
+      "id": "F200_paper_mtext.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F200_paper_mtext",
+        "attr": "name"
+      },
+      "value": "F200_paper_mtext",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F200_paper_mtext.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "MTEXT",
+        "name": "F200_paper_mtext",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F200_paper_mtext.char_height",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "MTEXT",
+        "name": "F200_paper_mtext",
+        "attr": "char_height"
+      },
+      "value": 3.25,
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "MTEXT; char_height",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-5E5DB93B-F8D3-4433-ADF7-E92E250D2BAB.htm"
+      }
+    },
+    {
+      "id": "F201_paper_lwpolyline.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F201_paper_lwpolyline",
+        "attr": "name"
+      },
+      "value": "F201_paper_lwpolyline",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F201_paper_lwpolyline.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "LWPOLYLINE",
+        "name": "F201_paper_lwpolyline",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "LWPOLYLINE; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-748FC305-F3F2-4F74-825A-61F04D757A50.htm"
+      }
+    },
+    {
+      "id": "F201_paper_lwpolyline.points",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "LWPOLYLINE",
+        "name": "F201_paper_lwpolyline",
+        "attr": "points"
+      },
+      "value": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0,
+          0.5
+        ],
+        [
+          6,
+          4,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "LWPOLYLINE; points",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-748FC305-F3F2-4F74-825A-61F04D757A50.htm"
+      }
+    },
+    {
+      "id": "F202_paper_line.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F202_paper_line",
+        "attr": "name"
+      },
+      "value": "F202_paper_line",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F202_paper_line.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "LINE",
+        "name": "F202_paper_line",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "LINE; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-FCEF5726-53AE-4C43-B4EA-C84EB8686A66.htm"
+      }
+    },
+    {
+      "id": "F202_paper_line.end",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "LINE",
+        "name": "F202_paper_line",
+        "attr": "end"
+      },
+      "value": [
+        12,
+        5,
+        0
+      ],
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "LINE; end",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-FCEF5726-53AE-4C43-B4EA-C84EB8686A66.htm"
+      }
+    },
+    {
+      "id": "F203_paper_attdef.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F203_paper_attdef",
+        "attr": "name"
+      },
+      "value": "F203_paper_attdef",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F203_paper_attdef.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "ATTDEF",
+        "name": "F203_paper_attdef",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "ATTDEF; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-F0EA099B-6F88-4BCC-BEC7-247BA64838A4.htm"
+      }
+    },
+    {
+      "id": "F203_paper_attdef.tag",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "ATTDEF",
+        "name": "F203_paper_attdef",
+        "attr": "tag"
+      },
+      "value": "ZEV_PAPER_TAG",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "ATTDEF; tag",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-F0EA099B-6F88-4BCC-BEC7-247BA64838A4.htm"
+      }
+    },
+    {
+      "id": "F204_paper_arc.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F204_paper_arc",
+        "attr": "name"
+      },
+      "value": "F204_paper_arc",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F204_paper_arc.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "ARC",
+        "name": "F204_paper_arc",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "ARC; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-0B14D8F1-0EBA-44BF-9108-57D8CE614BC8.htm"
+      }
+    },
+    {
+      "id": "F204_paper_arc.radius",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "ARC",
+        "name": "F204_paper_arc",
+        "attr": "radius"
+      },
+      "value": 6.5,
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "ARC; radius",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-0B14D8F1-0EBA-44BF-9108-57D8CE614BC8.htm"
+      }
+    },
+    {
+      "id": "F205_paper_point.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F205_paper_point",
+        "attr": "name"
+      },
+      "value": "F205_paper_point",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F205_paper_point.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "POINT",
+        "name": "F205_paper_point",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "POINT; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-9C6AD32D-769D-4213-85A4-CA9CCB5C5317.htm"
+      }
+    },
+    {
+      "id": "F205_paper_point.location",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "POINT",
+        "name": "F205_paper_point",
+        "attr": "location"
+      },
+      "value": [
+        3,
+        4,
+        0
+      ],
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "POINT; location",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-9C6AD32D-769D-4213-85A4-CA9CCB5C5317.htm"
+      }
+    },
+    {
+      "id": "F206_paper_hatch.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F206_paper_hatch",
+        "attr": "name"
+      },
+      "value": "F206_paper_hatch",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F206_paper_hatch.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "HATCH",
+        "name": "F206_paper_hatch",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HATCH; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-C6C71CED-CE0F-4184-82A5-07AD6241F15B.htm"
+      }
+    },
+    {
+      "id": "F206_paper_hatch.pattern_angle",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "HATCH",
+        "name": "F206_paper_hatch",
+        "attr": "pattern_angle"
+      },
+      "value": 75.0,
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HATCH; pattern_angle",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-C6C71CED-CE0F-4184-82A5-07AD6241F15B.htm"
+      }
+    },
+    {
+      "id": "F207_paper_circle.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F207_paper_circle",
+        "attr": "name"
+      },
+      "value": "F207_paper_circle",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F207_paper_circle.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "CIRCLE",
+        "name": "F207_paper_circle",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "CIRCLE; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-8663262B-222C-414D-B133-4A8506A27C18.htm"
+      }
+    },
+    {
+      "id": "F207_paper_circle.radius",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "CIRCLE",
+        "name": "F207_paper_circle",
+        "attr": "radius"
+      },
+      "value": 7.0,
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "CIRCLE; radius",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-8663262B-222C-414D-B133-4A8506A27C18.htm"
+      }
+    },
+    {
+      "id": "F208_paper_ellipse.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F208_paper_ellipse",
+        "attr": "name"
+      },
+      "value": "F208_paper_ellipse",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F208_paper_ellipse.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "ELLIPSE",
+        "name": "F208_paper_ellipse",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "ELLIPSE; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-107CB04F-AD4D-4D2F-8EC9-AC90888063AB.htm"
+      }
+    },
+    {
+      "id": "F208_paper_ellipse.ratio",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "ELLIPSE",
+        "name": "F208_paper_ellipse",
+        "attr": "ratio"
+      },
+      "value": 0.4,
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "ELLIPSE; ratio",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-107CB04F-AD4D-4D2F-8EC9-AC90888063AB.htm"
+      }
+    },
+    {
+      "id": "F209_paper_spline.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F209_paper_spline",
+        "attr": "name"
+      },
+      "value": "F209_paper_spline",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F209_paper_spline.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "SPLINE",
+        "name": "F209_paper_spline",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "SPLINE; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-E1F884F8-AA90-4864-A215-3182D47A9C74.htm"
+      }
+    },
+    {
+      "id": "F209_paper_spline.fit_points",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "SPLINE",
+        "name": "F209_paper_spline",
+        "attr": "fit_points"
+      },
+      "value": [
+        [
+          20,
+          1,
+          0
+        ],
+        [
+          23,
+          7,
+          0
+        ],
+        [
+          27,
+          2,
+          0
+        ],
+        [
+          30,
+          6,
+          0
+        ]
+      ],
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "SPLINE; fit_points",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-E1F884F8-AA90-4864-A215-3182D47A9C74.htm"
+      }
+    },
+    {
+      "id": "F210_paper_dimension.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F210_paper_dimension",
+        "attr": "name"
+      },
+      "value": "F210_paper_dimension",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F210_paper_dimension.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "DIMENSION",
+        "name": "F210_paper_dimension",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "DIMENSION; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-239A1BDD-7459-4BB9-8DD7-08EC79BF1EB0.htm"
+      }
+    },
+    {
+      "id": "F210_paper_dimension.dimtype",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "DIMENSION",
+        "name": "F210_paper_dimension",
+        "attr": "dimtype"
+      },
+      "value": 32,
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "DIMENSION; dimtype",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-239A1BDD-7459-4BB9-8DD7-08EC79BF1EB0.htm"
+      }
+    },
+    {
+      "id": "F211_paper_polyline.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F211_paper_polyline",
+        "attr": "name"
+      },
+      "value": "F211_paper_polyline",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F211_paper_polyline.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "POLYLINE",
+        "name": "F211_paper_polyline",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "POLYLINE; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-ABF6B778-BE20-4B49-9B58-A94E64CEFFF3.htm"
+      }
+    },
+    {
+      "id": "F211_paper_polyline.vertices",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "POLYLINE",
+        "name": "F211_paper_polyline",
+        "attr": "vertices"
+      },
+      "value": [
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          14,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "POLYLINE; vertices",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-ABF6B778-BE20-4B49-9B58-A94E64CEFFF3.htm"
+      }
+    },
+    {
+      "id": "F212_paper_vertex.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F212_paper_vertex",
+        "attr": "name"
+      },
+      "value": "F212_paper_vertex",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F212_paper_vertex.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "VERTEX",
+        "name": "F212_paper_vertex",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement",
+        "parent": "POLYLINE"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ],
+        [
+          "paper",
+          "ZEV_SHEET"
+        ],
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "VERTEX; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-0741E831-599E-4CBF-91E1-8ADBCFD6556D.htm"
+      }
+    },
+    {
+      "id": "F213_paper_solid.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F213_paper_solid",
+        "attr": "name"
+      },
+      "value": "F213_paper_solid",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F213_paper_solid.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "SOLID",
+        "name": "F213_paper_solid",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "SOLID; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-E0C5F04E-D0C5-48F5-AC09-32733E8848F2.htm"
+      }
+    },
+    {
+      "id": "F213_paper_solid.vtx2",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "SOLID",
+        "name": "F213_paper_solid",
+        "attr": "vtx2"
+      },
+      "value": [
+        40,
+        4,
+        0
+      ],
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "SOLID; vtx2",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-E0C5F04E-D0C5-48F5-AC09-32733E8848F2.htm"
+      }
+    },
+    {
+      "id": "F214_paper_region.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F214_paper_region",
+        "attr": "name"
+      },
+      "value": "F214_paper_region",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F214_paper_region.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "REGION",
+        "name": "F214_paper_region",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "REGION; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-644BF0F0-FD79-4C5E-AD5A-0053FCC5A5A4.htm"
+      }
+    },
+    {
+      "id": "F214_paper_region.acis_bbox_size",
+      "selector": {
+        "kind": "feature_attr",
+        "table": "REGION",
+        "name": "F214_paper_region",
+        "attr": "acis_bbox_size"
+      },
+      "value": [
+        5,
+        2,
+        0
+      ],
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "REGION; acis_bbox_size",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-644BF0F0-FD79-4C5E-AD5A-0053FCC5A5A4.htm"
+      }
+    },
+    {
+      "id": "F215_paper_leader.layer",
+      "selector": {
+        "kind": "table",
+        "table": "layers",
+        "name": "F215_paper_leader",
+        "attr": "name"
+      },
+      "value": "F215_paper_leader",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "layers; layer",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-D94802B0-8BE8-4AC9-8054-17197688AFDB.htm"
+      }
+    },
+    {
+      "id": "F215_paper_leader.placement",
+      "selector": {
+        "kind": "container_entity",
+        "table": "LEADER",
+        "name": "F215_paper_leader",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "placement"
+      },
+      "value": [
+        [
+          "paper",
+          "ZEV_SHEET"
+        ]
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "LEADER; placement",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-396B2369-F89F-47D7-8223-8B7FB794F9F3.htm"
+      }
+    },
+    {
+      "id": "F215_paper_leader.vertices",
+      "selector": {
+        "kind": "container_entity",
+        "table": "LEADER",
+        "name": "F215_paper_leader",
+        "container": "paper",
+        "space": "ZEV_SHEET",
+        "attr": "vertices"
+      },
+      "value": [
+        [
+          50,
+          0,
+          0
+        ],
+        [
+          54,
+          4,
+          0
+        ],
+        [
+          58,
+          4,
+          0
+        ]
+      ],
+      "tolerance": 1e-08,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "LEADER; vertices",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented fixture value.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-396B2369-F89F-47D7-8223-8B7FB794F9F3.htm"
+      }
+    }
+  ],
+  "feature_fields": {
+    "F190_block_hatch": [
+      "F190_block_hatch.layer",
+      "F190_block_hatch.placement",
+      "F190_block_hatch.pattern_angle"
+    ],
+    "F191_block_spline": [
+      "F191_block_spline.layer",
+      "F191_block_spline.placement",
+      "F191_block_spline.fit_points"
+    ],
+    "F192_block_attrib": [
+      "F192_block_attrib.layer",
+      "F192_block_attrib.placement",
+      "F192_block_attrib.text"
+    ],
+    "F193_block_ellipse": [
+      "F193_block_ellipse.layer",
+      "F193_block_ellipse.placement",
+      "F193_block_ellipse.ratio"
+    ],
+    "F194_block_dimension": [
+      "F194_block_dimension.layer",
+      "F194_block_dimension.placement",
+      "F194_block_dimension.dimtype"
+    ],
+    "F195_block_region": [
+      "F195_block_region.layer",
+      "F195_block_region.placement",
+      "F195_block_region.acis_bbox_size"
+    ],
+    "F196_block_leader": [
+      "F196_block_leader.layer",
+      "F196_block_leader.placement",
+      "F196_block_leader.vertices"
+    ],
+    "F197_paper_insert": [
+      "F197_paper_insert.layer",
+      "F197_paper_insert.placement",
+      "F197_paper_insert.rotation"
+    ],
+    "F198_paper_seqend": [
+      "F198_paper_seqend.layer",
+      "F198_paper_seqend.placement"
+    ],
+    "F199_paper_attrib": [
+      "F199_paper_attrib.layer",
+      "F199_paper_attrib.placement",
+      "F199_paper_attrib.text"
+    ],
+    "F200_paper_mtext": [
+      "F200_paper_mtext.layer",
+      "F200_paper_mtext.placement",
+      "F200_paper_mtext.char_height"
+    ],
+    "F201_paper_lwpolyline": [
+      "F201_paper_lwpolyline.layer",
+      "F201_paper_lwpolyline.placement",
+      "F201_paper_lwpolyline.points"
+    ],
+    "F202_paper_line": [
+      "F202_paper_line.layer",
+      "F202_paper_line.placement",
+      "F202_paper_line.end"
+    ],
+    "F203_paper_attdef": [
+      "F203_paper_attdef.layer",
+      "F203_paper_attdef.placement",
+      "F203_paper_attdef.tag"
+    ],
+    "F204_paper_arc": [
+      "F204_paper_arc.layer",
+      "F204_paper_arc.placement",
+      "F204_paper_arc.radius"
+    ],
+    "F205_paper_point": [
+      "F205_paper_point.layer",
+      "F205_paper_point.placement",
+      "F205_paper_point.location"
+    ],
+    "F206_paper_hatch": [
+      "F206_paper_hatch.layer",
+      "F206_paper_hatch.placement",
+      "F206_paper_hatch.pattern_angle"
+    ],
+    "F207_paper_circle": [
+      "F207_paper_circle.layer",
+      "F207_paper_circle.placement",
+      "F207_paper_circle.radius"
+    ],
+    "F208_paper_ellipse": [
+      "F208_paper_ellipse.layer",
+      "F208_paper_ellipse.placement",
+      "F208_paper_ellipse.ratio"
+    ],
+    "F209_paper_spline": [
+      "F209_paper_spline.layer",
+      "F209_paper_spline.placement",
+      "F209_paper_spline.fit_points"
+    ],
+    "F210_paper_dimension": [
+      "F210_paper_dimension.layer",
+      "F210_paper_dimension.placement",
+      "F210_paper_dimension.dimtype"
+    ],
+    "F211_paper_polyline": [
+      "F211_paper_polyline.layer",
+      "F211_paper_polyline.placement",
+      "F211_paper_polyline.vertices"
+    ],
+    "F212_paper_vertex": [
+      "F212_paper_vertex.layer",
+      "F212_paper_vertex.placement"
+    ],
+    "F213_paper_solid": [
+      "F213_paper_solid.layer",
+      "F213_paper_solid.placement",
+      "F213_paper_solid.vtx2"
+    ],
+    "F214_paper_region": [
+      "F214_paper_region.layer",
+      "F214_paper_region.placement",
+      "F214_paper_region.acis_bbox_size"
+    ],
+    "F215_paper_leader": [
+      "F215_paper_leader.layer",
+      "F215_paper_leader.placement",
+      "F215_paper_leader.vertices"
+    ]
+  }
+}

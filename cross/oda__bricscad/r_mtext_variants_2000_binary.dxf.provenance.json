@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_r_mtext_variants",
+  "representation_id": "reference_1",
+  "program": "bricscad",
+  "build": "26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+  "format": "DXF",
+  "version": "2000",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "b73327cd0bc920f6755d7a609e5fe816e5c251586c424e422b5100950e8ba46e"
+  },
+  "content_digest": "f10bff305100865d7c56604ad5c2ca05f22924a7d86624d09e22647b9cdbd010",
+  "ezdxf_based": true
+}

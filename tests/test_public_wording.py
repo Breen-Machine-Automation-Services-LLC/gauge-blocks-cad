@@ -699,9 +699,9 @@ def test_req9_check_passes_when_no_row_is_stored_twice(tmp_path):
 
 # Ruling 10: evidence scripts keep writing the evidence file they are run to produce.
 EVIDENCE_WRITERS = [
-    ('checker/test_digest.py', 'results/digest_evidence.json'),
-    ('checker/test_oda_digest.py', 'results/oda_digest_evidence.json'),
-    ('checker/test_oda_2000_digest.py', 'results/oda_2000_digest_evidence.json'),
+    ('checker/probe_digest.py', 'results/digest_evidence.json'),
+    ('checker/probe_oda_digest.py', 'results/oda_digest_evidence.json'),
+    ('checker/probe_oda_2000_digest.py', 'results/oda_2000_digest_evidence.json'),
     ('checker/test_privacy.py', 'results/privacy_evidence.json'),
     ('checker/test_volatile_new.py', '_digest_evidence.json'),
     ('checker/verify.py', 'results/verification.json'),

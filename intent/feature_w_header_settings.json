@@ -1,0 +1,1075 @@
+{
+  "intent_id": "feature_w_header_settings",
+  "representation_id": "reference_1",
+  "title": "Header and legacy setting preservation",
+  "description": "Invented header values; HANDLING is deferred.",
+  "features": [
+    "$STYLESHEET",
+    "$DIMFRAC",
+    "$SOLIDHIST",
+    "$DIMFXL",
+    "$DIMARCSYM",
+    "$DIMLTYPE",
+    "$DIMLTEX1",
+    "$DIMLTEX2",
+    "$DWFFRAME",
+    "$CAMERAHEIGHT",
+    "$DIMFXLON",
+    "$LATITUDE",
+    "$LONGITUDE",
+    "$TIMEZONE",
+    "$DIMTFILL",
+    "$DIMTFILLCLR",
+    "$NORTHDIRECTION",
+    "$SPLFRAME",
+    "$ATTDIA",
+    "$COORDS",
+    "$TITLE",
+    "$SUBJECT",
+    "$AUTHOR",
+    "$KEYWORDS",
+    "$COMMENTS",
+    "$REVISIONNUMBER",
+    "$DELOBJ",
+    "$DIMFIT",
+    "$DIMUNIT",
+    "$PICKSTYLE",
+    "$SAVEIMAGES",
+    "$VIEWCTR",
+    "$VIEWSIZE",
+    "$GRIDMODE",
+    "$SNAPSTYLE",
+    "$LINMAX",
+    "$LINMIN"
+  ],
+  "expected": [
+    {
+      "id": "$STYLESHEET.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$STYLESHEET"
+      },
+      "value": "ZEV_STYLE.ctb",
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$DIMFRAC.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$DIMFRAC"
+      },
+      "value": 1,
+      "tolerance": 0,
+      "versions": [
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$SOLIDHIST.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$SOLIDHIST"
+      },
+      "value": 1,
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$DIMFXL.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$DIMFXL"
+      },
+      "value": 2.75,
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$DIMARCSYM.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$DIMARCSYM"
+      },
+      "value": 1,
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$DIMLTYPE.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$DIMLTYPE"
+      },
+      "value": "ZEV_DIMLINE",
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$DIMLTEX1.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$DIMLTEX1"
+      },
+      "value": "ZEV_EXTONE",
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$DIMLTEX2.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$DIMLTEX2"
+      },
+      "value": "ZEV_EXTTWO",
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$DWFFRAME.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$DWFFRAME"
+      },
+      "value": 0,
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$CAMERAHEIGHT.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$CAMERAHEIGHT"
+      },
+      "value": 4.5,
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$DIMFXLON.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$DIMFXLON"
+      },
+      "value": 1,
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$LATITUDE.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$LATITUDE"
+      },
+      "value": 12.25,
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$LONGITUDE.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$LONGITUDE"
+      },
+      "value": 23.75,
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$TIMEZONE.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$TIMEZONE"
+      },
+      "value": 0,
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$DIMTFILL.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$DIMTFILL"
+      },
+      "value": 1,
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$DIMTFILLCLR.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$DIMTFILLCLR"
+      },
+      "value": 3,
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$NORTHDIRECTION.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$NORTHDIRECTION"
+      },
+      "value": 0.375,
+      "tolerance": 0,
+      "versions": [
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$SPLFRAME.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$SPLFRAME"
+      },
+      "value": 1,
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$ATTDIA.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$ATTDIA"
+      },
+      "value": 1,
+      "tolerance": 0,
+      "versions": [
+        "AC1009"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$COORDS.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$COORDS"
+      },
+      "value": 2,
+      "tolerance": 0,
+      "versions": [
+        "AC1009"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$TITLE.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$TITLE"
+      },
+      "value": "ZEV title",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$SUBJECT.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$SUBJECT"
+      },
+      "value": "ZEV subject",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$AUTHOR.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$AUTHOR"
+      },
+      "value": "ZEV author",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$KEYWORDS.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$KEYWORDS"
+      },
+      "value": "ZEV keywords",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$COMMENTS.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$COMMENTS"
+      },
+      "value": "ZEV comments",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$REVISIONNUMBER.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$REVISIONNUMBER"
+      },
+      "value": "ZEV_REV_7",
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$DELOBJ.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$DELOBJ"
+      },
+      "value": 0,
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$DIMFIT.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$DIMFIT"
+      },
+      "value": 2,
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$DIMUNIT.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$DIMUNIT"
+      },
+      "value": 4,
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$PICKSTYLE.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$PICKSTYLE"
+      },
+      "value": 3,
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$SAVEIMAGES.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$SAVEIMAGES"
+      },
+      "value": 1,
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$VIEWCTR.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$VIEWCTR"
+      },
+      "value": [
+        2.0,
+        3.0,
+        0.0
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-ED26E626-BC45-4256-9914-87E5FFE934B8.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$VIEWSIZE.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$VIEWSIZE"
+      },
+      "value": 12.5,
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-ED26E626-BC45-4256-9914-87E5FFE934B8.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$GRIDMODE.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$GRIDMODE"
+      },
+      "value": 1,
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-ED26E626-BC45-4256-9914-87E5FFE934B8.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$SNAPSTYLE.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$SNAPSTYLE"
+      },
+      "value": 1,
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-ED26E626-BC45-4256-9914-87E5FFE934B8.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$LINMAX.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$LINMAX"
+      },
+      "value": [
+        12.0,
+        8.0,
+        0.0
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. $LINMAX is not the documented $LIMMAX; the serialized spelling is tested. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    },
+    {
+      "id": "$LINMIN.value",
+      "selector": {
+        "kind": "header_value",
+        "name": "$LINMIN"
+      },
+      "value": [
+        1.5,
+        2.5,
+        0.0
+      ],
+      "tolerance": 0,
+      "versions": [
+        "AC1009",
+        "AC1015",
+        "AC1018",
+        "AC1021",
+        "AC1024",
+        "AC1027",
+        "AC1032"
+      ],
+      "reference": {
+        "section": "HEADER; value",
+        "source": "Autodesk DXF Reference 2024",
+        "basis": "Invented value. Dataset version policy follows the ezdxf HEADER_VAR_MAP range for known variables and all seven versions for unknown variables. Group codes for unknown variables are a dataset choice by value type, except those listed on the legacy header page. $LINMIN is not the documented $LIMMIN; the serialized spelling is tested. Not listed on the HEADER page of the Reference; the HEADER page is cited for the section's name, group code and value structure.",
+        "basis_type": "synthetic",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-DXF/files/GUID-A85E8E67-27CD-4C59-BE61-4DC9FADBE74A.htm"
+      },
+      "relative_tolerance": 1e-09
+    }
+  ],
+  "feature_fields": {
+    "$STYLESHEET": [
+      "$STYLESHEET.value"
+    ],
+    "$DIMFRAC": [
+      "$DIMFRAC.value"
+    ],
+    "$SOLIDHIST": [
+      "$SOLIDHIST.value"
+    ],
+    "$DIMFXL": [
+      "$DIMFXL.value"
+    ],
+    "$DIMARCSYM": [
+      "$DIMARCSYM.value"
+    ],
+    "$DIMLTYPE": [
+      "$DIMLTYPE.value"
+    ],
+    "$DIMLTEX1": [
+      "$DIMLTEX1.value"
+    ],
+    "$DIMLTEX2": [
+      "$DIMLTEX2.value"
+    ],
+    "$DWFFRAME": [
+      "$DWFFRAME.value"
+    ],
+    "$CAMERAHEIGHT": [
+      "$CAMERAHEIGHT.value"
+    ],
+    "$DIMFXLON": [
+      "$DIMFXLON.value"
+    ],
+    "$LATITUDE": [
+      "$LATITUDE.value"
+    ],
+    "$LONGITUDE": [
+      "$LONGITUDE.value"
+    ],
+    "$TIMEZONE": [
+      "$TIMEZONE.value"
+    ],
+    "$DIMTFILL": [
+      "$DIMTFILL.value"
+    ],
+    "$DIMTFILLCLR": [
+      "$DIMTFILLCLR.value"
+    ],
+    "$NORTHDIRECTION": [
+      "$NORTHDIRECTION.value"
+    ],
+    "$SPLFRAME": [
+      "$SPLFRAME.value"
+    ],
+    "$ATTDIA": [
+      "$ATTDIA.value"
+    ],
+    "$COORDS": [
+      "$COORDS.value"
+    ],
+    "$TITLE": [
+      "$TITLE.value"
+    ],
+    "$SUBJECT": [
+      "$SUBJECT.value"
+    ],
+    "$AUTHOR": [
+      "$AUTHOR.value"
+    ],
+    "$KEYWORDS": [
+      "$KEYWORDS.value"
+    ],
+    "$COMMENTS": [
+      "$COMMENTS.value"
+    ],
+    "$REVISIONNUMBER": [
+      "$REVISIONNUMBER.value"
+    ],
+    "$DELOBJ": [
+      "$DELOBJ.value"
+    ],
+    "$DIMFIT": [
+      "$DIMFIT.value"
+    ],
+    "$DIMUNIT": [
+      "$DIMUNIT.value"
+    ],
+    "$PICKSTYLE": [
+      "$PICKSTYLE.value"
+    ],
+    "$SAVEIMAGES": [
+      "$SAVEIMAGES.value"
+    ],
+    "$VIEWCTR": [
+      "$VIEWCTR.value"
+    ],
+    "$VIEWSIZE": [
+      "$VIEWSIZE.value"
+    ],
+    "$GRIDMODE": [
+      "$GRIDMODE.value"
+    ],
+    "$SNAPSTYLE": [
+      "$SNAPSTYLE.value"
+    ],
+    "$LINMAX": [
+      "$LINMAX.value"
+    ],
+    "$LINMIN": [
+      "$LINMIN.value"
+    ]
+  }
+}

@@ -15,6 +15,7 @@ from ezdxf.lldxf.const import DXFError
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from checker.json_io import dumps as published_dumps
 from checker.core import digest
 from programs.converter_output import normalize
 
@@ -136,7 +137,7 @@ def restamp(root, ref, dry_run=False, readers=None, baseline=tagged):
             continue
         if stripped(before) != stripped(after):
             raise AssertionError('Changes outside authorized digest keys: ' + str(path))
-        text = json.dumps(after, indent=2) + '\n'
+        text = published_dumps(after, path=path, indent=2) + '\n'
         if stripped(json.loads(text)) != stripped(before):
             raise AssertionError('Serialized JSON changes other fields')
         writes.append((path, text))

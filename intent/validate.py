@@ -18,6 +18,9 @@ def main():
     assert len({x['id'] for x in data.get('expected',[])})==len(data.get('expected',[]));intents[data['intent_id']]=data
     authored=author_references(deepcopy(data))
     for field, owning in zip(data.get('expected',[]), authored.get('expected',[])):
+     selector=field['selector']
+     if selector['kind']=='container_entity' and selector['attr']=='placement':
+      assert all(pair==[selector['container'],selector['space']] for pair in field['value']), f"{data['intent_id']}:{field['id']}: placement disagrees with selector"
      assert field['reference']['url']==owning['reference']['url'], f"{data['intent_id']}:{field['id']}: citation does not match selector"
     if 'feature_fields' in data:
      assert set(data['feature_fields'])==set(data['features'])

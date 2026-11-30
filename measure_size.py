@@ -1,6 +1,7 @@
 from pathlib import Path
 import json
 from checker.attribution import display_program
+from checker.json_io import write_json
 R=Path(__file__).resolve().parent
 def main(destination=R):
  destination=Path(destination)
@@ -13,7 +14,7 @@ def main(destination=R):
  base=stats['native/ezdxf']['total_bytes'];total=sum(x['total_bytes'] for x in stats.values())
  # Four native writers and twelve ordered writer/resaver pairs.
  projection={str(n):round((4*base+12*stats['cross/ezdxf__oda']['total_bytes'])/6*n) for n in [19,40,80]}
- (destination/'results/size.json').write_text(json.dumps({'measured':stats,'total_bytes':total,'estimated_four_program_bytes_by_intent_count':projection,'assumptions':{'baseline_intents':6,'native_streams':4,'cross_streams':12,'native_baseline':'ezdxf','cross_baseline':'ezdxf__oda'}},indent=2)+'\n')
+ write_json(destination/'results/size.json', {'measured':stats,'total_bytes':total,'estimated_four_program_bytes_by_intent_count':projection,'assumptions':{'baseline_intents':6,'native_streams':4,'cross_streams':12,'native_baseline':'ezdxf','cross_baseline':'ezdxf__oda'}}, indent=2)
  text='''# Size and storage
 
 Measured by `measure_size.py`; bytes include drawings and identity sidecars, and exclude measurement tables, code, and intent definitions.
@@ -22,6 +23,12 @@ Measured by `measure_size.py`; bytes include drawings and identity sidecars, and
 | --- | ---: | ---: | ---: | ---: |
 '''
  for k,v in stats.items():text+=f"| {k} | {v['drawings']} | {v['drawing_bytes']:,} | {v['sidecar_bytes']:,} | {v['total_bytes']:,} |\n"
+ text+='\nNative ezdxf topics:\n\n| Topic | Files | Drawing bytes |\n| --- | ---: | ---: |\n'
+ topics={}
+ for sidecar in sorted((R/'native/ezdxf').glob('*.provenance.json')):
+  meta=json.loads(sidecar.read_text()); drawing=Path(str(sidecar).removesuffix('.provenance.json'))
+  count,size=topics.get(meta['intent_id'],(0,0));topics[meta['intent_id']]=(count+1,size+drawing.stat().st_size)
+ for topic,(count,size) in sorted(topics.items()):text+=f'| {topic} | {count} | {size:,} |\n'
  text+=f'\nMeasured total: **{total:,} bytes** ({total/1048576:.2f} MiB).\n\n'
  import collections
  agg=collections.defaultdict(lambda:[0,0])

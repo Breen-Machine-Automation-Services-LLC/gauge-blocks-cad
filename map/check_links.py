@@ -25,6 +25,8 @@ import tempfile
 import time
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from checker.json_io import dumps as published_dumps
 URL = re.compile(r'https?://[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+(?:/[^\s"\'<>()`\\\]]*)?')
 AUTODESK = 'https://help.autodesk.com/'
 # Links that are identifiers or placeholders rather than pages a reader follows.
@@ -166,8 +168,8 @@ def main(argv):
     report = dict(links=len(links), broken=0, reference_links=len(refs),
                   method='All embedded intent, input/output drawing and provenance record targets resolve inside '
                          'repository; every Autodesk reference link is a DXF item page in the pinned edition')
-    (ROOT/'map/link-checks.json').write_text(json.dumps(report, indent=2)+'\n')
-    (ROOT/'results/map_links.json').write_text(json.dumps(report, indent=2)+'\n')
+    (ROOT/'map/link-checks.json').write_text(published_dumps(report, path=ROOT/'map/link-checks.json', indent=2) + '\n')
+    (ROOT/'results/map_links.json').write_text(published_dumps(report, path=ROOT/'results/map_links.json', indent=2) + '\n')
     print(f'{len(links)} links resolve; {len(refs)} reference links use the pinned edition')
     if '--online' not in argv:
         return 0
@@ -175,7 +177,7 @@ def main(argv):
     failed = [r for r in rows if not r['ok']]
     out = ROOT/'logs/link-check-online.json'
     out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps(dict(checked=len(rows), failed=len(failed), skipped=skipped, rows=rows), indent=2)+'\n')
+    (out).write_text(published_dumps(dict(checked=len(rows), failed=len(failed), skipped=skipped, rows=rows), path=out, indent=2) + '\n')
     print(f'online: {len(rows)} pages opened, {len(failed)} failed, {len(skipped)} skipped (identifiers, placeholders); details in {out.relative_to(ROOT)}')
     return 1 if failed else 0
 

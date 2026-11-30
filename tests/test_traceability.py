@@ -278,8 +278,12 @@ def test_inventory_uses_five_status_values():
 
 def test_cited_inventory_items_are_never_future_or_omitted():
     cited = {f['reference']['url'].split('#')[0] for _, f in fields()}
+    # V3 gives shared header pages credit only for explicitly selected variables.
+    selected_headers = {f['selector']['name'] for _, f in fields()
+                        if f['selector']['kind'] in ('header', 'header_value')}
     bad = [(r['kind'], r['name'], r['dataset']['status']) for r in inventory()
            if r['reference_url'].split('#')[0] in cited
+           and (r['kind'] != 'header' or r['name'] in selected_headers)
            and r['dataset']['status'] in ('future', 'omitted')]
     assert not bad, bad
 
@@ -310,3 +314,17 @@ def test_hand_set_status_judgments_have_documented_reasons(monkeypatch):
         reason = builder.SPECIAL_NOTES.get(key)
         assert reason, key
         assert key[1] in readme and reason in readme, (key, reason)
+
+
+def test_shared_nonheader_citation_still_rejects_omitted_record(monkeypatch):
+    url = 'https://example.invalid/shared-entity'
+    sample_fields = [('synthetic', {'reference': {'url': url},
+                                   'selector': {'kind': 'feature_attr', 'table': 'LINE'}})]
+    records = [{'kind': 'entity', 'name': name, 'reference_url': url,
+                'dataset': {'status': status}}
+               for name, status in [('LINE', 'included'), ('POINT', 'omitted')]]
+    monkeypatch.setattr(__import__(__name__), 'fields', lambda: sample_fields)
+    monkeypatch.setattr(__import__(__name__), 'inventory', lambda: records)
+    # Sharing a non-header citation does not exempt an omitted inventory record.
+    with pytest.raises(AssertionError, match='POINT'):
+        test_cited_inventory_items_are_never_future_or_omitted()

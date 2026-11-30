@@ -122,7 +122,15 @@ def selector_items(selector, object_types, intent_id):
     kind = selector["kind"]
     attribute = selector.get("attr")
     result = []
-    if kind == "feature_attr":
+    if kind == "container_entity":
+        result.append(("entity", selector["table"]))
+        if "parent" in selector:
+            result.append(("entity", selector["parent"]))
+    elif kind == "mtext_content":
+        result.append(("entity", "MTEXT"))
+    elif kind == "header_value":
+        result.append(("header", selector["name"]))
+    elif kind == "feature_attr":
         entity = TYPE_ALIASES.get(selector["table"], selector["table"])
         result.append(("entity", entity))
         if attribute == "extension_record":
@@ -230,7 +238,7 @@ def build(repo):
         for field in intent.get("expected", []):
             cited = field['reference']['url'].split('#')[0]
             for record in catalog():
-                if record['reference_url'] == cited:
+                if record['reference_url'] == cited and record['kind'] != 'header':
                     key = record['kind'], record['name']
                     tests[key].append(dict(intent=intent_id, field=field['id'], citation=cited))
             for key in selector_items(field["selector"], object_types, intent_id):

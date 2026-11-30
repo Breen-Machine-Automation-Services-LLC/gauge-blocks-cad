@@ -1,7 +1,7 @@
 {
   "cross/autocad__cadcraft/k_tables_2000_ASCII.dxf": {
     "scored_with": {
-      "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
+      "checker": "daed99cf47b8f201ae87a53631d7e671f75a458d8e722ddeaf45262aa88e6da9",
       "ezdxf": "1.4.4",
       "versions": {
         "2000": "AC1015",
@@ -20,7 +20,7 @@
   },
   "cross/autocad__cadcraft/k_tables_2000_binary.dwg": {
     "scored_with": {
-      "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
+      "checker": "daed99cf47b8f201ae87a53631d7e671f75a458d8e722ddeaf45262aa88e6da9",
       "ezdxf": "1.4.4",
       "versions": {
         "2000": "AC1015",
@@ -39,7 +39,7 @@
   },
   "cross/autocad__cadcraft/k_tables_2000_binary.dxf": {
     "scored_with": {
-      "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
+      "checker": "daed99cf47b8f201ae87a53631d7e671f75a458d8e722ddeaf45262aa88e6da9",
       "ezdxf": "1.4.4",
       "versions": {
         "2000": "AC1015",

@@ -8,6 +8,7 @@ Writes results/privacy_evidence.json. Run from the repository root.
 from pathlib import Path
 import json, shutil, sys
 R = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(R))
+from checker.json_io import dumps as published_dumps
 from programs import privacy
 from programs.adapters import BricsCad, CadCraft, Oda, VERSIONS, workdir, identity_library
 
@@ -69,7 +70,7 @@ def main():
             summary[k] = {'written': sum(r['written'] for r in rows), 'with_hits': sum(bool(r['hits']) for r in rows),
                           'exposed_formats': sorted({f"{r['format']} {r['version']} {r['encoding']}" for r in rows if r['hits']})}
     evidence['summary'] = summary
-    (R / 'results/privacy_evidence.json').write_text(json.dumps(evidence, indent=1) + '\n')
+    (R / 'results/privacy_evidence.json').write_text(published_dumps(evidence, path=R / 'results/privacy_evidence.json', indent=1) + '\n')
     print(json.dumps(summary, indent=1))
     for k in ('bricscad_neutralized', 'oda_neutralized', 'cadcraft'):
         assert summary[k]['with_hits'] == 0, k

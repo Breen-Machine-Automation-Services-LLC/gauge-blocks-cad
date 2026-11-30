@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_o_containers",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DXF",
+  "version": "2004",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "a38c7771bef212ae0fc68f687c3ef63ec4b0cee4a1fd0c4e7b8d1a05b3b47d43"
+  },
+  "content_digest": "8fc9640e5243794d49326d7e610011dc738e4031d7e5d26822c5ccc43e76b375",
+  "ezdxf_based": true
+}

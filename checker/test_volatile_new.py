@@ -7,6 +7,7 @@ results/bricscad_digest_evidence.json and results/cadcraft_digest_evidence.json.
 from pathlib import Path
 import json, shutil, sys, time
 R = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(R))
+from checker.json_io import dumps as published_dumps
 import ezdxf
 from ezdxf.lldxf.tagwriter import TagCollector
 from checker.core import digest
@@ -66,7 +67,7 @@ def main():
     cc = [('DXF', v, 'ASCII') for v in VERS] + [('DWG', v, 'binary') for v in VERS]
     for name, writer, cases in [('bricscad', BricsCad(), bc), ('cadcraft', CadCraft(), cc)]:
         ev = evidence(writer, cases)
-        (R / f'results/{name}_digest_evidence.json').write_text(json.dumps(ev, indent=1) + '\n')
+        (R / f'results/{name}_digest_evidence.json').write_text(published_dumps(ev, path=R / f'results/{name}_digest_evidence.json', indent=1) + '\n')
         bad = [r for r in ev['cases'] if not r.get('digests_equal', True)]
         print(name, 'cases', len(ev['cases']), 'digest differences', len(bad), 'one-field sensitive', ev['one_field_changes_digest'])
         for r in bad[:6]:

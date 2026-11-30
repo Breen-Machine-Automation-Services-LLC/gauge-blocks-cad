@@ -3,6 +3,7 @@ from pathlib import Path
 import sys,json,csv,subprocess,tempfile
 ROOT=Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT))
+from checker.json_io import write_json as publish_json
 from programs.settings import SETTINGS
 from generators.background import build
 from checker.scoring import annotate, current, load_rows, native_input
@@ -10,7 +11,7 @@ from checker.core import encoding_intent, digest,compare
 from programs.adapters import Ezdxf,Oda,VERSIONS
 
 def write_json(p,v):
- p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(v,indent=2)+'\n')
+ publish_json(p, v, indent=2)
 def sidecar(p,doc,intent,adapter,version,encoding,input_digest):
  return {'intent_id':intent['intent_id'],'representation_id':intent['representation_id'],'program':adapter.name,'build':adapter.build,'format':p.suffix[1:].upper(),'version':version,'encoding':encoding,'made_by':{'script':'regenerate.py','input_digest':input_digest},'content_digest':digest(doc),'ezdxf_based':True}
 def publish(temp,dest,meta,force=False,doc=None):

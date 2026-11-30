@@ -124,3 +124,24 @@ entity envelope; and scale-list entries cite OBJECTS because the cataloged
 Reference contents provide no SCALE item page. Each missing-page fallback explains
 the limitation in its basis. These exceptions identify the storage or property the
 selector reads, rather than an unrelated entity page.
+
+Selector extensions include `container_entity`, `mtext_content`, and `header_value`.
+`container_entity` requires table, name, container (`block` or `paper`), space,
+and attr (`placement`, or `vertices` for LEADER). Attached ATTRIB, VERTEX and
+SEQEND selections require parent; other types forbid it. Placement collects real
+ownership pairs without expanding INSERTs, preserves multiplicity, and compares
+container names without case. LEADER vertices use absolute tolerance.
+
+`mtext_content` requires name and an attr from commands, text, column_type,
+column_count, column_width and column_gutter_width. Commands and text compare
+literally; widths use absolute tolerance. The 2024 MTEXT page documents no inline
+codes. Inline fields assert stored strings and command characters only.
+
+`header_value` requires the variable name with its leading `$` and a field-level
+`relative_tolerance` between 0 and 1. That property is forbidden for other kinds.
+Only serialized variables count. Integers compare exactly; other numbers and
+point components use relative and absolute tolerances. Strings compare exactly,
+except DIMLTYPE, DIMLTEX1 and DIMLTEX2 symbol values, which compare without case.
+Header variables cite HEADER or the legacy header page. An undocumented variable
+uses a synthetic basis and explicitly states that HEADER supplies the section's
+name, group code and value structure rather than documentation of that variable.

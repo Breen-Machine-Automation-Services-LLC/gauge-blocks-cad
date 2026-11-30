@@ -1,0 +1,16 @@
+{
+  "intent_id": "feature_o_containers",
+  "representation_id": "reference_1",
+  "program": "bricscad",
+  "build": "26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
+  "format": "DWG",
+  "version": "2010",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "38be5e98b43dccafbd7688c1bf17d636aad1e393201f4519da2583fa6ff1dde9"
+  },
+  "content_digest": "e1d1571a96d9ee05301bd0147237931fb126d6d84a6e3e536b1acf7d6903e20f",
+  "ezdxf_based": true,
+  "digest_reader": "oda 27.1.0.143450"
+}

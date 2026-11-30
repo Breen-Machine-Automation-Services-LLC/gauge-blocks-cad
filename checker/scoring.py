@@ -5,6 +5,7 @@ import json
 import ezdxf
 from checker.core import applicable_fields
 from programs.outcomes import is_hang
+from checker.json_io import write_json
 
 ENGINES = {'autocad': 'autocad', 'ezdxf': 'ezdxf', 'oda': 'oda-teigha', 'bricscad': 'oda-teigha', 'cadcraft': 'cadcraft'}
 
@@ -17,9 +18,20 @@ def scoring_intent(intent):
 def stamp(root, intent_id):
     from programs.adapters import VERSIONS
     intent = json.loads((root / 'intent' / (intent_id + '.json')).read_text())
-    return {'checker': hashlib.sha256(Path(__file__).with_name('core.py').read_bytes()).hexdigest(),
+    result = {'checker': hashlib.sha256(Path(__file__).with_name('core.py').read_bytes()).hexdigest(),
             'ezdxf': ezdxf.__version__, 'versions': dict(VERSIONS),
             'intent': hashlib.sha256(scoring_intent(intent)).hexdigest()}
+
+    from checker.selector_kinds import SELECTORS
+    if any(isinstance(f['selector'], dict) and f['selector'].get('kind') in SELECTORS for f in intent.get('expected', [])):
+        result['extensions'] = source_digest(root, 'checker/selector_kinds')
+    return result
+
+def source_digest(root, folder):
+    digest = hashlib.sha256()
+    for path in sorted((root / folder).rglob('*.py')):
+        digest.update(path.relative_to(root).as_posix().encode() + b'\0' + path.read_bytes() + b'\0')
+    return digest.hexdigest()
 
 def annotate(rows, root, intent_id, writer, reader):
     score = stamp(root, intent_id)
@@ -64,7 +76,13 @@ def native_input(root, intent_id, program='ezdxf', script=None, lsp=None, versio
     else:
         sources = b''.join(p.read_bytes() for p in sorted((root / 'generators').glob('*.py'))
                            if not p.name.startswith(('run_', 'authoring_', 'restamp_')) and p.name not in ORCHESTRATION_MODULES)
-    cases = [(v, e) for v in (VERSIONS if versions is None else versions)
+    if program == 'ezdxf':
+        from generators.ezdxf_topics import TOPICS
+        if intent_id in {'feature_' + topic for topic in TOPICS}:
+            for path in sorted((root / 'generators/ezdxf_topics').rglob('*.py')):
+                sources += path.relative_to(root).as_posix().encode() + b'\0' + path.read_bytes() + b'\0'
+    selected_versions = VERSIONS if versions is None else versions
+    cases = [(v, e) for v in selected_versions
              if not (v == 'R12' and intent_id == 'background_plots')
              for e in (['ASCII'] if v == 'R12' else ['ASCII', 'binary'])]
     return hashlib.sha256(intent + sources).hexdigest(), cases
@@ -108,7 +126,7 @@ def record_score(rows, root, intent_id, path, rel, reader=None, converter=None, 
         saved[rel] = dict(scored_with=stamp(root, intent_id), reader=reader,
                           converter=converter, read_input_digest=identity)
     records.parent.mkdir(parents=True, exist_ok=True)
-    records.write_text(json.dumps(saved, indent=2) + '\n')
+    write_json(records, saved, indent=2)
 
 
 def native_plan(jobs, root, force, build, result, current_fn):

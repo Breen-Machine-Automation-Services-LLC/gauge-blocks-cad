@@ -71,8 +71,9 @@ adding that support. See the [intent schema](intent/SCHEMA.md).
 
 ## Add a drawing for an existing feature
 
-Add a generator under `generators/` and independently authored expected fields to
-the intent. Give each field a DXF Reference section, selector (how to find the
+Add new ezdxf topic generators under `generators/ezdxf_topics/` and independently
+authored expected fields to the intent. This isolates their input digests from
+existing topics. Give each field a DXF Reference section, selector (how to find the
 value), tolerance, and applicable versions. Set `reference.basis_type` to
 `synthetic`, `normative`, `application_semantics`, or `compatibility_policy`, and
 set `reference.url` to the exact owning item URL in the [standard inventory](standard/README.md).
@@ -216,7 +217,8 @@ Current drawings are read again when their scores are stale, without resaving.
 Native AutoCAD LT and BricsCAD authoring share `generators/autolisp/`: load
 `common.lsp`, the program file (`autocad.lsp` or `bricscad.lsp`), then the topic.
 Set `*program*` before loading. Use `regenerate.py --with-bricscad` to produce
-native BricsCAD drawings for every topic, one session per topic. Native results
-for every topic are in `results/native_bricscad_checks.json` and
+native BricsCAD drawings for supported topics, one session per topic. The wave 1a
+container, MTEXT variant, and header settings topics currently have ezdxf natives
+only. Native results for supported topics are in `results/native_bricscad_checks.json` and
 `results/native_bricscad_observations.json`. Run
 `generators/autolisp/check_lsp.py` with the topic and intent ID for static validation.

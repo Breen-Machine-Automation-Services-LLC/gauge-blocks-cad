@@ -32,7 +32,7 @@ Then run `python map/browser_test.py` in that Python environment. Ports can be c
 
 `python map/test_coverage.py` builds a synthetic repository with complete, missing-pair, capability-gap, cross-folder DWG source, undeclared-pair, and no-source cells. Browser checks include named missing pairs and the descriptive provenance link. The Coverage screenshot shows the collapsed topics and no-source legend.
 
-Run every `checker/test_*.py` script with the configured Python. When CAD saves are prohibited, run `test_privacy.py --existing-evidence` and `test_volatile_new.py --existing-evidence`; these validate stored integration evidence, and the privacy mode also scans every current drawing. They do not claim fresh program saves. The other digest tests run ezdxf or ODA.
+Run the `checker/test_*.py` checks and `checker/probe_*digest.py` probes with the configured Python. When CAD saves are prohibited, run `test_privacy.py --existing-evidence` and `test_volatile_new.py --existing-evidence`; these validate stored integration evidence, and the privacy mode also scans every current drawing. They do not claim fresh program saves. The digest probes run ezdxf or ODA.
 
 Round trips use source baselines matched by provenance digest and reading path.
 A kept field stays kept. A non-kept field with an existing non-kept source is

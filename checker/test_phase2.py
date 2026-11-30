@@ -13,7 +13,7 @@ for status in ['wanted','planned','blocked']:
  v.validate(dict(intent_id='test_request',title='Test request',description='Invented request',status=status))
 assert not v.is_valid(dict(intent_id='bad',title='Bad',description='Bad',status='unknown'))
 checks=json.loads((R/'results/features_checks.json').read_text());audits=json.loads((R/'results/features_audits.json').read_text())
-assert len(audits)==12*13,len(audits)
+assert len(audits)==15*13,len(audits)
 assert all(r['status']=='same' for r in checks if not r['field'].endswith('.alignment_rotation_error'))
 rotation_changes=[r for r in checks if r['status']=='differs']
 assert not rotation_changes

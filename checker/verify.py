@@ -2,6 +2,7 @@
 import sys,json,subprocess
 from pathlib import Path
 R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from checker.json_io import dumps as published_dumps
 import ezdxf
 from checker.core import compare,digest
 from intent.validate import main as validate
@@ -54,5 +55,5 @@ if __name__ == '__main__':
  before={str(p):[p.stat().st_mtime_ns,p.read_bytes()] for p in paths}
  subprocess.run([SETTINGS['python'],'-I',str(R/'regenerate.py')],check=True,cwd=R)
  assert all([Path(p).stat().st_mtime_ns,Path(p).read_bytes()]==v for p,v in before.items()),'Regeneration rewrote stable files'
- (R/'results/verification.json').write_text(json.dumps({'drawings':count,'drawings_by_writer':counts,'audits':'pass','expected_fields':'ezdxf: same; other writers: recorded results','sidecar_digests':'pass','unchanged_regeneration':'bytes and mtimes preserved'},indent=2)+'\n')
+ (R/'results/verification.json').write_text(published_dumps({'drawings':count,'drawings_by_writer':counts,'audits':'pass','expected_fields':'ezdxf: same; other writers: recorded results','sidecar_digests':'pass','unchanged_regeneration':'bytes and mtimes preserved'}, path=R/'results/verification.json', indent=2) + '\n')
  print(f'{count} drawings verified; regeneration preserved every drawing and sidecar byte and mtime.')
