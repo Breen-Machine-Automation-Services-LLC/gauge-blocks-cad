@@ -8,14 +8,14 @@
   "encoding": "binary",
   "made_by": {
     "script": "generators/run_libredwg.py",
-    "input_digest": "a54bb982c97767b5a3c85064e9d36d022c6508714cbcfd1b026a0186ffdac598",
+    "input_digest": "fb2face754529f667e8552d38783e590ad2255975618b4eb486589ccfb7e6d82",
     "route": "dwgwrite -I JSON --as r2000",
     "recipe": "generators/libredwg/blocks.py",
     "recipe_digest": "5749f384bf321494983c9eac0dfcc5a4e26d8079ec71f0453eb0ca8d0926a810"
   },
-  "content_digest": "6b970357a89da2a2a23e3da5e1ce8d0c29dd73f8c7483a568e8753069602d954",
+  "content_digest": "d77b4760299cd3c85999ed099e7b32f49a772b73e27c2d555f71b07744042f6e",
   "ezdxf_based": false,
-  "digest_reader": "libredwg 0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb) (self-read)",
+  "digest_reader": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
   "independent_readers_refused": [
     {
       "reader": "oda 27.1.0.143450",
@@ -25,5 +25,7 @@
       "reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
       "message": "BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error "
     }
-  ]
+  ],
+  "independent_readers_not_tried": [],
+  "scored_through": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))"
 }

@@ -11,6 +11,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from checker.scoring import current, stamp
 from checker.refused_outputs import refused_outputs
+from checker.digest_kind import digest_kind
 from checker.derived import DERIVED, rebuild
 from programs.privacy import scan_local_paths
 
@@ -96,7 +97,7 @@ def check_native_sidecars(program, no_cad=False):
                 from checker.refused_outputs import refused_outputs
                 rows = json.loads((R / 'results/native_libredwg_checks.json').read_text())
                 assert drawing.relative_to(R).as_posix() not in refused_outputs(R, rows), 'unmatched independent reader refusal'
-                if 'sha256' in meta.get('digest_reader', ''):
+                if digest_kind(meta, drawing.with_suffix(drawing.suffix + '.provenance.json')) == 'raw bytes':
                     import hashlib
                     assert hashlib.sha256(drawing.read_bytes()).hexdigest() == meta['content_digest'], 'native byte digest mismatch'
                     continue

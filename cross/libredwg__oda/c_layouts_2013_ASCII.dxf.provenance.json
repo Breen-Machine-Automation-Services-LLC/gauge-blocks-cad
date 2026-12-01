@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_c_layouts",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DXF",
+  "version": "2013",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "4c2dad48c64d06d5d165e1bfb67ae13c41ad36d9fcb702f4981eb9c844c5d759"
+  },
+  "content_digest": "612b581272744c3ad46b8728ffb450791e8a50977edb6fb77ee92c5e84534a84",
+  "ezdxf_based": false
+}

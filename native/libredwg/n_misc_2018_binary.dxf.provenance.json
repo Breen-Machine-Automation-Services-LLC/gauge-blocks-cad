@@ -8,7 +8,7 @@
   "encoding": "binary",
   "made_by": {
     "script": "generators/run_libredwg.py",
-    "input_digest": "a509661153f56d331e2091253411cef82e9d5ef74f65e414a6be58b80f2b5174",
+    "input_digest": "05d2101de57360c36099d30274b7d0cbe9ab76c9ce3167ef115048ea2575fb08",
     "route": "dwgwrite -I JSON --as r2018 > dwg2dxf -b --as r2018",
     "recipe": "generators/libredwg/n_misc.py",
     "recipe_digest": "f603e3f16f2de47bb9345eafc04534a1a704ea5b9c41aeb3420334e980df0857"

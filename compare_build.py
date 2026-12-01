@@ -68,7 +68,7 @@ def main():
     commit = subprocess.run(['git', '-C', str(binary.parent), 'log', '-1', '--format=%h'], capture_output=True, text=True)
     commit = commit.stdout.strip() if commit.returncode == 0 else None
     baseline = adapters.CadCraft.build
-    provenance = {'binary': str(binary), 'binary_sha256': hashlib.sha256(binary.read_bytes()).hexdigest(),
+    provenance = {'binary': binary.name, 'binary_sha256': hashlib.sha256(binary.read_bytes()).hexdigest(),
                   'commit': commit, 'published_build': baseline,
                   'different_baseline_commit': bool(commit and not baseline.startswith(commit))}
     try:

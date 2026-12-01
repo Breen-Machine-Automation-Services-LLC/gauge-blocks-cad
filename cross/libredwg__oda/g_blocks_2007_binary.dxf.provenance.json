@@ -1,0 +1,15 @@
+{
+  "intent_id": "feature_g_blocks",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DXF",
+  "version": "2007",
+  "encoding": "binary",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "720c0a020ffa17e75230baf50b96675560c35af8d734d0c51f61562986ed074e"
+  },
+  "content_digest": "910b1cd0f460cad4a95405285d37c2c166029d3b7f9959cd926ee84f98a42184",
+  "ezdxf_based": false
+}

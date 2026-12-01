@@ -8,7 +8,7 @@
   "encoding": "binary",
   "made_by": {
     "script": "generators/run_libredwg.py",
-    "input_digest": "192fa0f55aceeceada5bc2f3765dc84541de2194384b3b14631b8edf82a8d4bf",
+    "input_digest": "bfa771148b125c4d47df5f019305fbcc4f898af2bafeaa615c04ed57a4ce5371",
     "route": "dwgwrite -I JSON --as r2018",
     "recipe": "generators/libredwg/b_geometry.py",
     "recipe_digest": "d8578d5813ba9c56428e97887680b970d5307ee28c6e56ce1c3fe2f80764de5f"
@@ -24,6 +24,11 @@
     {
       "reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
       "message": "BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error "
+    },
+    {
+      "reader": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
+      "message": "AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid."
     }
-  ]
+  ],
+  "independent_readers_not_tried": []
 }

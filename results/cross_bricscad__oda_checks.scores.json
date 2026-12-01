@@ -1,7 +1,7 @@
 {
   "cross/bricscad__oda/k_regions_solids_R12_ASCII.dxf": {
     "scored_with": {
-      "checker": "daed99cf47b8f201ae87a53631d7e671f75a458d8e722ddeaf45262aa88e6da9",
+      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
       "ezdxf": "1.4.4",
       "versions": {
         "2000": "AC1015",
@@ -20,7 +20,7 @@
   },
   "cross/bricscad__oda/k_regions_solids_R12_binary.dxf": {
     "scored_with": {
-      "checker": "daed99cf47b8f201ae87a53631d7e671f75a458d8e722ddeaf45262aa88e6da9",
+      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
       "ezdxf": "1.4.4",
       "versions": {
         "2000": "AC1015",
@@ -39,7 +39,7 @@
   },
   "cross/bricscad__oda/k_tables_2000_ASCII.dxf": {
     "scored_with": {
-      "checker": "daed99cf47b8f201ae87a53631d7e671f75a458d8e722ddeaf45262aa88e6da9",
+      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
       "ezdxf": "1.4.4",
       "versions": {
         "2000": "AC1015",
@@ -58,7 +58,7 @@
   },
   "cross/bricscad__oda/k_tables_2000_binary.dwg": {
     "scored_with": {
-      "checker": "daed99cf47b8f201ae87a53631d7e671f75a458d8e722ddeaf45262aa88e6da9",
+      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
       "ezdxf": "1.4.4",
       "versions": {
         "2000": "AC1015",
@@ -77,7 +77,7 @@
   },
   "cross/bricscad__oda/k_tables_2000_binary.dxf": {
     "scored_with": {
-      "checker": "daed99cf47b8f201ae87a53631d7e671f75a458d8e722ddeaf45262aa88e6da9",
+      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
       "ezdxf": "1.4.4",
       "versions": {
         "2000": "AC1015",
@@ -96,7 +96,7 @@
   },
   "cross/bricscad__oda/k_tables_R12_ASCII.dxf": {
     "scored_with": {
-      "checker": "daed99cf47b8f201ae87a53631d7e671f75a458d8e722ddeaf45262aa88e6da9",
+      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
       "ezdxf": "1.4.4",
       "versions": {
         "2000": "AC1015",
@@ -115,7 +115,7 @@
   },
   "cross/bricscad__oda/k_tables_R12_binary.dxf": {
     "scored_with": {
-      "checker": "daed99cf47b8f201ae87a53631d7e671f75a458d8e722ddeaf45262aa88e6da9",
+      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
       "ezdxf": "1.4.4",
       "versions": {
         "2000": "AC1015",

@@ -352,15 +352,21 @@ def test_W1_W3_header_literal_table_and_default_independence():
         assert documented in basis and name in basis
 
 
+def merge_changed_paths():
+    return set(subprocess.run(['git', 'diff', '--name-only', '1fd0cfe5', '4bafb92f'],
+        cwd=ROOT, check=True, capture_output=True, text=True).stdout.splitlines())
+
+
 def test_section8_existing_sources_and_drawings_are_byte_identical():
     output = subprocess.run(['git','ls-tree','-r','1fd0cfe5',
         'intent','native','cross','generators','programs/adapters.py'], cwd=ROOT,
         check=True, capture_output=True, text=True).stdout
     protected_generators = {'features.py','masters_abcd.py','masters_ghijn.py','master_l.py','background.py'}
+    excluded = merge_changed_paths()
     for line in output.splitlines():
         metadata, name = line.split('\t',1)
         path = Path(name)
-        if (path.parts[0] in {'native','cross'} or
+        if name not in excluded and (path.parts[0] in {'native','cross'} or
             path.parts[0]=='intent' and path.suffix=='.json' and not name.endswith('.schema.json') or
             path.parts[0]=='generators' and (path.name in protected_generators or 'autolisp' in path.parts or 'cadcraft' in path.parts) or
             name=='programs/adapters.py'):
@@ -374,7 +380,26 @@ def test_G1_no_new_top_level_generator_sources():
     names = subprocess.run(['git','ls-tree','-r','--name-only','1fd0cfe5','generators'],
         cwd=ROOT,check=True,capture_output=True,text=True).stdout.splitlines()
     before = {Path(name).name for name in names if len(Path(name).parts)==2 and name.endswith('.py')}
-    assert {p.name for p in (ROOT/'generators').glob('*.py')} == before
+    excluded = merge_changed_paths()
+    before = {name for name in before if 'generators/' + name not in excluded}
+    assert {p.name for p in (ROOT/'generators').glob('*.py')
+            if p.relative_to(ROOT).as_posix() not in excluded} == before
+
+
+def test_section8_rejects_change_outside_merge(monkeypatch):
+    name = 'generators/features.py'
+    assert name not in merge_changed_paths()
+    original_run = subprocess.run
+
+    def run(args, **kwargs):
+        if args[:3] == ['git', 'ls-tree', '-r']:
+            return subprocess.CompletedProcess(args, 0, '100644 blob ' + '0' * 40 + '\t' + name)
+        return original_run(args, **kwargs)
+
+    monkeypatch.setattr(subprocess, 'run', run)
+    monkeypatch.setattr(Path, 'read_bytes', lambda self: b'changed')
+    with pytest.raises(AssertionError, match=name):
+        test_section8_existing_sources_and_drawings_are_byte_identical()
 
 
 def test_V1_V2_validator_checks_all_intents_in_temporary_root(tmp_path,monkeypatch):
@@ -386,10 +411,87 @@ def test_V1_V2_validator_checks_all_intents_in_temporary_root(tmp_path,monkeypat
     validate.main()
 
 
+REFUSED_FIELDS={'file','intent_id','field','reader','converter','self_read','status','expected','actual','tolerance','detail'}
+REFUSED_CONSTANTS={'field':'open','self_read':False,'status':'refused','expected':None,'actual':None,'tolerance':0}
+
+
+class RefusedRowNormalizer(ast.NodeTransformer):
+    """Map the old refused-row dict literal and the new refused_row(...) call to one token.
+
+    The token carries the five varying inputs (file, intent id, reader, converter, detail), so a call
+    that passes a different value than the literal did still differs. A trailing [:300] on the detail
+    is the old per-site truncation; the helper now applies it. The sidecar read_error that used the raw
+    message now reads the helper row's detail; that is mapped back to the message expression.
+    """
+    def __init__(self):
+        self.detail_of_row=None
+        self.token_of_row=None
+
+    @staticmethod
+    def strip300(node):
+        if (isinstance(node,ast.Subscript) and isinstance(node.slice,ast.Slice) and node.slice.lower is None
+                and node.slice.step is None and isinstance(node.slice.upper,ast.Constant) and node.slice.upper.value==300):
+            return node.value
+        return node
+
+    def token(self,file,intent,reader,converter,detail):
+        detail=self.strip300(detail)
+        self.last_detail=detail
+        parts=[ast.dump(n,include_attributes=False) for n in (file,intent,reader,converter,detail)]
+        return ast.Constant(value='REFUSED_ROW'+repr(parts)),detail
+
+    def visit_Call(self,node):
+        node=self.generic_visit(node)
+        if isinstance(node.func,ast.Name) and node.func.id=='dict':
+            keys={k.arg:k.value for k in node.keywords}
+            if (not node.args and None not in keys and set(keys)==REFUSED_FIELDS and all(
+                    isinstance(keys[k],ast.Constant) and keys[k].value==v and type(keys[k].value) is type(v)
+                    for k,v in REFUSED_CONSTANTS.items())):
+                return self.token(keys['file'],keys['intent_id'],keys['reader'],keys['converter'],keys['detail'])[0]
+        if isinstance(node.func,ast.Name) and node.func.id=='refused_row' and len(node.args)==5 and not node.keywords:
+            return self.token(*node.args)[0]
+        return node
+
+    def visit_Assign(self,node):
+        node.value=self.visit(node.value)
+        if (len(node.targets)==1 and isinstance(node.targets[0],ast.Name) and node.targets[0].id=='row'
+                and isinstance(node.value,ast.Constant) and str(node.value.value).startswith('REFUSED_ROW')):
+            self.token_of_row=node.value
+            self.detail_of_row=self.last_detail
+            return None
+        node.targets=[self.visit(t) for t in node.targets]
+        return node
+
+    def visit_List(self,node):
+        node=self.generic_visit(node)
+        if self.token_of_row is not None and len(node.elts)==1 and isinstance(node.elts[0],ast.Name) and node.elts[0].id=='row':
+            node.elts=[self.token_of_row]
+        return node
+
+    def visit_Subscript(self,node):
+        node=self.generic_visit(node)
+        if (self.token_of_row is not None and isinstance(node.value,ast.Name) and node.value.id=='row'
+                and isinstance(node.slice,ast.Constant) and node.slice.value=='detail'):
+            # the old code stored the raw message expression itself
+            return copy.deepcopy(self.detail_of_row)
+        return node
+
+
+def normalized_run_cross(source):
+    """run_cross.py with the P2 change factored out; any other difference survives in the dump."""
+    tree=ast.parse(source)
+    tree.body=[n for n in tree.body if not (isinstance(n,ast.FunctionDef) and n.name=='refused_row')]
+    normalizer=RefusedRowNormalizer()
+    tree=normalizer.visit(tree)
+    ast.fix_missing_locations(tree)
+    return ast.dump(tree,include_attributes=False)
+
+
 def test_section8_other_runners_and_generic_comparison_are_unchanged():
-    for name in ['generators/run_cross.py','generators/run_bricscad.py',
-                 'generators/run_autocad.py','generators/run_cadcraft.py']:
+    for name in ['generators/run_bricscad.py','generators/run_autocad.py','generators/run_cadcraft.py']:
         assert (ROOT/name).read_bytes()==baseline(name),name
+    assert normalized_run_cross((ROOT/'generators/run_cross.py').read_text())==\
+        normalized_run_cross(baseline('generators/run_cross.py').decode())
     old=ast.parse(baseline('checker/core.py'))
     new=ast.parse((ROOT/'checker/core.py').read_text())
     unchanged={'equal','compare','digest','applicable_fields','encoding_intent'}
@@ -397,6 +499,27 @@ def test_section8_other_runners_and_generic_comparison_are_unchanged():
         before=next(n for n in old.body if isinstance(n,ast.FunctionDef) and n.name==name)
         after=next(n for n in new.body if isinstance(n,ast.FunctionDef) and n.name==name)
         assert ast.dump(before,include_attributes=False)==ast.dump(after,include_attributes=False),name
+
+
+def test_section8_run_cross_normalizer_rejects_unrelated_and_p2_misuse():
+    """The P2 allowance is narrow: other edits, wrong helper arguments and a modified literal still differ."""
+    current=(ROOT/'generators/run_cross.py').read_text()
+    reference=normalized_run_cross(baseline('generators/run_cross.py').decode())
+    assert normalized_run_cross(current)==reference
+    mutations=[
+        ("CHUNK = {'autocad': 40","CHUNK = {'autocad': 41"),                                   # unrelated one-line change
+        ("    return f'{name} does not write","    return f'{name} never writes"),                  # unrelated, near the helper
+        ("refused_row(rel, side['intent_id'], f'{resaver.name} {resaver.build}', None, err)",
+         "refused_row(rel, side['intent_id'], f'{resaver.name}', None, err)"),                  # wrong reader passed
+        ("refused_row(rel, side['intent_id'], f'{resaver.name} {resaver.build}', None, err)",
+         "refused_row(rel, side['intent_id'], f'{resaver.name} {resaver.build}', None, 'fixed')"),  # wrong detail passed
+        ("read_error=row['detail']","read_error='x'"),                                          # sidecar no longer carries the message
+    ]
+    for before,after in mutations:
+        assert current.count(before)==1,before
+        assert normalized_run_cross(current.replace(before,after))!=reference,after
+    extra=current.replace("def gap_reason(","def extra_helper():\n    return 1\n\n\ndef gap_reason(",1)
+    assert normalized_run_cross(extra)!=reference
 
 
 def test_V1_generated_schema_matches_its_authoring_source(tmp_path):

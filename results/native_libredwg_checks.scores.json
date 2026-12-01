@@ -1,7 +1,7 @@
 {
   "native/libredwg/k_tables_2000_ASCII.dxf": {
     "scored_with": {
-      "checker": "3126d9640a4c3d884370d984c343a95482ae2392374996f03b9b25e199de12d2",
+      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
       "ezdxf": "1.4.4",
       "versions": {
         "2000": "AC1015",

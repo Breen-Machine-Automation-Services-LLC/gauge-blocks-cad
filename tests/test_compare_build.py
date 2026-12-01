@@ -62,3 +62,28 @@ def test_all_checker_statuses_have_rank_and_unknown_names_status():
     assert isinstance(status_rank('not run'), (int, float))
     with pytest.raises(ValueError, match='unexpected-status'):
         status_rank('unexpected-status')
+
+
+def test_P6_report_names_binary_by_file_name_without_local_path(tmp_path):
+    """The report records `binary` as the file name only; no local path survives in any written report file."""
+    from programs.privacy import scan_local_paths
+    work = tmp_path / 'synthetic-bin'
+    work.mkdir()
+    binary = work / 'fake-cadcraft'
+    binary.write_text('#!/bin/sh\nexit 1\n')
+    binary.chmod(0o755)
+    out = tmp_path / 'out'
+    out.mkdir()
+    result = subprocess.run([sys.executable, str(ROOT / 'compare_build.py'), '--program', 'cadcraft',
+                             '--binary', str(binary), '--label', 'p6', '--out', str(out),
+                             '--pairs', 'ezdxf__cadcraft'], capture_output=True, text=True)
+    assert result.returncode == 0, result.stderr[-600:]
+    report_path = out / 'p6-compare.json'
+    assert report_path.is_file(), 'the run must write its report'
+    report = json.loads(report_path.read_text())
+    assert report['provenance']['binary'] == 'fake-cadcraft'
+    assert report['provenance']['binary_sha256']
+    for name in ('p6-compare.json', 'p6-compare.md'):
+        data = (out / name).read_bytes()
+        assert scan_local_paths(data) == [], name
+        assert str(tmp_path).encode() not in data, name

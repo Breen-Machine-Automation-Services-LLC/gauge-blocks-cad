@@ -1,0 +1,15 @@
+{
+  "intent_id": "background_blocks",
+  "representation_id": "reference_1",
+  "program": "oda",
+  "build": "27.1.0.143450",
+  "format": "DXF",
+  "version": "2004",
+  "encoding": "ASCII",
+  "made_by": {
+    "script": "generators/run_cross.py",
+    "input_digest": "c29969963f812b38da74435da3b513f06679ad961fcaee646e37d8da1b5d352a"
+  },
+  "content_digest": "13c05ca2e886de8a9b42a4b51437017e31f67fcd1a416d099307ed2ce192001d",
+  "ezdxf_based": false
+}

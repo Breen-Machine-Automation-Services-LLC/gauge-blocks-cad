@@ -192,7 +192,10 @@ class AutoCad:
      log.update(retry)
    for dest,(produced,local) in planned.items():
     st=log.get(local);save=st['saves'].get(str(produced)) if st else None
-    if st is None or st['hang']:results[dest]='AutoCAD hung or did not reach the file';continue
+    if st is None or st['hang']:
+     detail='AutoCAD hung or did not reach the file'
+     if st and st.get('reason'):detail+=': '+str(st['reason'])
+     results[dest]=detail;continue
     if st['open']!='ok':results[dest]='AutoCAD refused to open: '+str(st['open']).removeprefix('err:');continue
     if save!='OK' or not produced.exists():results[dest]='AutoCAD save failed: '+str(save);continue
     try:privacy.assert_clean(produced)

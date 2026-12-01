@@ -163,11 +163,30 @@ def test_R50_native_author_counts_and_group_use_measured_rows(tmp_path):
         tables(tmp_path)
 
 
+def wave_1a_changed_paths():
+    """Paths wave 1a's own commit adds or changes against the LibreDWG baseline; outside R51 and R52."""
+    import subprocess
+    return set(subprocess.run(['git', 'diff', '--name-only', '1fd0cfe5', 'a5573ee0'],
+        cwd=ROOT, check=True, capture_output=True, text=True).stdout.splitlines())
+
+
+def pinned_mismatches(relatives, expected, root, excluded):
+    """Pinned paths (not excluded) whose bytes under `root` differ from the frozen digest or are missing."""
+    bad = []
+    for relative in relatives:
+        if relative in excluded:
+            continue
+        path = Path(root) / relative
+        if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != expected[relative]:
+            bad.append(relative)
+    return bad
+
+
 def test_R51_protected_sources_and_generator_digest_traps():
     baseline = json.loads(BASELINE.read_text())
     for relative in baseline['protected']:
         assert 'cadcraft' not in relative.lower()
-        assert hashlib.sha256((ROOT / relative).read_bytes()).hexdigest() == baseline['files'][relative], relative
+    assert pinned_mismatches(baseline['protected'], baseline['files'], ROOT, wave_1a_changed_paths()) == []
     before = set(baseline['generator_python'])
     added = {p.name for p in (ROOT / 'generators').glob('*.py')} - before
     assert added <= {'run_libredwg.py', 'authoring_libredwg.py'}
@@ -178,9 +197,37 @@ def test_R52_existing_allowed_drawings_sidecars_and_results_byte_identical():
     baseline = json.loads(BASELINE.read_text())
     for relative in baseline['artifacts']:
         assert 'cadcraft' not in relative.lower()
-        path = ROOT / relative
-        assert path.is_file(), relative
-        assert hashlib.sha256(path.read_bytes()).hexdigest() == baseline['files'][relative], relative
+    assert pinned_mismatches(baseline['artifacts'], baseline['files'], ROOT, wave_1a_changed_paths()) == []
+
+
+@pytest.mark.parametrize('group', ['protected', 'artifacts'])
+def test_R51_R52_changed_byte_in_unchanged_pinned_path_still_fails(tmp_path, group):
+    """Wave 1a's exclusions do not loosen the pin: a path it did not change must still match its digest."""
+    baseline = json.loads(BASELINE.read_text())
+    excluded = wave_1a_changed_paths()
+    untouched = sorted((p for p in baseline[group] if p not in excluded and (ROOT / p).stat().st_size < 200_000),
+                       key=lambda p: (ROOT / p).stat().st_size)
+    changed = [p for p in baseline[group] if p in excluded]
+    assert untouched, 'fixture needs a pinned path wave 1a did not change'
+    target = untouched[0]
+    copy = tmp_path / target
+    copy.parent.mkdir(parents=True)
+    data = (ROOT / target).read_bytes()
+    copy.write_bytes(data)
+    assert pinned_mismatches([target], baseline['files'], tmp_path, excluded) == []
+    copy.write_bytes(data[:-1] + bytes([(data[-1] + 1) % 256]) if data else b'x')
+    assert pinned_mismatches([target], baseline['files'], tmp_path, excluded) == [target]
+    # A path wave 1a did change is skipped, whatever its bytes; a missing unchanged path also fails.
+    if changed:
+        assert pinned_mismatches(changed[:1], baseline['files'], tmp_path / 'absent', excluded) == []
+    assert pinned_mismatches([target], baseline['files'], tmp_path / 'absent', excluded) == [target]
+
+
+def test_R51_R52_exclusion_set_is_wave_1a_only():
+    """The excluded set is the wave 1a commit's own changes, not the whole merge or LibreDWG's."""
+    excluded = wave_1a_changed_paths()
+    assert 'checker/core.py' in excluded
+    assert 'generators/run_libredwg.py' not in excluded and 'programs/native_registry.py' not in excluded
 
 
 def test_R53_shared_check_entrypoints_remain_available():

@@ -86,14 +86,16 @@ Each drawing has a sidecar. Rows are checker results per expected field.
 | cross/cadcraft__bricscad | 360 | DWG, DXF ASCII, DXF binary | 18039 | 402 | 684 | 0 | 0 | 0 |
 | cross/cadcraft__oda | 360 | DWG, DXF ASCII, DXF binary | 18087 | 354 | 684 | 0 | 0 | 0 |
 | cross/ezdxf__autocad | 518 | DWG, DXF ASCII, DXF binary | 28957 | 102 | 534 | 24 | 6 | 0 |
-| cross/ezdxf__bricscad | 524 | DWG, DXF ASCII, DXF binary | 29491 | 61 | 401 | 0 | 0 | 0 |
+| cross/ezdxf__bricscad | 524 | DWG, DXF ASCII, DXF binary | 29491 | 57 | 405 | 0 | 0 | 0 |
 | cross/ezdxf__cadcraft | 502 | DWG, DXF ASCII, DXF binary | 27960 | 320 | 912 | 0 | 2 | 0 |
 | cross/ezdxf__oda | 544 | DWG, DXF ASCII, DXF binary | 30208 | 48 | 446 | 0 | 0 | 0 |
+| cross/libredwg__oda | 212 | DXF ASCII, DXF binary | 10388 | 956 | 1050 | 0 | 138 | 0 |
 | cross/oda__bricscad | 524 | DWG, DXF ASCII, DXF binary | 29479 | 57 | 417 | 0 | 0 | 0 |
 | native/autocad | 390 | DWG, DXF ASCII, DXF binary | 26759 | 237 | 105 | 0 | 10 | 381 |
 | native/bricscad | 400 | DWG, DXF ASCII, DXF binary | 27255 | 180 | 33 | 0 | 0 | 72 |
 | native/cadcraft | 360 | DWG, DXF ASCII, DXF binary | 18105 | 228 | 234 | 0 | 0 | 558 |
 | native/ezdxf | 272 | DXF ASCII, DXF binary | 15351 | 0 | 0 | 0 | 0 | 0 |
+| native/libredwg | 350 | DWG, DXF ASCII, DXF binary | 16584 | 2058 | 2124 | 0 | 315 | 0 |
 
 ## Native authoring refusals and capability gaps
 
@@ -101,6 +103,32 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 
 | Program | Output | Field | Outcome | Reason |
 | --- | --- | --- | --- | --- |
+| LibreDWG | native/libredwg/blocks_2004_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/blocks_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/blocks_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/blocks_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/blocks_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/blocks_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/blocks_2013_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/blocks_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/blocks_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/blocks_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/blocks_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/blocks_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/blocks_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
+| LibreDWG | native/libredwg/layers_2004_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/layers_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/layers_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/layers_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/layers_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/layers_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/layers_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/layers_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/layers_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/layers_2018_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/layers_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/layers_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/layers_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
 | CADCraft | native/cadcraft/metadata_2000_ASCII.dxf | ZEV_APP.name | capability gap | no function definition: REGAPP |
 | CADCraft | native/cadcraft/metadata_2000_ASCII.dxf | dictionaryvar | capability gap | no function definition: DICTADD |
 | CADCraft | native/cadcraft/metadata_2000_ASCII.dxf | xdata | capability gap | no function definition: REGAPP |
@@ -173,6 +201,32 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | CADCraft | native/cadcraft/metadata_2018_binary.dxf | dictionaryvar | capability gap | no function definition: DICTADD |
 | CADCraft | native/cadcraft/metadata_2018_binary.dxf | xdata | capability gap | no function definition: REGAPP |
 | CADCraft | native/cadcraft/metadata_2018_binary.dxf | xrecord | capability gap | no function definition: ENTMAKEX |
+| LibreDWG | native/libredwg/metadata_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/metadata_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/metadata_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/metadata_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/metadata_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/metadata_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/metadata_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/metadata_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/metadata_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/metadata_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/metadata_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/metadata_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/metadata_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
+| LibreDWG | native/libredwg/named_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/named_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/named_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/named_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/named_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/named_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/named_2013_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/named_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/named_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/named_2018_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/named_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/named_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/named_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
 | CADCraft | native/cadcraft/plots_2000_ASCII.dxf | current_style_sheet | capability gap | no function definition: DICTADD |
 | CADCraft | native/cadcraft/plots_2000_ASCII.dxf | page_setup_name | capability gap | no function definition: DICTADD |
 | CADCraft | native/cadcraft/plots_2000_ASCII.dxf | paper_height | capability gap | no function definition: DICTADD |
@@ -245,6 +299,97 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | CADCraft | native/cadcraft/plots_2018_binary.dxf | page_setup_name | capability gap | no function definition: DICTADD |
 | CADCraft | native/cadcraft/plots_2018_binary.dxf | paper_height | capability gap | no function definition: DICTADD |
 | CADCraft | native/cadcraft/plots_2018_binary.dxf | paper_width | capability gap | no function definition: DICTADD |
+| LibreDWG | native/libredwg/plots_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/plots_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/plots_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/plots_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/plots_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/plots_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/plots_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/plots_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/plots_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/plots_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/plots_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/plots_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/plots_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
+| LibreDWG | native/libredwg/styles_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/styles_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/styles_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/styles_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/styles_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/styles_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/styles_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/styles_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/styles_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/styles_2018_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/styles_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/styles_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/styles_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
+| LibreDWG | native/libredwg/a_text_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/a_text_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/a_text_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/a_text_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/a_text_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/a_text_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/a_text_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/a_text_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/a_text_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/a_text_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/a_text_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/a_text_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/a_text_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
+| LibreDWG | native/libredwg/b_geometry_2000_ASCII.dxf | open | refused | LibreDWG could not write this drawing: ERROR: Invalid HATCH.num_seeds 97322433 |
+| LibreDWG | native/libredwg/b_geometry_2000_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD refused to open |
+| LibreDWG | native/libredwg/b_geometry_2000_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/b_geometry_2000_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/b_geometry_2000_binary.dxf | open | refused | LibreDWG could not write this drawing: ERROR: Invalid HATCH.num_seeds 97322433 |
+| LibreDWG | native/libredwg/b_geometry_2004_ASCII.dxf | open | refused | LibreDWG could not write this drawing: ERROR: bit_read_RC buffer overflow at 160.2 + 1 > 161 |
+| LibreDWG | native/libredwg/b_geometry_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/b_geometry_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/b_geometry_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/b_geometry_2004_binary.dxf | open | refused | LibreDWG could not write this drawing: ERROR: bit_read_RC buffer overflow at 160.2 + 1 > 161 |
+| LibreDWG | native/libredwg/b_geometry_2007_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/b_geometry_2007_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/b_geometry_2007_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/b_geometry_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/b_geometry_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/b_geometry_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/b_geometry_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/b_geometry_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/b_geometry_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/b_geometry_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/b_geometry_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/b_geometry_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/b_geometry_R12_ASCII.dxf | open | refused | LibreDWG could not write this drawing: ERROR: Invalid HATCH.num_seeds 97322433 |
+| LibreDWG | native/libredwg/c_layouts_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/c_layouts_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/c_layouts_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/c_layouts_2007_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/c_layouts_2007_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/c_layouts_2007_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/c_layouts_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/c_layouts_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/c_layouts_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/c_layouts_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/c_layouts_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/c_layouts_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/c_layouts_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/c_layouts_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/c_layouts_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/c_layouts_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
+| LibreDWG | native/libredwg/d_dimensions_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/d_dimensions_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/d_dimensions_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/d_dimensions_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/d_dimensions_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/d_dimensions_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/d_dimensions_2013_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/d_dimensions_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/d_dimensions_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/d_dimensions_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/d_dimensions_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/d_dimensions_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/d_dimensions_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
 | AutoCAD LT | native/autocad/e_objects_2000_ASCII.dxf | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
 | AutoCAD LT | native/autocad/e_objects_2000_ASCII.dxf | F73_dictionaryvar.value | capability gap | AutoCAD LT did not create and attach the dictionary variable; the marker point is built. |
 | AutoCAD LT | native/autocad/e_objects_2000_binary.dwg | F72_xrecord.tags | capability gap | AutoCAD LT refuses XRECORD creation; the marker point is built. |
@@ -389,6 +534,41 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | CADCraft | native/cadcraft/e_objects_2018_binary.dxf | F71_marker.description | capability gap | no function definition: DICTADD |
 | CADCraft | native/cadcraft/e_objects_2018_binary.dxf | F72_xrecord.tags | capability gap | no function definition: DICTADD |
 | CADCraft | native/cadcraft/e_objects_2018_binary.dxf | F73_dictionaryvar.value | capability gap | no function definition: DICTADD |
+| LibreDWG | native/libredwg/e_objects_2000_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD refused to open |
+| LibreDWG | native/libredwg/e_objects_2000_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/e_objects_2000_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/e_objects_2000_binary.dxf | open | refused | LibreDWG could not write this drawing: ERROR: Unhandled VALUE_INT code 44 |
+| LibreDWG | native/libredwg/e_objects_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/e_objects_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/e_objects_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/e_objects_2004_binary.dxf | open | refused | LibreDWG could not write this drawing: ERROR: Unhandled VALUE_INT code 44 |
+| LibreDWG | native/libredwg/e_objects_2007_binary.dxf | open | refused | LibreDWG could not write this drawing: ERROR: Unhandled VALUE_INT code 44 |
+| LibreDWG | native/libredwg/e_objects_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/e_objects_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/e_objects_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/e_objects_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/e_objects_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/e_objects_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/e_objects_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/e_objects_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/e_objects_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/e_objects_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
+| LibreDWG | native/libredwg/f_extents_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/f_extents_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/f_extents_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/f_extents_2007_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/f_extents_2007_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/f_extents_2007_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/f_extents_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/f_extents_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/f_extents_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/f_extents_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/f_extents_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/f_extents_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/f_extents_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/f_extents_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/f_extents_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/f_extents_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
 | AutoCAD LT | native/autocad/g_blocks_2000_ASCII.dxf | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
 | AutoCAD LT | native/autocad/g_blocks_2000_ASCII.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
 | AutoCAD LT | native/autocad/g_blocks_2000_binary.dwg | F105_insert_minsert.column_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
@@ -427,6 +607,32 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | AutoCAD LT | native/autocad/g_blocks_2018_binary.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
 | AutoCAD LT | native/autocad/g_blocks_R12_ASCII.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
 | AutoCAD LT | native/autocad/g_blocks_R12_binary.dxf | F105_insert_minsert.row_count | capability gap | AutoCAD LT cannot create a MINSERT (row and column counts): MINSERT does nothing, entmake and vla-AddMInsertBlock are refused. |
+| LibreDWG | native/libredwg/g_blocks_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/g_blocks_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/g_blocks_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/g_blocks_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/g_blocks_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/g_blocks_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/g_blocks_2013_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/g_blocks_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/g_blocks_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/g_blocks_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/g_blocks_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/g_blocks_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/g_blocks_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
+| LibreDWG | native/libredwg/h_attributes_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/h_attributes_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/h_attributes_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/h_attributes_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/h_attributes_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/h_attributes_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/h_attributes_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/h_attributes_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/h_attributes_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/h_attributes_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/h_attributes_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/h_attributes_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/h_attributes_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
 | AutoCAD LT | native/autocad/i_dictionaries_2000_ASCII.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
 | AutoCAD LT | native/autocad/i_dictionaries_2000_binary.dwg | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
 | AutoCAD LT | native/autocad/i_dictionaries_2000_binary.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
@@ -445,6 +651,22 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | AutoCAD LT | native/autocad/i_dictionaries_2018_ASCII.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
 | AutoCAD LT | native/autocad/i_dictionaries_2018_binary.dwg | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
 | AutoCAD LT | native/autocad/i_dictionaries_2018_binary.dxf | F132_xdict_line.extension_record | capability gap | AutoCAD LT refuses XRECORD creation; the line and dictionaries are built. |
+| LibreDWG | native/libredwg/i_dictionaries_2000_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/i_dictionaries_2000_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/i_dictionaries_2000_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/i_dictionaries_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/i_dictionaries_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/i_dictionaries_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/i_dictionaries_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/i_dictionaries_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/i_dictionaries_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/i_dictionaries_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/i_dictionaries_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/i_dictionaries_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/i_dictionaries_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/i_dictionaries_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/i_dictionaries_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/i_dictionaries_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
 | CADCraft | native/cadcraft/j_raster_2000_ASCII.dxf | F142_image_clip_rect.boundary_path | capability gap | unknown command `imageclip` |
 | CADCraft | native/cadcraft/j_raster_2000_ASCII.dxf | F143_image_clip_poly.boundary_path | capability gap | unknown command `imageclip` |
 | CADCraft | native/cadcraft/j_raster_2000_ASCII.dxf | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
@@ -535,6 +757,31 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | CADCraft | native/cadcraft/j_raster_2018_binary.dxf | F144_image_adjust.brightness | capability gap | unknown command `imageadjust` |
 | CADCraft | native/cadcraft/j_raster_2018_binary.dxf | F144_image_adjust.contrast | capability gap | unknown command `imageadjust` |
 | CADCraft | native/cadcraft/j_raster_2018_binary.dxf | F144_image_adjust.fade | capability gap | unknown command `imageadjust` |
+| LibreDWG | native/libredwg/j_raster_2000_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD refused to open |
+| LibreDWG | native/libredwg/j_raster_2000_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/j_raster_2000_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/j_raster_2000_binary.dxf | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/j_raster_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/j_raster_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/j_raster_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/j_raster_2004_binary.dxf | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/j_raster_2007_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD refused to open |
+| LibreDWG | native/libredwg/j_raster_2007_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/j_raster_2007_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/j_raster_2007_binary.dxf | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/j_raster_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/j_raster_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/j_raster_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/j_raster_2010_binary.dxf | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/j_raster_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/j_raster_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/j_raster_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/j_raster_2013_binary.dxf | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/j_raster_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/j_raster_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/j_raster_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/j_raster_2018_binary.dxf | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/j_raster_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
 | AutoCAD LT | native/autocad/l_proxy_2000_ASCII.dxf | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
 | AutoCAD LT | native/autocad/l_proxy_2000_ASCII.dxf | F181_proxy_entity_b.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_GADGET custom proxy entity and its opaque payload. |
 | AutoCAD LT | native/autocad/l_proxy_2000_binary.dwg | F180_proxy_entity.opaque_values | capability gap | AutoCAD LT cannot author the SYNTH_WIDGET custom proxy entity and its opaque payload. |
@@ -661,6 +908,19 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | CADCraft | native/cadcraft/l_proxy_2018_binary.dxf | F180_proxy_entity.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_WIDGET") (8 . "F180_proxy_entity"))) |
 | CADCraft | native/cadcraft/l_proxy_2018_binary.dxf | F181_proxy_entity_b.opaque_values | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SYNTH_GADGET") (8 . "F181_proxy_entity_b"))) |
 | CADCraft | native/cadcraft/l_proxy_2018_binary.dxf | SYNTH_OBJ_REF.opaque_values | capability gap | no function definition: DICTADD |
+| LibreDWG | native/libredwg/l_proxy_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/l_proxy_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/l_proxy_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/l_proxy_2010_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/l_proxy_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/l_proxy_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/l_proxy_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/l_proxy_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/l_proxy_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/l_proxy_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/l_proxy_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/l_proxy_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/l_proxy_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
 | BricsCAD | native/bricscad/n_misc_2000_ASCII.dxf | F167_viewport_twisted.view_twist_angle | capability gap | bricscad: BricsCAD cannot set a viewport view twist: the viewport has no TwistAngle property, entmod of group 51 returns nil, VIEWTWIST is read-only and DVIEW ends at once in a script; the viewport is built untwisted. |
 | BricsCAD | native/bricscad/n_misc_2000_binary.dwg | F167_viewport_twisted.view_twist_angle | capability gap | bricscad: BricsCAD cannot set a viewport view twist: the viewport has no TwistAngle property, entmod of group 51 returns nil, VIEWTWIST is read-only and DVIEW ends at once in a script; the viewport is built untwisted. |
 | BricsCAD | native/bricscad/n_misc_2000_binary.dxf | F167_viewport_twisted.view_twist_angle | capability gap | bricscad: BricsCAD cannot set a viewport view twist: the viewport has no TwistAngle property, entmod of group 51 returns nil, VIEWTWIST is read-only and DVIEW ends at once in a script; the viewport is built untwisted. |
@@ -715,6 +975,19 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | CADCraft | native/cadcraft/n_misc_2018_binary.dwg | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
 | CADCraft | native/cadcraft/n_misc_2018_binary.dxf | F160_polyline2d_width_bulge.vertices | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
 | CADCraft | native/cadcraft/n_misc_2018_binary.dxf | F161_polyline2d_closed.flags | capability gap | CADCraft entmake returns nil: (entmake '((0 . "SEQEND"))) |
+| LibreDWG | native/libredwg/n_misc_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/n_misc_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/n_misc_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/n_misc_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/n_misc_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/n_misc_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/n_misc_2013_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/n_misc_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/n_misc_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/n_misc_2018_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/n_misc_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/n_misc_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/n_misc_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
 | AutoCAD LT | native/autocad/k_regions_solids_2000_ASCII.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
 | AutoCAD LT | native/autocad/k_regions_solids_2000_binary.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
 | AutoCAD LT | native/autocad/k_regions_solids_2004_ASCII.dxf | open | refused | AutoCAD LT: Unable to save to drawing |
@@ -779,6 +1052,50 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | CADCraft | native/cadcraft/k_regions_solids_2018_binary.dxf | F154_solid3d.acis_bbox_size | capability gap | unknown command `box` |
 | CADCraft | native/cadcraft/k_regions_solids_2018_binary.dxf | F154_solid3d.acis_body_count | capability gap | unknown command `box` |
 | CADCraft | native/cadcraft/k_regions_solids_2018_binary.dxf | F154_solid3d.count | capability gap | unknown command `box` |
+| LibreDWG | native/libredwg/k_regions_solids_2000_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD refused to open |
+| LibreDWG | native/libredwg/k_regions_solids_2000_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/k_regions_solids_2000_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/k_regions_solids_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/k_regions_solids_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/k_regions_solids_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/k_regions_solids_2007_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/k_regions_solids_2007_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/k_regions_solids_2007_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/k_regions_solids_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/k_regions_solids_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/k_regions_solids_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/k_regions_solids_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/k_regions_solids_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/k_regions_solids_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/k_regions_solids_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/k_regions_solids_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/k_regions_solids_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/k_regions_solids_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
+| LibreDWG | native/libredwg/k_tables_2000_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/k_tables_2000_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/k_tables_2000_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/k_tables_2000_binary.dxf | open | refused | OSError: File '<out>' is not a DXF file. |
+| LibreDWG | native/libredwg/k_tables_2004_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/k_tables_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/k_tables_2004_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/k_tables_2004_binary.dxf | open | refused | OSError: File '<out>' is not a DXF file. |
+| LibreDWG | native/libredwg/k_tables_2007_binary.dwg | open | refused | AutoCAD hung or did not reach the file |
+| LibreDWG | native/libredwg/k_tables_2007_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/k_tables_2007_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/k_tables_2007_binary.dxf | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/k_tables_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/k_tables_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/k_tables_2010_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/k_tables_2010_binary.dxf | open | refused | LibreDWG could not write this drawing: ERROR: Invalid type 0x2d2, expected 0x2d3 TABLECONTENT |
+| LibreDWG | native/libredwg/k_tables_2013_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/k_tables_2013_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/k_tables_2013_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/k_tables_2013_binary.dxf | open | refused | LibreDWG could not write this drawing: ERROR: Invalid type 0x2d2, expected 0x2d3 TABLECONTENT |
+| LibreDWG | native/libredwg/k_tables_2018_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
+| LibreDWG | native/libredwg/k_tables_2018_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
+| LibreDWG | native/libredwg/k_tables_2018_binary.dwg | open | refused | ODA produced no output |
+| LibreDWG | native/libredwg/k_tables_2018_binary.dxf | open | refused | LibreDWG could not write this drawing: ERROR: Invalid type 0x2d2, expected 0x2d3 TABLECONTENT |
+| LibreDWG | native/libredwg/k_tables_R12_ASCII.dxf | open | refused | LibreDWG wrote R13+ content instead of R12 structure |
 
 ## Not run: the re-saver cannot write the requested format
 

@@ -5,11 +5,16 @@ from pathlib import Path
 
 
 def dumps(value, *, path, **kwargs):
-    """Reject non-finite values before serialization, naming the output and field."""
+    """Reject non-finite numbers and local paths, naming the output and field."""
+    from programs.privacy import scan_local_paths
+
     def inspect(node, location, field=None):
         if isinstance(node, dict):
             field = node.get('field', field)
             for key, child in node.items():
+                if isinstance(key, str) and scan_local_paths(key.encode('utf-8')):
+                    label = f', field {field}' if field is not None else ''
+                    raise ValueError(f'{path}{label}: local path key {key} at {location}')
                 inspect(child, f'{location}.{key}', field)
         elif isinstance(node, (list, tuple)):
             for index, child in enumerate(node):
@@ -17,6 +22,9 @@ def dumps(value, *, path, **kwargs):
         elif isinstance(node, float) and not math.isfinite(node):
             label = f', field {field}' if field is not None else ''
             raise ValueError(f'{path}{label}: non-finite number at {location}')
+        elif isinstance(node, str) and scan_local_paths(node.encode('utf-8')):
+            label = f', field {field}' if field is not None else ''
+            raise ValueError(f'{path}{label}: local path at {location}')
     inspect(value, '$')
     kwargs['allow_nan'] = False
     try:

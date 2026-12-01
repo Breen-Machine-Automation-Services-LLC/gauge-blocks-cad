@@ -96,8 +96,7 @@ def tables(root=ROOT):
 
 
 def update(text, generated):
-    titles = [title for title, _ in GROUPS[:-1]] + ['Native authors', GROUPS[-1][0]]
-    markers = {title: index for index, title in enumerate(titles)}
+    markers = {title: index for index, title in enumerate(generated)}
     for title, table in generated.items():
         index = markers[title]
         start, end = f'<!-- readme-table:{index} -->', f'<!-- /readme-table:{index} -->'

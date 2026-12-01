@@ -1,6 +1,7 @@
 """Check retained refusal evidence and reject artifacts left by refused writers."""
 from collections import defaultdict
 import json
+from checker.digest_kind import digest_kind
 
 
 def refused_outputs(root, rows):
@@ -32,8 +33,7 @@ def refused_outputs(root, rows):
         group = by_file[name]
         valid = (isinstance(refusals, list) and bool(refusals) and
                  bool(meta.get('content_digest')) and
-                 (('self' in meta.get('digest_reader', '') and meta.get('digest_reader', '').startswith('libredwg ')) or
-                  'sha256' in meta.get('digest_reader', '')) and (root / name).is_file() and
+                 digest_kind(meta, path) in ('raw bytes', 'libredwg self-read') and (root / name).is_file() and
                  len(group) == len(refusals) and all(row.get('field') == 'open' and
                  row.get('status') == 'refused' and not row.get('gap') for row in group))
         valid = valid and all(any(

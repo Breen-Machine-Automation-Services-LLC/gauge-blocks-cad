@@ -5,7 +5,7 @@ Open DWG and DXF interchange test files
 A public set of drawings for testing how CAD programs read and write DWG and DXF, so that drawings move between
 programs without losing anything. Anyone may use it to test or improve a CAD program or library.
 
-## Scope of the first release
+## Scope
 
 2D drafting as used for industrial automation schematics and panel layouts. That is expected to cover most common 2D
 features. 3D modeling and other domains come in later releases.
@@ -31,16 +31,19 @@ features. 3D modeling and other domains come in later releases.
 5. **Results** (`results/`). Measured outcomes per program build, kept apart from the drawings so a project can take
    the drawings without the measurements.
 
-The read set excludes a LibreDWG DWG only when every tried independent reader refused it and no reader is left untried. Its sidecar has a nonempty `independent_readers_refused`, an empty `independent_readers_not_tried`, and no `scored_through` reader.
+The read set excludes a LibreDWG DWG only when every tried independent reader refused it and no reader is left untried. An excluded file's sidecar has a nonempty `independent_readers_refused`, an empty `independent_readers_not_tried`, and no `scored_through` reader. A successful independent read sets `scored_through` and retains earlier refusals; such a file remains in the read set. When AutoCAD LT is disabled, `independent_readers_not_tried` names it, so the file is not excluded as refused by every reader. Retained files outside the read set document native output with reader refusals, without field scores.
+
+## Published JSON
+
+Published JSON contains only finite numbers and no local paths, including in diagnostic text or dictionary keys. Result files, provenance sidecars, and map data use `checker/json_io.py`. The intent and standard inventory writers (`intent/*.py`, `standard/build_inventory.py`, `intent/schema_build.py`, and `map/open_items.py`) do not yet use the shared writer. The shared writer `checker/json_io.write_json` validates the complete payload before changing the destination. Failures identify the output and the value location, including the scored field when present.
 
 ## Identity of every file
 
 - `intent_id`: what the drawing means.
 - `representation_id`: which of the acceptable encodings of that meaning the file uses. Where the DXF Reference allows
   more than one way to write the same thing (for example center-justified text), each way gets its own representation
-  pointing at the same intent and the same expected result. The first release may carry one representation per intent;
-  the field exists from the start.
-- A provenance record record per file: program and exact build, format and version, encoding (ASCII or binary DXF), how it was
+  pointing at the same intent and the same expected result. Each intent currently declares one representation; multiple accepted representations remain planned.
+- A provenance record per file: program and exact build, format and version, encoding (ASCII or binary DXF), how it was
   made (script and input digest), and the intent and representation ids.
   For AutoCAD LT, BricsCAD, CADCraft, and LibreDWG, the native input digest covers scoring fields, authoring sources, and embedded raster assets.
 - File names use no spaces or parentheses (some converters fail silently on them).
@@ -53,14 +56,14 @@ The read set excludes a LibreDWG DWG only when every tried independent reader re
 | ODA File Converter | Reader, converter and re-saver | A target for smooth opening; structured to support ODA development |
 | BricsCAD | Native writer, reader, re-saver | Every established topic has a shared AutoLISP source under `generators/autolisp/`; `--with-bricscad` runs a separate native session per topic. Native drawings and measured results cover the established topics |
 | CADCraft | Native author of the established topics; reader and re-saver | Command recipes under `generators/cadcraft/`, run by `generators/run_cadcraft.py`; pinned public upstream build |
-| AutoCAD (LT) | Native author of the established topics; re-saver of ezdxf and BricsCAD inputs | AutoLISP under `generators/autolisp/`, driven in a Windows VM; a separate session per native drawing, with one run at a time |
-| LibreDWG | Native author of the established topics; its DWG is read by ODA File Converter, then BricsCAD, then AutoCAD LT | Recipes under `generators/libredwg/`, run as separate command-line tools by `generators/run_libredwg.py`; 0.15, GNU release, local build identified by library hash |
+| AutoCAD (LT) | Native author of the established topics; re-saver of declared inputs; third reader of LibreDWG DWG, with a DWG engine of its own | AutoLISP under `generators/autolisp/`, driven in a Windows VM; a separate session per native drawing, with one run at a time |
+| LibreDWG | Native author of the established topics; DWG read attempts use ODA File Converter, then BricsCAD, then AutoCAD LT | Recipes under `generators/libredwg/`, run as separate command-line tools by `generators/run_libredwg.py`; 0.15, GNU release, local build identified by library hash |
 
 The native DXF audit guard requires every repair to match its writer's per-drawing declaration, including a cause identifying the program's own output.
 
 Only pinned public program builds appear in the published results.
 
-The wave 1a container, MTEXT variant, and header settings topics currently have ezdxf natives only. New ezdxf topic generators belong in `generators/ezdxf_topics/` to preserve existing topics' input digests.
+The containers, multiline text (MTEXT) variants, and header settings topics currently have ezdxf natives only. New ezdxf topic generators belong in `generators/ezdxf_topics/` to preserve existing topics' input digests.
 
 CADCraft authors the established topics through command recipes in `generators/cadcraft/` because its LISP evaluator lacks the Visual LISP/COM functions used by the shared AutoLISP sources.
 

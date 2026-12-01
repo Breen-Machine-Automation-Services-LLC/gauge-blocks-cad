@@ -578,7 +578,11 @@ def test_R31_timeout_retries_once_and_then_refuses(corpus):
     assert marker.is_file(), "The child must start for the descendant assertion to be meaningful"
     # A killed child can remain a zombie until its adoptive parent reaps it.
     stat = Path('/proc') / marker.read_text() / 'stat'
-    assert not stat.exists() or stat.read_text().split()[2] == 'Z'
+    try:
+        gone = not stat.exists() or stat.read_text().split()[2] == 'Z'
+    except (ProcessLookupError, FileNotFoundError):
+        gone = True   # reaped between the check and the read: gone, as the check wants
+    assert gone
 
 
 @pytest.mark.parametrize("mode,detail", [

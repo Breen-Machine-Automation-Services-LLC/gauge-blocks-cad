@@ -78,6 +78,12 @@
       "sidecar_bytes": 257007,
       "total_bytes": 39120218
     },
+    "cross/libredwg__oda": {
+      "drawings": 212,
+      "drawing_bytes": 22893853,
+      "sidecar_bytes": 95177,
+      "total_bytes": 22989030
+    },
     "cross/oda__bricscad": {
       "drawings": 524,
       "drawing_bytes": 290489923,
@@ -107,18 +113,24 @@
       "drawing_bytes": 9479925,
       "sidecar_bytes": 120137,
       "total_bytes": 9600062
+    },
+    "native/libredwg": {
+      "drawings": 350,
+      "drawing_bytes": 4954419,
+      "sidecar_bytes": 650530,
+      "total_bytes": 5604949
     }
   },
-  "total_bytes": 1650441684,
+  "total_bytes": 1679035663,
   "estimated_four_program_bytes_by_intent_count": {
-    "19": 1608169069,
-    "40": 3385619093,
-    "80": 6771238187
+    "19": 2010211337,
+    "40": 4232023867,
+    "80": 8464047733
   },
   "assumptions": {
     "baseline_intents": 6,
-    "native_streams": 4,
-    "cross_streams": 12,
+    "native_streams": 5,
+    "cross_streams": 15,
     "native_baseline": "ezdxf",
     "cross_baseline": "ezdxf__oda"
   }

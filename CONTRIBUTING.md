@@ -217,14 +217,24 @@ Current drawings are read again when their scores are stale, without resaving.
 Native AutoCAD LT and BricsCAD authoring share `generators/autolisp/`: load
 `common.lsp`, the program file (`autocad.lsp` or `bricscad.lsp`), then the topic.
 Set `*program*` before loading. Use `regenerate.py --with-bricscad` to produce
-native BricsCAD drawings for supported topics, one session per topic. The wave 1a
-container, MTEXT variant, and header settings topics currently have ezdxf natives
+native BricsCAD drawings for supported topics, one session per topic. The
+containers, MTEXT variants, and header settings topics currently have ezdxf natives
 only. Native results for supported topics are in `results/native_bricscad_checks.json` and
 `results/native_bricscad_observations.json`. Run
 `generators/autolisp/check_lsp.py` with the topic and intent ID for static validation.
 
 For LibreDWG native authoring, configure `libredwg_prefix` and run
-`python regenerate.py --with-libredwg`. Use `--intent <id>` to select one topic.
+`python regenerate.py --with-libredwg --with-autocad`. Use `--intent <id>` to select one topic.
 The runner invokes LibreDWG as separate programs and launches ODA and BricsCAD
-as DWG readers. Both readers refused all 120 production DWG cells;
-those cells carry refusal rows rather than field scores. Binary R12 DXF is not writable. A missing installation or unexpected version aborts before authoring.
+as DWG readers, then tries AutoCAD LT after both refuse a file. ODA and BricsCAD
+refuse every measured LibreDWG DWG; AutoCAD LT opens some, which receive field
+scores through its DXF export. Files refused by every reader carry refusal rows
+rather than field scores. Without `--with-autocad`, AutoCAD LT is recorded as untried. Binary R12 DXF is not writable. A missing installation or unexpected version aborts before authoring.
+
+Refresh the generated README tables after updating measurements:
+
+```sh
+python -m generators.readme_tables --write
+```
+
+`regenerate.py` does not refresh these tables.

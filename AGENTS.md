@@ -28,7 +28,18 @@ and must run in the foreground until it finishes.
 Native AutoCAD LT and BricsCAD authoring share `generators/autolisp/`: load
 `common.lsp`, the program file (`autocad.lsp` or `bricscad.lsp`), then the topic.
 Set `*program*` before loading. Use `regenerate.py --with-bricscad` to produce
-native BricsCAD drawings for every topic, one session per topic. Native results
-for every topic are in `results/native_bricscad_checks.json` and
+native BricsCAD drawings for supported topics, one session per topic. Native results
+for supported topics are in `results/native_bricscad_checks.json` and
 `results/native_bricscad_observations.json`. Run
 `generators/autolisp/check_lsp.py` with the topic and intent ID for static validation.
+
+Use `regenerate.py --with-autocad` for native AutoCAD LT authoring. Use
+`regenerate.py --with-libredwg --with-autocad` for LibreDWG authoring with
+AutoCAD LT enabled as the third DWG reader after ODA and BricsCAD.
+The containers, MTEXT variants, and header settings topics have ezdxf natives only.
+
+README tables between `readme-table` markers are generated. Refresh them with
+`python -m generators.readme_tables --write`; `regenerate.py` does not do this.
+
+Write published JSON through `checker/json_io.write_json`. Result files, provenance sidecars, and map data use `checker/json_io.py`. The intent and standard inventory writers (`intent/*.py`, `standard/build_inventory.py`, `intent/schema_build.py`, and `map/open_items.py`) do not yet use the shared writer. Published JSON must
+contain no non-finite numbers or local paths.

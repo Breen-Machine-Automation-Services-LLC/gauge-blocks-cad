@@ -17,11 +17,13 @@ Measured by `measure_size.py`; bytes include drawings and identity sidecars, and
 | cross/ezdxf__bricscad | 524 | 289,776,977 | 263,539 | 290,040,516 |
 | cross/ezdxf__cadcraft | 502 | 15,643,536 | 256,900 | 15,900,436 |
 | cross/ezdxf__oda | 544 | 38,863,211 | 257,007 | 39,120,218 |
+| cross/libredwg__oda | 212 | 22,893,853 | 95,177 | 22,989,030 |
 | cross/oda__bricscad | 524 | 290,489,923 | 262,891 | 290,752,814 |
 | native/autocad | 390 | 43,638,564 | 205,540 | 43,844,104 |
 | native/bricscad | 400 | 170,433,672 | 198,743 | 170,632,415 |
 | native/cadcraft | 360 | 7,508,464 | 418,040 | 7,926,504 |
 | native/ezdxf | 272 | 9,479,925 | 120,137 | 9,600,062 |
+| native/libredwg | 350 | 4,954,419 | 650,530 | 5,604,949 |
 
 Native ezdxf topics:
 
@@ -49,7 +51,7 @@ Native ezdxf topics:
 | feature_r_mtext_variants | 13 | 248,469 |
 | feature_w_header_settings | 13 | 185,643 |
 
-Measured total: **1,650,441,684 bytes** (1573.98 MiB).
+Measured total: **1,679,035,663 bytes** (1601.25 MiB).
 
 Mean drawing size by the program that wrote the file (sidecar program) and format:
 
@@ -66,19 +68,22 @@ Mean drawing size by the program that wrote the file (sidecar program) and forma
 | CADCraft | DXF binary | 482 | 61,331 |
 | ezdxf | DXF ASCII | 146 | 35,663 |
 | ezdxf | DXF binary | 126 | 33,913 |
+| LibreDWG | DWG | 120 | 7,939 |
+| LibreDWG | DXF ASCII | 118 | 20,661 |
+| LibreDWG | DXF binary | 112 | 13,961 |
 | ODA File Converter | DWG | 632 | 93,786 |
-| ODA File Converter | DXF ASCII | 541 | 330,795 |
-| ODA File Converter | DXF binary | 521 | 87,837 |
+| ODA File Converter | DXF ASCII | 650 | 297,702 |
+| ODA File Converter | DXF binary | 624 | 86,716 |
 
 BricsCAD writes ASCII DXF files of about one megabyte even for a few entities, and DWG 2000 to 2010 of several hundred kilobytes (its default objects and preview), so the BricsCAD streams dominate the total.
 
-For four programs, the design has four native streams and twelve ordered cross streams: sixteen streams total. Treating each of the thirteen drawn-content topics and six background topics as one intent gives nineteen intents before expanding justifications, block transforms, hatch islands, old and lightweight polylines, and multilingual encodings. Forty to eighty intents is a planning range for that expansion. The current six background intents supply the per-intent baseline. The estimate scales the measured ezdxf native set to four native streams and the measured ODA cross set to twelve cross streams. Other programs may have different formats, compression, and overhead, so this extrapolation is uncertain.
+The declarations contain 5 native streams and 15 cross streams: 20 streams total. Treating each of the thirteen drawn-content topics and six background topics as one intent gives nineteen intents before expanding justifications, block transforms, hatch islands, old and lightweight polylines, and multilingual encodings. Forty to eighty intents is a planning range for that expansion. The current six background intents supply the per-intent baseline. The estimate scales the measured ezdxf native set to 5 native streams and the measured ODA cross set to 15 cross streams. Other programs may have different formats, compression, and overhead, so this extrapolation is uncertain.
 
-| Planned intents | Estimated bytes for four programs | MiB |
+| Planned intents | Estimated bytes for declared streams | MiB |
 | ---: | ---: | ---: |
-| 19 | 1,608,169,069 | 1533.67 |
-| 40 | 3,385,619,093 | 3228.78 |
-| 80 | 6,771,238,187 | 6457.56 |
+| 19 | 2,010,211,337 | 1917.09 |
+| 40 | 4,232,023,867 | 4035.97 |
+| 80 | 8,464,047,733 | 8071.94 |
 
 These estimates assume all programs can build every intent and all ordered cross streams exist. They are capacity estimates, not measured output sizes. Tables, images, dense hatches, embedded previews, and conversion behavior can increase or decrease the average considerably. AutoCAD-only dynamic blocks and proxies remain placeholders, without fabricated byte estimates.
 

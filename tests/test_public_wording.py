@@ -360,10 +360,23 @@ def test_req4_proxy_entity_round_trip_cells(real_views, program, reader_program,
     if program == 'oda':
         # AutoCAD-source direct DXF now contributes loss as well as DWG conversion evidence.
         # The combined cell no longer attributes all loss to the DWG path.
-        assert label == 'kept 0 of 2 measured features · lost'
+        # ODA refuses LibreDWG's proxy DWGs while AutoCAD LT reads the same sources, so the cell's
+        # worst outcome is ODA's refusal (a cell shows only its worst outcome).
+        assert label == 'kept 0 of 2 measured features · refused'
         rows = json.loads((ROOT / 'results/cross_autocad__oda_checks.json').read_text())
         assert any(r['field'].startswith('F180_proxy_entity.') and r['status'] == 'absent'
                    and r['file'].endswith('.dxf') and not r.get('converter') for r in rows)
+        refusals = [r for r in json.loads((ROOT / 'results/cross_libredwg__oda_checks.json').read_text())
+                    if r['field'] == 'open' and r['status'] == 'refused'
+                    and Path(r['file']).name.startswith('l_proxy_') and r['file'].endswith('.dwg')]
+        assert refusals, 'no refused open row for a LibreDWG proxy DWG in the ODA pair'
+        scored = []
+        for r in refusals:
+            sidecar = ROOT / 'native/libredwg' / (Path(r['file']).name + '.provenance.json')
+            assert sidecar.is_file(), sidecar
+            if json.loads(sidecar.read_text()).get('scored_through'):
+                scored.append(r['file'])
+        assert scored, 'no refused proxy DWG has a source sidecar with a non-empty scored_through'
         return
     assert label.count('ezdxf') == 1 and label.count('1.4.4') == 1
     assert reader_program in label and label.count(version) == 1, label

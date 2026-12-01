@@ -256,11 +256,11 @@ Observation: native and cross result filenames in `results/` cover the programs 
 
 ## AutoCAD LT save-record digest reproducibility
 
-Observation: the `ACAD_LAST_SAVED_VERSION_INFO` dictionary entry points to an XRECORD containing the save's `$VERSIONGUID` and save path. The digest includes these varying values. Across two native builds, field statuses match, but all 352 non-R12 digests differ; all 38 R12 digests match, out of 390 provenance records total. Evidence: `content_digest` in `native/autocad/*.provenance.json` compared with the same paths in `HEAD`, and [digest limitations](checker/VOLATILE.md#autocad-lt).
+Observation: the `ACAD_LAST_SAVED_VERSION_INFO` dictionary entry points to an XRECORD containing the save's `$VERSIONGUID` and save path. The digest includes these varying values. Between v0.3.0 and v0.4.0, all 352 non-R12 digests differ; all 38 R12 digests match, out of 390 provenance records total. Evidence: `content_digest` in `native/autocad/*.provenance.json` compared between the v0.3.0 and v0.4.0 tags, and [digest limitations](checker/VOLATILE.md#autocad-lt).
 
 Acceptance: exclude only this record's varying values so two AutoCAD runs from unchanged inputs give equal content digests. Add a test proving a one-field content change still changes the digest; unrelated XRECORD content remains significant.
 
-## Wave 1a open edges
+## Containers, MTEXT variants, and header settings: open edges
 
 - SEQEND placement cannot detect an INSERT that retains ATTRIB but loses only SEQEND because ezdxf synthesizes SEQEND on load; raw-tag evidence is needed.
 - `$HANDLING` is deferred to a separate intent because it needs its own applicability and serialized-value contract.
@@ -270,13 +270,19 @@ Acceptance: exclude only this record's varying values so two AutoCAD runs from u
 
 Viewport layer color override (`vp.color`) has no verified authoring recipe. Its
 measured differences remain plain differences, without a capability-gap mark.
-The native runner lists every unexplained row in its observations. Independent
-ODA refusal counts by DWG version and full-corpus counts are pending the
-conductor's run; scratch DXF checks do not establish DWG reader fidelity.
+The native runner lists every unexplained row in its observations. See [LibreDWG reader refusals](programs/CAPABILITIES.md#libredwg) for the measured counts by reader.
 
-LibreDWG independent review follow-ups that change scoring or publication semantics:
+Follow-ups for scoring and published evidence:
 
-- Minor 6: Include ODA and BricsCAD build identities in reader-refusal currency so a reader upgrade schedules a new independent read.
-- Minor 7: Define attribution when direct binary DXF loses a value but ODA's conversion reports it as same. Conversion can substitute defaults, so a same converted result alone does not prove preservation.
-- Minor 9: Decide whether retained DWG refusal provenance must require both ODA and BricsCAD explicitly. Current matching accepts any nonempty declared reader set with exactly matching refusal rows.
-- Minor 10: Decide whether a changed recipe must replace native bytes when LibreDWG's self-read content digest is unchanged. Current publication retains bytes for an unchanged semantic digest.
+- Reader build identities: Include ODA and BricsCAD build identities in reader-refusal freshness so a reader upgrade schedules a new independent read.
+- Binary DXF loss attribution: Define attribution when direct binary DXF loses a value but ODA's conversion reports it as same. Conversion can substitute defaults, so a same converted result alone does not prove preservation.
+- Required refusal readers: Decide whether retained DWG refusal provenance must require both ODA and BricsCAD explicitly. Current matching accepts any nonempty declared reader set with exactly matching refusal rows.
+- Recipe changes and retained drawing bytes: Decide whether a changed recipe must replace native bytes when LibreDWG's self-read content digest is unchanged. Current publication retains bytes for an unchanged semantic digest.
+
+## Map round-trip cells show only the worst outcome
+
+A program's round-trip cell on the map combines every writer that feeds it and shows one outcome, the worst. For proxy entities through ODA File Converter, the cell reads "kept 0 of 2 measured features · refused": ODA refuses LibreDWG's proxy DWGs (`results/cross_libredwg__oda_checks.json`, field `open`), which AutoCAD LT opens. The same cell also holds measured proxy-data loss from other writers' drawings, which the single outcome hides. Show each outcome present in a cell, or split refusals from field outcomes, so neither masks the other.
+
+## Route intent and standard writers through the shared JSON writer
+
+Result files, provenance sidecars, and map data use `checker/json_io.py`. Route the remaining intent and standard inventory writers (`intent/*.py`, `standard/build_inventory.py`, `intent/schema_build.py`, and `map/open_items.py`) through `checker/json_io.write_json` so they also validate finite numbers and reject local paths before replacing an output.

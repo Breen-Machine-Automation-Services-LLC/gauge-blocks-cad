@@ -43,6 +43,12 @@ READER = {'autocad': 'oda', 'bricscad': 'oda', 'cadcraft': 'oda', 'oda': 'bricsc
 LOG = R / 'logs/run_cross.log'
 
 
+def refused_row(rel, intent_id, reader, converter, detail):
+    return dict(file=rel, intent_id=intent_id, field='open', reader=reader, converter=converter,
+                self_read=False, status='refused', expected=None, actual=None, tolerance=0,
+                detail=privacy.scrub_detail(detail)[:300])
+
+
 def gap_reason(root, program, fmt, version, encoding):
     name = json.loads((root/'programs/capabilities.json').read_text())[program]['name']
     return f'{name} does not write {fmt} {version}' + (f' {encoding}' if fmt != 'DWG' else '')
@@ -171,7 +177,7 @@ def run_pair(pair, limit=None, t0=0, budget=None, intent=None, reader_name=None,
             doc=str(ex)
         converter=None if fmt=='DXF' else f'{ADAPTERS[reader_name].name} {ADAPTERS[reader_name].build}'
         if isinstance(doc,str):
-            rows=[dict(file=rel,intent_id=side['intent_id'],field='open',reader=f'ezdxf {ezdxf.__version__}',converter=converter,self_read=False,status='refused',expected=None,actual=None,tolerance=0,detail=doc)]
+            rows=[refused_row(rel, side['intent_id'], f'ezdxf {ezdxf.__version__}', converter, doc)]
         else:
             rows=compare(doc, encoding_intent(intents[side['intent_id']], enc), f'ezdxf {ezdxf.__version__}', VERSIONS[version] if fmt=='DWG' else None)
             for row in rows:row.update(file=rel,converter=converter,self_read=(fmt=='DWG' and reader.name==resaver.name))
@@ -223,8 +229,7 @@ def run_pair(pair, limit=None, t0=0, budget=None, intent=None, reader_name=None,
                     gap_builds[f'{pair}|{rel}'] = resaver.build
                     rows_by_file.pop(rel,None)
                 else:
-                    rows_by_file[rel] = [dict(file=rel, intent_id=side['intent_id'], field='open', reader=f'{resaver.name} {resaver.build}', converter=None, self_read=False,
-                                              status='refused', expected=None, actual=None, tolerance=0, detail=err[:300])]
+                    rows_by_file[rel] = [refused_row(rel, side['intent_id'], f'{resaver.name} {resaver.build}', None, err)]
             dwg = [(s, d, f, v, e, sd) for s, d, f, v, e, sd in written if f == 'DWG']
             docs = reader.read_dwg_many([staged[d] for s, d, *_ in dwg]) if dwg else {}
             for src, dest, fmt, version, enc, side in written:
@@ -238,16 +243,16 @@ def run_pair(pair, limit=None, t0=0, budget=None, intent=None, reader_name=None,
                 else:
                     doc = docs[staged[dest]]; converter = f'{reader.name} {reader.build}'; digest_reader = converter
                 if isinstance(doc, str):
+                    row = refused_row(rel, side['intent_id'], f'ezdxf {ezdxf.__version__}', converter, doc)
                     if retain_unreadable:
                         dest.parent.mkdir(parents=True, exist_ok=True)
                         shutil.copyfile(staged[dest], dest)
                         meta = dict(side, program=resaver.name, build=resaver.build, format=fmt, version=version, encoding=enc,
                                     made_by={'script': 'compare_build.py', 'input_digest': side['content_digest']},
                                     content_digest=hashlib.sha256(dest.read_bytes()).hexdigest(),
-                                    digest_algorithm='raw-sha256 (unreadable output)', read_error=doc)
+                                    digest_algorithm='raw-sha256 (unreadable output)', read_error=row['detail'])
                         write_json(dest.with_suffix(dest.suffix + '.provenance.json'), meta)
-                    rows_by_file[rel] = [dict(file=rel, intent_id=side['intent_id'], field='open', reader=f'ezdxf {ezdxf.__version__}', converter=converter, self_read=False,
-                                              status='refused', expected=None, actual=None, tolerance=0, detail=doc[:300])]
+                    rows_by_file[rel] = [row]
                     continue
                 meta = sidecar(dest, doc, intent, resaver, version, enc, side['content_digest'])
                 meta['ezdxf_based'] = side['ezdxf_based']; meta['made_by']['script'] = 'generators/run_cross.py'

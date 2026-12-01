@@ -212,6 +212,9 @@ def run_batch(tasks, work, tag='acb'):
                 if size != last_size: last_size = size; last = time.monotonic()
                 parsed_now = parse_log(log, batch, work)
                 pending = [src for src, outs in batch if src in parsed_now and src not in dialogs and parsed_now[src]['open'] is None]
+                if not parsed_now:
+                    # A modal open can prevent the script from writing its first START.
+                    pending = [src for src, outs in batch if src not in dialogs][:1]
                 if pending and time.monotonic() - max(last, last_probe) >= probe_delay:
                     dialog = probe_dialog(work)
                     last_probe = time.monotonic()
@@ -227,6 +230,7 @@ def run_batch(tasks, work, tag='acb'):
                 if state.get('exited') or time.monotonic() - last >= stall: break
                 time.sleep(1)
             parsed = parse_log(log, batch, work); parsed.update(dialogs); all_results.update(parsed)
+            no_script = not log.exists() and not dialogs
             unfinished = [(src, outs) for src, outs in batch if src not in parsed or not ((parsed[src]['open'] or '').startswith('err:') or (parsed[src]['open'] == 'ok' and all(out in parsed[src]['saves'] for out, _ in outs)))]
             if unfinished:
                 stop_pid = powershell('Stop-Process -Name acadlt -Force -ErrorAction SilentlyContinue; Unregister-ScheduledTask -TaskName acadrun -Confirm:$false -ErrorAction SilentlyContinue')
@@ -244,11 +248,23 @@ def run_batch(tasks, work, tag='acb'):
                     time.sleep(1)
                 # Canceling an open can stop the script before its next START.
                 restart = bool(dialogs) and unfinished[0][0] not in parsed
-                affected = unfinished + todo if timeout_reason else [] if restart else unfinished[:1]
+                if timeout_reason:
+                    affected = unfinished + todo
+                    todo = []
+                elif no_script:
+                    affected = unfinished
+                elif restart:
+                    affected = []
+                    todo = unfinished + todo
+                else:
+                    affected = unfinished[:1]
+                    todo = unfinished[1:] + todo
+                failure_reason = timeout_reason or (
+                    'AutoCAD did not run the batch script' if no_script
+                    else 'AutoCAD stalled waiting for file')
                 for src, outs in affected:
                     entry = all_results.setdefault(src, {'open': None, 'saves': {}, 'hang': False})
-                    entry.update(hang=True, reason=timeout_reason or 'AutoCAD stalled waiting for file')
-                todo = [] if timeout_reason else (unfinished if restart else unfinished[1:]) + todo
+                    entry.update(hang=True, reason=failure_reason)
                 for pattern in ('*.dwl', '*.dwl2'):
                     for path in work.rglob(pattern): path.unlink(missing_ok=True)
     return all_results
