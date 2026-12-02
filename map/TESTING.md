@@ -4,6 +4,10 @@ Build with `python map/build.py`. Open `map/index.html` directly; it needs no se
 
 The default **Standard and programs** view groups the DXF inventory by kind, shows dataset coverage, and gives each program Reads, Writes and Round trip cells. **Program A to program B** offers writers and resavers from the declared pairs, with feature outcomes, slot counts, reader/converter evidence, and a feature summary. Select a cell in either view to inspect its evidence and follow its filtered link into **Detailed coverage and compatibility**.
 
+Main-view round-trip cells expose `refused_drawings` and `drawings` as distinct drawing counts, and `refusals` marks cells with refusals whose status is not refused. `kept` and `total` count field outcomes in drawings that opened, while `field_counts` counts every evidence row. An open refusal counts toward an item only when its intent expects a field of that item. The per-pair comparison view shows one combined outcome per cell.
+
+Main-view reads cells show refused when all reads evidence is open refusals and there is no converter evidence. Mixed evidence retains the reads outcome and shows the refused drawing count and mark; the drawing count includes converter evidence.
+
 The detailed view retains Coverage and Compatibility modes, pair/format/status filters, expandable topics, and the accessible table. Counts name feature cells, measured features, or format/version/encoding slots as appropriate; unknown measurements remain unknown.
 
 `python map/test_build.py` exercises refused conversion evidence when no output provenance record exists, using temporary fixtures.

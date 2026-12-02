@@ -7,7 +7,7 @@ import gzip
 import base64
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from checker.attribution import Attribution, outcome, counts, BUCKETS, reading_label, display_program
+from checker.attribution import Attribution, outcome, counts, BUCKETS, ORDER, reading_label, display_program
 from checker.json_io import dumps as published_dumps
 from checker.core import SAT_READ_CAUSE
 from generators.run_cross import gap_reason
@@ -116,7 +116,7 @@ def _item_evidence(item, intents, rows):
                     if _field_matches_item(e, item)}
               for iid in item['dataset']['intents']}
     return [r for r in rows if r.get('field') in fields.get(r.get('intent_id'), set())
-            or (r.get('intent_id') in fields and _refused_open(r))]
+            or (fields.get(r.get('intent_id')) and _refused_open(r))]
 
 
 def _feature_rows(intent, feature, rows):
@@ -220,6 +220,9 @@ def main_view_rows(root, _inputs=None):
                 pairs = {p['writer']+'__'+p['resaver'] for p in declarations if p['resaver'] == pid}
                 evidence = [r for r in relevant if r.get('intent_id') in ids and
                             len(r['file'].split('/')) > 2 and r['file'].split('/')[0] == 'cross' and r['file'].split('/')[1] in pairs]
+                field_evidence = [r for r in evidence if not _refused_open(r)]
+                drawings = len({r['file'] for r in evidence})
+                refused_drawings = len({r['file'] for r in evidence if _refused_open(r)})
                 measured = []
                 for iid in ids:
                     if iid not in intents:
@@ -228,16 +231,19 @@ def main_view_rows(root, _inputs=None):
                         raise ValueError('Inventory references missing intent: ' + iid)
                     intent = intents[iid]
                     for feature in _item_features(intent, item):
-                        rs = _feature_rows(intent, feature, evidence)
+                        rs = _feature_rows(intent, feature, field_evidence)
                         if any(r['status'] != 'not_scored' for r in rs):
                             measured.append(_status(rs))
                 totals = counts(measured)
                 kept, total = totals['kept'], totals['total']
-                status = _status(evidence) if total else 'not measured'
+                status = next((s for s in ORDER if s in measured), 'not measured') if total else 'refused' if refused_drawings and refused_drawings == drawings else 'not measured'
                 if total and kept == total:status = 'kept'
                 label = f'kept {kept} of {total} measured feature' + ('s' if total != 1 else '') if total else 'not measured'
                 if status in ('source not readable','lost in writer or converter','unreadable by reader') or (total and len(set(measured))==1 and status!='kept'):
-                    label += ' · '+reading_label(status, evidence)
+                    label += ' · '+reading_label(status, field_evidence)
+                if refused_drawings:
+                    refusal_label = f'{refused_drawings} of {drawings} drawing' + ('s' if drawings != 1 else '') + ' refused'
+                    label = refusal_label if not total and status == 'refused' else label + ' · ' + refusal_label
                 public_errors = [r for r in reads if r.get('read_observation',{}).get('status')=='reader_error' or r['status']=='reader_error']
                 converted = [r for r in relevant if r.get('converter','') and r['converter'].split(' ')[0]==pid]
                 converter_evidence = attribution.native_converter(converted)
@@ -250,14 +256,28 @@ def main_view_rows(root, _inputs=None):
                     read_label += ': ' + ', '.join(readers) + (' ' + cause if cause else '')
                 elif converter_evidence:
                     read_label += ': '+', '.join(sorted({display_program(r['converter']) for r in converter_evidence if r.get('converter')}))
+                read_evidence = reads + converter_evidence
+                read_refused = len({r['file'] for r in reads if _refused_open(r)})
+                read_counts = {}
+                if read_refused:
+                    read_drawings = len({r['file'] for r in read_evidence})
+                    drawing_label = f'{read_refused} of {read_drawings} drawing' + ('s' if read_drawings != 1 else '')
+                    if not converter_evidence and all(_refused_open(r) for r in reads):
+                        read_status = 'refused'
+                        read_label = 'refused: ' + drawing_label
+                    else:
+                        read_label += ' · ' + drawing_label + ' refused'
+                    read_counts = dict(refused_drawings=read_refused, drawings=read_drawings, refusals=read_status != 'refused')
                 native_rows = [r for r in relevant if r['file'].startswith('native/'+pid+'/')]
                 write_status = ('refused' if any(r['status']=='refused' for r in native_rows) else
                                 'capability gap' if any(r.get('gap') for r in native_rows) else
                                 'native drawing' if writes else 'no native drawing')
-                cells[pid] = dict(reads=_cell(read_status, item, pid, reads+converter_evidence, read_label, reader_error=len(public_errors)),
+                cells[pid] = dict(reads=_cell(read_status, item, pid, read_evidence, read_label, reader_error=len(public_errors), **read_counts),
                                   writes=_cell(write_status, item, pid, native_rows if write_status in ('refused','capability gap') else writes),
                                   round_trip=_cell(status, item, pid, evidence, label,
-                                                   field_counts=counts(outcome([r]) for r in evidence), **totals))
+                                                   field_counts=counts(outcome([r]) for r in evidence),
+                                                   refused_drawings=refused_drawings, drawings=drawings,
+                                                   refusals=bool(refused_drawings and status != 'refused'), **totals))
             dataset = _cell(item['dataset']['status'], item, '', [item['dataset']], intents=ids)
             items.append(dict(item, dataset=dataset, programs=cells))
         groups.append(dict(kind=kind, rows=items))

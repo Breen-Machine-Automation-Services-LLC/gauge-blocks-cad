@@ -360,9 +360,10 @@ def test_req4_proxy_entity_round_trip_cells(real_views, program, reader_program,
     if program == 'oda':
         # AutoCAD-source direct DXF now contributes loss as well as DWG conversion evidence.
         # The combined cell no longer attributes all loss to the DWG path.
-        # ODA refuses LibreDWG's proxy DWGs while AutoCAD LT reads the same sources, so the cell's
-        # worst outcome is ODA's refusal (a cell shows only its worst outcome).
-        assert label == 'kept 0 of 2 measured features · refused'
+        # ODA refuses LibreDWG's proxy DWGs while AutoCAD LT reads the same sources. The cell counts
+        # the 6 refused drawings apart from the measured features, which are lost in the drawings
+        # that opened (96 drawings carry evidence).
+        assert label == 'kept 0 of 2 measured features · lost · 6 of 96 drawings refused'
         rows = json.loads((ROOT / 'results/cross_autocad__oda_checks.json').read_text())
         assert any(r['field'].startswith('F180_proxy_entity.') and r['status'] == 'absent'
                    and r['file'].endswith('.dxf') and not r.get('converter') for r in rows)

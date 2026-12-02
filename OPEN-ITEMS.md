@@ -285,7 +285,3 @@ Follow-ups for scoring and published evidence:
 - Binary DXF loss attribution: Define attribution when direct binary DXF loses a value but ODA's conversion reports it as same. Conversion can substitute defaults, so a same converted result alone does not prove preservation.
 - Required refusal readers: Decide whether retained DWG refusal provenance must require both ODA and BricsCAD explicitly. Current matching accepts any nonempty declared reader set with exactly matching refusal rows.
 - Recipe changes and retained drawing bytes: Decide whether a changed recipe must replace native bytes when LibreDWG's self-read content digest is unchanged. Current publication retains bytes for an unchanged semantic digest.
-
-## Map round-trip cells show only the worst outcome
-
-A program's round-trip cell on the map combines every writer that feeds it and shows one outcome, the worst. For proxy entities through ODA File Converter, the cell reads "kept 0 of 2 measured features · refused": ODA refuses LibreDWG's proxy DWGs (`results/cross_libredwg__oda_checks.json`, field `open`), which AutoCAD LT opens. The same cell also holds measured proxy-data loss from other writers' drawings, which the single outcome hides. Show each outcome present in a cell, or split refusals from field outcomes, so neither masks the other.
