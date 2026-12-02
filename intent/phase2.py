@@ -1,9 +1,12 @@
 """Author phase 2 intentions and explicit source-level expectations."""
-import json
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from checker.json_io import write_json
+import json
 from references import author_references
 R=Path(__file__).resolve().parents[1]
-def save(i):(R/'intent'/(i['intent_id']+'.json')).write_text(json.dumps(author_references(i),indent=2)+'\n')
+def save(i):write_json(R/'intent'/(i['intent_id']+'.json'), author_references(i), indent=2)
 for p in (R/'intent').glob('background_*.json'):
  i=json.loads(p.read_text());i.update(title=i['intent_id'].replace('_',' ').title(),description='Synthetic background content defined by the referenced DXF fields.');save(i)
 MOD=['AC1015','AC1018','AC1021','AC1024','AC1027','AC1032'];ALL=['AC1009']+MOD

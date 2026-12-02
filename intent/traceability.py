@@ -3,8 +3,11 @@
 This authoring pass preserves values, selectors and comparison settings. It reads
 intents only, never drawing output. Run after any other intent authoring script.
 """
-import json
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from checker.json_io import write_json
+import json
 from references import author_references
 
 
@@ -27,7 +30,7 @@ def main():
             if field['id'] in policies.get(intent['intent_id'], []):
                 field['reference']['basis_type'] = 'compatibility_policy'
         author_references(intent)
-        path.write_text(json.dumps(intent, indent=2) + '\n')
+        write_json(path, intent, indent=2)
 
 
 if __name__ == '__main__':

@@ -1,8 +1,11 @@
 """Author the tables, regions and solids intents (phase 2b). Expected values come from the invented generator in the
 intent description and the Autodesk DXF Reference group codes; none comes from a program's output.
 Run from the repository root: python -I intent/phase2b.py (after intent/phase2.py, which writes the planned stubs)."""
-import json
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from checker.json_io import write_json
+import json
 from references import author_references
 R = Path(__file__).resolve().parents[1]
 URL = 'https://help.autodesk.com/view/OARX/2024/ENU/'
@@ -19,7 +22,7 @@ def field(fid, value, kind, name, table, attr, section, basis, versions, toleran
 
 
 def write(i):
-    (R / 'intent' / (i['intent_id'] + '.json')).write_text(json.dumps(author_references(i), indent=2) + '\n')
+    write_json(R / 'intent' / (i['intent_id'] + '.json'), author_references(i), indent=2)
 
 
 tables = [('F150_table_merged_title', 4, 3, ['Merged Title Row', 'Item', 'Qty', 'Note', 'Widget', '12', 'red', 'Gadget', '7', 'blue']),

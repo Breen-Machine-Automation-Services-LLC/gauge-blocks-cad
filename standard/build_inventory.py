@@ -1,11 +1,14 @@
 """Read-only dataset analysis; writes deliverables only beside this script."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from checker.json_io import write_json
 
 import argparse
 import ast
 from collections import Counter, defaultdict
 import hashlib
 import json
-from pathlib import Path
 import re
 
 from reference_catalog import READ_DATE, catalog
@@ -278,8 +281,8 @@ def build(repo):
     return records, evidence_document
 
 
-def write_json(name, data):
-    (HERE / name).write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+def write_inventory_json(name, data):
+    write_json(HERE / name, data, indent=2, ensure_ascii=False)
 
 
 def main():
@@ -287,7 +290,7 @@ def main():
     parser.add_argument("--repo", type=Path, default=DEFAULT_REPO)
     args = parser.parse_args()
     records, _ = build(args.repo)
-    write_json("dxf-inventory.json", records)
+    write_inventory_json("dxf-inventory.json", records)
     print(dict(records=len(records), statuses=Counter(r["dataset"]["status"] for r in records)))
 
 

@@ -1,5 +1,8 @@
-import json
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from checker.json_io import write_json
+import json
 p=Path(__file__).parent
 string={'type':'string','minLength':1};sha={'type':'string','pattern':'^[a-f0-9]{64}$'}
 def obj(props,required=None):return {'type':'object','properties':props,'required':required or list(props),'additionalProperties':False}
@@ -26,4 +29,4 @@ intent=obj({**identity,'feature_fields':{'type':'object','additionalProperties':
 intent['required']=['intent_id','title','description']
 intent['allOf']=[{'if':{'not':{'required':['status']}},'then':{'required':['representation_id','features','expected']}}]
 side=obj({**identity,'program':{'enum':['ezdxf','oda','bricscad','cadcraft','autocad','libredwg']},'build':string,'format':{'enum':['DXF','DWG']},'version':{'enum':['R12','2000','2004','2007','2010','2013','2018']},'encoding':{'enum':['ASCII','binary']},'made_by':obj({'script':string,'input_digest':sha,'route':string,'recipe':string,'recipe_digest':sha},['script','input_digest']),'content_digest':sha,'ezdxf_based':{'type':'boolean'},'digest_reader':string,'scored_through':string,'independent_readers_not_tried':{'type':'array','items':string},'independent_readers_refused':{'type':'array','minItems':1,'items':obj({'reader':string,'message':string},['reader','message'])}},['intent_id','representation_id','program','build','format','version','encoding','made_by','content_digest','ezdxf_based'])
-for n,s in [('intent',intent),('provenance',side)]:s['$schema']='https://json-schema.org/draft/2020-12/schema';(p/(n+'.schema.json')).write_text(json.dumps(s,indent=2)+'\n')
+for n,s in [('intent',intent),('provenance',side)]:s['$schema']='https://json-schema.org/draft/2020-12/schema';write_json(p/(n+'.schema.json'), s, indent=2)
