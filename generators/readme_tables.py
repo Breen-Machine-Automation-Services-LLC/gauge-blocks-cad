@@ -121,14 +121,18 @@ def update(text, generated):
     return text
 
 
+def write_readme(root):
+    root = Path(root)
+    path = root / 'README.md'
+    path.write_text(update(path.read_text(), tables(root)))
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=ROOT)
     parser.add_argument('--write', action='store_true')
     args = parser.parse_args()
-    generated = tables(args.root)
     if args.write:
-        path = args.root / 'README.md'
-        path.write_text(update(path.read_text(), generated))
+        write_readme(args.root)
     else:
-        print('\n\n'.join(generated.values()))
+        print('\n\n'.join(tables(args.root).values()))

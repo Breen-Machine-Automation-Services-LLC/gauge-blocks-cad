@@ -1,5 +1,8 @@
 """Independent Aligned and Fit expectations, based on DXF group meanings."""
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from checker.json_io import write_json
 from references import author_references
 import json,math,copy
 R=Path(__file__).resolve().parents[1];p=R/'intent/feature_a_text.json';d=json.loads(p.read_text());new=[]
@@ -15,10 +18,10 @@ for f in d['expected']:
   new.append(g);d['feature_fields'][name]=list(dict.fromkeys(d['feature_fields'][name]+[g['id']]))
   if mode=='fit':
    g=copy.deepcopy(g);g['id']=name+'.width';g['selector']['attr']='width';g['value']=1.0;g['tolerance']=0.4;g['reference']['basis_type']='compatibility_policy';g['reference']['basis']='Group 41 is adjusted for Fit (72=5) to span groups 10 and 11 at group-40 height. Different font metrics may recompute width. Dataset policy accepts 1.0 +/- 0.4 (40 percent), not a Reference-prescribed limit; points, height, and rotation remain separately checked.';new.append(g);d['feature_fields'][name]=list(dict.fromkeys(d['feature_fields'][name]+[g['id']]))
-new=[f for f in new if f['id'] not in {x['id'] for x in d['expected']}];d['expected']+=new;p.write_text(json.dumps(author_references(d),indent=2)+'\n')
+new=[f for f in new if f['id'] not in {x['id'] for x in d['expected']}];d['expected']+=new;write_json(p, author_references(d), indent=2)
 
 for f in d['expected']:
  if '_fit.width' in f['id']:
   f['tolerance']=1e-8;f['recomputed_width_relative_tolerance']=0.4
   f['reference']['basis_type']='compatibility_policy';f['reference']['basis']='Group 41 may be recomputed for Fit (72=5) to span groups 10 and 11 at group-40 height. Accept the authored width factor or the span divided by the unscaled text width measured with the reader font, within 40 percent for font-metric differences. Rotation must still agree with the alignment points within 0.000001 degrees. The 40 percent tolerance is dataset policy, not a Reference limit.'
-p=R/'intent/feature_a_text.json';p.write_text(json.dumps(author_references(d),indent=2)+'\n')
+p=R/'intent/feature_a_text.json';write_json(p, author_references(d), indent=2)

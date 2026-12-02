@@ -162,6 +162,8 @@ def main():
    rows=load_rows(ROOT/'results/checks.json');audits=load_rows(ROOT/'results/audits.json')
    from checker.derived import rebuild
    rebuild()
+   from generators.readme_tables import write_readme
+   write_readme(ROOT)
    from intent.validate import main as validate
    validate()
    print(json.dumps(dict(files=len(audits),fields=len(rows),statuses={s:sum(r['status']==s for r in rows) for s in ('same','differs','absent')},barriers=barriers)))

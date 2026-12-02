@@ -137,8 +137,10 @@ def fake_full_run(h, monkeypatch):
     spies = orchestration_spies(h, monkeypatch)
     import map.build
     import intent.validate
+    import generators.readme_tables
     monkeypatch.setattr(map.build, 'main', Mock())
     monkeypatch.setattr(intent.validate, 'main', Mock())
+    monkeypatch.setattr(generators.readme_tables, 'write_readme', Mock())
     monkeypatch.setattr(h.regen.subprocess, 'run', Mock())
     return spies
 

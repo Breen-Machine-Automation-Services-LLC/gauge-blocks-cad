@@ -35,7 +35,7 @@ The read set excludes a LibreDWG DWG only when every tried independent reader re
 
 ## Published JSON
 
-Published JSON contains only finite numbers and no local paths, including in diagnostic text or dictionary keys. Result files, provenance sidecars, and map data use `checker/json_io.py`. The intent and standard inventory writers (`intent/*.py`, `standard/build_inventory.py`, `intent/schema_build.py`, and `map/open_items.py`) do not yet use the shared writer. The shared writer `checker/json_io.write_json` validates the complete payload before changing the destination. Failures identify the output and the value location, including the scored field when present.
+Published JSON contains only finite numbers and no local paths, including in diagnostic text or dictionary keys. Every published JSON file, including intents and the standard inventory, uses the shared writer `checker/json_io.write_json`. The shared writer `checker/json_io.write_json` validates the complete payload before changing the destination. Failures identify the output and the value location, including the scored field when present.
 
 ## Identity of every file
 

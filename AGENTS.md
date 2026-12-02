@@ -38,8 +38,9 @@ Use `regenerate.py --with-autocad` for native AutoCAD LT authoring. Use
 AutoCAD LT enabled as the third DWG reader after ODA and BricsCAD.
 The containers, MTEXT variants, and header settings topics have ezdxf natives only.
 
-README tables between `readme-table` markers are generated. Refresh them with
-`python -m generators.readme_tables --write`; `regenerate.py` does not do this.
+README tables between `readme-table` markers are generated. A full `regenerate.py`
+run refreshes them. After a partial run, refresh them with
+`python -m generators.readme_tables --write`.
 
-Write published JSON through `checker/json_io.write_json`. Result files, provenance sidecars, and map data use `checker/json_io.py`. The intent and standard inventory writers (`intent/*.py`, `standard/build_inventory.py`, `intent/schema_build.py`, and `map/open_items.py`) do not yet use the shared writer. Published JSON must
+Write published JSON through `checker/json_io.write_json`. Result files, provenance sidecars, and map data use `checker/json_io.py`. Published JSON must
 contain no non-finite numbers or local paths.

@@ -231,10 +231,9 @@ refuse every measured LibreDWG DWG; AutoCAD LT opens some, which receive field
 scores through its DXF export. Files refused by every reader carry refusal rows
 rather than field scores. Without `--with-autocad`, AutoCAD LT is recorded as untried. Binary R12 DXF is not writable. A missing installation or unexpected version aborts before authoring.
 
-Refresh the generated README tables after updating measurements:
+A full `regenerate.py` run refreshes the generated README tables. After a partial
+run that updates measurements, refresh them with:
 
 ```sh
 python -m generators.readme_tables --write
 ```
-
-`regenerate.py` does not refresh these tables.

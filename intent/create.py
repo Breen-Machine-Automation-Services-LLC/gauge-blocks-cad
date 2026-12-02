@@ -1,6 +1,9 @@
 """Author explicit independent expectations, never read generated drawings."""
-import json
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from checker.json_io import write_json
+import json
 try:
  from intent.references import author_references
 except ModuleNotFoundError as exc:
@@ -63,4 +66,4 @@ for topic in ['blocks','layers','styles','plots','metadata','named']:
   for key in ('title','description','feature_fields'):
    if key in existing:i[key]=existing[key]
   existing.update(i);i=existing
- path.write_text(json.dumps(author_references(i),indent=2)+'\n')
+ write_json(path, author_references(i), indent=2)

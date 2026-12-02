@@ -1,5 +1,8 @@
 """Additional independent generator expectations."""
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from checker.json_io import write_json
 from references import author_references
 import json
 R=Path(__file__).resolve().parents[1];MOD=['AC1015','AC1018','AC1021','AC1024','AC1027','AC1032']
@@ -8,7 +11,7 @@ def add(i,layer,typ,attr,value,versions=MOD,*,basis_type):
  key=layer+'.'+attr
  if any(f['id']==key for f in i['expected']):return
  i['features']=sorted(set(i['features']+[layer]));i['expected'].append(dict(id=key,value=value,selector=dict(kind='feature_attr',name=layer,table=typ,attr=attr),reference=dict(basis_type=basis_type,section=typ+'; '+attr,source='Autodesk DXF Reference',url='https://help.autodesk.com/view/OARX/2024/ENU/',basis='DXF Reference; independently authored generator constants'),tolerance=1e-8,versions=versions))
-def save(i):(R/'intent'/(i['intent_id']+'.json')).write_text(json.dumps(author_references(i),indent=2)+'\n')
+def save(i):write_json(R/'intent'/(i['intent_id']+'.json'), author_references(i), indent=2)
 i=load('b_geometry')
 for st in range(3):add(i,f'F20_hatch_solid_style{st}','HATCH','loop_flags',[3,2,2],basis_type='synthetic')
 for l,t,a,v in [('F23_hatch_flags7_22','HATCH','loop_flags',[7,22]),('F24_hatch_pattern','HATCH','pattern_name','ANSI31'),('F24_hatch_pattern','HATCH','pattern_scale',.5),('F24_hatch_pattern','HATCH','pattern_angle',15),('F25_hatch_gradient','HATCH','gradient_rotation',30),('F34_spline','SPLINE','fit_points',[[160,40,0],[170,55,0],[180,38,0],[190,52,0]]),('F35_linetype_custom','LINE','linetype','F35CUSTOM')]:add(i,l,t,a,v,MOD[1:] if a=='gradient_rotation' else MOD,basis_type='synthetic')

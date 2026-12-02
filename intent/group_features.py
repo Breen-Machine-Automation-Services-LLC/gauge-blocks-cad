@@ -1,5 +1,8 @@
 """Associate semantic features with their independently authored expected fields."""
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from checker.json_io import write_json
 import json
 R=Path(__file__).resolve().parents[1]
 for p in (R/'intent').glob('*.json'):
@@ -29,4 +32,4 @@ for p in (R/'intent').glob('*.json'):
   elif topic=='named':features=['scale list' if key.startswith('scale.') else 'named view' if key.startswith('ZEV_VIEW.') else 'named UCS' if key.startswith('ZEV_UCS.') else 'group']
   for feature in features:groups.setdefault(feature,[]).append(key)
  assert all(groups.values()),(p,groups)
- i['features']=list(groups);i['feature_fields']=groups;p.write_text(json.dumps(i,indent=2)+'\n')
+ i['features']=list(groups);i['feature_fields']=groups;write_json(p, i, indent=2)

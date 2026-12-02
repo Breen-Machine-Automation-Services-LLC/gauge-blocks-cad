@@ -1,5 +1,8 @@
 """Independent feature expectations transcribed from the synthetic generators."""
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from checker.json_io import write_json
 from references import author_references
 import json,math,argparse
 R=Path(__file__).resolve().parents[1]
@@ -14,7 +17,7 @@ def field(i,layer,typ,attr,value,versions=MOD,*,basis_type):
  i['features']=sorted(set(i['features']+[layer]))
  i['expected'].append(dict(id=key,value=value,selector=dict(kind='feature_attr',name=layer,table=typ,attr=attr),reference=dict(basis_type=basis_type,section=typ+'; '+attr,source='Autodesk DXF Reference',url='https://help.autodesk.com/view/OARX/2024/ENU/',basis='DXF Reference; independently authored generator constants'),tolerance=1e-8,versions=versions))
 def save(i):
- if topic is None or i['intent_id']=='feature_'+topic:(R/'intent'/(i['intent_id']+'.json')).write_text(json.dumps(author_references(i),indent=2)+'\n')
+ if topic is None or i['intent_id']=='feature_'+topic:write_json(R/'intent'/(i['intent_id']+'.json'), author_references(i), indent=2)
 i=load('a_text')
 for n,j in enumerate(JUST):
  h,v=({'LEFT':(0,0),'CENTER':(1,0),'RIGHT':(2,0),'ALIGNED':(3,0),'MIDDLE':(4,0),'FIT':(5,0)}.get(j) or ({'LEFT':0,'CENTER':1,'RIGHT':2}[j.split('_')[1]],{'BOTTOM':1,'MIDDLE':2,'TOP':3}[j.split('_')[0]]))

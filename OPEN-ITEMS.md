@@ -289,7 +289,3 @@ Follow-ups for scoring and published evidence:
 ## Map round-trip cells show only the worst outcome
 
 A program's round-trip cell on the map combines every writer that feeds it and shows one outcome, the worst. For proxy entities through ODA File Converter, the cell reads "kept 0 of 2 measured features · refused": ODA refuses LibreDWG's proxy DWGs (`results/cross_libredwg__oda_checks.json`, field `open`), which AutoCAD LT opens. The same cell also holds measured proxy-data loss from other writers' drawings, which the single outcome hides. Show each outcome present in a cell, or split refusals from field outcomes, so neither masks the other.
-
-## Route intent and standard writers through the shared JSON writer
-
-Result files, provenance sidecars, and map data use `checker/json_io.py`. Route the remaining intent and standard inventory writers (`intent/*.py`, `standard/build_inventory.py`, `intent/schema_build.py`, and `map/open_items.py`) through `checker/json_io.write_json` so they also validate finite numbers and reject local paths before replacing an output.
