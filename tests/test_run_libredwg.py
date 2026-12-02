@@ -70,7 +70,7 @@ def corpus(tmp_path, monkeypatch):
     for folder in ("intent", "generators/libredwg", "native/ezdxf", "results", "native/libredwg"):
         (root / folder).mkdir(parents=True, exist_ok=True)
     safe_copy(ROOT / "generators/libredwg", root / "generators/libredwg")
-    for name in ("authoring_libredwg.py", "run_libredwg.py"):
+    for name in ("authoring_libredwg.py", "authoring_common.py", "run_libredwg.py"):
         safe_copy(ROOT / "generators" / name, root / "generators" / name)
     for iid in TOPICS.values():
         safe_copy(ROOT / "intent" / (iid + ".json"), root / "intent" / (iid + ".json"))

@@ -98,7 +98,7 @@ See the [coverage table](COVERAGE.md) for details: **measured** means a file exi
 Native checks compare each writer's own output with its intent. Cross checks measure drawings re-saved by another program; ezdxf 1.4.4 compares its fields (each value it reads, such as a text rotation) with the drawing's intent.
 A native result tells you how a program writes a feature; a cross result tells you whether it survives a re-save, as ezdxf reads it.
 
-LibreDWG is an open-source DWG/DXF library and command-line toolkit. ODA File Converter and BricsCAD refuse all 120 LibreDWG DWGs. AutoCAD LT reads 28 of them, 14 each at versions 2000 and 2007, and ezdxf scores their fields through its DXF export. The remaining 92 are refused by every reader and stay outside the read set, published as evidence of what LibreDWG writes. See [native checks](results/native_libredwg_checks.json) and [observations](results/native_libredwg_observations.json).
+LibreDWG is an open-source DWG/DXF library and command-line toolkit. ODA File Converter and BricsCAD refuse all 120 LibreDWG DWGs. AutoCAD LT reads 28 of them, 14 each at versions 2000 and 2007, and ezdxf scores their fields through its DXF export. All readers refuse 73 files, which stay outside the read set and are published as evidence of what LibreDWG writes. AutoCAD LT gave no answer for the other 19 because it hung or did not reach the file, so it is recorded as untried for those files; they are not counted as refused by every reader. See [native checks](results/native_libredwg_checks.json) and [observations](results/native_libredwg_observations.json).
 
 Measured with ezdxf 1.4.4, BricsCAD 26.2.07-1, ODA File Converter 27.1.0.143450, CADCraft upstream commit a70b9b02, AutoCAD LT 2027.1, and LibreDWG 0.15.
 A result holds for those builds only, so each [release](DESIGN.md#releases-and-versions) names the builds it measures, and each drawing's provenance record names the build that wrote it.
@@ -200,7 +200,7 @@ LibreDWG cells and capabilities:
 | Measure | Count |
 | --- | ---: |
 | Cells authored | 349 |
-| Cells refused by every independent reader | 92 |
+| Cells refused by every independent reader | 73 |
 | Capability gaps | 0 |
 | Unwritable formats | 20 |
 <!-- /readme-table:5 -->

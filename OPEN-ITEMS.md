@@ -1,5 +1,12 @@
 # Open items
 
+## LibreDWG drawing inputs not yet in the digest
+
+Raster staging borrowed from `generators/authoring_bricscad.py`, the tool launcher,
+and the recipe JSON writer remain outside the LibreDWG drawing-input digest.
+Classification checks in `generators/run_libredwg.py` can also delete a drawing
+judged a writer failure. These are residual limitations of the drawing-input split.
+
 ## Reproduce DWG 2007 container acceptance across readers
 
 Investigate the reported case where DWG 2007 output opens in its writer but is refused by another reader. The 2007 container differs from other versions. This repository has no measured refusal row for that pair, so the report is an unverified reproduction request, not a defect attributed to a program. Add a minimal synthetic input, exact public builds, reader error, and per-version acceptance rows. Acceptance requires reproducing or closing the report with measured evidence.

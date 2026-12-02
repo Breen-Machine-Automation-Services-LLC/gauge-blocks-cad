@@ -85,7 +85,7 @@ def test_R38_gap_attribution_has_same_version_ascii_witness():
 def test_R39_gap_declarations_do_not_change_input_digest(tmp_path):
     mod = runner()
     from test_run_libredwg import safe_copy
-    for relative in ('generators/libredwg', 'generators/authoring_libredwg.py', 'generators/run_libredwg.py',
+    for relative in ('generators/libredwg', 'generators/authoring_libredwg.py', 'generators/authoring_common.py', 'generators/run_libredwg.py',
                      'intent/background_blocks.json', 'native/ezdxf/J_img.png'):
         safe_copy(ROOT / relative, tmp_path / relative)
     before = mod.inputs(tmp_path, 'background_blocks', 'blocks')

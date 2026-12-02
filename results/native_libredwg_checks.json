@@ -97,38 +97,6 @@
   },
   {
     "intent_id": "future_k_tables",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/k_tables_2000_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "8838ae1cf9d595925e28e1a4bc98b00b94406d46c0846cdefb554d845bffc6ec",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "6f66a0f3768d45b95918c411ab343c0aab6f0b4b61a1a8ed1e9977ce5dd6b3e0"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "future_k_tables",
     "field": "F150_table_merged_title.table_rows",
     "reader": "ezdxf 1.4.4",
     "expected": 4,
@@ -1177,38 +1145,6 @@
     },
     "writer_engine": "libredwg",
     "reader_engine": "oda-teigha",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "future_k_tables",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/k_tables_2007_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "8838ae1cf9d595925e28e1a4bc98b00b94406d46c0846cdefb554d845bffc6ec",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "6f66a0f3768d45b95918c411ab343c0aab6f0b4b61a1a8ed1e9977ce5dd6b3e0"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
     "shared_engine": false
   },
   {
@@ -4050,38 +3986,6 @@
     },
     "writer_engine": "libredwg",
     "reader_engine": "oda-teigha",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "future_k_regions_solids",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/k_regions_solids_2007_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "df6684c57e4d5056849deadf6a1ebc0a7c5c4fd560d2107791401ad3d39e88cf",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "8fa9b13ebff4f16c2e1bb2445c2a4fb0b7760d04ff3801f61e3239bbff7ad84c"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
     "shared_engine": false
   },
   {
@@ -137165,38 +137069,6 @@
   },
   {
     "intent_id": "feature_b_geometry",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/b_geometry_2007_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "bfa771148b125c4d47df5f019305fbcc4f898af2bafeaa615c04ed57a4ce5371",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "f9854611247689617c234b5db9df7ba5e2156c8ee3d8b84e91fe55a74992e989"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "feature_b_geometry",
     "field": "F31_arc.radius",
     "reader": "ezdxf 1.4.4",
     "expected": 8,
@@ -148027,38 +147899,6 @@
   },
   {
     "intent_id": "feature_c_layouts",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/c_layouts_2007_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "43e7847e8bb7dd9dcf3586cbd93a136b5a4f6a4d0a5819ad6b4e6a5c4d98cf8d",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "062ff4b700e3ee356db2a40f85abbc0f782649565911eb3e3a2ab793224c1d8b"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "feature_c_layouts",
     "field": "F40_model_marker.radius",
     "reader": "ezdxf 1.4.4",
     "expected": 20,
@@ -155835,38 +155675,6 @@
   },
   {
     "intent_id": "feature_d_dimensions",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/d_dimensions_2013_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "c89a45899f6230fe4b0988194f0218475c60d46e555a79d52382a2f45976033b",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "c412463e0ab3e30a53d2b2b54790244b9c70de5ad91ace50812bef3c789de514"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "feature_d_dimensions",
     "field": "F54_dim_override_text.text",
     "reader": "ezdxf 1.4.4",
     "expected": "OVR <> mm",
@@ -161315,38 +161123,6 @@
     },
     "writer_engine": "libredwg",
     "reader_engine": "oda-teigha",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "feature_f_extents",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/f_extents_2007_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "48f92bdba508a9e606023ae790bfafd910a3f7c40e2a42674f35d1397ac2f7f8",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "6eaac4017ad0becbe9ffef472c9743a235edfc4b3d79b5a180e9643c70f8cdb2"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
     "shared_engine": false
   },
   {
@@ -176198,38 +175974,6 @@
     },
     "writer_engine": "libredwg",
     "reader_engine": "oda-teigha",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "feature_g_blocks",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/g_blocks_2013_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "7a152b9c7ad0cb07bc84b7ff8eca941b1829217e0e3b9d82ceb5973179fe2e73",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "c40ce631bee744fb117c3a297000374f3aaaded75a537d058c1c6ea536cb8df1"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
     "shared_engine": false
   },
   {
@@ -211014,38 +210758,6 @@
   },
   {
     "intent_id": "feature_i_dictionaries",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/i_dictionaries_2000_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "cf45583131447bae85607d68f6bc703517368258f871cc5bd8507e02ce56f796",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "ffb60897846909ad550e23b2813867387524c82466eb11f22e007c3ffe561269"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "feature_i_dictionaries",
     "field": "F132_xdict_circle.radius",
     "reader": "ezdxf 1.4.4",
     "expected": 4,
@@ -229948,38 +229660,6 @@
   },
   {
     "intent_id": "feature_l_proxy",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/l_proxy_2010_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "073b0d89ca1f1288db4a8d25bb56480c771c9790cc5e13905f7c0c0ef5794b0f",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "980936ec9e26ce94f6e9dbef6d93acb017f3294127ee8e89440373f1dd51f638"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "feature_l_proxy",
     "field": "F180_proxy_entity.layer",
     "reader": "ezdxf 1.4.4",
     "expected": "F180_proxy_entity",
@@ -244294,38 +243974,6 @@
   },
   {
     "intent_id": "feature_n_misc",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/n_misc_2013_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "05d2101de57360c36099d30274b7d0cbe9ab76c9ce3167ef115048ea2575fb08",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "2d41e081a962df5b12c53950021f3d28e7ff260110ae9de153fe13570c5885b1"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "feature_n_misc",
     "field": "F164_solid.thickness",
     "reader": "ezdxf 1.4.4",
     "expected": 2,
@@ -246585,38 +246233,6 @@
   {
     "intent_id": "feature_n_misc",
     "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/n_misc_2018_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "05d2101de57360c36099d30274b7d0cbe9ab76c9ce3167ef115048ea2575fb08",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "2d41e081a962df5b12c53950021f3d28e7ff260110ae9de153fe13570c5885b1"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "feature_n_misc",
-    "field": "open",
     "reader": "libredwg 0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
     "status": "refused",
     "expected": null,
@@ -248612,38 +248228,6 @@
     },
     "writer_engine": "libredwg",
     "reader_engine": "oda-teigha",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "background_blocks",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/blocks_2004_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "fb2face754529f667e8552d38783e590ad2255975618b4eb486589ccfb7e6d82",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "ecac97e1e6740196c015fbcd2af44df38f40fde69caddd70ae886d802bfd5a68"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
     "shared_engine": false
   },
   {
@@ -251514,38 +251098,6 @@
     },
     "writer_engine": "libredwg",
     "reader_engine": "oda-teigha",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "background_blocks",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/blocks_2013_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "fb2face754529f667e8552d38783e590ad2255975618b4eb486589ccfb7e6d82",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "ecac97e1e6740196c015fbcd2af44df38f40fde69caddd70ae886d802bfd5a68"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
     "shared_engine": false
   },
   {
@@ -379457,38 +379009,6 @@
   },
   {
     "intent_id": "background_layers",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/layers_2004_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "54e164637b9a5a6a89d859a5ffc4d51383f9cbcf9a95065dac296464ba52902e",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "a05b68782be41d9bdbe7c566daeb6ab02ed6583e465343dec3b69a158452f04b"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "background_layers",
     "field": "identity",
     "reader": "ezdxf 1.4.4",
     "expected": [
@@ -615421,38 +614941,6 @@
   {
     "intent_id": "background_layers",
     "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/layers_2018_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "54e164637b9a5a6a89d859a5ffc4d51383f9cbcf9a95065dac296464ba52902e",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "a05b68782be41d9bdbe7c566daeb6ab02ed6583e465343dec3b69a158452f04b"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "background_layers",
-    "field": "open",
     "reader": "libredwg 0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
     "status": "refused",
     "expected": null,
@@ -626379,38 +625867,6 @@
     },
     "writer_engine": "libredwg",
     "reader_engine": "oda-teigha",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "background_styles",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/styles_2018_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "d5f2fbf6b62f4b4e2f1c82ce6d0f185bfb5a43ac25c330bbda0ff583b78e7486",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "f98d2a77542dddaefd3469fa0335a2db6dc320babde0795ae36baad20cb02ef7"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
     "shared_engine": false
   },
   {
@@ -641281,38 +640737,6 @@
   },
   {
     "intent_id": "background_named",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/named_2013_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "5ac88791b4c3e8d0c28a109743bdedd61c9bd845870540a0586875e8f03bc978",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "dd6af91686b9e5c011d85cd9b46a04ea1dfef4d8d60b18e60bdcf304c0e467c3"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "background_named",
     "field": "identity",
     "reader": "ezdxf 1.4.4",
     "expected": [
@@ -642468,38 +641892,6 @@
     },
     "writer_engine": "libredwg",
     "reader_engine": "oda-teigha",
-    "shared_engine": false
-  },
-  {
-    "intent_id": "background_named",
-    "field": "open",
-    "reader": "ezdxf 1.4.4",
-    "status": "refused",
-    "expected": null,
-    "actual": null,
-    "tolerance": 0,
-    "detail": "AutoCAD hung or did not reach the file",
-    "converter": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-    "file": "native/libredwg/named_2018_binary.dwg",
-    "self_read": false,
-    "attempt_input_digest": "5ac88791b4c3e8d0c28a109743bdedd61c9bd845870540a0586875e8f03bc978",
-    "attempt_build": "0.15 (GNU release, local build, libredwg.so sha256 344f7f61dbbfb4cb)",
-    "scored_with": {
-      "checker": "2b7661a8a194db05342656af04f5daa9f1dde0333b000356e4c25cca650d4d7c",
-      "ezdxf": "1.4.4",
-      "versions": {
-        "2000": "AC1015",
-        "2004": "AC1018",
-        "2007": "AC1021",
-        "2010": "AC1024",
-        "2013": "AC1027",
-        "2018": "AC1032",
-        "R12": "AC1009"
-      },
-      "intent": "dd6af91686b9e5c011d85cd9b46a04ea1dfef4d8d60b18e60bdcf304c0e467c3"
-    },
-    "writer_engine": "libredwg",
-    "reader_engine": "autocad",
     "shared_engine": false
   },
   {

@@ -10,6 +10,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from checker.scoring import current, stamp
+from programs.outcomes import is_hang
 from checker.refused_outputs import refused_outputs
 from checker.digest_kind import digest_kind
 from checker.derived import DERIVED, rebuild
@@ -209,6 +210,23 @@ for path in sorted(result_paths):
         if scan_local_paths(json.dumps(rows).encode()):
             fail(path.relative_to(R), 'local path in results', 'scrub result details')
         for row in rows:
+            if is_hang(row):
+                if path.name == 'native_libredwg_checks.json':
+                    command = 'python generators/run_libredwg.py'
+                    if (row.get('converter') or '').startswith('autocad '):
+                        command += ' --with-autocad'
+                elif path.name.startswith('native_'):
+                    program = path.name.removeprefix('native_').removesuffix('_checks.json')
+                    command = f'python regenerate.py --with-{program}'
+                elif path.name.startswith('cross_'):
+                    pair = path.name.removeprefix('cross_').removesuffix('.json').removesuffix('_checks').removesuffix('_refused')
+                    command = f'python regenerate.py --pairs {pair}'
+                    resaver = pair.split('__')[-1]
+                    if resaver in ('bricscad', 'autocad'):
+                        command += f' --with-{resaver}'
+                else:
+                    command = 'python regenerate.py'
+                fail(path.relative_to(R), f"hang in {row.get('file', '?')}", command)
             key = tuple(row.get(k) for k in ('file', 'field', 'reader', 'converter'))
             previous = owners.setdefault(key, path.name)
             if previous != path.name:
