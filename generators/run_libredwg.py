@@ -137,6 +137,10 @@ def plan(intent_id=None, force=False, root=None, with_autocad=False):
                 if ('autocad' not in attempted or meta.get('independent_readers_not_tried') or
                         len(meta.get('autocad_attempts', [])) < limit):
                     scored = refused = False
+            if (with_autocad and dest.suffix == '.dwg' and
+                    (meta.get('scored_through') or '').split()[:1] == ['autocad'] and
+                    'autocad_attempts' not in meta):
+                scored = refused = False
             states.append((rel, stale, refused or scored))
         rebuild = force or any(s[1] for s in states)
         for rel, _, scored in states:

@@ -400,9 +400,10 @@ def test_A6_rule_applies_only_with_autocad_enabled(reader_case, monkeypatch, sto
     assert set(work['carried']) == {rel, sibling.relative_to(mod.R).as_posix()}
 
 
-@pytest.mark.parametrize('stored', [None, ['opened'], ['refused', 'opened']])
+@pytest.mark.parametrize('stored', [['opened'], ['refused', 'opened']])
 def test_A6_file_read_through_autocad_is_not_rescored(reader_case, monkeypatch, stored):
-    """A6: a DWG read through AutoCAD is carried even when its attempts record is absent or short."""
+    """A6: a DWG read through AutoCAD with an attempts record is carried, even when the record is short.
+    A read with no record at all is re-scored under A6b (tests/test_autocad_retry_a6b.py)."""
     mod, dest, sibling, intent = retry_case(reader_case, monkeypatch, READER)
     rel = refusal_state(mod, dest, intent, ['refused', 'refused', 'refused'])
     side = sibling.with_suffix('.dwg.provenance.json')
