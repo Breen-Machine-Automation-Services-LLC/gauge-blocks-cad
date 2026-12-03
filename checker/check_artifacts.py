@@ -94,6 +94,21 @@ def check_native_sidecars(program, no_cad=False):
                 assert source.is_file(), 'missing authored recipe'
                 assert meta['made_by'].get('recipe') == source.relative_to(R).as_posix(), 'wrong authored recipe'
                 assert meta['made_by'].get('recipe_digest') == builder.recipe_digest(topic, R), 'stale recipe digest'
+            if program == 'libredwg' and drawing.suffix == '.dwg' and 'autocad_attempts' in meta:
+                attempts = meta['autocad_attempts']
+                scored_through = meta.get('scored_through')
+                scored = isinstance(scored_through, str) and scored_through.startswith('autocad ')
+                refused = any(isinstance(entry, dict) and isinstance(entry.get('reader'), str) and
+                              entry['reader'].startswith('autocad ') for entry in meta.get('independent_readers_refused', []))
+                untried = any(isinstance(reader, str) and reader.startswith('autocad ')
+                              for reader in meta.get('independent_readers_not_tried', []))
+                if (not isinstance(attempts, list) or
+                        any(item not in ('opened', 'refused', 'no answer') for item in attempts) or
+                        (scored and (not attempts or attempts[-1] != 'opened')) or
+                        (refused and ('opened' in attempts or 'refused' not in attempts)) or
+                        (untried and any(item != 'no answer' for item in attempts))):
+                    fail(drawing.relative_to(R), 'autocad_attempts contradicts outcome',
+                         'python regenerate.py --with-libredwg --with-autocad')
             if program == 'libredwg' and meta.get('independent_readers_refused') and not meta.get('scored_through'):
                 from checker.refused_outputs import refused_outputs
                 rows = json.loads((R / 'results/native_libredwg_checks.json').read_text())
@@ -128,7 +143,7 @@ def check_native_sidecars(program, no_cad=False):
                     assert not any(line.startswith('ERROR') for line in (result.stdout + '\n' + result.stderr).splitlines()), 'self-read error'
                     doc = ezdxf.read(StringIO(result.stdout))
             else:
-                if drawing.suffix == '.dwg' and meta.get('scored_through', '').startswith('autocad '):
+                if drawing.suffix == '.dwg' and isinstance(meta.get('scored_through'), str) and meta['scored_through'].startswith('autocad '):
                     from programs.adapters import AutoCad
                     with TemporaryDirectory(prefix='autocad-digest-', dir=R / 'results') as tmp:
                         target = Path(tmp) / 'read.dxf'

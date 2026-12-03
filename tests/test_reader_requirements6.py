@@ -173,6 +173,9 @@ def test_A3_third_reader_scores_refuses_or_records_not_tried(reader_case, monkey
             return results
     monkeypatch.setattr(adapters, 'AutoCad', Auto)
     monkeypatch.setattr(mod, 'AutoCad', Auto, raising=False)
+    # This test checks reader order, not retries, so it pins one AutoCAD attempt.
+    from programs.settings import SETTINGS
+    monkeypatch.setitem(SETTINGS, 'autocad_read_attempts', 1)
     # The spec fixes the CLI spelling; this keyword is the proposed Python equivalent.
     kwargs = {'with_autocad': outcome != 'disabled'} if 'with_autocad' in inspect.signature(mod.score_file).parameters else {}
     checks, _ = mod.score_file(source, dest, intent, 'b' * 64, mod.Oda(), True, False, scratch, **kwargs)

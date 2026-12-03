@@ -100,7 +100,15 @@ def inputs(root, iid, topic):
     return native_input(root, iid, 'libredwg', Path(__file__), sources)[0]
 
 
+def autocad_read_attempts():
+    limit = SETTINGS.get('autocad_read_attempts', 2)
+    if type(limit) is not int or limit < 1:
+        raise ValueError('autocad_read_attempts must be an integer of at least 1')
+    return limit
+
+
 def plan(intent_id=None, force=False, root=None, with_autocad=False):
+    limit = autocad_read_attempts() if with_autocad else None
     root = R if root is None else Path(root)
     build = LibreDwg.build
     result = root / 'results/native_libredwg_checks.json'
@@ -126,7 +134,8 @@ def plan(intent_id=None, force=False, root=None, with_autocad=False):
                 scored = refused = False
             if with_autocad and dest.suffix == '.dwg' and meta.get('independent_readers_refused') and not meta.get('scored_through'):
                 attempted = {entry['reader'].split()[0] for entry in meta['independent_readers_refused']}
-                if 'autocad' not in attempted or meta.get('independent_readers_not_tried'):
+                if ('autocad' not in attempted or meta.get('independent_readers_not_tried') or
+                        len(meta.get('autocad_attempts', [])) < limit):
                     scored = refused = False
             states.append((rel, stale, refused or scored))
         rebuild = force or any(s[1] for s in states)
@@ -138,16 +147,22 @@ def plan(intent_id=None, force=False, root=None, with_autocad=False):
 def summary(root, rows, topic_count):
     authored = {row['file'] for row in rows if (root / row['file']).is_file()}
     refused = set()
+    retried = opens_on_retry = 0
     for name in authored:
         path = root / (name + '.provenance.json')
         if path.exists():
             meta = json.loads(path.read_text())
+            attempts = meta.get('autocad_attempts', [])
+            retried += len(attempts) > 1
+            opens_on_retry += len(attempts) > 1 and attempts[-1] == 'opened'
             if meta.get('independent_readers_refused') and meta.get('independent_readers_not_tried') == [] and not meta.get('scored_through'):
                 refused.add(name)
     return {'cells authored': len(authored),
             'cells refused by every independent reader': len(refused),
             'capability gaps': len({(row['file'], row['field']) for row in rows if row.get('gap')}),
-            'unwritable formats': topic_count}
+            'unwritable formats': topic_count,
+            'AutoCAD files retried': retried,
+            'AutoCAD opens on a retry': opens_on_retry}
 
 
 def in_scope(row, gap):
@@ -180,10 +195,12 @@ def reader_error(exc):
 
 
 def score_file(source, dest, intent, inp, oda, rebuild, force, scratch, self_doc=None, validation_error=None, with_autocad=False):
+    limit = autocad_read_attempts() if with_autocad else None
     version, encoding = dest.stem.rsplit('_', 2)[-2:]
     dwg = dest.suffix == '.dwg'
     privacy.assert_clean(source)
     not_tried = []
+    attempts = None
     opened = False
     scoring_converter = 'oda ' + oda.build if dwg else None
     try:
@@ -223,25 +240,37 @@ def score_file(source, dest, intent, inp, oda, rebuild, force, scratch, self_doc
             auto = AutoCad()
             reader = 'autocad ' + auto.build
             if with_autocad:
+                attempts = []
+                first_refusal = None
                 target = scratch / (dest.stem + '.autocad.dxf')
-                try:
-                    error = auto.save_many([(source, target, 'DXF', '2018', 'ASCII')])[target]
-                    other = error if error else ezdxf.readfile(target)
-                except Exception as exc:
-                    other = reader_error(exc)
-                if isinstance(other, str):
-                    if is_hang(other):
+                for _ in range(limit):
+                    try:
+                        error = auto.save_many([(source, target, 'DXF', '2018', 'ASCII')])[target]
+                        other = error if error else ezdxf.readfile(target)
+                    except Exception as exc:
+                        other = reader_error(exc)
+                    if isinstance(other, str):
+                        if is_hang(other):
+                            attempts.append('no answer')
+                        else:
+                            attempts.append('refused')
+                            if first_refusal is None:
+                                first_refusal = other
+                    else:
+                        attempts.append('opened')
+                        doc, scoring_converter, opened = other, reader, True
+                        checks = compare(doc, encoding_intent(intent, encoding), 'ezdxf ' + ezdxf.__version__, VERSIONS[version])
+                        for row in checks:
+                            row['converter'] = reader
+                        break
+                if not opened:
+                    if first_refusal is None:
                         not_tried.append(reader)
                     else:
-                        refusals.append(dict(reader=reader, message=scrub_detail(other)))
-                        third = refusal(intent['intent_id'], other, 'ezdxf ' + ezdxf.__version__)
+                        refusals.append(dict(reader=reader, message=scrub_detail(first_refusal)))
+                        third = refusal(intent['intent_id'], first_refusal, 'ezdxf ' + ezdxf.__version__)
                         third[0]['converter'] = reader
                         checks.extend(third)
-                else:
-                    doc, scoring_converter, opened = other, reader, True
-                    checks = compare(doc, encoding_intent(intent, encoding), 'ezdxf ' + ezdxf.__version__, VERSIONS[version])
-                    for row in checks:
-                        row['converter'] = reader
             else:
                 not_tried.append(reader)
         if isinstance(doc, str):
@@ -256,6 +285,8 @@ def score_file(source, dest, intent, inp, oda, rebuild, force, scratch, self_doc
                             content_digest=hashlib.sha256(source.read_bytes()).hexdigest(), digest_reader='sha256 file bytes',
                             independent_readers_refused=refusals, independent_readers_not_tried=not_tried,
                             made_by=dict(script='generators/run_libredwg.py', input_digest=inp))
+                if attempts is not None:
+                    meta['autocad_attempts'] = attempts
                 topic = dest.stem.rsplit('_', 2)[0]
                 recipe = 'generators/libredwg/' + topic
                 meta['made_by'].update(recipe=recipe + ('.py' if (R / (recipe + '.py')).exists() else '.json'),
@@ -284,6 +315,8 @@ def score_file(source, dest, intent, inp, oda, rebuild, force, scratch, self_doc
                                recipe='generators/libredwg/' + topic + ('.py' if (scratch.parents[2] / 'generators/libredwg' / (topic + '.py')).exists() else '.json'),
                                recipe_digest=builder.recipe_digest(topic, scratch.parents[2]))
         if dwg:
+            if attempts is not None:
+                meta['autocad_attempts'] = attempts
             meta['digest_reader'] = 'libredwg ' + LibreDwg.build + ' (self-read)' if refusals else scoring_converter
             if refusals:
                 meta['independent_readers_refused'] = refusals
@@ -304,6 +337,9 @@ def score_file(source, dest, intent, inp, oda, rebuild, force, scratch, self_doc
         else:
             previous.pop('independent_readers_refused', None)
         if dwg:
+            previous.pop('autocad_attempts', None)
+            if attempts is not None:
+                previous['autocad_attempts'] = attempts
             previous['independent_readers_not_tried'] = not_tried
             previous.pop('scored_through', None)
             if opened:
@@ -327,8 +363,14 @@ def score_file(source, dest, intent, inp, oda, rebuild, force, scratch, self_doc
     return checks, counts
 
 
-@native_run('libredwg')
 def main(intent_id=None, force=False, root=None, launcher=None, clock=None, version=None, with_autocad=False):
+    if with_autocad:
+        autocad_read_attempts()
+    return _main(intent_id, force, root, launcher, clock, version, with_autocad)
+
+
+@native_run('libredwg')
+def _main(intent_id=None, force=False, root=None, launcher=None, clock=None, version=None, with_autocad=False):
     root = R if root is None else Path(root)
     reclassify_hangs(root)
     selected_version = version

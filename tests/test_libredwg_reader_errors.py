@@ -166,6 +166,8 @@ def test_postproduction_summary_distinguishes_four_counts(corpus, independent_re
     from test_run_libredwg import put_json, read_json
     root, _, mod = corpus
     auto_calls = []
+    from programs.settings import SETTINGS
+    monkeypatch.setitem(SETTINGS, 'autocad_read_attempts', 1)
 
     class RefusingAutoCad:
         build = 'synthetic LT'

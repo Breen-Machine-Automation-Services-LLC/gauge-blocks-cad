@@ -30,6 +30,8 @@ def refused_outputs(root, rows):
                 invalid.add(name)
             continue
         refusals = meta['independent_readers_refused']
+        if isinstance(refusals, list):
+            refusals = [entry for entry in refusals if isinstance(entry, dict)]
         group = by_file[name]
         valid = (isinstance(refusals, list) and bool(refusals) and
                  bool(meta.get('content_digest')) and

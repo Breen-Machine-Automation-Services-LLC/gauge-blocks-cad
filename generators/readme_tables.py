@@ -90,7 +90,7 @@ def tables(root=ROOT):
         counts = summary(root, rows, topic_count)
         text += '\nLibreDWG cells and capabilities:\n\n| Measure | Count |\n| --- | ---: |\n'
         for label, count in counts.items():
-            text += f'| {label.capitalize()} | {count:,} |\n'
+            text += f'| {label[:1].upper() + label[1:]} | {count:,} |\n'
     output['Native authors'] = text.rstrip()
     return output
 

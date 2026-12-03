@@ -13,6 +13,7 @@
   "autocad_user": "bmas",
   "autocad_stall_seconds": 120,
   "autocad_chunk": 40,
+  "autocad_read_attempts": 2,
   "libredwg_prefix": "/opt/libredwg",
   "libredwg_timeout_seconds": 120,
   "libredwg_topic_timeout_seconds": 600,
