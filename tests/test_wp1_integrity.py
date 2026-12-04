@@ -88,8 +88,8 @@ def cross_case(tmp_path, monkeypatch):
     dest = tmp_path / 'cross/ezdxf__oda/sample.dxf'
     dest.parent.mkdir(parents=True)
     dest.write_text('existing output')
-    side = dict(intent_id='synthetic', content_digest='source-digest', ezdxf_based=True)
-    dump(dest.with_suffix('.dxf.provenance.json'), {'made_by': {'input_digest': 'source-digest'}, 'build': 'fake-build'})
+    side = dict(intent_id='synthetic', content_digest='369201a4bb578f0d12f8fcbe765e713f7ce27aa86e6b624ee767f0d0f34ba933', ezdxf_based=True)
+    dump(dest.with_suffix('.dxf.provenance.json'), {'made_by': {'input_digest': '369201a4bb578f0d12f8fcbe765e713f7ce27aa86e6b624ee767f0d0f34ba933'}, 'build': 'fake-build'})
     old = dict(file='cross/ezdxf__oda/sample.dxf', intent_id='synthetic', field='value',
                reader='ezdxf test', converter=None, status='same', scored_with={'checker': 'old', 'intent': 'old'})
     dump(tmp_path / 'results/cross_ezdxf__oda_checks.json', [old])
@@ -320,7 +320,7 @@ def runner_case(tmp_path, monkeypatch):
 def run_native(case):
     import regenerate
     root, doc, i, saves, opens = case
-    return regenerate.run_case((i, 'synthetic', '2000', 'ASCII', 'synthetic-input'), cross=False)[0]
+    return regenerate.run_case((i, 'synthetic', '2000', 'ASCII', '17f8454cc502920ef29db9ccf086eb7df8706daaa0f49a43917e038657cce0fb'), cross=False)[0]
 
 
 @pytest.mark.parametrize('runner', ['native', 'feature', 'bricscad'])
@@ -437,7 +437,7 @@ def fresh_cross(tmp_path, monkeypatch):
         src.parent.mkdir(parents=True, exist_ok=True)
         src.write_text('synthetic source')
         dest = tmp_path / 'cross' / pair / ('sample.' + fmt.lower())
-        side = dict(intent_id='synthetic', content_digest='source-digest', ezdxf_based=True)
+        side = dict(intent_id='synthetic', content_digest='369201a4bb578f0d12f8fcbe765e713f7ce27aa86e6b624ee767f0d0f34ba933', ezdxf_based=True)
         monkeypatch.setattr(run_cross, 'jobs_for', lambda *a, **k: [(src, dest, fmt, '2000', 'ASCII' if fmt == 'DXF' else 'binary', side)])
         return dest, tmp_path / 'results' / ('cross_' + pair + '_checks.json')
     return tmp_path, setup, saved, converted
@@ -579,13 +579,13 @@ def test_dry_run_reports_native_and_pair_resave_and_rescore_counts(runner_case, 
                         ('stale_intent', 'intent'), ('current', 'current')]:
         src = root / 'native/ezdxf/synthetic_2000_ASCII.dxf'
         dest = root / 'cross/ezdxf__oda' / (name + '.dxf')
-        side = dict(intent_id=iid, content_digest='source-digest', program='ezdxf')
+        side = dict(intent_id=iid, content_digest='369201a4bb578f0d12f8fcbe765e713f7ce27aa86e6b624ee767f0d0f34ba933', program='ezdxf')
         jobs.append((src, dest, 'DXF', '2000', 'ASCII', side))
         if state == 'resave':
             continue
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text('synthetic drawing')
-        dump(dest.with_suffix('.dxf.provenance.json'), dict(build='synthetic-build', made_by={'input_digest': 'source-digest'}))
+        dump(dest.with_suffix('.dxf.provenance.json'), dict(build='synthetic-build', made_by={'input_digest': '369201a4bb578f0d12f8fcbe765e713f7ce27aa86e6b624ee767f0d0f34ba933'}))
         stamp = expected_stamp(root, iid)
         if state != 'current':
             stamp[state] = '0' * 64
@@ -961,10 +961,10 @@ def test_artifact_check_rejects_stale_bricscad_build(tmp_path, monkeypatch, caps
     doc = ezdxf.new('R2000')
     doc.saveas(drawing)
     from checker.core import digest
-    monkeypatch.setattr(run_bricscad, 'inputs', lambda root, iid, topic: 'synthetic-input')
+    monkeypatch.setattr(run_bricscad, 'inputs', lambda root, iid, topic: '17f8454cc502920ef29db9ccf086eb7df8706daaa0f49a43917e038657cce0fb')
     meta = dict(program='bricscad', ezdxf_based=False, intent_id=run_bricscad.TOPICS['layers'],
                 build=run_bricscad.BricsCad.build, content_digest=digest(ezdxf.readfile(drawing)),
-                made_by=dict(script='generators/run_bricscad.py', input_digest='synthetic-input'))
+                made_by=dict(script='generators/run_bricscad.py', input_digest='17f8454cc502920ef29db9ccf086eb7df8706daaa0f49a43917e038657cce0fb'))
     sidecar = drawing.with_suffix(drawing.suffix + '.provenance.json')
     dump(sidecar, meta)
     runpy.run_path(str(script), run_name='__main__')

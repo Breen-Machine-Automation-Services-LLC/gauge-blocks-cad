@@ -78,3 +78,26 @@ def test_P4_libredwg_sidecar_with_autocad_attempts_is_checked_against_the_schema
     _, meta, _ = score(reader_case, script, 2, monkeypatch)
     assert meta['autocad_attempts'] == classes
     # the schema check itself is the conftest fixture: it fails this test if the written sidecar is invalid
+
+
+def field_errors(field, value):
+    meta = valid_sidecar()
+    meta[field] = value
+    validator = Draft202012Validator(json.loads(SCHEMA.read_text()), format_checker=FormatChecker())
+    return list(validator.iter_errors(meta))
+
+
+@pytest.mark.parametrize('field,value', [
+    ('digest_algorithm', 'raw-sha256 (unreadable output)'),
+    ('read_error', 'synthetic reader message for <out>'),
+])
+def test_P5_non_empty_string_fields_validate(field, value):
+    """P5 allows digest_algorithm and read_error as non-empty strings."""
+    assert field_errors(field, value) == []
+
+
+@pytest.mark.parametrize('value', ['', 7, None, ['text']], ids=['empty', 'number', 'null', 'list'])
+@pytest.mark.parametrize('field', ['digest_algorithm', 'read_error'])
+def test_P5_empty_or_non_string_values_are_rejected(field, value):
+    """P5 rejects an empty string, a number, null and a list for either field."""
+    assert field_errors(field, value) != []

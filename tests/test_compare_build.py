@@ -1,3 +1,4 @@
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -47,7 +48,10 @@ def test_published_document_tracks_final_file(tmp_path):
     final = tmp_path / 'final.dxf'
     ezdxf.new().saveas(staged)
     doc = ezdxf.readfile(staged)
-    meta = dict(content_digest='synthetic', build='test', encoding='ASCII')
+    meta = dict(intent_id='synthetic', representation_id='synthetic_2000_ASCII_dxf', program='ezdxf', format='DXF',
+                version='2000', build='test', encoding='ASCII', ezdxf_based=True,
+                made_by=dict(script='regenerate.py', input_digest=hashlib.sha256(b'synthetic-input').hexdigest()),
+                content_digest=hashlib.sha256(b'synthetic').hexdigest())
     publish(staged, final, meta, doc=doc)
     assert Path(doc.filename) == final
     assert Path(doc.filename).read_bytes() == final.read_bytes()
