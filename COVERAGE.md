@@ -95,7 +95,7 @@ Each drawing has a sidecar. Rows are checker results per expected field.
 | native/bricscad | 400 | DWG, DXF ASCII, DXF binary | 27255 | 180 | 33 | 0 | 0 | 72 |
 | native/cadcraft | 360 | DWG, DXF ASCII, DXF binary | 18105 | 228 | 234 | 0 | 0 | 558 |
 | native/ezdxf | 272 | DXF ASCII, DXF binary | 15351 | 0 | 0 | 0 | 0 | 0 |
-| native/libredwg | 350 | DWG, DXF ASCII, DXF binary | 16602 | 2056 | 2124 | 0 | 309 | 0 |
+| native/libredwg | 350 | DWG, DXF ASCII, DXF binary | 16602 | 2056 | 2124 | 0 | 308 | 0 |
 
 ## Native authoring refusals and capability gaps
 
@@ -303,7 +303,6 @@ Capability gaps mean the program cannot author the feature; they are not losses.
 | LibreDWG | native/libredwg/plots_2004_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
 | LibreDWG | native/libredwg/plots_2004_binary.dwg | open | refused | ODA produced no output |
 | LibreDWG | native/libredwg/plots_2007_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |
-| LibreDWG | native/libredwg/plots_2007_binary.dwg | open | refused | CalledProcessError: Command '['virsh', '-c', 'qem<out>', 'qemu-agent-command', 'autocad', '{"execute": "guest-exec-status", "arguments": {"pid": 1812}}', '--timeout', '30']' returned non-zero exit status 1. |
 | LibreDWG | native/libredwg/plots_2007_binary.dwg | open | refused | ODA produced no output |
 | LibreDWG | native/libredwg/plots_2010_binary.dwg | open | refused | AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid. |
 | LibreDWG | native/libredwg/plots_2010_binary.dwg | open | refused | BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error  |

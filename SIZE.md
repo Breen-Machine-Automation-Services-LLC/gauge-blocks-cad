@@ -23,7 +23,7 @@ Measured by `measure_size.py`; bytes include drawings and identity sidecars, and
 | native/bricscad | 400 | 170,433,672 | 198,743 | 170,632,415 |
 | native/cadcraft | 360 | 7,508,464 | 418,040 | 7,926,504 |
 | native/ezdxf | 272 | 9,479,925 | 120,137 | 9,600,062 |
-| native/libredwg | 350 | 4,954,419 | 657,722 | 5,612,141 |
+| native/libredwg | 350 | 4,954,419 | 657,467 | 5,611,886 |
 
 Native ezdxf topics:
 
@@ -51,7 +51,7 @@ Native ezdxf topics:
 | feature_r_mtext_variants | 13 | 248,469 |
 | feature_w_header_settings | 13 | 185,643 |
 
-Measured total: **1,679,042,855 bytes** (1601.26 MiB).
+Measured total: **1,679,042,600 bytes** (1601.26 MiB).
 
 Mean drawing size by the program that wrote the file (sidecar program) and format:
 

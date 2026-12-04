@@ -24,15 +24,13 @@
     {
       "reader": "bricscad 26.2.07-1 (bricscadv26 rpm, Linux x86_64)",
       "message": "BricsCAD refused to open: err:Automation Error E_FAIL; [IAcadDocuments] function [OPEN] unspecified error "
-    },
-    {
-      "reader": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
-      "message": "CalledProcessError: Command '['virsh', '-c', 'qem<out>', 'qemu-agent-command', 'autocad', '{\"execute\": \"guest-exec-status\", \"arguments\": {\"pid\": 1812}}', '--timeout', '30']' returned non-zero exit status 1."
     }
   ],
-  "independent_readers_not_tried": [],
+  "independent_readers_not_tried": [
+    "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))"
+  ],
   "autocad_attempts": [
-    "refused",
+    "no answer",
     "no answer"
   ]
 }
