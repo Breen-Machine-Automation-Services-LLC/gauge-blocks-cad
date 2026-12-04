@@ -95,8 +95,9 @@ class Oda:
    for (p,dest,*_) in jobs:
     if status[dest] is not None:results[p]=status[dest]
     else:
-     try:results[p]=normalize(ezdxf.readfile(dest))
-     except Exception as ex:results[p]='read failed: '+str(ex)[:300]
+     try:doc=ezdxf.readfile(dest)
+     except Exception as ex:results[p]='read failed: '+privacy.scrub_detail(ex)[:300]
+     else:results[p]=normalize(doc)
   finally:shutil.rmtree(tmp,ignore_errors=True)
   return results
 class BricsCad:
@@ -155,8 +156,9 @@ class BricsCad:
    for (p,dest,*_) in jobs:
     if status[dest] is not None:results[p]=status[dest]
     else:
-     try:results[p]=normalize(ezdxf.readfile(dest))
-     except Exception as ex:results[p]='read failed: '+str(ex)[:300]
+     try:doc=ezdxf.readfile(dest)
+     except Exception as ex:results[p]='read failed: '+privacy.scrub_detail(ex)[:300]
+     else:results[p]=normalize(doc)
   finally:shutil.rmtree(tmp,ignore_errors=True)
   return results
 class AutoCad:

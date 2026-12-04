@@ -168,7 +168,10 @@ for drawing, message in check_native_audits(R):
     fail(drawing.relative_to(R), message, 'review native writer output and audit declarations')
 
 
+from checker.sidecar_agreement import check_sidecar_agreement
+
 for native_program in ('autocad', 'bricscad', 'cadcraft', 'libredwg'):
+    failures.extend(check_sidecar_agreement(R, native_program))
     check_native_sidecars(native_program, no_cad=args.no_cad)
 
 # Resolve the same source digest and build that each planner uses for refusals.

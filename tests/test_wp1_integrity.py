@@ -967,6 +967,10 @@ def test_artifact_check_rejects_stale_bricscad_build(tmp_path, monkeypatch, caps
                 made_by=dict(script='generators/run_bricscad.py', input_digest='17f8454cc502920ef29db9ccf086eb7df8706daaa0f49a43917e038657cce0fb'))
     sidecar = drawing.with_suffix(drawing.suffix + '.provenance.json')
     dump(sidecar, meta)
+    # An empty comparison is published with its scores record, so the sidecar agrees with its results.
+    dump(tmp_path / 'results/native_bricscad_checks.scores.json', {
+        'native/bricscad/layers_2000_ASCII.dxf': dict(scored_with='synthetic', reader=None, converter=None,
+                                                     read_input_digest=None)})
     runpy.run_path(str(script), run_name='__main__')
     meta['build'] = 'stale-synthetic-build'
     dump(sidecar, meta)

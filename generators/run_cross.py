@@ -15,6 +15,7 @@ import ezdxf
 from checker.scoring import annotate, current, reading_current
 from checker.core import encoding_intent, digest, compare
 from programs.folder_lock import cross_run, cross_sources
+from programs.outcomes import is_hang
 from programs import privacy
 from programs import adapters
 from programs.adapters import VERSIONS, workdir
@@ -174,7 +175,17 @@ def run_pair(pair, limit=None, t0=0, budget=None, intent=None, reader_name=None,
         try:
             doc=ezdxf.readfile(dest) if fmt=='DXF' else reader.read_dwg_many([dest])[dest]
         except Exception as ex:
+            if fmt == 'DWG':
+                write_json(checks_path,[r for k,v in sorted(rows_by_file.items())
+                                       if writer_name!='oda' or not v or v[0]['status']!='refused' for r in v])
+                if writer_name=='oda':
+                    write_json(refused_path,[r for v in rows_by_file.values() if v and v[0]['status']=='refused' for r in v])
+                detail = privacy.scrub_detail(f'{type(ex).__name__}: {ex}')
+                raise RuntimeError(f'{rel}: {detail}') from ex
             doc=str(ex)
+        if fmt == 'DWG' and isinstance(doc, str) and is_hang(doc):
+            emit(f'{rel}: {privacy.scrub_detail(doc)}; keeping previous results')
+            continue
         converter=None if fmt=='DXF' else f'{ADAPTERS[reader_name].name} {ADAPTERS[reader_name].build}'
         if isinstance(doc,str):
             rows=[refused_row(rel, side['intent_id'], f'ezdxf {ezdxf.__version__}', converter, doc)]

@@ -179,7 +179,7 @@ def test_S6_fake_tool_timeout_has_startup_margin(corpus):
 
 
 def test_S7_unexpected_authoring_error_is_unclassified(corpus):
-    """An unexpected launch failure must become a drawing refusal and allow later work."""
+    """An unexpected launch failure stops the run; it is not written as a drawing refusal."""
     from programs.libredwg_launch import Launcher
     root, _, mod = corpus
     class BrokenLauncher(Launcher):
@@ -187,11 +187,12 @@ def test_S7_unexpected_authoring_error_is_unclassified(corpus):
             if Path(argv[0]).name == 'dwgwrite' and 'r2000' in argv:
                 raise PermissionError('synthetic executable refusal')
             return super().run(argv, cwd, env, timeout)
-    mod.main(intent_id='background_blocks', root=root, launcher=BrokenLauncher())
-    rows = read_json(root / 'results/native_libredwg_checks.json')
-    failed = [r for r in rows if '_2000_' in r['file']]
-    assert failed and all(r['status'] == 'refused' and 'unclassified' in r['detail'] for r in failed)
-    assert any('_2018_' in r['file'] and r['status'] != 'refused' for r in rows)
+    with pytest.raises(RuntimeError, match='synthetic executable refusal'):
+        mod.main(intent_id='background_blocks', root=root, launcher=BrokenLauncher())
+    results = root / 'results/native_libredwg_checks.json'
+    rows = read_json(results) if results.exists() else []
+    assert not any('unclassified' in str(r.get('detail')) for r in rows), 'no unclassified refusal is written'
+    assert not any(r['status'] == 'refused' for r in rows)
 
 
 def artifact_fixture(tmp_path, monkeypatch, argv=(), extra_rows=None):
@@ -242,6 +243,10 @@ def artifact_fixture(tmp_path, monkeypatch, argv=(), extra_rows=None):
         intent_id='background_blocks', content_digest=digest(ezdxf.readfile(drawing)),
         made_by=dict(script='generators/run_libredwg.py', input_digest='synthetic-input',
                      recipe='generators/libredwg/blocks.py', recipe_digest='synthetic-recipe')))
+    # An empty comparison is published with its scores record (S1), so the sidecar agrees with its results.
+    put_json(tmp_path / 'results/native_libredwg_checks.scores.json', {
+        'native/libredwg/blocks_2000_ASCII.dxf': dict(scored_with='synthetic', reader=None, converter=None,
+                                                     read_input_digest=None)})
     monkeypatch.setattr(sys, 'argv', [str(script), *argv])
     try:
         runpy.run_path(str(script), run_name='__main__')
@@ -303,7 +308,7 @@ def test_B1_artifact_gate_uses_only_own_results(tmp_path, monkeypatch, capsys):
         independent_readers_refused=[dict(reader='oda synthetic', message='synthetic refusal')]))
     put_json(tmp_path / 'results/native_libredwg_checks.json', [dict(
         file=drawing.relative_to(tmp_path).as_posix(), intent_id='background_blocks', field='open',
-        status='refused', reader='oda synthetic', detail='synthetic refusal')])
+        status='refused', reader='ezdxf synthetic', converter='oda synthetic', detail='synthetic refusal')])
     code = artifact_fixture(tmp_path, monkeypatch, ['--no-cad'], extra_rows=[dict(
         file='native/ezdxf/synthetic.dxf', intent_id='synthetic', field='X', status='same')])
     output = capsys.readouterr().out

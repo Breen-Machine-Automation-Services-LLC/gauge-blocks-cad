@@ -477,9 +477,61 @@ class RefusedRowNormalizer(ast.NodeTransformer):
         return node
 
 
+X2_BLOCK=ast.dump(ast.parse("""
+if fmt == 'DWG' and isinstance(doc, str) and is_hang(doc):
+    emit(f'{rel}: {privacy.scrub_detail(doc)}; keeping previous results')
+    continue
+""").body[0],include_attributes=False)
+X1_CALLS={'write_json','scrub_detail','type','RuntimeError','sorted','items','values'}
+
+
+def is_x1_block(node):
+    """The X1 stop: `if fmt == 'DWG':` whose body only writes the checks files and raises RuntimeError from ex."""
+    if not (isinstance(node,ast.If) and not node.orelse and ast.dump(node.test)==ast.dump(ast.parse("fmt == 'DWG'",mode='eval').body)):
+        return False
+    if not all(isinstance(n,(ast.Expr,ast.If,ast.Assign,ast.Raise)) for n in node.body):
+        return False
+    last=node.body[-1]
+    if not (isinstance(last,ast.Raise) and isinstance(last.exc,ast.Call) and getattr(last.exc.func,'id',None)=='RuntimeError'
+            and isinstance(last.cause,ast.Name) and last.cause.id=='ex'):
+        return False
+    for n in ast.walk(node):
+        if isinstance(n,ast.Call):
+            name=n.func.id if isinstance(n.func,ast.Name) else getattr(n.func,'attr',None)
+            if name not in X1_CALLS:
+                return False
+        if isinstance(n,(ast.Delete,ast.Try,ast.With,ast.For,ast.While)):
+            return False
+    return True
+
+
+class RescoreStopNormalizer(ast.NodeTransformer):
+    """Factors out exactly the X1/X2 allowance: the is_hang import, the X1 block as the first statement of the
+    rescore `except Exception as ex:` handler, and the X2 block (pinned exactly) right after that try statement."""
+
+    def visit_ImportFrom(self,node):
+        if node.module=='programs.outcomes' and [(a.name,a.asname) for a in node.names]==[('is_hang',None)] and node.level==0:
+            return None
+        return node
+
+    def visit_For(self,node):
+        node=self.generic_visit(node)
+        body=[]
+        for i,stmt in enumerate(node.body):
+            if (isinstance(stmt,ast.Try) and len(stmt.handlers)==1 and stmt.handlers[0].name=='ex'
+                    and stmt.handlers[0].body and is_x1_block(stmt.handlers[0].body[0])):
+                stmt.handlers[0].body=stmt.handlers[0].body[1:]
+            if isinstance(stmt,ast.If) and ast.dump(stmt,include_attributes=False)==X2_BLOCK and body and isinstance(body[-1],ast.Try):
+                continue
+            body.append(stmt)
+        node.body=body
+        return node
+
+
 def normalized_run_cross(source):
-    """run_cross.py with the P2 change factored out; any other difference survives in the dump."""
+    """run_cross.py with the P2 and X1/X2 changes factored out; any other difference survives in the dump."""
     tree=ast.parse(source)
+    tree=RescoreStopNormalizer().visit(tree)
     tree.body=[n for n in tree.body if not (isinstance(n,ast.FunctionDef) and n.name=='refused_row')]
     normalizer=RefusedRowNormalizer()
     tree=normalizer.visit(tree)
@@ -514,6 +566,11 @@ def test_section8_run_cross_normalizer_rejects_unrelated_and_p2_misuse():
         ("refused_row(rel, side['intent_id'], f'{resaver.name} {resaver.build}', None, err)",
          "refused_row(rel, side['intent_id'], f'{resaver.name} {resaver.build}', None, 'fixed')"),  # wrong detail passed
         ("read_error=row['detail']","read_error='x'"),                                          # sidecar no longer carries the message
+        ("keeping previous results')\n            continue","keeping previous result')\n            continue"),   # X2 emit text edited
+        ("keeping previous results')\n            continue","keeping previous results')\n            pass"),       # X2 continue replaced
+        ("if fmt == 'DWG' and isinstance(doc, str) and is_hang(doc):","if fmt == 'DWG' and isinstance(doc, str):"),  # X2 test widened
+        ("                raise RuntimeError(f'{rel}: {detail}') from ex","                shutil.rmtree(dest)\n                raise RuntimeError(f'{rel}: {detail}') from ex"),  # X1 block does extra work
+        ("from programs.outcomes import is_hang","from programs.outcomes import is_hang, reader_no_answer"),  # import widened
     ]
     for before,after in mutations:
         assert current.count(before)==1,before

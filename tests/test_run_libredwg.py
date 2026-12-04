@@ -622,13 +622,20 @@ def test_R34_missing_prefix_aborts_without_rows_or_outputs(corpus, monkeypatch):
 
 
 def test_negative_unclassified_never_succeeds_or_becomes_gap(corpus, monkeypatch):
-    """R32 and section 3.5: an unmatched runtime failure safely refuses."""
+    """R32 and section 3.5: an unmatched runtime failure stops the run; it is never a success, a gap or a refusal."""
+    root, _, mod = corpus
+    run_case(corpus)
+    before = {p: p.read_bytes() for p in (root / "native/libredwg").iterdir() if p.is_file()}
     def fail(*args, **kwargs):
         raise RuntimeError("synthetic unknown failure")
-    monkeypatch.setattr(corpus[2], "score_file", fail)
-    rows = run_case(corpus)
-    assert rows and all(r["status"] == "refused" and not r.get("gap") for r in rows)
-    assert all(r["detail"].startswith("LibreDWG run failed: unclassified:") for r in rows)
+    monkeypatch.setattr(mod, "score_file", fail)
+    with pytest.raises(RuntimeError, match="synthetic unknown failure") as stopped:
+        mod.main(intent_id="background_blocks", force=True, root=root)
+    assert "native/libredwg/blocks_" in str(stopped.value), "the stop names the drawing"
+    assert {p: p.read_bytes() for p in (root / "native/libredwg").iterdir() if p.is_file()} == before, \
+        "the published drawings and sidecars are untouched"
+    rows = read_json(root / "results/native_libredwg_checks.json")
+    assert rows and not any(r.get("gap") or "unclassified" in str(r.get("detail")) for r in rows)
 
 
 def test_negative_warning_only_is_not_refusal(corpus):

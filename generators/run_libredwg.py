@@ -6,6 +6,7 @@ import tempfile
 import re
 import time
 import hashlib
+import copy
 from collections import Counter
 
 R = Path(__file__).resolve().parents[1]
@@ -29,7 +30,7 @@ from checker import json_io
 from programs.adapters import LibreDwg, Oda, BricsCad, AutoCad, VERSIONS
 from programs import privacy
 from programs.settings import SETTINGS
-from programs.outcomes import is_hang
+from programs.outcomes import is_hang, reader_no_answer
 from programs.folder_lock import native_run, folder_lock
 from programs.libredwg_launch import Launcher
 from regenerate import sidecar, publish, write_json
@@ -41,14 +42,30 @@ from generators.authoring_libredwg import (installation, ASSET_DIR, WriterFailur
                                          stage_assets, author_groups, HANG)
 
 
+class HarnessStop(RuntimeError):
+    """A harness failure already annotated with its repository-relative target."""
+
+
 def reclassify_hangs(root):
     """Move missing reader answers out of retained refusal evidence."""
     root = Path(root)
-    changed, untried = [], {}
+    changed, untried, migrated = [], {}, {}
+    pending = []
     for path in sorted((root / 'native/libredwg').glob('*.provenance.json')):
         meta = json.loads(path.read_text())
         refusals = meta.get('independent_readers_refused', [])
-        hangs = [entry for entry in refusals if is_hang(entry.get('message', ''))]
+        hangs = [entry for entry in refusals if is_hang(entry.get('message', '')) or
+                 entry.get('message', '').startswith("CalledProcessError: Command '['virsh'")]
+        for entry in hangs:
+            if (entry['reader'].startswith('autocad') and
+                    entry.get('message', '').startswith("CalledProcessError: Command '['virsh'")):
+                attempts = list(meta.get('autocad_attempts', []))
+                if 'refused' in attempts:
+                    attempts[attempts.index('refused')] = 'no answer'
+                if 'refused' in attempts:
+                    name = path.relative_to(root).as_posix().removesuffix('.provenance.json')
+                    raise RuntimeError(f'{name}: remaining AutoCAD refusal needs a re-run with AutoCAD')
+                meta['autocad_attempts'] = attempts
         if hangs:
             not_tried = meta.setdefault('independent_readers_not_tried', [])
             for entry in hangs:
@@ -59,18 +76,22 @@ def reclassify_hangs(root):
                 meta['independent_readers_refused'] = remaining
             else:
                 meta.pop('independent_readers_refused', None)
-            json_io.write_json(path, meta, indent=2)
-            changed.append(path.relative_to(root).as_posix())
+            pending.append((path, meta))
         name = path.relative_to(root).as_posix().removesuffix('.provenance.json')
         untried[name] = meta.get('independent_readers_not_tried', [])
+        migrated[name] = [entry['reader'] for entry in hangs]
     result = root / 'results/native_libredwg_checks.json'
     if untried and result.exists():
         rows = json.loads(result.read_text())
-        kept = [row for row in rows if not (is_hang(row) and any(
-            row.get(key) in untried.get(row.get('file'), []) for key in ('reader', 'converter')))]
+        kept = [row for row in rows if not (row.get('status') == 'refused' and any(
+            row.get(key) in (untried if is_hang(row) else migrated).get(row.get('file'), [])
+            for key in ('reader', 'converter')))]
         if kept != rows:
-            json_io.write_json(result, kept, indent=2)
-            changed.append(result.relative_to(root).as_posix())
+            pending.append((result, kept))
+    # Validate the entire migration before publishing any changed file.
+    for path, data in pending:
+        json_io.write_json(path, data, indent=2)
+        changed.append(path.relative_to(root).as_posix())
     return changed
 
 
@@ -115,7 +136,10 @@ def plan(intent_id=None, force=False, root=None, with_autocad=False):
     previous = load_rows(result)
     work = empty_plan()
     for topic, iid in topics(root, intent_id).items():
-        inp = inputs(root, iid, topic)
+        try:
+            inp = inputs(root, iid, topic)
+        except Exception as exc:
+            raise HarnessStop(f'native/libredwg/{topic}: {reader_error(exc)}') from exc
         states = []
         for dest in _outputs(root, topic):
             rel = dest.relative_to(root).as_posix()
@@ -206,24 +230,38 @@ def score_file(source, dest, intent, inp, oda, rebuild, force, scratch, self_doc
     not_tried = []
     attempts = None
     opened = False
+    self_read_only = False
     scoring_converter = 'oda ' + oda.build if dwg else None
-    try:
-        if validation_error is not None:
-            raise RuntimeError(validation_error)
-        doc = oda.read_dwg_many([source])[source] if dwg else ezdxf.readfile(source)
-    except Exception as exc:
-        doc = reader_error(exc)
+    if validation_error is not None:
+        doc = reader_error(RuntimeError(validation_error))
+    elif dwg:
+        try:
+            doc = oda.read_dwg_many([source])[source]
+        except Exception as exc:
+            doc = reader_no_answer('ODA', exc)
+            if doc is None:
+                raise
+    else:
+        try:
+            doc = ezdxf.readfile(source)
+        except Exception as exc:
+            doc = reader_error(exc)
     if isinstance(doc, str):
         checks = refusal(intent['intent_id'], doc, 'ezdxf ' + ezdxf.__version__)
         if dwg:
             checks[0]['converter'] = 'oda ' + oda.build
         refusals = [dict(reader='oda ' + oda.build, message=scrub_detail(doc))] if dwg else []
+        if dwg and is_hang(doc):
+            not_tried.append('oda ' + oda.build)
+            checks, refusals = [], []
         if dwg:
             brics = BricsCad()
             try:
                 other = brics.read_dwg_many([source])[source]
             except Exception as exc:
-                other = reader_error(exc)
+                other = reader_no_answer('BricsCAD', exc)
+                if other is None:
+                    raise
             if isinstance(other, str):
                 reader = 'bricscad ' + brics.build
                 if is_hang(other):
@@ -250,9 +288,17 @@ def score_file(source, dest, intent, inp, oda, rebuild, force, scratch, self_doc
                 for _ in range(limit):
                     try:
                         error = auto.save_many([(source, target, 'DXF', '2018', 'ASCII')])[target]
-                        other = error if error else ezdxf.readfile(target)
                     except Exception as exc:
-                        other = reader_error(exc)
+                        error = reader_no_answer('AutoCAD', exc)
+                        if error is None:
+                            raise
+                    if error:
+                        other = error
+                    else:
+                        try:
+                            other = ezdxf.readfile(target)
+                        except Exception as exc:
+                            other = reader_error(exc)
                     if isinstance(other, str):
                         if is_hang(other):
                             attempts.append('no answer')
@@ -282,6 +328,7 @@ def score_file(source, dest, intent, inp, oda, rebuild, force, scratch, self_doc
                 refusals = [dict(reader='ezdxf ' + ezdxf.__version__, message=scrub_detail(doc))]
             if self_doc is not None:
                 doc = self_doc
+                self_read_only = dwg
             else:
                 meta = dict(program='libredwg', build=LibreDwg.build, intent_id=intent['intent_id'],
                             representation_id=intent.get('representation_id', 'default'), format='DWG' if dwg else 'DXF',
@@ -305,7 +352,7 @@ def score_file(source, dest, intent, inp, oda, rebuild, force, scratch, self_doc
     content = digest(doc)
     meta = sidecar(dest, doc, intent, LibreDwg(), version, encoding, inp)
     meta['content_digest'] = content
-    checks = checks if refusals else compare(doc, encoding_intent(intent, encoding), 'ezdxf ' + ezdxf.__version__, VERSIONS[version] if dwg else None)
+    checks = checks if self_read_only or refusals else compare(doc, encoding_intent(intent, encoding), 'ezdxf ' + ezdxf.__version__, VERSIONS[version] if dwg else None)
     counts = observe(doc)
     if not dwg:
         audit = doc.audit()
@@ -321,7 +368,7 @@ def score_file(source, dest, intent, inp, oda, rebuild, force, scratch, self_doc
         if dwg:
             if attempts is not None:
                 meta['autocad_attempts'] = attempts
-            meta['digest_reader'] = 'libredwg ' + LibreDwg.build + ' (self-read)' if refusals else scoring_converter
+            meta['digest_reader'] = 'libredwg ' + LibreDwg.build + ' (self-read)' if self_read_only else scoring_converter
             if refusals:
                 meta['independent_readers_refused'] = refusals
             meta['independent_readers_not_tried'] = not_tried
@@ -335,7 +382,7 @@ def score_file(source, dest, intent, inp, oda, rebuild, force, scratch, self_doc
         previous = json.loads(sc.read_text())
         previous['content_digest'] = content
         if dwg:
-            previous['digest_reader'] = ('libredwg ' + LibreDwg.build + ' (self-read)' if refusals else scoring_converter)
+            previous['digest_reader'] = ('libredwg ' + LibreDwg.build + ' (self-read)' if self_read_only else scoring_converter)
         if refusals:
             previous['independent_readers_refused'] = refusals
         else:
@@ -381,10 +428,6 @@ def _main(intent_id=None, force=False, root=None, launcher=None, clock=None, ver
     selected = topics(root, intent_id)
     documents = build_documents(root, selected)
     prefix, build = installation()
-    work = plan(intent_id, force, root, with_autocad=True) if with_autocad else plan(intent_id, force, root)
-    if selected_version is not None:
-        for key in work:
-            work[key] = [name for name in work[key] if Path(name).stem.rsplit('_', 2)[-2] == selected_version]
     launcher = launcher or Launcher()
     clock = clock or time.monotonic
     result = root / 'results/native_libredwg_checks.json'
@@ -393,110 +436,149 @@ def _main(intent_id=None, force=False, root=None, launcher=None, clock=None, ver
         schema_version=1, modelspace_entities_by_file={}, generator_steps={}, gaps={}, unexplained=[], libredwg_selfread={})
     gap_path = root / 'native/libredwg/gaps.json'
     gaps = json.loads(gap_path.read_text()) if gap_path.exists() else {}
-    changed = set(work['resave'] + work['rescore'])
+    previous_rows = load_rows(result)
+    previous_observations = copy.deepcopy(saved)
+    finished = set()
+    changed = set()
     # Retire the former unwritable-cell refusals when a topic is refreshed.
     for topic in selected:
         obsolete = root / 'native/libredwg' / (topic + '_R12_binary.dxf')
         changed.add(obsolete.relative_to(root).as_posix())
-        obsolete.unlink(missing_ok=True)
-        obsolete.with_suffix('.dxf.provenance.json').unlink(missing_ok=True)
-    rows = [r for r in load_rows(result) if r.get('file') not in changed]
+    rows = [r for r in previous_rows if r.get('file') not in changed]
     (root / 'results').mkdir(parents=True, exist_ok=True)
     oda = Oda(scratch_root=root / 'results')
-    for topic, iid in selected.items():
-        saved['gaps'][topic] = gaps.get(topic, [])
-        intent = json.loads((root / 'intent' / (iid + '.json')).read_text())
-        inp = inputs(root, iid, topic)
-        destinations = _outputs(root, topic)
-        if not any(p.relative_to(root).as_posix() in changed for p in destinations):
-            continue
-        started = clock()
-        steps = saved['generator_steps'][topic] = []
-        failures, produced, reader_errors, self_docs = {}, {}, {}, {}
-        with tempfile.TemporaryDirectory(prefix='libredwg-native-', dir=root / 'results') as tmp:
-            session = Path(tmp)
-            scratch = session / 'read'
-            scratch.mkdir()
-            stage_assets(root, topic, ASSET_DIR)
-            rebuild = any(p.relative_to(root).as_posix() in work['resave'] for p in destinations)
-            if rebuild:
-                # R12 shares its R2000 source, including the drawing retry.
-                for version, group in author_groups(destinations):
-                    if clock() - started >= SETTINGS.get('libredwg_topic_timeout_seconds', 600):
-                        for dest in group:
-                            failures[dest.name] = HANG
-                        continue
-                    for attempt in (1, 2):
-                        for dest in group:
-                            failures.pop(dest.name, None)
-                            reader_errors.pop(dest.name, None)
-                        staging = session / (version + '-' + str(attempt))
-                        staging.mkdir()
-                        recipe = write_recipe(staging, topic, version, documents[topic, version])
-                        try:
-                            dwg, outputs = author_group(launcher, prefix, staging, topic, version,
-                                                     recipe, group, attempt,
-                                                     steps, reader_errors, failures, run_step)
-                            produced.update(outputs)
-                            # The self-reader supplies a digest when independent readers refuse.
-                            reading = self_read(launcher, prefix, dwg, staging)
-                            saved['libredwg_selfread'].pop(dwg.name, None)
-                            if reading is not None:
-                                sd, errors = reading
-                                self_docs[dwg.name] = sd
-                                saved['libredwg_selfread'][dwg.name] = dict(errors=errors, entities=len(sd.modelspace()))
-                            break
-                        except Exception as error:
-                            exc = error if isinstance(error, WriterFailure) else WriterFailure('unclassified', 'LibreDWG run failed: unclassified: ' + scrub_detail(error))
-                            if exc.outcome == 'tool_hang' and attempt == 1:
-                                continue
+    active = root / 'native/libredwg'
+    snapshot = {}
+    try:
+        work = plan(intent_id, force, root, with_autocad=True) if with_autocad else plan(intent_id, force, root)
+        if selected_version is not None:
+            for key in work:
+                work[key] = [name for name in work[key] if Path(name).stem.rsplit('_', 2)[-2] == selected_version]
+        changed.update(work['resave'] + work['rescore'])
+        rows = [r for r in previous_rows if r.get('file') not in changed]
+        for topic, iid in selected.items():
+            active = root / 'native/libredwg' / topic
+            saved['gaps'][topic] = gaps.get(topic, [])
+            intent = json.loads((root / 'intent' / (iid + '.json')).read_text())
+            inp = inputs(root, iid, topic)
+            destinations = _outputs(root, topic)
+            if not any(p.relative_to(root).as_posix() in changed for p in destinations):
+                continue
+            started = clock()
+            steps = saved['generator_steps'][topic] = []
+            failures, produced, reader_errors, self_docs = {}, {}, {}, {}
+            with tempfile.TemporaryDirectory(prefix='libredwg-native-', dir=root / 'results') as tmp:
+                session = Path(tmp)
+                scratch = session / 'read'
+                scratch.mkdir()
+                stage_assets(root, topic, ASSET_DIR)
+                rebuild = any(p.relative_to(root).as_posix() in work['resave'] for p in destinations)
+                if rebuild:
+                    # R12 shares its R2000 source, including the drawing retry.
+                    for version, group in author_groups(destinations):
+                        active = group[0]
+                        if clock() - started >= SETTINGS.get('libredwg_topic_timeout_seconds', 600):
                             for dest in group:
-                                failures[dest.name] = exc.detail
-                            break
-            for dest in destinations:
-                rel = dest.relative_to(root).as_posix()
-                if rel not in changed:
-                    continue
-                source = produced.get(dest.name, dest)
-                writer_refusal = dest.name in failures
-                if not rebuild and dest.suffix == '.dwg':
-                    staging = session / ('selfread-' + dest.stem)
-                    staging.mkdir()
-                    staged = staging / dest.name
-                    copy_drawing(source, staged)
-                    reading = self_read(launcher, prefix, staged, staging)
-                    saved['libredwg_selfread'].pop(dest.name, None)
-                    if reading is not None:
-                        sd, errors = reading
-                        self_docs[dest.name] = sd
-                        saved['libredwg_selfread'][dest.name] = dict(errors=errors, entities=len(sd.modelspace()))
-                try:
+                                failures[dest.name] = HANG
+                            continue
+                        for attempt in (1, 2):
+                            for dest in group:
+                                failures.pop(dest.name, None)
+                                reader_errors.pop(dest.name, None)
+                            staging = session / (version + '-' + str(attempt))
+                            staging.mkdir()
+                            recipe = write_recipe(staging, topic, version, documents[topic, version])
+                            try:
+                                dwg, outputs = author_group(launcher, prefix, staging, topic, version,
+                                                         recipe, group, attempt,
+                                                         steps, reader_errors, failures, run_step)
+                                produced.update(outputs)
+                                # The self-reader supplies a digest when independent readers refuse.
+                                reading = self_read(launcher, prefix, dwg, staging)
+                                saved['libredwg_selfread'].pop(dwg.name, None)
+                                if reading is not None:
+                                    sd, errors = reading
+                                    self_docs[dwg.name] = sd
+                                    saved['libredwg_selfread'][dwg.name] = dict(errors=errors, entities=len(sd.modelspace()))
+                                break
+                            except WriterFailure as exc:
+                                if exc.outcome == 'tool_hang' and attempt == 1:
+                                    continue
+                                for dest in group:
+                                    failures[dest.name] = exc.detail
+                                break
+                for dest in destinations:
+                    rel = dest.relative_to(root).as_posix()
+                    if rel not in changed:
+                        continue
+                    active = dest
+                    sc = dest.with_suffix(dest.suffix + '.provenance.json')
+                    snapshot = {p: p.read_bytes() if p.exists() else None for p in (dest, sc)}
+                    source = produced.get(dest.name, dest)
+                    writer_refusal = dest.name in failures
+                    if not rebuild and dest.suffix == '.dwg':
+                        staging = session / ('selfread-' + dest.stem)
+                        staging.mkdir()
+                        staged = staging / dest.name
+                        copy_drawing(source, staged)
+                        reading = self_read(launcher, prefix, staged, staging)
+                        saved['libredwg_selfread'].pop(dest.name, None)
+                        if reading is not None:
+                            sd, errors = reading
+                            self_docs[dest.name] = sd
+                            saved['libredwg_selfread'][dest.name] = dict(errors=errors, entities=len(sd.modelspace()))
+                    try:
+                        if writer_refusal:
+                            checks, counts = refusal(iid, failures[dest.name]), None
+                        else:
+                            checks, counts = score_file(source, dest, intent, inp, oda, rebuild, force, scratch, self_docs.get(dest.name), reader_errors.get(dest.name), with_autocad=with_autocad)
+                    except privacy.PrivacyError:
+                        checks, counts, writer_refusal = refusal(iid, 'Privacy scan rejected this output'), None, True
+                    except WriterFailure as exc:
+                        checks, counts, writer_refusal = refusal(iid, exc.detail), None, True
                     if writer_refusal:
-                        checks, counts = refusal(iid, failures[dest.name]), None
+                        dest.unlink(missing_ok=True)
+                        dest.with_suffix(dest.suffix + '.provenance.json').unlink(missing_ok=True)
+                        saved['libredwg_selfread'].pop(dest.name, None)
+                    if counts is None:
+                        saved['modelspace_entities_by_file'].pop(dest.name, None)
                     else:
-                        checks, counts = score_file(source, dest, intent, inp, oda, rebuild, force, scratch, self_docs.get(dest.name), reader_errors.get(dest.name), with_autocad=with_autocad)
-                except privacy.PrivacyError:
-                    checks, counts, writer_refusal = refusal(iid, 'Privacy scan rejected this output'), None, True
-                except WriterFailure as exc:
-                    checks, counts, writer_refusal = refusal(iid, exc.detail), None, True
-                except Exception as exc:
-                    checks, counts, writer_refusal = refusal(iid, 'LibreDWG run failed: unclassified: ' + str(exc).replace(str(session), '<out>')), None, True
-                if writer_refusal:
-                    dest.unlink(missing_ok=True)
-                    dest.with_suffix(dest.suffix + '.provenance.json').unlink(missing_ok=True)
-                    saved['libredwg_selfread'].pop(dest.name, None)
-                if counts is None:
-                    saved['modelspace_entities_by_file'].pop(dest.name, None)
-                else:
-                    saved['modelspace_entities_by_file'][dest.name] = counts
-                for row in checks:
-                    row['detail'] = scrub_detail(row.get('detail', ''))
-                    row.update(file=rel, self_read=False)
-                    row.setdefault('converter', None)
-                    stamp_refusal([row], inp, build)
-                    annotate([row], root, iid, 'libredwg', row['converter'].split()[0] if row['converter'] else 'ezdxf')
-                record_score(checks, root, iid, result, rel)
-                rows.extend(checks)
+                        saved['modelspace_entities_by_file'][dest.name] = counts
+                    for row in checks:
+                        row['detail'] = scrub_detail(row.get('detail', ''))
+                        row.update(file=rel, self_read=False)
+                        row.setdefault('converter', None)
+                        stamp_refusal([row], inp, build)
+                        annotate([row], root, iid, 'libredwg', row['converter'].split()[0] if row['converter'] else 'ezdxf')
+                    record_score(checks, root, iid, result, rel)
+                    rows.extend(checks)
+                    finished.add(rel)
+                    snapshot = {}
+    except (Exception, KeyboardInterrupt) as exc:
+        for path, content in snapshot.items():
+            if content is None:
+                path.unlink(missing_ok=True)
+            else:
+                path.write_bytes(content)
+        unfinished = changed - finished
+        rows.extend(r for r in previous_rows if r.get('file') in unfinished)
+        for key in ('modelspace_entities_by_file', 'libredwg_selfread'):
+            for name in unfinished:
+                filename = Path(name).name
+                saved[key].pop(filename, None)
+                if filename in previous_observations.get(key, {}):
+                    saved[key][filename] = previous_observations[key][filename]
+        write_json(result, rows)
+        write_json(obs_path, saved)
+        if isinstance(exc, KeyboardInterrupt):
+            raise
+        if isinstance(exc, HarnessStop):
+            raise
+        raise RuntimeError(f'{active.relative_to(root).as_posix()}: {reader_error(exc)}') from exc
+    for topic in selected:
+        obsolete = root / 'native/libredwg' / (topic + '_R12_binary.dxf')
+        obsolete.unlink(missing_ok=True)
+        obsolete.with_suffix('.dxf.provenance.json').unlink(missing_ok=True)
     for topic, entries in gaps.items():
         subset = [r for r in rows if Path(r['file']).name.rsplit('_', 2)[0] == topic]
         mark_gaps(subset, entries)

@@ -6,6 +6,7 @@ and the sidecar records the class of each attempt. Expected values are literals.
 import hashlib
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 from types import ModuleType
@@ -29,7 +30,7 @@ OPEN = ('open', None)
 BADFILE = ('badfile', None)
 NO_ANSWER = ('refuse', HANG)
 RAISE = ('raise', 'synthetic launch failure')
-RAISE_HANG = ('raise', 'AutoCAD hung or did not reach the file')
+RAISE_VIRSH = ('raise', subprocess.CalledProcessError(1, ['virsh', '-c', 'qemu:///system', 'list']))
 
 
 def refuse(message):
@@ -59,7 +60,7 @@ def install_auto(monkeypatch, mod, adapters, script):
             for source, output, fmt, version, encoding in jobs:
                 assert (fmt, version, encoding) == ('DXF', '2018', 'ASCII')
                 if kind == 'raise':
-                    raise RuntimeError(text)
+                    raise (text if isinstance(text, BaseException) else RuntimeError(text))
                 if kind == 'open':
                     doc = ezdxf.new('R2018')
                     doc.modelspace().add_text('EXPECTED', dxfattribs={'layer': 'PROBE'})
@@ -119,11 +120,8 @@ SCENARIOS = [
     ('n3_all_no_answer', [NO_ANSWER] * 3, 3, 3, ['no answer'] * 3, 'untried', None),
     ('default_when_absent_is_two', [refuse(FIRST), refuse(SECOND), OPEN], 'absent', 2,
      ['refused', 'refused'], 'refused', FIRST),
-    ('exception_is_refused', [RAISE, RAISE], 2, 2, ['refused', 'refused'], 'refused',
-     'RuntimeError: synthetic launch failure'),
-    ('exception_then_open', [RAISE, OPEN], 2, 2, ['refused', 'opened'], 'opened', None),
     ('unreadable_saved_dxf_then_open', [BADFILE, OPEN], 2, 2, ['refused', 'opened'], 'opened', None),
-    ('exception_with_hang_text_is_no_answer', [RAISE_HANG, RAISE_HANG], 2, 2,
+    ('virsh_failure_is_no_answer', [RAISE_VIRSH, RAISE_VIRSH], 2, 2,
      ['no answer', 'no answer'], 'untried', None),
 ]
 
@@ -155,6 +153,13 @@ def test_A1_A2_A3_attempts_classes_and_file_outcome(reader_case, monkeypatch, na
         assert meta['independent_readers_not_tried'] == [READER]
         assert 'scored_through' not in meta
         assert [row['converter'] for row in rows] == ['oda synthetic ODA', 'bricscad synthetic BricsCAD']
+
+
+@pytest.mark.parametrize('script', [[RAISE, RAISE], [RAISE, OPEN]], ids=['exception_propagates', 'exception_then_open_propagates'])
+def test_A1_non_virsh_exception_from_the_adapter_propagates(reader_case, monkeypatch, script):
+    """A non-virsh exception from AutoCad.save_many is a harness failure: it leaves score_file, never a refusal."""
+    with pytest.raises(RuntimeError, match='synthetic launch failure'):
+        score(reader_case, script, 2, monkeypatch)
 
 
 def test_A2_unreadable_saved_dxf_is_refused(reader_case, monkeypatch):
