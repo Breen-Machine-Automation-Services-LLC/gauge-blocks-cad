@@ -2,6 +2,7 @@
 import base64
 import fcntl
 import json
+import math
 import subprocess
 import time
 import uuid
@@ -195,6 +196,12 @@ def run_batch(tasks, work, tag='acb'):
     all_results = {}; todo = list(tasks); chunk = int(SETTINGS.get('autocad_chunk', 40)); stall = float(SETTINGS.get('autocad_stall_seconds', 120))
     probe_delay = min(float(SETTINGS.get('autocad_dialog_probe_seconds', 15)), stall / 2)
     if chunk < 1 or stall <= 0 or probe_delay <= 0: raise ValueError('Invalid AutoCAD batch settings')
+    for key, default in (('autocad_after_dialog_seconds', 30), ('autocad_start_seconds', 90)):
+        value = SETTINGS.get(key, default)
+        if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value) or value <= 0:
+            raise ValueError('Invalid ' + key)
+    after_dialog = SETTINGS.get('autocad_after_dialog_seconds', 30)
+    start = SETTINGS.get('autocad_start_seconds', 90)
     with (TRANSFER / '.autocad.lock').open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         while todo:
@@ -206,10 +213,13 @@ def run_batch(tasks, work, tag='acb'):
             ps += "$p=New-ScheduledTaskPrincipal -UserId '" + USER.replace("'", "''") + "' -LogonType Interactive; "
             ps += "Register-ScheduledTask -TaskName acadrun -Action $a -Principal $p -Force | Out-Null; Start-ScheduledTask -TaskName acadrun; Start-Sleep 5; while (Get-Process acadlt -ErrorAction SilentlyContinue) { Start-Sleep 2 }; Unregister-ScheduledTask -TaskName acadrun -Confirm:$false"
             dialogs = {}
-            pid = powershell(ps); last_size = 0; last = time.monotonic(); last_probe = last
+            pid = powershell(ps); last_size = 0; last = time.monotonic(); last_probe = last; launched = last
+            dialog_last = None; resolved_at = None
             while True:
                 size = log.stat().st_size if log.exists() else 0
-                if size != last_size: last_size = size; last = time.monotonic()
+                if size != last_size:
+                    last_size = size; last = time.monotonic()
+                    if dialog_last is not None: dialog_last = last
                 parsed_now = parse_log(log, batch, work)
                 pending = [src for src, outs in batch if src in parsed_now and src not in dialogs and parsed_now[src]['open'] is None]
                 if not parsed_now:
@@ -226,13 +236,25 @@ def run_batch(tasks, work, tag='acb'):
                             dialogs[pending[-1]] = {'open': 'err:' + title + ': ' + message, 'saves': {}, 'hang': False}
                             powershell(interactive_dialog(dialog_dismissal(title, message, button), work))
                             last = time.monotonic()
+                            dialog_last = last
                 state = status(pid)
-                if state.get('exited') or time.monotonic() - last >= stall: break
+                resolved = all(src in dialogs or (src in parsed_now and (
+                    (parsed_now[src]['open'] or '').startswith('err:') or
+                    (parsed_now[src]['open'] == 'ok' and all(out in parsed_now[src]['saves'] for out, _ in outs))))
+                    for src, outs in batch)
+                now = time.monotonic()
+                if resolved and resolved_at is None: resolved_at = now
+                if state.get('exited'): break
+                if resolved_at is not None:
+                    if now - resolved_at >= 10: break
+                elif (now - last >= stall or
+                      (dialog_last is not None and now - dialog_last >= after_dialog) or
+                      (not log.exists() and not dialogs and now - launched >= start)): break
                 time.sleep(1)
             parsed = parse_log(log, batch, work); parsed.update(dialogs); all_results.update(parsed)
             no_script = not log.exists() and not dialogs
             unfinished = [(src, outs) for src, outs in batch if src not in parsed or not ((parsed[src]['open'] or '').startswith('err:') or (parsed[src]['open'] == 'ok' and all(out in parsed[src]['saves'] for out, _ in outs)))]
-            if unfinished:
+            if unfinished or not state.get('exited'):
                 stop_pid = powershell('Stop-Process -Name acadlt -Force -ErrorAction SilentlyContinue; Unregister-ScheduledTask -TaskName acadrun -Confirm:$false -ErrorAction SilentlyContinue')
                 deadline = time.monotonic() + 30
                 timeout_reason = None
@@ -247,8 +269,10 @@ def run_batch(tasks, work, tag='acb'):
                         break
                     time.sleep(1)
                 # Canceling an open can stop the script before its next START.
-                restart = bool(dialogs) and unfinished[0][0] not in parsed
-                if timeout_reason:
+                restart = bool(dialogs) and bool(unfinished) and unfinished[0][0] not in parsed
+                if not unfinished:
+                    affected = []
+                elif timeout_reason:
                     affected = unfinished + todo
                     todo = []
                 elif no_script:
