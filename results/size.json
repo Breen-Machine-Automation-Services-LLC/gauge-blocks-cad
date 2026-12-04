@@ -117,11 +117,11 @@
     "native/libredwg": {
       "drawings": 350,
       "drawing_bytes": 4954419,
-      "sidecar_bytes": 648991,
-      "total_bytes": 5603410
+      "sidecar_bytes": 657722,
+      "total_bytes": 5612141
     }
   },
-  "total_bytes": 1679034124,
+  "total_bytes": 1679042855,
   "estimated_four_program_bytes_by_intent_count": {
     "19": 2010211337,
     "40": 4232023867,

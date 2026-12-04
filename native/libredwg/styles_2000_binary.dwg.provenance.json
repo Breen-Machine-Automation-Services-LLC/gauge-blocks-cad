@@ -8,12 +8,12 @@
   "encoding": "binary",
   "made_by": {
     "script": "generators/run_libredwg.py",
-    "input_digest": "d5f2fbf6b62f4b4e2f1c82ce6d0f185bfb5a43ac25c330bbda0ff583b78e7486",
+    "input_digest": "b3d3d3671209cdf7e3e68b1d70cb0a4163365b8ad00d9b4dad0a0f50abea3a2d",
     "route": "dwgwrite -I JSON --as r2000",
     "recipe": "generators/libredwg/styles.py",
     "recipe_digest": "c501a6f6764ce96052f3d65c4406edc1864f054d971db7c0265946992bf38c7e"
   },
-  "content_digest": "415a171c3fb255c52f29878031e16f2ab15d1a7a8de3bbebcee99a2c7c8883c3",
+  "content_digest": "376a3f21dcb993fa5a03523f11d6f13f366658b7fe5ac70199a6bb22ff039a90",
   "ezdxf_based": false,
   "digest_reader": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))",
   "independent_readers_refused": [
@@ -27,5 +27,8 @@
     }
   ],
   "independent_readers_not_tried": [],
+  "autocad_attempts": [
+    "opened"
+  ],
   "scored_through": "autocad AutoCAD LT 2027.1 (ACADVER 26.0s (LMS Tech), _VERNUM X.118.0.0 (UNICODE))"
 }

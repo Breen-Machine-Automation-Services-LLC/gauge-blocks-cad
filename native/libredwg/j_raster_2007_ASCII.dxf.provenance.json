@@ -8,7 +8,7 @@
   "encoding": "ASCII",
   "made_by": {
     "script": "generators/run_libredwg.py",
-    "input_digest": "2a329ea7db958071723bad416feddc46abd13f1bda6942965df1701e7849c343",
+    "input_digest": "261d99ef3d749c1f0fa12185e90256b66b7a6ce42ddc855ae976e77bb3f4c954",
     "route": "dwgwrite -I JSON --as r2007 > dwg2dxf --as r2007",
     "recipe": "generators/libredwg/j_raster.py",
     "recipe_digest": "325f9d5dbbd8e7482ad792c185c004c525467770abbe263841d95ae66545d416"

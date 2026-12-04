@@ -8,7 +8,7 @@
   "encoding": "ASCII",
   "made_by": {
     "script": "generators/run_libredwg.py",
-    "input_digest": "c35d4e3233935008b0b03b91691ad5db6ca34882e56beb92fd49cf13536ce82a",
+    "input_digest": "d882084361f2393658520287a1872676b69a50cec98f75d1eb6a680bb18ad3f8",
     "route": "dwgwrite -I JSON --as r2018 > dwg2dxf --as r2018",
     "recipe": "generators/libredwg/h_attributes.py",
     "recipe_digest": "7f572c76d748c83774387d0ff0d065dc18a82b70a11164a0eb92bcf1006cdedf"

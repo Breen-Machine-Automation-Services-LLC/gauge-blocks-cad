@@ -167,7 +167,7 @@ A feature groups the values assigned to it by its intent and is kept only if eve
 | AutoCAD LT | 20 | 26,759 | 381 |
 | BricsCAD | 20 | 27,255 | 72 |
 | CADCraft | 20 | 18,105 | 558 |
-| LibreDWG | 20 | 16,584 | 0 |
+| LibreDWG | 20 | 16,602 | 0 |
 
 Native ezdxf topics:
 
@@ -200,11 +200,11 @@ LibreDWG cells and capabilities:
 | Measure | Count |
 | --- | ---: |
 | Cells authored | 349 |
-| Cells refused by every independent reader | 73 |
+| Cells refused by every independent reader | 90 |
 | Capability gaps | 0 |
 | Unwritable formats | 20 |
-| AutoCAD files retried | 0 |
-| AutoCAD opens on a retry | 0 |
+| AutoCAD files retried | 96 |
+| AutoCAD opens on a retry | 6 |
 <!-- /readme-table:5 -->
 
 “Cells authored” counts drawings with at least one applicable field; the tables drawing at 2000 has none for any writer because no tables field applies before 2004. “Unwritable formats” counts the 20 binary R12 DXF cells LibreDWG cannot write.

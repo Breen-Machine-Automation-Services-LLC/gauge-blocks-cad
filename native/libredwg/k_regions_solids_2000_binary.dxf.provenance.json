@@ -8,7 +8,7 @@
   "encoding": "binary",
   "made_by": {
     "script": "generators/run_libredwg.py",
-    "input_digest": "df6684c57e4d5056849deadf6a1ebc0a7c5c4fd560d2107791401ad3d39e88cf",
+    "input_digest": "e08ef0dd8e15ef018d1c33dd52c842bd240ef6aa0810558f60d75477670f50f9",
     "route": "dwgwrite -I JSON --as r2000 > dwg2dxf -b --as r2000",
     "recipe": "generators/libredwg/k_regions_solids.py",
     "recipe_digest": "f48db03a638675fa16734edcccf3df6cbc419638fb4e44a64fd8ed00ca571a85"

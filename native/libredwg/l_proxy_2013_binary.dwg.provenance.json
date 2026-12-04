@@ -8,7 +8,7 @@
   "encoding": "binary",
   "made_by": {
     "script": "generators/run_libredwg.py",
-    "input_digest": "073b0d89ca1f1288db4a8d25bb56480c771c9790cc5e13905f7c0c0ef5794b0f",
+    "input_digest": "9138be9dd1db36f0d83e93ad2c676c400445e8ee9827ca70c6f3952268507a5b",
     "route": "dwgwrite -I JSON --as r2013",
     "recipe": "generators/libredwg/l_proxy.py",
     "recipe_digest": "622201ba4f60639b47a7a2f18677f56679a1f7cd1a7fd77979ff9ac0f5c44867"
@@ -30,5 +30,9 @@
       "message": "AutoCAD refused to open: AutoCAD LT Message: Drawing file is not valid."
     }
   ],
-  "independent_readers_not_tried": []
+  "independent_readers_not_tried": [],
+  "autocad_attempts": [
+    "refused",
+    "no answer"
+  ]
 }
