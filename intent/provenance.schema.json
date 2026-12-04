@@ -91,6 +91,17 @@
       "type": "string",
       "minLength": 1
     },
+    "autocad_attempts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "opened",
+          "no answer",
+          "refused"
+        ]
+      }
+    },
     "independent_readers_not_tried": {
       "type": "array",
       "items": {

@@ -212,6 +212,18 @@ def brics_reads(monkeypatch, mod):
     monkeypatch.setattr(mod.BricsCad, 'read_dwg_many', lambda self, paths: {p: readable_doc() for p in paths})
 
 
+def stale_sidecar(**fields):
+    """A complete, schema-valid LibreDWG DWG sidecar (shape of a real published one) for planting stale state."""
+    meta = {
+        'intent_id': 'background_blocks', 'representation_id': 'reference_1', 'program': 'libredwg',
+        'build': 'synthetic build', 'format': 'DWG', 'version': '2000', 'encoding': 'binary',
+        'made_by': {'script': 'generators/run_libredwg.py', 'input_digest': 'b' * 64},
+        'content_digest': 'x', 'ezdxf_based': False,
+    }
+    meta.update(fields)
+    return meta
+
+
 @pytest.mark.parametrize('rebuild', [True, False], ids=['rebuild', 'rescore'])
 def test_A4_key_absent_when_oda_reads_the_file(reader_case, monkeypatch, rebuild):
     """A4: AutoCAD is never tried for a file ODA reads, so the sidecar has no attempts key."""
@@ -220,7 +232,7 @@ def test_A4_key_absent_when_oda_reads_the_file(reader_case, monkeypatch, rebuild
     if not rebuild:
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_bytes(source.read_bytes())
-        put_json(dest.with_suffix('.dwg.provenance.json'), {'content_digest': 'x', 'autocad_attempts': ['refused']})
+        put_json(dest.with_suffix('.dwg.provenance.json'), stale_sidecar(autocad_attempts=['refused']))
     _, meta, log = score(reader_case, [OPEN], 2, monkeypatch, rebuild=rebuild, source=dest if not rebuild else None)
     assert log == []
     assert 'autocad_attempts' not in meta
@@ -234,7 +246,7 @@ def test_A4_key_absent_when_bricscad_reads_the_file(reader_case, monkeypatch, re
     if not rebuild:
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_bytes(source.read_bytes())
-        put_json(dest.with_suffix('.dwg.provenance.json'), {'content_digest': 'x', 'autocad_attempts': ['refused']})
+        put_json(dest.with_suffix('.dwg.provenance.json'), stale_sidecar(autocad_attempts=['refused']))
     _, meta, log = score(reader_case, [OPEN], 2, monkeypatch, rebuild=rebuild, source=dest if not rebuild else None)
     assert log == []
     assert 'autocad_attempts' not in meta
@@ -290,8 +302,8 @@ def rescore_case(case, monkeypatch, stale):
     mod, _, source, dest, _, _, _ = case
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_bytes(source.read_bytes())
-    meta = {'content_digest': 'x', 'digest_reader': 'sha256 file bytes', 'independent_readers_refused': [],
-            'independent_readers_not_tried': [], 'made_by': {'input_digest': 'b' * 64}}
+    meta = stale_sidecar(digest_reader='sha256 file bytes', independent_readers_refused=[],
+                         independent_readers_not_tried=[])
     if stale is not None:
         meta['autocad_attempts'] = stale
     put_json(dest.with_suffix('.dwg.provenance.json'), meta)
