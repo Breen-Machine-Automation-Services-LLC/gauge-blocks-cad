@@ -16,6 +16,7 @@ value in the payload holds a local path (programs.privacy.scan_local_paths). The
 path, the JSON location of the first offending string (for example `$[3].detail`) and, for rows, `field`.
 All paths here are synthetic.
 """
+import hashlib
 import ast
 import json
 from pathlib import Path
@@ -155,7 +156,8 @@ def build_root(tmp_path, kind):
     source = tmp_path / 'native/cadcraft/synthetic_2018_ASCII.dxf'
     source.parent.mkdir(parents=True)
     source.write_text('synthetic source')
-    side = dict(intent_id='synthetic', content_digest='synthetic-source', format='DXF', version='2018', encoding='ASCII')
+    side = dict(intent_id='synthetic', representation_id='synthetic_2018_ASCII_dxf', ezdxf_based=False,
+                content_digest=hashlib.sha256(b'synthetic-source').hexdigest(), format='DXF', version='2018', encoding='ASCII')
     source.with_suffix('.dxf.provenance.json').write_text(json.dumps(side))
     (tmp_path / 'intent').mkdir()
     (tmp_path / 'intent/synthetic.json').write_text(json.dumps({'expected': []}))

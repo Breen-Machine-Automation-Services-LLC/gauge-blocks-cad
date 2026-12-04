@@ -115,7 +115,11 @@ def migration_case(root, hang=True):
         ('oda synthetic', 'synthetic ODA refusal'), ('bricscad synthetic', 'synthetic BricsCAD refusal'))]
     if hang:
         refusals.append({'reader': 'autocad synthetic LT', 'message': HANG})
-    meta = dict(content_digest=hashlib.sha256(drawing.read_bytes()).hexdigest(),
+    meta = dict(intent_id='synthetic_probe', representation_id='synthetic_probe_2000_binary_dwg',
+                program='libredwg', build='synthetic-build', format='DWG', version='2000', encoding='binary',
+                made_by=dict(script='generators/run_libredwg.py', input_digest=hashlib.sha256(b'synthetic-input').hexdigest()),
+                ezdxf_based=False,
+                content_digest=hashlib.sha256(drawing.read_bytes()).hexdigest(),
                 digest_reader='sha256 file bytes', independent_readers_refused=refusals,
                 independent_readers_not_tried=[])
     side = root / (name + '.provenance.json')

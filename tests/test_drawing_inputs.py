@@ -183,7 +183,7 @@ def harness(tree, monkeypatch):
     monkeypatch.setattr(feature, 'TOPICS', ['synthetic'])
     monkeypatch.setattr(feature, 'build', lambda *a: doc)
     monkeypatch.setattr(regen, 'build', lambda *a: doc)
-    monkeypatch.setattr(regen, 'digest', lambda *a: 'synthetic-content')
+    monkeypatch.setattr(regen, 'digest', lambda *a: '7879b91b74835447cac95069f93e67b1705052d13ccba8c6c193622d919bea29')
     monkeypatch.setattr(cross, 'reading_current', lambda *a: True)
     monkeypatch.setattr(cross, 'ADAPTERS', adapters.ADAPTERS)
     monkeypatch.setattr(cross, 'PAIRS', {'ezdxf__oda': ('native/ezdxf', 'oda'),
@@ -191,7 +191,7 @@ def harness(tree, monkeypatch):
     monkeypatch.setattr(cross, 'LOG', tree / 'logs/cross.log')
     monkeypatch.setattr(cross, 'workdir', lambda *a: __import__('tempfile').mkdtemp(dir=tree / 'results'))
     monkeypatch.setattr(cross.privacy, 'assert_clean', lambda *a: None)
-    monkeypatch.setattr(cross, 'digest', lambda *a: 'synthetic-content')
+    monkeypatch.setattr(cross, 'digest', lambda *a: '7879b91b74835447cac95069f93e67b1705052d13ccba8c6c193622d919bea29')
     monkeypatch.setattr(cross.ezdxf, 'readfile', lambda *a: doc)
     # Native BricsCAD saves are performed by its LISP batch entry point.
     def fake_script(script, *args):
@@ -219,7 +219,7 @@ def harness(tree, monkeypatch):
             dest.write_text('synthetic existing drawing')
             meta = dict(intent_id=iid, program=program, build=Fake.build, format='DXF',
                         version='2000', encoding=encoding, ezdxf_based=program == 'ezdxf',
-                        content_digest='synthetic-content', made_by={'input_digest': inp})
+                        content_digest='7879b91b74835447cac95069f93e67b1705052d13ccba8c6c193622d919bea29', made_by={'input_digest': inp})
             dump(dest.with_suffix('.dxf.provenance.json'), meta)
     # Separate names avoid collisions between background and feature destinations.
     seed('feature_synthetic', 'synthetic')
